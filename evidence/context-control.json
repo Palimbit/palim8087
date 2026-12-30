@@ -1,0 +1,94 @@
+{
+  "sources_sha256": {
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_state.sv": "a9c57e6e132b7365c43281b006b826c416693fe8708d457c4c1029739df92161",
+    "rtl/palim8087_control_slice.sv": "8d91ac56965c560809f8d8c1681db90d69fa0b63ae2a864b519b87f4bb369d8d",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_serial_register_file.sv": "6f3971de10947e33b883409c5330cad2405fd0e9e280fefeb006d9bac849863e",
+    "rtl/palim8087_serial_control_slice.sv": "b8f049b85a8c6f04f6b2047de06eee70a4d29e603d0ddaa3d8994ce66c129e55",
+    "sim/control_decode_tb.sv": "3a96808604b6cc5ae7d150fb4d13c8d3c824756a2e8c5d75c15855d6342b29e3",
+    "sim/control_state_tb.sv": "01a5f8fdcb6b09c2fa8e8df51135c068e273336d6233ede542337386f8e86dc5",
+    "sim/control_slice_tb.sv": "dfaca76bc2c4eeb3bf8f464410517baced228c27bde5f168e354f4b7dbd14131",
+    "sim/serial_register_file_tb.sv": "26ba9124e3e254db9e4c8d3373730acf635f580e6082863aff97ddb713c3f65d",
+    "sim/serial_control_slice_tb.sv": "e9ad53053ea4ade0dd3a3f499b6720be0fc0f4daf3161addad6d2e9b5f6d103c",
+    "verification/control-encodings.json": "5f874547ee0e2063acecf47f23c2c6ee83c2d0ad0fe42601e971b16f1d8e4fc0",
+    "tools/check_control.py": "c1613c67c7ce04ec9afd93b310c88f988da0cc5a6a9a6bc2f40b2331b7e25049",
+    "docs/sources.json": "a08430879364e7e1d1e719a5778fffde9a986a52dbb89aa8f750aa3b61591ccc",
+    "docs/control.md": "5627103134cae512ecf9029b26139e6936363be81e427116f9ac700e709d3ff6",
+    "docs/serial-register-file.md": "aebd5fe31d5dc73cd2327d7e82092bcb2e9ad6414ce53df33debbebaca8b2e17"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "reference_vector_sha256": "e51ecac2952a83cdcebebff68b438ac39f2caaddf2829598b641a024423ce6bd",
+  "recognized_byte_pairs": 87,
+  "steps": [
+    {
+      "name": "version",
+      "exit_code": 0,
+      "log_sha256": "bf20b19345b419d2dcc3c25cbc90486443fc65bd78046ef96c95532d5d98e8a5"
+    },
+    {
+      "name": "control_decode-compile",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "control_decode-simulate",
+      "exit_code": 0,
+      "log_sha256": "95c3ea04f39df0dc07179579e9a9e791bb4b900c9dbcd86656346371fad40881",
+      "checks": 131072
+    },
+    {
+      "name": "control_state-compile",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "control_state-simulate",
+      "exit_code": 0,
+      "log_sha256": "3b1cda812c43f9836df376f046bbd9fe5fc0409c21de23288233a1a2c507b09b",
+      "checks": 41498
+    },
+    {
+      "name": "control_slice-compile",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "control_slice-simulate",
+      "exit_code": 0,
+      "log_sha256": "b68b93c74291a149b114ed7dbe14aa00bb1a85e000f0c8c2173da67aac57cbfb",
+      "checks": 91
+    },
+    {
+      "name": "serial_register_file-compile",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "serial_register_file-simulate",
+      "exit_code": 0,
+      "log_sha256": "e52abecea2ec53ada427d8a611557069d51f10dbdc6923aafba8d82b685b885a",
+      "checks": 7282
+    },
+    {
+      "name": "serial_control_slice-compile",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "serial_control_slice-simulate",
+      "exit_code": 0,
+      "log_sha256": "67a657fe8400ffb18f8e3b570778f54f7f637dc6f5e134bba894cdb2f883fe92",
+      "checks": 273
+    }
+  ],
+  "passed": true,
+  "original_8087_hardware_vectors": false,
+  "synthesized": false,
+  "timing_qualified": false,
+  "board_tested": false,
+  "checks": 180216
+}

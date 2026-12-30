@@ -1,0 +1,350 @@
+{
+  "schema": "palim8087-fpatan-first-rotation-20261206-v1",
+  "date": "2026-12-06",
+  "base": "d9b58b1aec79dad4e690df531e13d79288cea857",
+  "branch": "research/fpatan-pc64-general-20261206",
+  "passed": true,
+  "profile": "EXPERIMENTAL_FPATAN_PC64_FIRST_ROTATION",
+  "default_enabled": false,
+  "domain": {
+    "PC": 64,
+    "raw_gap": 15,
+    "B_gte_A": true,
+    "normal_positive_only": true
+  },
+  "reference": {
+    "E8087": "1.3 software not native",
+    "archived": 89,
+    "scout": 1752,
+    "aligned_word_matches": 889,
+    "holdout": 2884,
+    "tie_up_distinguishing": 49,
+    "seeded": 256,
+    "directed_cuts_first": {
+      "product": 96,
+      "product-even": 31,
+      "product-full": 65,
+      "square": 96,
+      "square-even": 0,
+      "square-full": 96
+    },
+    "directed_cuts_holdout": {
+      "product": 96,
+      "product-even": 37,
+      "product-fractional": 96,
+      "product-full": 59,
+      "square": 96,
+      "square-even": 0,
+      "square-fractional": 96,
+      "square-full": 96
+    },
+    "first_cuts_fractional_replay": 192,
+    "last_product": "Q-(Q&1)/3; square Q literal"
+  },
+  "unit_and_sequencer": [
+    {
+      "name": "unit-first",
+      "cases": 5365,
+      "expected_negative": false,
+      "exit": 0,
+      "checks": 1372050,
+      "log_sha256": "b5e58f1b0e2bb335b6ad487118d475c1c94f429a193249c3051de94743e8a7c9"
+    },
+    {
+      "name": "unit-prior",
+      "cases": 18350,
+      "expected_negative": false,
+      "exit": 0,
+      "checks": 3249820,
+      "log_sha256": "21cd9e196b405dacdc0e4476457566bcdb7695d2f989b62f2cfffcb1ae203325"
+    },
+    {
+      "name": "sequencer",
+      "cases": 5365,
+      "expected_negative": false,
+      "exit": 0,
+      "checks": 3601197,
+      "log_sha256": "737586c854a5046305c722961652203218cc30de564d35fab1fbc74f014a5ef6"
+    },
+    {
+      "name": "sequencer-c1-off",
+      "cases": 5365,
+      "expected_negative": false,
+      "exit": 0,
+      "checks": 3601197,
+      "log_sha256": "737586c854a5046305c722961652203218cc30de564d35fab1fbc74f014a5ef6"
+    },
+    {
+      "name": "prior-active",
+      "cases": 9402,
+      "expected_negative": false,
+      "exit": 0,
+      "checks": 6356182,
+      "log_sha256": "797e97bb943c1a381946e961daf5b4983d41bf9fc7831b18798c53bdad3b9744"
+    },
+    {
+      "name": "disabled-negative",
+      "cases": 1,
+      "expected_negative": true,
+      "exit": 1,
+      "checks": 0,
+      "log_sha256": "8ac43fd4f7fba683323863cc04a901433b2915fc3fbf08bff8b595fb4aca7574"
+    },
+    {
+      "name": "square-negative",
+      "cases": 1,
+      "expected_negative": true,
+      "exit": 1,
+      "checks": 0,
+      "log_sha256": "f0c31030b5c33e300b8b541e57eb85933cbe12937b3fc4a0aed64f9f57bbc56a"
+    },
+    {
+      "name": "product-negative",
+      "cases": 1,
+      "expected_negative": true,
+      "exit": 1,
+      "checks": 0,
+      "log_sha256": "101c34d982380309411382e5b0dc76915b14cf7d2c5391f032215e8bc5ea2de6"
+    }
+  ],
+  "enabled_service_edges": 221,
+  "previous_service_edges": 151,
+  "standalone_cancel_states": 15,
+  "integrated_cancel": {
+    "states": 15,
+    "hold_edges": 5,
+    "checks": 17121
+  },
+  "pins": {
+    "profiles": 8,
+    "scenarios": 1072,
+    "cycles": 74504,
+    "returns_T4_plus_one": 1072,
+    "four_clock_unstalled": true
+  },
+  "external_MHz": [
+    8,
+    10
+  ],
+  "service_MHz_pins": [
+    48,
+    50
+  ],
+  "historical": {
+    "vectors": 38510,
+    "checks": 1774355,
+    "first_rotation_historical_admissions": 0
+  },
+  "ordinary": {
+    "vectors": 21285,
+    "checks": 3471099
+  },
+  "lint": {
+    "cases": 72,
+    "active": true
+  },
+  "additional_negative": {
+    "x_tie": "exact destination mismatch, nearest-even"
+  },
+  "isolated_fit": {
+    "device": "5CSEBA6U23I7",
+    "service_MHz": 48,
+    "profile": "tableless d31/d32, all prior selected profiles + first rotation",
+    "ALM": 19110,
+    "registers": 10502,
+    "M10K": 2,
+    "slack_ns": {
+      "slow_setup": 1.685,
+      "slow_hold": 0.254,
+      "fast_setup": 12.013,
+      "fast_hold": 0.118
+    },
+    "delta_ALM_vs_18388": 722,
+    "full_core_fit": false
+  },
+  "d14_exploration": {
+    "RTL_selected": false,
+    "cases": 1695,
+    "counts": {
+      "archive/14": 71,
+      "archive/14,15": 18,
+      "archive/14,15-matches": 18,
+      "archive/14-matches": 71,
+      "archive/15": 79,
+      "archive/15-matches": 79,
+      "fresh/14": 748,
+      "fresh/14,15": 374,
+      "fresh/14,15-matches": 374,
+      "fresh/14-matches": 748,
+      "fresh/15": 405,
+      "fresh/15-matches": 405
+    },
+    "passed": true
+  },
+  "physical_plan": {
+    "pending_cases": 192,
+    "manifest_existing_cases": 0,
+    "added_to_current_P87ALL": false,
+    "repo_path": "evidence/fpatan-first-rotation-physical-plan-20261206.json",
+    "sha256": "892b2ab2c4131c410f45cf11434d3e12e67c894846f025b5910a4adf52dff180"
+  },
+  "native_capture": false,
+  "native_timing_qualified": false,
+  "new_board_tested": false,
+  "new_rbf": false,
+  "R3_preserved": true,
+  "failed_or_superseded_attempts": [
+    "Direct residue without rotation matched 6/89 prior cases; initial raw product passed scout but failed 31/96 directed product witnesses; corrected one-third tail verified on independent 96. Initial lint runtime failed 0xC0000139; corrected UCRT64 runtime passed. Original preliminary regression invalidated by deliberate correction before its final source-hash guard; rerun final passed. Preliminary fit not used for current metrics."
+  ],
+  "evidence": {
+    "probe/result.json": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\probe\\result.json",
+      "sha256": "24ee19f513bb57a33cd8f9507aab783ae85dd831d8c6c36071a6939b2eb856bf"
+    },
+    "words/result.json": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\words\\result.json",
+      "sha256": "cfc4be56f485cf3bc252804e3714c08f5b456b425ff5ec0f57e6a0fb066d9dee"
+    },
+    "holdout/result.json": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\holdout\\result.json",
+      "sha256": "fe65c886650c2c27936f0d4d30328ec8e173031bb239991030b8dcae83013c6b"
+    },
+    "cuts/result.json": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\cuts\\result.json",
+      "sha256": "d378163454ac09b1ea98af9fb704addcd65984f7ac1959bc4ca5e51159232691"
+    },
+    "cuts-final/result.json": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\cuts-final\\result.json",
+      "sha256": "d0c7bd496a5cc3decb345eb070c8b263f31fff59daa14ba27cbc1ec449bcc579"
+    },
+    "rtl-final/result.json": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\rtl-final\\result.json",
+      "sha256": "139a8a47cd2050b4bdb83726128eec7483ea1684801bd8bbc1709b8c3da0faa4"
+    },
+    "rtl-final/pin-input.json": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\rtl-final\\pin-input.json",
+      "sha256": "29c5ce499b957aa1257e17a6f7a4b9640cc8b99142742cd29c916498740c7a1e"
+    },
+    "rtl-final/square-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\rtl-final\\square-negative\\run.log",
+      "sha256": "f0c31030b5c33e300b8b541e57eb85933cbe12937b3fc4a0aed64f9f57bbc56a"
+    },
+    "rtl-final/product-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\rtl-final\\product-negative\\run.log",
+      "sha256": "101c34d982380309411382e5b0dc76915b14cf7d2c5391f032215e8bc5ea2de6"
+    },
+    "rtl-final/disabled-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\rtl-final\\disabled-negative\\run.log",
+      "sha256": "8ac43fd4f7fba683323863cc04a901433b2915fc3fbf08bff8b595fb4aca7574"
+    },
+    "cancel/result.json": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\cancel\\result.json",
+      "sha256": "1564c241ed9dc2391711d05b00aac74cf2cbf0d9184046125941ff6bf6a621c8"
+    },
+    "pins/result.json": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\pins\\result.json",
+      "sha256": "fd468ea10f7d88d558e611544a1a1dc3503a1a80b9e1ab7facf1eb6cdd60ec9e"
+    },
+    "ordinary-final/result.json": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\ordinary-final\\result.json",
+      "sha256": "3f2abf56482d340f8a117ed570cd156d8a208d6892a01af5e34680a453c6a8eb"
+    },
+    "historical/result.json": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\historical\\result.json",
+      "sha256": "98f7f4e6a4389e64d0db0c17a709c3516d1a60d0cff8ca6bc7ef19b8c64021de"
+    },
+    "lint-final/result.json": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\lint-final\\result.json",
+      "sha256": "af95f37f28b1404a6506cbfa1decf72648ceca4e0fc4a2b18c5b8655a7c389cb"
+    },
+    "active-lint-corrected.log": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\active-lint-corrected.log",
+      "sha256": "9edcf662561526a2472c8a7197fd0ef6c3aa9c8b9a30d508136f4e290b6a540c"
+    },
+    "mister-48-final/result.json": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\mister-48-final\\result.json",
+      "sha256": "dc9e729a4f9bc9ff7772e089208734ef0d3e38910f52d68205b1b233be824d6b"
+    },
+    "mister-48-final/5CSEBA6U23I7/probe-input.qsf": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\mister-48-final\\5CSEBA6U23I7\\probe-input.qsf",
+      "sha256": "4c871063dfac9fda49305351acabc043d729812d71ca3868e4bf13e4a1f89d78"
+    },
+    "mister-48-final/5CSEBA6U23I7/probe.sdc": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\mister-48-final\\5CSEBA6U23I7\\probe.sdc",
+      "sha256": "77e3093d5d7881c6c296c58cb02a49c0abb5fe7400a366ab9751bf9d20a7be50"
+    },
+    "mister-48-final/5CSEBA6U23I7/internal-slack.txt": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\mister-48-final\\5CSEBA6U23I7\\internal-slack.txt",
+      "sha256": "749efc1b4b2871a267b2ec700a32ba8d18d7f906256dd23a60919ffddcc05e0b"
+    },
+    "x-tie-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\x-tie-negative\\run.log",
+      "sha256": "1f4a6259827057bc9e73728ec0cfc55e9d55a2f0652dbe661ce95ec32336789e"
+    },
+    "x-tie-negative/palim8087_fpatan_pc64_general.sv": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\x-tie-negative\\palim8087_fpatan_pc64_general.sv",
+      "sha256": "cd3604b2ed8a85147d280e560374409440c3da06ff122c40900f1dd764c4c395"
+    },
+    "d14-scout/result.json": {
+      "path": "<builds>\\palim8087-fpatan-first-rotation-20261206\\build\\d14-scout\\result.json",
+      "sha256": "91da6c3ddf146832a1724744224d0bc095c5d768078444caa4ee42027af6f78c"
+    },
+    "prior-rotation-boundary": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\rotation-boundary\\result.json",
+      "sha256": "f009332fa4e4a5b2edad1a4cfcbb0b94691d9e0889fdc391fded2ae50fb03e52"
+    }
+  },
+  "source_sha256": {
+    "rtl/palim8087_fpatan_pc64_general.sv": "16d66feb06e99ee1768e4297864f9862ef5bff05b320a0f1eaa94b436db8a64e",
+    "rtl/palim8087_numeric_slice.sv": "55c89fcabc89debb970bad1480e087052b824fb488f9df4732940bde086e874a",
+    "rtl/palim8087_numeric_memory_slice.sv": "993b828672d9655dc995299aa659362f465ffa2896196f8ed6ce3850a2afc774",
+    "rtl/palim8087_cpu_tracking_slice.sv": "e9600b48f77a118ba8fe15dc77e1165b17fbc9931ed67a0198e67232bb84e4ad",
+    "rtl/palim8087_pin_slice.sv": "7d40787549073143463f6d84b1c7679015cdc4b07034e212b506342257e4cbfa",
+    "sim/fpatan_pc64_general_tb.sv": "e394890297e2b05c84addeb9c71158ff788de78cd706ccb90bec8ceaa1b6b3e9",
+    "sim/fpatan_pc64_first_rotation_tb.sv": "8e40d2d7774dbc02d63fa5d04f91c63a4fb2159d7df90cea03da3ce0b25280ba",
+    "sim/round_c1_tb.sv": "a543dca026cf4b786327d195ef76d43bfc4f84e9fcb37a626cf284caace4d31e",
+    "sim/fyl2x_numeric_slice_tb.sv": "e102cf38567427a517c7cb0af0e507c2591668c3fa05d2c3e796e90dfe12e424",
+    "verification/fpatan_pc64_first_rotation_reference.py": "a35affde270d34213e9c019477d26b96251a61de54d12ef4e8c9806a36a2d68a",
+    "verification/fpatan_pc64_d14_vectoring_reference.py": "e4f8aae1a14dca7107fa557519758614c3cf415d9902d685659461442940560c",
+    "tools/probe_fpatan_pc64_first_rotation.py": "f34111a1819f4b28140bbc9d6d17240eaf7b2881f2b828afe952714e5df9b3f3",
+    "tools/probe_fpatan_pc64_first_rotation_words.py": "1da2c2a5ecface62d8cb6a6125098d43466c54e775085a41030134b9ff33ccd7",
+    "tools/probe_fpatan_pc64_first_rotation_holdout.py": "8b27def5b0e5bceaaaa53bf4d8839bb24d4e1b579e6205e5b222f73d975c0582",
+    "tools/probe_fpatan_pc64_first_rotation_cuts.py": "35e36c930cb453865c1ba2361b6d8e5b52f7693bd83310c9c06aeaf4cadff9c3",
+    "tools/probe_fpatan_pc64_d14_vectoring.py": "b41844000886f91a2fbf95a078abd69be5345b8c87da31c5656496c856a667c8",
+    "tools/check_fpatan_pc64_first_rotation.py": "1884a1468c1a0074739ee83b9ed616c9cd42209176097cf132ce3402f0e50a9b",
+    "tools/check_fpatan_pc64_first_rotation_cancel.py": "9bbd34bb451f6e540f742860808554453cc1c40d3709ff9146691b373cab0624",
+    "tools/check_round_c1_pins.py": "40c8666e00db1067e8c6f19f429a432f869d00041dc59607bfca65327367d329",
+    "tools/measure_current_resources.py": "8df1aa9e0216de22da07949a8a9d2fd01f8c76c966d8367c9fdfce351660acaf",
+    "tools/replay_fpatan_reduced_profiles.py": "deaddab89d7e70b18be3cbd330d8399dd6b33c0c71381fcb0f2f14ab0f7fbe4f"
+  },
+  "pending": [
+    "d14 RTL and general vectoring",
+    "PC24/53 limits and underflow",
+    "full logarithm domains",
+    "original 8087 numerical and timing contrast",
+    "final full-core fit and board validation"
+  ],
+  "source_git_lf_sha256": {
+    "rtl/palim8087_fpatan_pc64_general.sv": "16d66feb06e99ee1768e4297864f9862ef5bff05b320a0f1eaa94b436db8a64e",
+    "rtl/palim8087_numeric_slice.sv": "55c89fcabc89debb970bad1480e087052b824fb488f9df4732940bde086e874a",
+    "rtl/palim8087_numeric_memory_slice.sv": "993b828672d9655dc995299aa659362f465ffa2896196f8ed6ce3850a2afc774",
+    "rtl/palim8087_cpu_tracking_slice.sv": "e9600b48f77a118ba8fe15dc77e1165b17fbc9931ed67a0198e67232bb84e4ad",
+    "rtl/palim8087_pin_slice.sv": "7d40787549073143463f6d84b1c7679015cdc4b07034e212b506342257e4cbfa",
+    "sim/fpatan_pc64_general_tb.sv": "e394890297e2b05c84addeb9c71158ff788de78cd706ccb90bec8ceaa1b6b3e9",
+    "sim/fpatan_pc64_first_rotation_tb.sv": "8e40d2d7774dbc02d63fa5d04f91c63a4fb2159d7df90cea03da3ce0b25280ba",
+    "sim/round_c1_tb.sv": "a543dca026cf4b786327d195ef76d43bfc4f84e9fcb37a626cf284caace4d31e",
+    "sim/fyl2x_numeric_slice_tb.sv": "e102cf38567427a517c7cb0af0e507c2591668c3fa05d2c3e796e90dfe12e424",
+    "verification/fpatan_pc64_first_rotation_reference.py": "a35affde270d34213e9c019477d26b96251a61de54d12ef4e8c9806a36a2d68a",
+    "verification/fpatan_pc64_d14_vectoring_reference.py": "5740ef4955c31d848cc8eed513cb0535336ad4fdb067c9f1d4df0f28c7c572f9",
+    "tools/probe_fpatan_pc64_first_rotation.py": "c58e2351fb8442734a0d3bb4162b841b55aebb87ba2765d3cca7f4d1e8073d36",
+    "tools/probe_fpatan_pc64_first_rotation_words.py": "c9a9e12238a6c49b6f0a46b80fa1268d8cd0580a688d2b0c4e4056800a4d0e10",
+    "tools/probe_fpatan_pc64_first_rotation_holdout.py": "539abf24bb71a331061a353c053760b89c3c157bc5c0fd93fa616ad26da29f5f",
+    "tools/probe_fpatan_pc64_first_rotation_cuts.py": "35e36c930cb453865c1ba2361b6d8e5b52f7693bd83310c9c06aeaf4cadff9c3",
+    "tools/probe_fpatan_pc64_d14_vectoring.py": "14af1e5110d36f3da74ba68b3ffd7d968cbb24054e4015bb1c66ea47866326d5",
+    "tools/check_fpatan_pc64_first_rotation.py": "1884a1468c1a0074739ee83b9ed616c9cd42209176097cf132ce3402f0e50a9b",
+    "tools/check_fpatan_pc64_first_rotation_cancel.py": "0a0c2eb4ded6eda1fbb40bd8fcab947fa6a5dccccdfc478e79c1ad5cbd5cb3c6",
+    "tools/check_round_c1_pins.py": "40c8666e00db1067e8c6f19f429a432f869d00041dc59607bfca65327367d329",
+    "tools/measure_current_resources.py": "8df1aa9e0216de22da07949a8a9d2fd01f8c76c966d8367c9fdfce351660acaf",
+    "tools/replay_fpatan_reduced_profiles.py": "deaddab89d7e70b18be3cbd330d8399dd6b33c0c71381fcb0f2f14ab0f7fbe4f"
+  }
+}

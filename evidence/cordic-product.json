@@ -1,0 +1,62 @@
+{
+  "schema": "palim8087-transcendental-product-v1",
+  "passed": true,
+  "original_hardware": false,
+  "numeric_FPTAN": false,
+  "original_instruction_timing": false,
+  "board_tested": false,
+  "vectors": 13135,
+  "vector_sha256": "b2857c039f28113813b156049a6f37305f632ebea01c006517ab4bb8f0bd71bc",
+  "sources_sha256": {
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "sim/transcendental_product_tb.sv": "7b15034f8c70febaaf38ddcf253d0c51680ce6d9b9338337c2fe0af12f1fee9e",
+    "verification/transcendental_product_reference.py": "dda48beb695fc4985ab04c3392f39c85d6ead0f2af25b35efbd800b840f7cfe0",
+    "tools/check_transcendental_product.py": "90543d886072b5ad6d813dabfc18a4a653b583f8c660d5d5b6777362081fa8f7",
+    "docs/transcendental-product.md": "e35d0ced8f2799ab5c6e8fc2839402bf1523f2c17f9efedee25bde778e68981b",
+    "docs/sources.json": "9cfe18f236c1026c1f95bec45f996cbe9f0a4660aa1b2404c2e37e4123a6d4f6"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "steps": [
+    {
+      "name": "version",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-V"
+      ],
+      "exit_code": 0,
+      "log_sha256": "bf20b19345b419d2dcc3c25cbc90486443fc65bd78046ef96c95532d5d98e8a5"
+    },
+    {
+      "name": "compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "transcendental_product_tb",
+        "-o",
+        "<repo>\\build\\cordic-product-final-20261029\\product.vvp",
+        "<repo>\\build\\cordic-product-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\cordic-product-final-20261029\\source\\sim\\transcendental_product_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "519b2268d36b7cc18bb21883599c812d911f3e7474801013c240a2e3b48ff5a7"
+    },
+    {
+      "name": "simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\cordic-product-final-20261029\\product.vvp",
+        "+vectors=<repo>\\build\\cordic-product-final-20261029\\products.hex",
+        "+count=13135"
+      ],
+      "exit_code": 0,
+      "log_sha256": "74953d643579b1d1c253c080a2c55e07761bebcbae037bf4cf023b6af72d7d21",
+      "checks": 977531
+    }
+  ],
+  "checks": 977531
+}

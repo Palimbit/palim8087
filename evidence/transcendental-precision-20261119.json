@@ -1,0 +1,252 @@
+{
+  "schema": "palim8087-fpatan-pc53-fixed-and-fyl2xp1-precision-v1",
+  "base": "fa3177d",
+  "passed": true,
+  "native_capture": false,
+  "board_tested": false,
+  "default_enabled": false,
+  "reports": {
+    "atan-fixed-full": {
+      "path": "<builds>\\palim8087-transcendental-precision-20261119\\build\\atan-fixed-full\\result.json",
+      "sha256": "0ba0ebd93657aa5be9e436466d9bdf38e36e78e35c1e9988464bbb6da1f6cd8e"
+    },
+    "atan-fixed-context": {
+      "path": "<builds>\\palim8087-transcendental-precision-20261119\\build\\atan-fixed-context\\result.json",
+      "sha256": "827f157d4fa4edf7202295e459443fdae80ce8c4d5e451fcae2a3e4ea3918789"
+    },
+    "f9-precision-holdout": {
+      "path": "<builds>\\palim8087-transcendental-precision-20261119\\build\\f9-precision-holdout\\result.json",
+      "sha256": "f41c4ac1cf4427fe8d7ee987062e710f4efbedf03ea1c94dfd69b8ffa1a2b3a2"
+    },
+    "f9-sequencer-final": {
+      "path": "<builds>\\palim8087-transcendental-precision-20261119\\build\\f9-sequencer-final\\result.json",
+      "sha256": "bb3659fd86188f61afb3600966c7cc5286d2ddddb8d2c4f5d585a7ec131ec418"
+    },
+    "fpatan-sequencer-combined": {
+      "path": "<builds>\\palim8087-transcendental-precision-20261119\\build\\fpatan-sequencer-combined\\result.json",
+      "sha256": "7cddf89c21ebb57f395850186b48eb08ee9fc24f55a6d12d12a2f7df542623d8"
+    },
+    "pins": {
+      "path": "<builds>\\palim8087-transcendental-precision-20261119\\build\\pins\\result.json",
+      "sha256": "5c21b0b866120fbf7d083b47846c3756a42a2d69a710bb90cdffe6b126f48108"
+    },
+    "mister-48": {
+      "path": "<builds>\\palim8087-transcendental-precision-20261119\\build\\mister-48\\result.json",
+      "sha256": "8dd2c1da72c11a22a6ac2975b2d73baa198eb508bf478bcb32456a2c1d7f87e1"
+    },
+    "mister-50": {
+      "path": "<builds>\\palim8087-transcendental-precision-20261119\\build\\mister-50\\result.json",
+      "sha256": "b58eb5c86f306448eb36b49517fe05a33ec37677b136a02086a7d0ccfe1b535f"
+    }
+  },
+  "fpatan_e8087_by_gap": {
+    "30": {
+      "agrees": 272,
+      "observed": 276
+    },
+    "31": {
+      "agrees": 276,
+      "observed": 276
+    },
+    "32": {
+      "agrees": 252,
+      "observed": 252
+    },
+    "33": {
+      "agrees": 280,
+      "observed": 280
+    },
+    "34": {
+      "agrees": 288,
+      "observed": 288
+    },
+    "35": {
+      "agrees": 280,
+      "observed": 280
+    },
+    "36": {
+      "agrees": 268,
+      "observed": 268
+    },
+    "37": {
+      "agrees": 280,
+      "observed": 280
+    },
+    "38": {
+      "agrees": 264,
+      "observed": 264
+    },
+    "39": {
+      "agrees": 288,
+      "observed": 288
+    },
+    "40": {
+      "agrees": 260,
+      "observed": 260
+    },
+    "41": {
+      "agrees": 248,
+      "observed": 248
+    },
+    "42": {
+      "agrees": 284,
+      "observed": 284
+    },
+    "43": {
+      "agrees": 268,
+      "observed": 268
+    },
+    "44": {
+      "agrees": 292,
+      "observed": 292
+    },
+    "45": {
+      "agrees": 284,
+      "observed": 284
+    },
+    "46": {
+      "agrees": 260,
+      "observed": 260
+    },
+    "47": {
+      "agrees": 276,
+      "observed": 276
+    },
+    "48": {
+      "agrees": 260,
+      "observed": 260
+    },
+    "49": {
+      "agrees": 264,
+      "observed": 264
+    },
+    "50": {
+      "agrees": 276,
+      "observed": 276
+    },
+    "51": {
+      "agrees": 280,
+      "observed": 280
+    },
+    "52": {
+      "agrees": 268,
+      "observed": 268
+    },
+    "53": {
+      "agrees": 268,
+      "observed": 268
+    },
+    "54": {
+      "agrees": 296,
+      "observed": 296
+    },
+    "55": {
+      "agrees": 268,
+      "observed": 268
+    },
+    "56": {
+      "agrees": 264,
+      "observed": 264
+    },
+    "57": {
+      "agrees": 280,
+      "observed": 280
+    },
+    "58": {
+      "agrees": 280,
+      "observed": 280
+    },
+    "59": {
+      "agrees": 280,
+      "observed": 280
+    },
+    "60": {
+      "agrees": 280,
+      "observed": 280
+    },
+    "61": {
+      "agrees": 260,
+      "observed": 260
+    },
+    "62": {
+      "agrees": 276,
+      "observed": 276
+    },
+    "63": {
+      "agrees": 280,
+      "observed": 280
+    },
+    "64": {
+      "agrees": 0,
+      "observed": 280
+    }
+  },
+  "fpatan_admitted_captures": 9028,
+  "context_cases": 144,
+  "context_matching_runtimes": 144,
+  "fyl2xp1_e8087_cases": 1728,
+  "sequencer": {
+    "f9-sequencer-final": {
+      "profile-0": {
+        "checks": 1827,
+        "vectors": 48
+      },
+      "profile-1": {
+        "checks": 291907,
+        "vectors": 6536
+      }
+    },
+    "fpatan-sequencer-combined": {
+      "fixed-disabled": {
+        "checks": 1128,
+        "vectors": 33
+      },
+      "profile-0": {
+        "checks": 1824,
+        "vectors": 48
+      },
+      "profile-1": {
+        "checks": 1074259,
+        "vectors": 23686
+      }
+    }
+  },
+  "spot_check": {
+    "path": "<builds>\\palim8087-transcendental-precision-20261119\\build\\atan-spot-check\\run.log",
+    "sha256": "a3644365567d4894f262f1d91f6d258b980c7a947b436bee2c55873f00e51a55"
+  },
+  "pins": {
+    "scenarios": 5760,
+    "cycles": 400320
+  },
+  "mister": {
+    "48": {
+      "metrics": {
+        "Total registers": 8555,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 14998,
+        "M10K blocks": 2
+      },
+      "slack_ns": {
+        "slow_setup": 2.567,
+        "slow_hold": 0.249,
+        "fast_setup": 12.604,
+        "fast_hold": 0.115
+      }
+    },
+    "50": {
+      "metrics": {
+        "Total registers": 8555,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 14995,
+        "M10K blocks": 2
+      },
+      "slack_ns": {
+        "slow_setup": 1.614,
+        "slow_hold": 0.253,
+        "fast_setup": 11.535,
+        "fast_hold": 0.112
+      }
+    }
+  }
+}

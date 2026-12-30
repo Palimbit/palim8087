@@ -1,0 +1,63 @@
+{
+  "schema": "palim8087-f2xm1-j14-interface-audit-v1",
+  "passed": true,
+  "assets": {
+    "listing": {
+      "url": "https://raw.githubusercontent.com/a-mcego/granite/58a1c5a0edba10a63124359a85ad2cb77eee7b35/tools/8087mc/bin/8087mc_out.txt",
+      "bytes": 101452,
+      "sha256": "74fc33b8d01e1fc00fdc2f37256fd3383337e5f18dacce34ae86af6deeb0c088",
+      "retained": false
+    },
+    "documentation": {
+      "url": "https://raw.githubusercontent.com/a-mcego/granite/745f0a9c6d4fdfc1b5d6c41b6ae0d2a98a4be03d/tools/8087mc/bin/8087.md",
+      "bytes": 7489,
+      "sha256": "b3e2cbb165d3aab8d15d7b7a32f9c98edb34f1db3d55354ce4141cb9b8f1ad52",
+      "retained": false
+    }
+  },
+  "helper_words": 9,
+  "direct_call_sites": 6,
+  "F2XM1_calls": 1,
+  "consulted_windows": {
+    "J14": [
+      859,
+      867
+    ],
+    "F2XM1": [
+      961,
+      988
+    ]
+  },
+  "incidental_exposure": "Manual entry-label search exposed labels at1 and410. All direct J14 call locations were searched; no other caller bodies or decoder code read.",
+  "metadata_checks": 11,
+  "findings": {
+    "quotient_copy_destination_selector": "0x12",
+    "explicit_exponent_destination_moves": 0,
+    "explicit_nested_calls": 0,
+    "explicit_conditional_microcode_branches": 0,
+    "explicit_unconditional_return": true,
+    "counter_initializer": 63,
+    "rounding_bearing_copy_not_explicit": true
+  },
+  "uncertainties": [
+    "Destination selector0x12 does not establish clear/preserve/update behavior of separate GRS state.",
+    "Unresolved controls may operate on rounding/division state implicitly; absence of a GRS-bearing copy proves no absence of rounding.",
+    "Counter initializer63 does not qualify precision, normalization, latency or enabled-edge count.",
+    "No explicit exponent destination does not rule out implicit state changes or caller-dependent scaling."
+  ],
+  "quotient_width_qualified": false,
+  "return_scale_qualified": false,
+  "GRS_lifetime_qualified": false,
+  "native_capture": false,
+  "original_controls_qualified": false,
+  "RTL_changed": false,
+  "listing_retained": false,
+  "ROM_or_microprogram_distributed": false,
+  "third_party_code_imported": false,
+  "rights": "Granite repository GPL-3.0; original Intel ROM rights unknown. Same pinned material consulted transiently; no original retained or translated microprogram committed. Exposure preserved; no unexposed clean-room claim.",
+  "source_git_lf_sha256": {
+    "tools/audit_f2xm1_j14_interface.py": "84be2c731e8bf612bddabe250801a09e8deb24f2731aba54d6b55856f20f19e9",
+    "tools/audit_f2xm1_grs_controls.py": "6e288f14b42129eb424837dbc8d051d6f8c9311866e4af3212c6a257762d4444"
+  },
+  "qualification": "Aggregate functional metadata only. Explicit transfer shape and absent explicit moves/calls are not a decoded division contract or native field policy."
+}

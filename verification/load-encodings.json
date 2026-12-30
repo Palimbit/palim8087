@@ -1,0 +1,15 @@
+{
+  "schema": "palim8087-load-encodings-v1",
+  "source_id": "intel-iapx-users-manual-1981-transcription",
+  "references": ["S-111 to S-114 decoding guide", "S-30 to S-31 data transfers"],
+  "memory_groups": [
+    {"opcode": "df", "reg": 0, "format": 0, "bytes": 2, "mnemonic": "FILD word integer"},
+    {"opcode": "db", "reg": 0, "format": 1, "bytes": 4, "mnemonic": "FILD short integer"},
+    {"opcode": "df", "reg": 5, "format": 2, "bytes": 8, "mnemonic": "FILD long integer"},
+    {"opcode": "d9", "reg": 0, "format": 3, "bytes": 4, "mnemonic": "FLD short real"},
+    {"opcode": "dd", "reg": 0, "format": 4, "bytes": 8, "mnemonic": "FLD long real"},
+    {"opcode": "db", "reg": 5, "format": 5, "bytes": 10, "mnemonic": "FLD temporary real"},
+    {"opcode": "df", "reg": 4, "format": 6, "bytes": 10, "mnemonic": "FBLD packed decimal"}
+  ],
+  "limitations": "Register forms and aliases are handled by separate decoders. Invalid BCD digits are undefined in the original specification and outside converter coverage."
+}

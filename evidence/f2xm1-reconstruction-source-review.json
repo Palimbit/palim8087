@@ -1,0 +1,57 @@
+{
+  "schema": "palim8087-f2xm1-reconstruction-source-review-v1",
+  "date": "2026-10-31",
+  "source_id": "nave-intel-transcendentals-1983",
+  "url": "https://ethw-images.s3.us-east-va.perf.cloud.ovh.us/ieee/8/8b/Nave_implenent_transcendental_algos_1983.pdf",
+  "source_sha256": "1bf32980bd8989c3e0ad77bd23f2822150ed32386e2b05b306a8227eca88b2f5",
+  "source_size_bytes": 423925,
+  "original_retained": false,
+  "original_distribution": "unknown",
+  "pdf_pages_one_based": [
+    2,
+    3,
+    4
+  ],
+  "printed_pages": [
+    222,
+    223,
+    224
+  ],
+  "visual_review": true,
+  "text_extraction": "pdftotext returned only page separators; not accepted as readable content",
+  "web_screenshot_review": false,
+  "render_recipe": {
+    "tool": "pdftoppm",
+    "tool_sha256": "c07bec91311a85951f3aa0ee964eb6374184fd3c35701aa0405b39da632ccf30",
+    "input": "SHA-verified RAM-only PDF through stdin",
+    "arguments": [
+      "-f PAGE",
+      "-l PAGE",
+      "-singlefile",
+      "-scale-to 2000",
+      "-png",
+      "-"
+    ]
+  },
+  "images": [
+    {
+      "name": "nave-2.png",
+      "sha256": "3470e33cfdbe0a57bcf9de67574eda336a23b93ed0f16ebf69350d903f8bf33f",
+      "visually_inspected": true,
+      "retained": false
+    },
+    {
+      "name": "nave-3.png",
+      "sha256": "dac0512e558065930da1a1d21b1148d6948e3006f2fcaea5be93730712fe3c25",
+      "visually_inspected": true,
+      "retained": false
+    },
+    {
+      "name": "nave-4.png",
+      "sha256": "28a29cc2b89738cacd3706fae841acd54e4ad2b67bb9d287c4138cc0bd87740b",
+      "visually_inspected": true,
+      "retained": false
+    }
+  ],
+  "conclusion": "Three-phase reduction/local approximation/reconstruction structure and tangent example reviewed. The exponential factors, Pade equations, constants and controls implemented in project research are own mathematical hypotheses, not F2XM1 formulas stated in these pages. No inferred original ROM or timing calendar."
+}

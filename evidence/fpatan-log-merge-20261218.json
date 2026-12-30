@@ -1,0 +1,118 @@
+{
+ "schema": "palim8087-fpatan-log-merge-evidence-v1",
+ "date": "2026-12-18",
+ "base": "0894125",
+ "kind": "unit equivalence, sequencer chip rows, isolated and system fits; no pin scenarios, no board",
+ "checks": {
+  "fpatan_serial_revision": {
+   "cases": 240000,
+   "passed": true,
+   "lower_grid_cases": 3588,
+   "longest_cycles": 874,
+   "longest_cycles_before": 529
+  },
+  "logarithm_revision": {
+   "cases": 400000,
+   "passed": true,
+   "longest_cycles": 781
+  },
+  "fpatan_serial_vs_general": {
+   "cases": 80000,
+   "passed": true
+  },
+  "check_lint": {
+   "passed": true
+  },
+  "check_extended": {
+   "passed": true,
+   "checks": 2526988
+  },
+  "check_arithmetic": {
+   "passed": true,
+   "checks": 3546195
+  },
+  "chip_rows": {
+   "fpatan": [
+    2025,
+    2645
+   ],
+   "log": [
+    1718,
+    2064
+   ],
+   "fptan": [
+    1534,
+    1552
+   ],
+   "f2xm1": [
+    9913,
+    9913
+   ],
+   "fprem": [
+    9577,
+    9577
+   ],
+   "scale": [
+    8255,
+    8255
+   ]
+  },
+  "chip_failures_same_as_base": [
+   "fpatan",
+   "log",
+   "fptan"
+  ],
+  "faults": {
+   "fpatan_caught": [
+    "pack sign",
+    "vectoring carry",
+    "last angle",
+    "rounding carry",
+    "lower-grid bit",
+    "c2 sign of 12"
+   ],
+   "fpatan_not_caught": {
+    "c2 off by one": "80000 cases",
+    "window one bit wider": "equivalent by construction"
+   },
+   "logarithm_caught": [
+    "doubling low bit in DIVIDE",
+    "constant bits in T_X",
+    "angle table for FPTAN",
+    "log2(e) last bit",
+    "M selected in MULTIPLY",
+    "nearest rounding"
+   ]
+  }
+ },
+ "isolated_fit_alm": {
+  "logarithm_before": 1450,
+  "fpatan_before": 1023,
+  "merged": 1722,
+  "merged_arctangent_off": 1596,
+  "merged_first_version_without_state_machine": 2191,
+  "merged_nested_case": 1787,
+  "merged_two_cases": 1848
+ },
+ "fit": {
+  "tool": "Quartus 21.1",
+  "device": "5CSEBA6U23I7",
+  "top": "palim8087_pin_slice",
+  "service_mhz": 48,
+  "before": {
+   "alm": 9496,
+   "registers": 5567,
+   "logarithm_alm": 1158,
+   "fpatan_alm": 749.3,
+   "slow_setup_ns": 0.991,
+   "slow_hold_ns": 0.253
+  },
+  "after": {
+   "alm": 9059,
+   "registers": 5349,
+   "logarithm_alm": 1447.5,
+   "slow_setup_ns": 0.973,
+   "slow_hold_ns": 0.253
+  }
+ }
+}

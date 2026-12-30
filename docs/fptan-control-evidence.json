@@ -1,0 +1,404 @@
+{
+  "schema": "palim8087-fptan-control-evidence-v1",
+  "date": "2026-10-31",
+  "architectural_numeric_FPTAN_enabled": false,
+  "physical_capture_available": false,
+  "claims": [
+    {
+      "id": "general-rounding-has-a-separate-decision",
+      "classification": "documented-general-hardware",
+      "source_ids": [
+        "intel-patent-us4338675a"
+      ],
+      "conclusion": "Generating fraction/GRS and applying a rounding increment are distinct operations in the described unit.",
+      "limit": "Does not identify which FPTAN transfers invoke that decision."
+    },
+    {
+      "id": "roundmode-not-decoded-as-CW-RC",
+      "classification": "unresolved",
+      "source_ids": [
+        "granite-8087mc-analysis",
+        "shirriff-fptan-full-consultation-2026"
+      ],
+      "conclusion": "Published round-control operation semantics remain incomplete; the annotation does not select a known uniform IEEE RC profile.",
+      "limit": "Neither plain copies nor absence of a displayed precision-adjust call prove all earlier operations truncate or ignore PC/RC."
+    },
+    {
+      "id": "assigned-X-output-exponent",
+      "classification": "source-backed-inference",
+      "source_ids": [
+        "shirriff-fptan-full-consultation-2026"
+      ],
+      "conclusion": "The displayed finalization assigns unbiased exponent 0 to X, or -1 with one left normalization.",
+      "limit": "An inference from the published analysis, not a capture of a particular chip revision."
+    },
+    {
+      "id": "assigned-Y-output-exponent",
+      "classification": "source-backed-inference",
+      "source_ids": [
+        "shirriff-fptan-full-consultation-2026"
+      ],
+      "conclusion": "Input biased exponent plus the first-angle-used event, then one further increment for Y overflow.",
+      "limit": "Requires correct producer fields and that first-event metadata; does not choose how their low bits were generated."
+    },
+    {
+      "id": "half-internal-coordinate-scale",
+      "classification": "inferred-and-model-checked",
+      "source_ids": [
+        "shirriff-fptan-full-consultation-2026"
+      ],
+      "conclusion": "Under the displayed internal scales and output assignments, both returned coordinates have half the internal mathematical scale, with field-copy quantization.",
+      "limit": "The worked table labels internal values as final; its values alone do not establish returned temporary80 bits. Absolute silicon scale still needs capture."
+    },
+    {
+      "id": "producer-controls",
+      "classification": "unresolved",
+      "source_ids": [
+        "granite-8087mc-analysis",
+        "intel-patent-us4338675a",
+        "shirriff-fptan-full-consultation-2026"
+      ],
+      "conclusion": "Square output, carry convention, fraction/rnd forwarding, internal sticky updates and CW PC/RC coupling remain unqualified.",
+      "limit": "Literal output-field copying does not establish that the producer has not already rounded."
+    },
+    {
+      "id": "mixed-up-copy-profile-error",
+      "classification": "observed-project-model",
+      "source_ids": [],
+      "conclusion": "Uniform X-up stores followed by literal Y copy exceed the project 3*2^-64 checkpoint on the retained vectors.",
+      "limit": "This rejects that combination as a candidate for this checkpoint, not upward rounding in the original chip. Other producer/constant/scale policies remain possible."
+    },
+    {
+      "id": "square-direct-call-window",
+      "classification": "observed-published-decode",
+      "source_ids": [
+        "granite-8087mc-disassembly-exposure",
+        "shirriff-fscale-full-consultation-2026"
+      ],
+      "conclusion": "J15 has 13 decoded operations with no further direct call or external jump in its window. FPTAN body window directly calls J15, not J11.",
+      "limit": "Not a full reachability proof or proof of PC/RC independence; opaque square controls, state and shared exits remain unqualified."
+    },
+    {
+      "id": "condition-selector-mapping-conflict",
+      "classification": "unresolved",
+      "source_ids": [
+        "granite-8087mc-disassembly-exposure",
+        "shirriff-conditions-2025",
+        "shirriff-fscale-full-consultation-2026"
+      ],
+      "conclusion": "Pinned J11 return selector 0x1d differs from the older tentative table label 0x2d for round-up/down.",
+      "limit": "No numeric namespace identity or predicate substitution is assumed; square selector 0x25 is not implemented as a guessed condition."
+    },
+    {
+      "id": "CEL87-controls-not-FPTAN-controls",
+      "classification": "documented-library-interface-via-transcription",
+      "source_ids": [
+        "intel-8087-support-library-1981-rounding-consultation"
+      ],
+      "conclusion": "CEL87 chooses its internal precision/rounding controls; its TAN interface cannot establish instruction-level FPTAN PC/RC behavior.",
+      "limit": "E8087 fidelity remains a manufacturer statement, not a verified reference. No software acquired or run."
+    },
+    {
+      "id": "prepared-PC-RC-pair-study",
+      "classification": "observed-project-test-inventory",
+      "source_ids": [],
+      "conclusion": "Existing suite admits 218 one-field control comparisons (72 PC, 146 RC), with six complete 3PC x 4RC input grids.",
+      "limit": "No hardware observations. Nineteen synthetic checks validate the comparator only; equality on prepared inputs would not prove universal independence."
+    },
+    {
+      "id": "multiply-square-feedback-difference",
+      "classification": "observed-published-decode",
+      "source_ids": [
+        "granite-8087mc-disassembly-exposure",
+        "granite-8087mc-analysis"
+      ],
+      "conclusion": "FMUL window explicitly calls J11 after its loop; SQUARE does not. Their decoded feedback selectors and one setup control differ.",
+      "limit": "Different access descriptors do not qualify the hidden rounding logic. Do not append the FMUL precision helper to SQUARE without evidence."
+    },
+    {
+      "id": "signed-booth-GRS-retention-invariant",
+      "classification": "derived-mathematical-and-tested",
+      "source_ids": [
+        "intel-patent-us4338675a"
+      ],
+      "conclusion": "An integer balanced-radix-four instrument preserves G/R/S with negative partials. Terminal balance times multiplicand is separate from a final fixed-grid rounding increment.",
+      "limit": "87423 model products and 797564 partial checks, not RTL or hardware observations; initial state and original square controls remain unqualified."
+    },
+    {
+      "id": "short-square-consistency-identity",
+      "classification": "conditional-mathematical-identity",
+      "source_ids": [
+        "granite-8087mc-disassembly-exposure"
+      ],
+      "conclusion": "A 34-bit quotient after removal of 30 zero bits preserves the full square/GRS under this recurrence; analogous 24-bit multiplication after 40 zero bits also agrees.",
+      "limit": "2200 tested identities do not identify the actual branch predicate, counter scheduling or CW dependence."
+    },
+    {
+      "id": "square-X-field-access-asymmetry",
+      "classification": "observed-published-analysis",
+      "source_ids": [
+        "granite-8087mc-disassembly-exposure",
+        "shirriff-fptan-full-consultation-2026",
+        "shirriff-fscale-full-consultation-2026"
+      ],
+      "conclusion": "Displayed X-side fraction accesses differ from Y-side accesses including low fields; another helper shows explicit GRS generation separate from a fraction copy.",
+      "limit": "Access selectors and annotations do not qualify all hidden field masks or nanomachine carry actions."
+    },
+    {
+      "id": "literal-residual-copy-profile",
+      "classification": "derived-and-observed-project-model",
+      "source_ids": [],
+      "conclusion": "Copying the upper 64 fields of own 2^-82 reduction word yields unit 2^-79, with no IEEE normalization. Of 1952 words, 946 lose nonzero low bits and two become zero.",
+      "limit": "Generated mathematical constants/literal words are not native GRS. Old normalized-RNE64 error results do not qualify this alternative transfer profile."
+    },
+    {
+      "id": "square-X-low-field-borrow",
+      "classification": "derived-mathematical-and-RTL-tested",
+      "source_ids": [
+        "shirriff-adder-2026"
+      ],
+      "conclusion": "For an explicit complemented 67-bit subtraction, X=C-Q-int(sum_grs+carry<=B_grs). The low-field choices admit two consecutive X fractions even with annotated cin=0.",
+      "limit": "Raw bit-pattern arithmetic only, not two sticky intervals. Actual masks, incoming fields and control-to-carry mapping remain unresolved."
+    },
+    {
+      "id": "square-X-RTL-fragment",
+      "classification": "observed-project-RTL",
+      "source_ids": [],
+      "conclusion": "Explicit two fraction shifts and low-field subtraction pass 67658 vectors, 753808 RTL checks and six deliberate faults, with strict lint.",
+      "limit": "Experimental isolated contract with explicit controls; no architectural numeric FPTAN, native timing or board qualification."
+    },
+    {
+      "id": "literal-field-preparation-integrated",
+      "classification": "observed-project-RTL",
+      "source_ids": [],
+      "conclusion": "Reduction, literal fraction copy, exact product, explicit X fields and exact-identity Y seed form a tested chain, including zero copied fractions.",
+      "limit": "9084 vectors, 734040 RTL checks and seven faults; original controls, Y masks, ISA behavior and silicon timing remain unqualified."
+    },
+    {
+      "id": "literal-seed-two-endpoint-checkpoint",
+      "classification": "observed-project-mathematical-certificate",
+      "source_ids": [],
+      "conclusion": "On 1952 inputs, exact Fraction inverse rotations and explicit RNE64 output coordinates stay below 3*2^-64 for both seed X endpoints.",
+      "limit": "Not RTL inverse coverage, native final transfer bits or a universal error bound; passing both endpoints cannot select original controls."
+    },
+    {
+      "id": "E8087-object-availability-lead",
+      "classification": "observed-archive-directory-metadata",
+      "source_ids": [
+        "intel-pascal86-runtime-inventory",
+        "ogden-intel-e8087-catalogue"
+      ],
+      "conclusion": "Manufacturer inventory names the modules; archive directories link candidate E8087 1.1/1.3 and interface 1.3 objects.",
+      "limit": "Only listings consulted. No objects acquired or executed, no authenticity/security/fidelity qualification, no software oracle selected."
+    },
+    {
+      "id": "passive-E8087-object-format",
+      "classification": "observed-passive-object-metadata",
+      "source_ids": [
+        "intel-e8087-object-1p1",
+        "intel-e8087-object-1p3",
+        "intel-e8087-interface-1p3",
+        "intel-omf86-121748-001"
+      ],
+      "supersedes_scope_of": "E8087-object-availability-lead",
+      "conclusion": "Three RAM-consulted objects have 423 framed/checksummed records. Runtime versions expose seven segments and twelve INT20..INT31 names; relocations and overlaps remain.",
+      "limit": "No objects retained, disassembled, scanned or executed. No authenticity, security, full-link or numerical fidelity qualification."
+    },
+    {
+      "id": "E8087-1p3-interface-name-closure",
+      "classification": "observed-passive-symbol-metadata",
+      "source_ids": [
+        "intel-e8087-object-1p3",
+        "intel-e8087-interface-1p3"
+      ],
+      "conclusion": "INIT87/INITFP reside in the interface library; 18 unique requested names have providers among 27 publics when combined with runtime 1.3.",
+      "limit": "Name closure only: types, library selection, relocations, overlapping values and runtime ABI are not qualified. No software oracle selected."
+    },
+    {
+      "id": "OMF16-inspector-checks",
+      "classification": "observed-project-synthetic-tests",
+      "source_ids": [],
+      "conclusion": "256 own synthetic checks validate bounded metadata handling and malformed-input rejection.",
+      "limit": "Not original arithmetic tests, security scanning, loader completion or 8087 hardware observations."
+    },
+    {
+      "id": "E8087-1p3-guarded-execution",
+      "classification": "observed-manufacturer-software-under-emulation",
+      "source_ids": [
+        "intel-e8087-object-1p3",
+        "intel-e8087-interface-1p3",
+        "intel-omf86-121748-001",
+        "unicorn-2-1-4-dos-runner-tool"
+      ],
+      "supersedes_scope_of": "E8087-1p3-interface-name-closure",
+      "conclusion": "Matching 1.3 pair linked with 759 patches; all 360 overlap events identical. Scanned originals execute via INIT87 in a guarded integer-only 16-bit harness. 2360 FPTAN cases, 44 arithmetic checks and 156 relocated repeats pass.",
+      "limit": "Software execution only; no native-chip, full 8086, general LINK86 or timing qualification. Objects retained privately, not redistributed.",
+      "receipt": "evidence/e8087-numerics.json"
+    },
+    {
+      "id": "E8087-1p3-small-angle-X",
+      "classification": "observed-manufacturer-software-numeric-result",
+      "source_ids": [
+        "intel-e8087-object-1p3",
+        "intel-e8087-interface-1p3"
+      ],
+      "conclusion": "At 2^-30 all twelve PC/RC settings return X=3FFFBFFFFFFFFFFFFFFB and Y=3FE1C000000000000000. On 264 direct-fraction hypotheses: 188 final-X matches to C-Q-1 for k17..63, and 76 unit-X outputs for k64..82; no matches to upper endpoint.",
+      "limit": "Conditional final-output comparison, not identification of internal low-field/carry controls or proof of all significands/path thresholds. No physical 8087 results.",
+      "receipt": "evidence/e8087-numerics.json"
+    },
+    {
+      "id": "E8087-1p3-sampled-PC-RC-invariance",
+      "classification": "observed-manufacturer-software-control-comparison",
+      "source_ids": [
+        "intel-e8087-object-1p3",
+        "intel-e8087-interface-1p3"
+      ],
+      "conclusion": "Thirteen complete 3-PC by 4-RC grids each have one defined X/Y/status/tag signature. Separate rational FADD checks demonstrate operative PC/RC selection.",
+      "limit": "Only the retained angles and fully masked exceptions, excluding undefined CC. Does not choose original-chip PC/RC handling, GRS masks or internal rounding.",
+      "receipt": "evidence/e8087-numerics.json"
+    },
+    {
+      "id": "E8087-small-seed-followup",
+      "classification": "observed-manufacturer-software-hypothesis-comparison",
+      "source_ids": [
+        "intel-e8087-object-1p3",
+        "intel-e8087-interface-1p3"
+      ],
+      "conclusion": "264 retained and 264 new small inputs match the declared X/Y endpoint/shortcut hypothesis. Of 188 retained nonunit-X cases, floor64 Y matches 188 and nearest64 141; 47 distinguish them.",
+      "limit": "Fully masked software observations, not internal fields, flags, universal threshold or native 8087 qualification.",
+      "receipt": "evidence/e8087-reconstruction-comparison.json"
+    },
+    {
+      "id": "E8087-reconstruction-followup",
+      "classification": "observed-mathematical-hypothesis-vs-manufacturer-software",
+      "source_ids": [
+        "intel-e8087-object-1p3",
+        "intel-e8087-interface-1p3"
+      ],
+      "conclusion": "66 profiles compared. Frozen nearest66/inclusive/truncated profile matches 1917/1952 retained pairs, 245/256 fresh stratified pairs and 171/272 targeted neighbours. 147 disagreements retained; all measured per-coordinate deltas at most one software ULP.",
+      "limit": "Incomplete reconstruction: full_reconstruction_match=false. No ROM width, comparator, carry/GRS, hardware error bound or original timing identified. Targeted cohort is not a random accuracy estimate.",
+      "receipt": "evidence/e8087-reconstruction-comparison.json"
+    },
+    {
+      "id": "E8087-single-rotation-constant-isolation",
+      "classification": "observed-manufacturer-software-constrained-aliases",
+      "source_ids": [
+        "intel-e8087-object-1p3",
+        "intel-e8087-interface-1p3"
+      ],
+      "conclusion": "15 angle constants admit nonunique offsets after 240 calibration and 240 new single-rotation observations. Representative table matches 2439/2480 cached and 254/256 new mixed pairs; it replaces 147 old disagreements with 41 different cached ones.",
+      "limit": "Fixed reconstruction hypotheses; aliases are not authentic ROM contents. Representative chosen before validation, then mixed observations explicitly reused for fitting in the next step.",
+      "receipt": "evidence/e8087-constant-isolation.json"
+    },
+    {
+      "id": "E8087-software-numeric-candidate",
+      "classification": "observed-frozen-hypothesis-vs-new-manufacturer-software-answers",
+      "source_ids": [
+        "intel-e8087-object-1p3",
+        "intel-e8087-interface-1p3"
+      ],
+      "conclusion": "One global constant-offset change fits 2736 existing mixed pairs. Frozen positive-normal numeric candidate then agrees in X/Y with all 3888 reused pairs and 2066 new pairs: random 1024, boundaries 426, small 528 and additional CW 88.",
+      "limit": "Software-only scope -82..-1 through pi/4 and previously observed +0. Does not identify physical ROM/GRS/carry, predict original exceptions/timing, cover all inputs or enable architectural FPTAN. No tolerance-based success.",
+      "receipt": "evidence/e8087-software-candidate.json"
+    },
+    {
+      "id": "FPTAN-software-profile-RTL-transfer",
+      "classification": "observed-project-RTL-vs-recorded-manufacturer-software",
+      "source_ids": [
+        "intel-e8087-object-1p3",
+        "intel-e8087-interface-1p3"
+      ],
+      "conclusion": "Experimental chain matches all 5954 recorded X/Y pairs; 67 own rejected-domain vectors, 548463 RTL checks, 8 detected deliberate faults and 37 global strict-lint configurations. INIT cancellation/pause/backpressure verified.",
+      "limit": "Positive normal exponents -82..-1 through pi/4 plus +0. Q/service counts are own contract, maximum 69 enabled edges is not original instruction timing. No flags, stack/ISA integration, native control/ROM or physical qualification.",
+      "receipt": "evidence/fptan-software-profile-rtl.json"
+    },
+    {
+      "id": "E8087-precision-returning-handler",
+      "classification": "observed-manufacturer-software-with-returning-handler",
+      "source_ids": [
+        "intel-e8087-object-1p3",
+        "intel-e8087-interface-1p3"
+      ],
+      "conclusion": "384 cases vary angle/PC/RC/PM/IEM; 84 guest handler calls occur only during nonzero FPTAN with PM=0,IEM=0. Returned X/Y and TOP/tags agree; +0 does not add P.",
+      "limit": "Snapshot after handler return, not state at handler entry. Software IR/BUSY and handler calls do not qualify native IRQ/IR or timing.",
+      "receipt": "evidence/fptan-precision-observations.json"
+    },
+    {
+      "id": "FPTAN-opt-in-instruction-integration",
+      "classification": "observed-project-experimental-RTL-plus-documented-generic-policy",
+      "source_ids": [
+        "intel-e8087-object-1p3",
+        "intel-e8087-interface-1p3",
+        "intel-numerics-supplement-1980-visual"
+      ],
+      "conclusion": "Opt-in sequencer writes Y then pushes X and publishes P after both payloads. 3072 vectors, 714855 checks, 6 detected faults; default numeric/stack regressions and 38 strict-lint configurations pass.",
+      "limit": "Default parameter remains off. Canonical positive-normal/+0 profile only; remaining specials/stack-empty masked/context cases and native control/timing qualification pending.",
+      "receipt": "evidence/fptan-numeric-slice.json"
+    },
+    {
+      "id": "E8087-stack-reference-discrepancies",
+      "classification": "observed-manufacturer-software-disagreement-with-documented-native-policy",
+      "source_ids": [
+        "intel-e8087-object-1p3",
+        "intel-e8087-interface-1p3"
+      ],
+      "conclusion": "1536 cases/9231 checks: occupied destination leaves flags/TOP/payloads unchanged; empty/free completes X=1,Y=indefinite with I|P, including IM=0. 96 handler entries.",
+      "limit": "Not a native stack gold; no RTL stack policy change. PM masked, canonical positive stale payloads, no physical IR/CC/timing qualification.",
+      "receipt": "evidence/fptan-stack-discrepancies.json"
+    },
+    {
+      "id": "FPTAN-opt-in-recovery-sequences",
+      "classification": "observed-project-RTL-existing-control-policy",
+      "source_ids": [
+        "intel-e8087-object-1p3",
+        "intel-e8087-interface-1p3"
+      ],
+      "conclusion": "384 sequences/121728 checks: pending blocks NEU, DISI/ENI/WAIT, paused/completed CLEX preserving pair/CW/tags/pointers, pops and sticky P through exact zero. Four assertion-specific faults detected.",
+      "limit": "Laboratory sequence qualification, no RTL or default-enable change, no physical recovery or active-mask/context qualification.",
+      "receipt": "evidence/fptan-recovery.json"
+    },
+    {
+      "id": "FPTAN-inclusive-domain-visual-correction",
+      "classification": "documented-manufacturer-visual",
+      "source_ids": [
+        "intel-numerics-supplement-1980-visual"
+      ],
+      "conclusion": "S-37/PDF51 shows 0 <= theta <= pi/4; strict reading of extracted text is superseded. +0 is within this documented interval. S-53 lists I/P and operands-not-checked.",
+      "limit": "No numerical tiny threshold or physical bits/timing follow from the range; -0 sign behavior remains unqualified.",
+      "receipt": "evidence/fptan-tiny-source.json"
+    },
+    {
+      "id": "FPTAN-tiny-normal-extension",
+      "classification": "observed-manufacturer-software-and-project-experimental-RTL",
+      "source_ids": [
+        "intel-e8087-object-1p3",
+        "intel-e8087-interface-1p3"
+      ],
+      "conclusion": "1648 fresh tiny-normal observations plus5954 previous,48900 own exponent/significand contract vectors,63 rejects;56565 vectors/909491 checks/11 faults. Opt-in instruction4608/1072128/6faults; recovery384/121728/4faults and38 strict lint cases pass.",
+      "limit": "All canonical positive normal inputs through pi/4 admitted by profile, but finite software samples/own contracts are not universal/native conformance. Default remains off; stack special, context and timing limits persist.",
+      "receipt": "evidence/fptan-tiny-profile.json"
+    },
+    {
+      "id": "FPTAN-signed-zero-experimental",
+      "classification": "observed-manufacturer-software-and-project-experimental-RTL",
+      "source_ids": [
+        "intel-e8087-object-1p3",
+        "intel-e8087-interface-1p3"
+      ],
+      "conclusion": "192 fresh signed-zero cases/975 checks show X=1,Y=input,no new flags/events. Producer56756/910855/12faults; instruction6144/1427865/7faults; signed-zero sticky-P recovery384/121728/4faults and38 strict lint cases pass.",
+      "limit": "Canonical zero tag/free destination; no native sign control, physical exception/IRQ/timing or stack-fault qualification. Ordinary parameter remains off.",
+      "receipt": "evidence/fptan-zero-instruction.json"
+    }
+  ],
+  "documentation_freshness": {
+    "repository": "a-mcego/granite",
+    "path": "tools/8087mc/bin/8087.md",
+    "latest_path_commit_checked_on": "2026-10-30",
+    "sha": "745f0a9c6d4fdfc1b5d6c41b6ae0d2a98a4be03d",
+    "commit_date": "2026-08-12T05:41:22Z",
+    "same_as_previously_pinned_revision": true,
+    "method": "GitHub commits API metadata; no implementation acquired or executed"
+  },
+  "experimental_instruction_numeric_FPTAN_enabled": true,
+  "architectural_numeric_FPTAN_scope": "Ordinary/default configuration remains disabled; a normalized command laboratory is now explicitly opt-in."
+}

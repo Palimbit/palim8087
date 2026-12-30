@@ -1,0 +1,84 @@
+{
+ "schema": "palim8087-arithmetic-serial-evidence-v1",
+ "date": "2026-12-18",
+ "base": "d56e53e",
+ "kind": "unit equivalence and sequencer simulation, chip capture rows, isolated fit; no pin scenarios, no board",
+ "equivalence": {
+  "vectors": 252740,
+  "passed": 252740,
+  "seed0_reference_vectors": 52740,
+  "random_seeds": 8,
+  "random_per_seed": 25000,
+  "restore_vectors": 8819,
+  "longest_enabled_cycles": 183,
+  "mutants": {
+   "ignore_restore_lost_bits": "detected",
+   "drop_multiply_sticky": "detected",
+   "stall_b_exponent": "detected",
+   "divide_compare_le": "detected"
+  }
+ },
+ "checks": {
+  "check_arithmetic": {
+   "passed": true,
+   "checks": 3546195
+  },
+  "check_extended": {
+   "passed": true,
+   "checks": 2526988
+  },
+  "check_lint": {
+   "passed": true
+  }
+ },
+ "chip_rows_same_as_base": {
+  "fprem": [
+   9577,
+   9577
+  ],
+  "scale": [
+   8255,
+   8255
+  ],
+  "f2xm1": [
+   9913,
+   9913
+  ],
+  "fpatan": [
+   2025,
+   2645
+  ],
+  "log": [
+   1718,
+   2064
+  ],
+  "fptan_both_captures": [
+   1534,
+   1552
+  ],
+  "fbstp": [
+   119,
+   126
+  ]
+ },
+ "fit": {
+  "tool": "Quartus 21.1",
+  "device": "5CSEBA6U23I7",
+  "top": "palim8087_pin_slice",
+  "service_mhz": 48,
+  "before": {
+   "alm": 10875,
+   "registers": 5966,
+   "arithmetic_alm": 2015.3,
+   "slow_setup_ns": 1.784,
+   "slow_hold_ns": 0.25
+  },
+  "after": {
+   "alm": 10388,
+   "registers": 5559,
+   "arithmetic_alm": 1493.0,
+   "slow_setup_ns": 1.288,
+   "slow_hold_ns": 0.284
+  }
+ }
+}

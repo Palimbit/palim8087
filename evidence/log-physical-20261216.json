@@ -1,0 +1,167 @@
+{
+ "schema": "palim8087-logarithm-physical-evidence-v1",
+ "date": "2026-12-16",
+ "base": "f52743f",
+ "reference": "Intel D8087-2 capture, evidence/pcs86-capture-20261216",
+ "kind": "sequencer simulation and isolated fit; no pin scenarios, no board",
+ "rows": 2064,
+ "passed": {
+  "FYL2X/documented/pc0": [
+   267,
+   272
+  ],
+  "FYL2X/documented/pc2": [
+   271,
+   272
+  ],
+  "FYL2X/documented/pc3": [
+   267,
+   267
+  ],
+  "FYL2X/forced-tag/pc3": [
+   0,
+   18
+  ],
+  "FYL2X/special/pc3": [
+   0,
+   157
+  ],
+  "FYL2X/zero/pc3": [
+   5,
+   5
+  ],
+  "FYL2XP1/documented/pc0": [
+   289,
+   289
+  ],
+  "FYL2XP1/documented/pc2": [
+   292,
+   292
+  ],
+  "FYL2XP1/documented/pc3": [
+   309,
+   312
+  ],
+  "FYL2XP1/forced-tag/pc3": [
+   0,
+   8
+  ],
+  "FYL2XP1/special/pc3": [
+   0,
+   154
+  ],
+  "FYL2XP1/zero/pc3": [
+   18,
+   18
+  ]
+ },
+ "documented_failures": [
+  {
+   "id": "CDE8",
+   "group": "FYL2X/documented",
+   "pc": 0,
+   "reason": "C1 changes only on final metadata"
+  },
+  {
+   "id": "CDEC",
+   "group": "FYL2X/documented",
+   "pc": 0,
+   "reason": "exact destination or preserved source"
+  },
+  {
+   "id": "CDFA",
+   "group": "FYL2X/documented",
+   "pc": 2,
+   "reason": "exact destination or preserved source"
+  },
+  {
+   "id": "CE0C",
+   "group": "FYL2X/documented",
+   "pc": 0,
+   "reason": "exact destination or preserved source"
+  },
+  {
+   "id": "CE98",
+   "group": "FYL2X/documented",
+   "pc": 0,
+   "reason": "C1 changes only on final metadata"
+  },
+  {
+   "id": "CEAE",
+   "group": "FYL2X/documented",
+   "pc": 0,
+   "reason": "C1 changes only on final metadata"
+  },
+  {
+   "id": "D2C5",
+   "group": "FYL2XP1/documented",
+   "pc": 3,
+   "reason": "exact destination or preserved source"
+  },
+  {
+   "id": "D2CD",
+   "group": "FYL2XP1/documented",
+   "pc": 3,
+   "reason": "C1 changes only on final metadata"
+  },
+  {
+   "id": "D2D7",
+   "group": "FYL2XP1/documented",
+   "pc": 3,
+   "reason": "exact destination or preserved source"
+  }
+ ],
+ "e8087_documented_differences": 272,
+ "random_unit_vectors": {
+  "plain": [
+   60000,
+   60000
+  ],
+  "seeds": [
+   77,
+   8087
+  ],
+  "stalled": 10000,
+  "failures": 0
+ },
+ "sequencer_vectors": {
+  "scenarios": [
+   "LOG_GENERAL",
+   "LOG_ZERO"
+  ],
+  "each": 1500,
+  "checks": [
+   75155,
+   75189
+  ]
+ },
+ "longest_steps": 693,
+ "fit": {
+  "device": "5CSEBA6U23I7",
+  "service_mhz": 48,
+  "alm": 17581,
+  "registers": 9020,
+  "m10k": 2,
+  "logarithm_alm": 635.5,
+  "slack": {
+   "slow_setup": 1.858,
+   "slow_hold": 0.259,
+   "fast_setup": 12.419,
+   "fast_hold": 0.121
+  },
+  "previous": {
+   "alm": 20533,
+   "registers": 10512
+  }
+ },
+ "sources_sha256": {
+  "rtl/palim8087_logarithm.sv": "23283fa1776421e6c69e31981ca67ccbb5d9ba1bc738f19df42b4acddb2812ff",
+  "rtl/palim8087_numeric_slice.sv": "10e3872c7ced2a605dcab4dfdb73e3995c743024d2d6eb3f3b904d90ae331d43",
+  "verification/log_physical_reference.py": "7a2336dd09cf523b3be8f04a409edb86bb64b7e26b31d4f8feea29f6c6af963b",
+  "tools/check_log_pcs86.py": "d0e40e511bf1e1f9133c9eac467a170d0f1b7a43eb3e8fde92002d1d5a9913c9",
+  "tools/check_logarithm.py": "29a4eb8febd3ef9be50869eff076b962427a93330fb6e38632dcbe77479e7e8f",
+  "sim/logarithm_tb.sv": "dbfe345885e846a38b70ce5b0da6f32db3b9fceae76496a257c519d02f011560",
+  "sim/fyl2x_numeric_slice_tb.sv": "77e89c79e758ed110dfd9e0d09863ec35afe6c35f2814f1d7f1b985beacd30b0",
+  "sim/round_c1_tb.sv": "d6f5e24c4eb61ac00158f3661f6973ceb5718bd8b85bf67e7d27f72eb6ddecc2"
+ }
+}

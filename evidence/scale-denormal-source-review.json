@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "source_id": "intel-iapx-august1981-original-consultation",
+  "files": [
+    {
+      "path": "<downloads>/palim8087-controlrefs-20261104/intel-iapx-1981.pdf",
+      "bytes": 57011881,
+      "sha256": "3eea6ca77ad4046ae7ade731410793206eebe8ec9a3f8ae75895685d38f4ffe5"
+    },
+    {
+      "path": "<repo>/build/scale-denormal-source-review/intel1981-s69.png",
+      "bytes": 336114,
+      "sha256": "791da84874e5d9048c52cd050a17333260bb0821e851ef2412b947054ce4f96b"
+    },
+    {
+      "path": "<repo>/build/scale-denormal-source-review/intel1981-s80.png",
+      "bytes": 291994,
+      "sha256": "d12733bfea7d2a6e27fd00d9ad55f233a356d2d95387c8881e0d05f16603c3cb"
+    }
+  ],
+  "visually_reviewed": [
+    "S69/tableS24",
+    "S80/tableS32"
+  ],
+  "recipe": "pdftoppm -f PAGE -l PAGE -scale-to2000 -png -singlefile; PDF752/763",
+  "documented": "Masked D converts only working operands and continues; original NaN response reused from S73/S79",
+  "inferred": "D before I for coherent canonical denormal/NaN pair, based on registered original-chip analysis",
+  "research_source_id": "shirriff-fscale-full-consultation-2026",
+  "research_url": "https://www.righto.com/2026/09/8087-microcode-reverse-engineering-fscale.html",
+  "displayed_microcode_exposure": true,
+  "no_external_code_or_microcode_consulted": false,
+  "no_external_code_or_microcode_copied_or_translated": true,
+  "no_linked_ROM_or_repository_opened": true,
+  "new_canonical_acquisition": false,
+  "hardware_executed": false,
+  "limits": "Original-chip independent observation pending; noncanonical NaN and other D pairs excluded."
+}

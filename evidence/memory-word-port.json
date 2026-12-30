@@ -1,0 +1,64 @@
+{
+  "schema": "palim8087-memory-word-port-v1",
+  "passed": true,
+  "fixtures": 1536,
+  "checks": 53793,
+  "mutants_rejected": 6,
+  "steps": [
+    {
+      "name": "baseline",
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "4d5e2e8227d953b7650be3f097e488b2a8317488ce0df0989fdb4970e6ffd82e"
+    },
+    {
+      "name": "swapped-bytes",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "89120e8fc0c3892047f93b9317d7e884649537734921b0eb5b13cc7899024d25"
+    },
+    {
+      "name": "wrong-stride",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "4ac49a35308f809012fefe8468c262da6aeccac5dd278ed835bc5f7e15782cdb"
+    },
+    {
+      "name": "live-address",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "5089c8db964bb8aea032df661fdc2c7fc982976ba767706d23bc1240fb26f4d6"
+    },
+    {
+      "name": "early-completion",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "d5bf5823451d632199be64892eeee0798848169dbb1370ed88d358a192416278"
+    },
+    {
+      "name": "ignore-low-error",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "4df67830d6791a4250ef053ee19fa30821980f072de38ed0a3333e2fc469d589"
+    },
+    {
+      "name": "ignore-backpressure",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "dd5cb2f155ff1b5a36bdec99b670da727a23397fa6a907896ca8c49a837e8ec9"
+    }
+  ],
+  "source_git_lf_sha256": {
+    "rtl/palim8087_memory_word_port.sv": "65c07038e30dea3e1d8625b335f78155d12bde8e08618787d043f45107876f56",
+    "sim/memory_word_port_tb.sv": "5e3ee801e2f144c08b723934a5a7007bfa14c5ebdd488e983c31536b78f94558",
+    "tools/check_memory_word_port.py": "615f2b64bf1f08bee1ccb0a34f8c96c39d31f9d2480a555788d153f6ec48edac"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "fixture_sha256": "8f678ec536e18a340470ff75ebfc2baa1feb71a5e23fe4c1155f721d0c5d0952",
+  "native_bus_qualified": false,
+  "original_instruction_timing": false,
+  "qualification": "Internal atomic byte handshake backend; no CPU queue/address acquisition, arbitration, bus timing or numeric-sequencer connection claimed. Completed external write bytes survive cancellation/fault; caller recovery remains required."
+}

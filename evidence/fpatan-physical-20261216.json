@@ -1,0 +1,213 @@
+{
+ "schema": "palim8087-fpatan-physical-evidence-v1",
+ "date": "2026-12-16",
+ "base": "7be1d4d",
+ "reference": "Intel D8087-2 capture, evidence/pcs86-capture-20261216",
+ "kind": "sequencer simulation and isolated fit; no pin scenarios, no board",
+ "rows": 2645,
+ "before": {
+  "documented/pc0": [
+   1,
+   295
+  ],
+  "documented/pc2": [
+   0,
+   329
+  ],
+  "documented/pc3": [
+   775,
+   775
+  ],
+  "equal/pc0": [
+   16,
+   16
+  ],
+  "equal/pc2": [
+   16,
+   16
+  ],
+  "equal/pc3": [
+   16,
+   17
+  ],
+  "reversed/pc0": [
+   0,
+   9
+  ],
+  "reversed/pc2": [
+   0,
+   11
+  ],
+  "reversed/pc3": [
+   0,
+   13
+  ],
+  "signed/pc0": [
+   3,
+   43
+  ],
+  "signed/pc2": [
+   6,
+   45
+  ],
+  "signed/pc3": [
+   30,
+   43
+  ],
+  "special/pc0": [
+   17,
+   228
+  ],
+  "special/pc2": [
+   17,
+   232
+  ],
+  "special/pc3": [
+   27,
+   239
+  ],
+  "tiny/pc0": [
+   43,
+   128
+  ],
+  "tiny/pc2": [
+   54,
+   128
+  ],
+  "tiny/pc3": [
+   26,
+   78
+  ]
+ },
+ "after": {
+  "documented/pc0": [
+   295,
+   295
+  ],
+  "documented/pc2": [
+   329,
+   329
+  ],
+  "documented/pc3": [
+   775,
+   775
+  ],
+  "equal/pc0": [
+   16,
+   16
+  ],
+  "equal/pc2": [
+   16,
+   16
+  ],
+  "equal/pc3": [
+   16,
+   16
+  ],
+  "forced-tag/pc0": [
+   0,
+   1
+  ],
+  "forced-tag/pc2": [
+   0,
+   1
+  ],
+  "forced-tag/pc3": [
+   0,
+   3
+  ],
+  "reversed/pc0": [
+   0,
+   9
+  ],
+  "reversed/pc2": [
+   0,
+   11
+  ],
+  "reversed/pc3": [
+   0,
+   12
+  ],
+  "signed/pc0": [
+   42,
+   42
+  ],
+  "signed/pc2": [
+   44,
+   44
+  ],
+  "signed/pc3": [
+   42,
+   42
+  ],
+  "special/pc0": [
+   40,
+   228
+  ],
+  "special/pc2": [
+   37,
+   232
+  ],
+  "special/pc3": [
+   39,
+   239
+  ],
+  "tiny/pc0": [
+   128,
+   128
+  ],
+  "tiny/pc2": [
+   128,
+   128
+  ],
+  "tiny/pc3": [
+   78,
+   78
+  ]
+ },
+ "reasons": {
+  "special": {
+   "destination tag and final TOP": 105,
+   "final response": 442,
+   "exact destination or preserved source": 19,
+   "C1 changes only on final metadata": 17
+  },
+  "reversed": {
+   "C1 changes only on final metadata": 7,
+   "final response": 25
+  },
+  "forced-tag": {
+   "final response": 5
+  }
+ },
+ "regressions_against_chip": 0,
+ "historical_pc64_vectors": {
+  "unique": 50519,
+  "failures": 0
+ },
+ "arithmetic_regression": {
+  "vectors": 21285,
+  "checks": 3471099,
+  "passed": true
+ },
+ "lint_passed": true,
+ "fit": {
+  "device": "5CSEBA6U23I7",
+  "service_mhz": 48,
+  "alm": 20533,
+  "previous_alm": 21201,
+  "registers": 10512,
+  "m10k": 2,
+  "slow_setup": 2.234,
+  "slow_hold": 0.255,
+  "fast_setup": 12.314,
+  "fast_hold": 0.12
+ },
+ "source_git_lf_sha256": {
+  "rtl/palim8087_numeric_slice.sv": "564d65004c8a028691d5ff07ba6db107d5dcc5e0377fe64296d5357ef851bce0",
+  "rtl/palim8087_arithmetic.sv": "cd449f5ceb7cd4fab7c49a1e651308649a9535c146814f386ba828a0cb9de51b",
+  "rtl/palim8087_fpatan_pc64_general.sv": "18b8ad66d4c9462b44bfeb39a439a92c6e2d17aeca2d36bdd99019897b3f2bda",
+  "sim/round_c1_tb.sv": "9655f043c47e6eb68240e9a31a5db5cfff0da84ac1740219371875b9a8af575c",
+  "tools/check_fpatan_pcs86.py": "479efffda49860204678272a89e84377fb0c1d01f8999a5bc2ec0b0ee0550657"
+ }
+}

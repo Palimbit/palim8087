@@ -1,0 +1,176 @@
+{
+  "schema": "palim8087-tangent-field-frontend-v1",
+  "passed": true,
+  "vectors": 9084,
+  "RTL_checks": 734040,
+  "steps": {
+    "lint": {
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_tangent_field_frontend",
+        "<repo>\\build\\tangent-field-frontend-verified-20261030\\source\\rtl\\experimental\\palim8087_tangent_field_frontend.sv",
+        "<repo>\\build\\tangent-field-frontend-verified-20261030\\source\\rtl\\experimental\\palim8087_square_x_fields.sv",
+        "<repo>\\build\\tangent-field-frontend-verified-20261030\\source\\rtl\\experimental\\palim8087_cordic_reduce.sv",
+        "<repo>\\build\\tangent-field-frontend-verified-20261030\\source\\rtl\\palim8087_transcendental_product.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "66d5ad25703f50dfbb9f7f1b1d98a11c1eff59f17dfe0fdd7b9c646ec87f36f6"
+    },
+    "compile": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "tangent_field_frontend_tb",
+        "-o",
+        "<repo>\\build\\tangent-field-frontend-verified-20261030\\chain.vvp",
+        "<repo>\\build\\tangent-field-frontend-verified-20261030\\source\\rtl\\experimental\\palim8087_tangent_field_frontend.sv",
+        "<repo>\\build\\tangent-field-frontend-verified-20261030\\source\\rtl\\experimental\\palim8087_square_x_fields.sv",
+        "<repo>\\build\\tangent-field-frontend-verified-20261030\\source\\rtl\\experimental\\palim8087_cordic_reduce.sv",
+        "<repo>\\build\\tangent-field-frontend-verified-20261030\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\tangent-field-frontend-verified-20261030\\source\\sim\\tangent_field_frontend_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "75c21008f55d259d7736b4f147a55663d4057af5e9155ae26b26587cbe9a6d8f"
+    },
+    "simulate": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\tangent-field-frontend-verified-20261030\\chain.vvp",
+        "+vectors=<repo>\\build\\tangent-field-frontend-verified-20261030\\frames.hex",
+        "+count=9084"
+      ],
+      "exit_code": 0,
+      "log_sha256": "60fb2cb0f7de75987b259e4090ecf41f81d046fb6afd8e7f7ad696028eaaf277"
+    }
+  },
+  "detected_faults": {
+    "force-normal-leading-bit": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\tangent-field-frontend-verified-20261030\\force-normal-leading-bit.vvp",
+        "+vectors=<repo>\\build\\tangent-field-frontend-verified-20261030\\frames.hex",
+        "+count=9084"
+      ],
+      "exit_code": 1,
+      "log_sha256": "6efac11b8698edb767075228ed85593ee32f55a119dc182b30e93ea646e54eef"
+    },
+    "round-residual-copy": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\tangent-field-frontend-verified-20261030\\round-residual-copy.vvp",
+        "+vectors=<repo>\\build\\tangent-field-frontend-verified-20261030\\frames.hex",
+        "+count=9084"
+      ],
+      "exit_code": 1,
+      "log_sha256": "1890f3b54033d466baead0b88785431f70a63995abbb20b7c878e59e74e224cd"
+    },
+    "live-carry-after-capture": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\tangent-field-frontend-verified-20261030\\live-carry-after-capture.vvp",
+        "+vectors=<repo>\\build\\tangent-field-frontend-verified-20261030\\frames.hex",
+        "+count=9084"
+      ],
+      "exit_code": 1,
+      "log_sha256": "a71dcb827fc8cf320b8bfda67398a6e065f5407c552f417b08c2e7ce27d8f34e"
+    },
+    "wrong-Y-scale": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\tangent-field-frontend-verified-20261030\\wrong-Y-scale.vvp",
+        "+vectors=<repo>\\build\\tangent-field-frontend-verified-20261030\\frames.hex",
+        "+count=9084"
+      ],
+      "exit_code": 1,
+      "log_sha256": "a71dcb827fc8cf320b8bfda67398a6e065f5407c552f417b08c2e7ce27d8f34e"
+    },
+    "leak-X-low-fields": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\tangent-field-frontend-verified-20261030\\leak-X-low-fields.vvp",
+        "+vectors=<repo>\\build\\tangent-field-frontend-verified-20261030\\frames.hex",
+        "+count=9084"
+      ],
+      "exit_code": 1,
+      "log_sha256": "a71dcb827fc8cf320b8bfda67398a6e065f5407c552f417b08c2e7ce27d8f34e"
+    },
+    "reject-zero-copied-fraction": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\tangent-field-frontend-verified-20261030\\reject-zero-copied-fraction.vvp",
+        "+vectors=<repo>\\build\\tangent-field-frontend-verified-20261030\\frames.hex",
+        "+count=9084"
+      ],
+      "exit_code": 1,
+      "log_sha256": "0d5a350b1c4b6b5fe48c0e7dcb7c862b3d3cff1c3aba70c6ffff84bfee5aa461"
+    },
+    "product-sticky-XOR": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\tangent-field-frontend-verified-20261030\\product-sticky-XOR.vvp",
+        "+vectors=<repo>\\build\\tangent-field-frontend-verified-20261030\\frames.hex",
+        "+count=9084"
+      ],
+      "exit_code": 1,
+      "log_sha256": "f03777f76baae592addb509ea43d1137a2b10c6de7965a79917bf96f9304131c"
+    }
+  },
+  "mathematical_certificate": {
+    "vectors": 1952,
+    "zero_copied_fractions": 2,
+    "maximum_relative_error": [
+      "6313026886359120667422862562881830440969981445527577552975197580829042667102238855223073087555948745626309460474704423286593258993674028269023811881178502460286023/70977325164553991423956819159680723528762995836273737895596271403600432768214962334231544940712249008435233704247966477118017681017616184164741601455672119925834472328877549008465920",
+      "484055233274060208514507737450017307874948784050426517625855355557889384887824209905316925315101465040064703527600243185476960584972156240714467614272858633284801274785442481123991034397728153641524430753710539275129238408906782504308718038515416018731453064715843973806860618930793592854647882675022754689431127662881213662106422508825614878087275992167882934742472133040013646497481564640507311797051444219578014202449882864189502243970078401459605220317215868558611293964127216479984745045945540668411858435705940842319197028150831259263525136792575848013260838919404768976658919122649428342600225895548296247681177036614862332897749053335468323225255620868290515485942706871073173973053375358278168095070114301326973695282724887121214174355613929073660120577814954812408175245045573388717874309574053715348286908165775827963687604427301272020189559900064815257994045091508832241553197847047078283993402813131800303740947846956609193553817222771020900735818805564846347/4185103657225490443023128051293191708929874904155575120099183437767395520436197502722114883558779290912015120826916419887684752274135123199119853343598191096882167190228662230214523508103482489824232222505016880777215418713490648373757491627099389195694366844116183014031626496694262318057353946823514254147632428320129791781917689072541550156080211450126459830930174394852827831708043281893054258847277062519159755990478326794035372339853377766549394871570706605018201002890856718063102735059060320197244374459333926633355146037756142432467261468073705092890733855157781332344894632835301862267093667331744027518549661631280500755187901411104084371665268651537733640928377031533194630986535308014644547654318090442463482388866070647293175457264419088738225967291362177523518311480267201625898907283633783035874986460292673991499101614115702066304627905579961887568756976792145737041527695270376906947260377374452476911960059636227709281582593025509691277690076709691255207624681191039303680"
+    ],
+    "maximum_error_units_2minus64": [
+      1.64073231885148,
+      2.1335775017974097
+    ],
+    "checkpoint": "3*2^-64 on retained vectors",
+    "original_chip_profile": false,
+    "inverse_arithmetic": "Exact Fraction rotations then explicit RNE64 final coordinates; not RTL reconstruction or original transfer controls.",
+    "scope": "Two seed X endpoints, shared literal Y; not a universal bound or native FPTAN qualification."
+  },
+  "fixture_sha256": "6edea2c0d5e9be5892d6c1ef0dde8eeeaff9a21f82004f85ed7503eeca707f0f",
+  "source_git_lf_sha256": {
+    "rtl/experimental/palim8087_tangent_field_frontend.sv": "d662b2e4328082c1d682f37d34d98c68aa5c56c01bc2bd0e269a1b1378261044",
+    "rtl/experimental/palim8087_square_x_fields.sv": "2b881cad25bdaf1661ee889fc6297e529edc89340d8ab462e671abf2e1032356",
+    "rtl/experimental/palim8087_cordic_reduce.sv": "5790a19883c54a3b6b9b34ca79559c260942aa41091fd0bd66b990d9328ec46a",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "sim/tangent_field_frontend_tb.sv": "45b66ded7159ea8a081724f9b31fe8ba256392acde9c2dbcf9a703ee948cb3a2",
+    "verification/tangent_field_frontend_reference.py": "d93a59dd9cedf6936da8516bd9b7fafaf6df7bf125465a267b7e23bf439a01a6",
+    "verification/square_x_fields_reference.py": "42b1f9d6a1ca42633ea1cd77570b3eb9e7a68cf9673d1ff1ea554e357de43a72",
+    "verification/tangent_frontend_reference.py": "7176b408a0f56986b66a76730434335290a43688bfc67e8683f54bb5a01d6bd9",
+    "verification/cordic_reduce_reference.py": "dfbff03db525b21aa4ff0155d2ea658434acfb8c4df2e56c5065da153f5c03fd",
+    "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+    "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd",
+    "verification/constant_reference.py": "e79aa645f36699096fa103bdae8148265c51cdf89614860dcc7568072c7ea510",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "tools/check_tangent_field_frontend.py": "23988f632caeee63f3145d80aa123d5a98e7a8b1da6b625bc6eb8141edc4d1dc"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09",
+    "verilator_bin.exe": "8987e8fbc4c0e884e4df18bc716c4bfced2973f84ff124ba63f1a747e8191c10"
+  },
+  "original_hardware": false,
+  "original_controls_qualified": false,
+  "architectural_numeric_FPTAN_enabled": false,
+  "original_instruction_timing": false,
+  "limitation": "Literal preparation and explicit low-field hypotheses; mathematical inverse certificate is not RTL inverse coverage or native bits.",
+  "date": "2026-10-30",
+  "base_commit": "5f4e503e88f184cb786c72e24919fd7df66d5764",
+  "DOS_campaign_modified": false,
+  "delivery_unchanged_sha256": {
+    "P87DOS.zip": "839626de5993b040356ec7d7784f4c9a82434b06d514a55e0a6cd83cd2ac5967",
+    "manifest.json": "c3b39d0c6ef6b068d4931130c18a5ffd9b2435683cce80f5011fab728ca1f42c",
+    "verificacion-sintetica.json": "1684d63aaff01fe66f10c0242ccf0246e76e591dc2d64f3fdb896d13a95d641f",
+    "INSTRUCCIONES.md": "b5da4aca7063eae4b2a3429e977a908da29a8484f5ff133ac7f7504103dcd814"
+  }
+}

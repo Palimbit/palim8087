@@ -1,0 +1,49 @@
+{
+  "schema": "palim8087-common-scale-fault-v1",
+  "passed": true,
+  "mutants_killed": 1,
+  "failed_vector": 422,
+  "quotient_preserved": true,
+  "absolute_pair_mismatch_detected": true,
+  "hardware_observation": false,
+  "baseline_sha256": "0e4fe9787218bc0f623cebe009fe13bbc8ee447fc01f7a36bb9fd5c20f8aa6d2",
+  "vector_sha256": "8a1f86f0ab7e1d3b60f27eb2653bbbb20b4cc0f7df45c3d705411f349fa6816e",
+  "mutant_sha256": "e262ad9061eb9d46579dfbf9f0d35f5f33ed2d4d19e73902de1f2ad4b03ce5c4",
+  "tool_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "log_sha256": "3302136d212a2c78ff7319d690fa5669cb6eb5859d5c1df57b2ab88e40d36017",
+  "compile_command": [
+    "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+    "-g2012",
+    "-Wall",
+    "-s",
+    "tangent_finalize_tb",
+    "-o",
+    "<repo>\\build\\fptan-common-scale-fault-20261030\\mutant.vvp",
+    "<repo>\\build\\fptan-common-scale-fault-20261030\\double_output_scale.sv",
+    "<repo>\\build\\fptan-scale-qualified-20261030\\source\\rtl\\experimental\\palim8087_tangent_copy_exit.sv",
+    "<repo>\\build\\fptan-scale-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_rotate64_step.sv",
+    "<repo>\\build\\fptan-scale-qualified-20261030\\source\\rtl\\palim8087_temporary64.sv",
+    "<repo>\\build\\fptan-scale-qualified-20261030\\source\\rtl\\palim8087_transcendental_pack.sv",
+    "<repo>\\build\\fptan-scale-qualified-20261030\\source\\rtl\\palim8087_round.sv",
+    "<repo>\\build\\fptan-scale-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+    "<repo>\\build\\fptan-scale-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+    "<repo>\\build\\fptan-scale-qualified-20261030\\source\\rtl\\experimental\\palim8087_tangent_frontend.sv",
+    "<repo>\\build\\fptan-scale-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_reduce.sv",
+    "<repo>\\build\\fptan-scale-qualified-20261030\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+    "<repo>\\build\\fptan-scale-qualified-20261030\\source\\rtl\\palim8087_transcendental_product.sv",
+    "<repo>\\build\\fptan-scale-qualified-20261030\\source\\sim\\tangent_finalize_tb.sv"
+  ],
+  "simulate_command": [
+    "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+    "<repo>\\build\\fptan-common-scale-fault-20261030\\mutant.vvp",
+    "+vectors=<repo>\\build\\fptan-scale-qualified-20261030\\finalize.hex",
+    "+count=9454"
+  ],
+  "source_git_lf_sha256": {
+    "tools/check_fptan_common_scale_fault.py": "35d9865cf5be6dacdba2cd8fcbf3689e750a8e17f52e76aa238104cf56dc9390",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e"
+  }
+}

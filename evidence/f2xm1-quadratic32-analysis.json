@@ -1,0 +1,58 @@
+{
+  "schema": "palim8087-f2xm1-quadratic32-negative-analysis-v1",
+  "passed": true,
+  "checks": 10601,
+  "fresh_cases": 1024,
+  "candidate_mismatches": 328,
+  "previous_mismatches": 200,
+  "candidate_rejected": true,
+  "seed_inputs": 1370,
+  "global_A_interval_empty": true,
+  "lower_witness": {
+    "angle": "3FC58000000000000001",
+    "result": "3FC4B17217F7D1CF79BC",
+    "denominator_first": 106452104782754579807,
+    "denominator_last": 106452104782754579814,
+    "A_lower_open": "24074827375986040013183561589530557888107932511110238688097550817234553215750293458235202836695/226156424291633194186662080095093570025917938800079226639565593765455331328",
+    "A_upper_closed": "3009353421998255001874101622982952930200153643983873406048745614920677705593888575536312136475/28269553036454149273332760011886696253239742350009903329945699220681916416"
+  },
+  "upper_witness": {
+    "angle": "3FEF95FA449DF6BD824D",
+    "result": "3FEECFEA164AE8528705",
+    "denominator_first": 106451445175614693404,
+    "denominator_last": 106451445175614693410,
+    "A_lower_open": "1244639403498533280431113895604143971773083652633552707344724151269231/11692013098647223345629478661730264157247460343808",
+    "A_upper_closed": "155579925437316660064119748411848915874624196405096977770255829014611/1461501637330902918203684832716283019655932542976"
+  },
+  "B_lower": 136387292215494993704,
+  "B_upper": 136387292215494993705,
+  "gap": "31958857992684266489436973503800667119827516318453187432498492278602832087/226156424291633194186662080095093570025917938800079226639565593765455331328",
+  "lower_minus_nearest67_A": "-8463996785563240032588191339280198094250697847654227535657/226156424291633194186662080095093570025917938800079226639565593765455331328",
+  "upper_minus_nearest67_A": "-206529279147529710984354129405186621963453228973/1461501637330902918203684832716283019655932542976",
+  "source_git_lf_sha256": {
+    "tools/check_f2xm1_quadratic32.py": "953e584245fb9e9442be63ae015dc475d2ac61ed05e3dd7ddbdaf3af1c679ac9",
+    "verification/f2xm1_quadratic32_reference.py": "3a676874d4c04e527ac204f33c1c30ee94beb12b4af3c7122e6961e1e658efd6",
+    "verification/f2xm1_reconstruction_words_reference.py": "1a146557b28aaa4efa1275cbfb47778543abec1c14e8c233e8b5cf0f65a8a06b",
+    "verification/f2xm1_reconstruction_reference.py": "cf6e51617c5b7b9aaa6d33e8b1f4f0f01f5c3b556609394d73261aca8ddcfc9d",
+    "verification/f2xm1_reciprocal_seed_reference.py": "b4607415b7dd5f082872d7e4127563f6109aac629929ecbb025519ea8dfd7ed9",
+    "verification/f2xm1_seed_constraints.py": "c3b9d255b1bf1bc04ef9145a23942a10f1d861144220686cd8bb1ae6045e7282",
+    "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+    "verification/f2xm1_tiny_interval_reference.py": "75647bed6d73c75a4436460e45134c397868bb5b4af134057b5c993728996197",
+    "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b"
+  },
+  "input_receipts_sha256": {
+    "<repo>\\evidence\\f2xm1-reference.json": "8ade9b98861af4e04ebda6f287b8ce65424a5e60bb376596361a8fe32915fecc",
+    "<repo>\\evidence\\f2xm1-precision-domain.json": "13086c702ad448a23424b1bd5852e9d9ff8344882bf27181ac47296c44ef8b87",
+    "<repo>\\evidence\\f2xm1-reconstruction-observations.json": "fb944d2d34d7487e81829c2b39e0e2ee9c49bbd269c1ad2b902471974b266a1a",
+    "<repo>\\evidence\\f2xm1-seed-followup.json": "30cd5459bc7ce36e7ea0b3f97c641d15cd5fdb1cde3700d926f9ba9db6ba7f49",
+    "<repo>\\evidence\\f2xm1-seed-alias-capture.json": "77a1d121bc06e66eef3a34e1f71ae50cb6935771359848d87a6c84584a8c5099",
+    "<repo>\\evidence\\f2xm1-reconstruction-words-followup.json": "5dd7e180711e3d9b5943d4a4a12c1139fc66c3413a98ca3b1df584b53521cd66",
+    "build\\f2xm1-quadratic32-followup-20261031.json": "916199c6840676b40a488eed73139f5eccf0b26b1dfac5ee10ef32efe19f9e6f",
+    "build\\f2xm1-seed-controls-20261031\\result.json": "5b9f395006042a54b427b4b0ec312938ee2a1305f17f7182123517a730475efe"
+  },
+  "native_capture": false,
+  "original_controls_qualified": false,
+  "qualification": "All-real A excluded only for exact reciprocal quadratic with B anywhere between the two generated neighbors and ceil67 denominator, no reduction. Inverse allowed integer-D cells are exact RNE64; not a proof about other transfer algorithms, constants, E8087 internals or physical8087."
+}

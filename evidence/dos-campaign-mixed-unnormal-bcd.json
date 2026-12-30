@@ -1,0 +1,2178 @@
+{
+  "schema": "palim8087-mixed-unnormal-bcd-dos-campaign-v1",
+  "date": "2026-10-29",
+  "base_commit": "59d63a2",
+  "suite_id": "C32C3D32ADCBC32D",
+  "replaces_suite_id": "1AFA20180671795A",
+  "original_hardware": false,
+  "numerical_pass": false,
+  "clock_identification": false,
+  "dos_command_com_tested": false,
+  "source_sha256": {
+    "diagnostics/suite_runner.asm": "bd85ccd910035e9d77629721ad238e3caecf619e65631b8c9f3a12bc1d5d09f8",
+    "verification/probe_suite_cases.py": "4d33aa99fb3849f708d97ece10a8aec360863187f4c481950dedb1da387fbec6",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "tools/build_8087_suite.py": "3f026569682ca047ad70d52f26026919d90210a90e7bbbe2bfc9d18949e009d7",
+    "tools/analyze_8087_suite.py": "1da517f95067054a571e225e30aea076d40bf089dca6acd49b299942f10af5ed",
+    "tools/build_8087_probe.py": "3f74d46885c39d91588644b68b0d1a6a343585ea3aa8a0dbd0f9f192c55ec0ed",
+    "tools/analyze_8087_probe.py": "c2ed3bf966fbc68c324c7d5a1e976ea343dbfbb231a5e80f91e86c3ce920f268",
+    "diagnostics/probe_bcd.asm": "c6315da8614a6f1c92bfa13335b325b28e5b80177d8789fe70eee6a06006b6c9",
+    "verification/store_reference.py": "a34d588085f04e5f4161695b1448860f92df4c599bc89400da3d193a1ee3c02d",
+    "verification/bcd_store_reference.py": "be5ec28bffdb82b0beceab6019b0590efbb835b0ac81c3ee1cb5f7a9a4c3839e",
+    "verification/arithmetic_reference.py": "5eb299ceb96ddcbb5bb7c6844d898042d2a1f047c4656718bbb776da07395de6",
+    "verification/test_probe_analysis.py": "597e8d204bbaf891a5c2a30566bb67994a10a29a1bd403b9e33435231a090cbc",
+    "verification/suite_dos_harness.py": "32555f4ee09c1b0bdda9136ec1929ff7083cc58c3aafc0f5b94c9f9c3aef4d45",
+    "verification/suite_batch_harness.py": "b4257d9c70ba43e04e63fe9ceb0c961f670b10e5d96dc333c9a11489f553e01f",
+    "tools/check_8087_suite.py": "885844c0839a978b078f795a5be3c9c1de00241a4e594f5073287835483f84ee",
+    "docs/diagnostic-suite.md": "e902d7fb76244382fc75119e8e715268d59911620bdd6e421d6e694fb09df6f3",
+    "LICENSE": "b2acff68393bed55796164c1e09f6b234c4a0ca775526dfb8057a32ae207a77c"
+  },
+  "nasm_sha256": "52b00344d54c5e79ec8b501351246acd3efe285e73ae712ad6f976ced53f49a6",
+  "ndisasm_sha256": "5789e415cc0a62b2211dd11c2bbd87225ce300ac45afb8e899f6dc8557bdcbbb",
+  "manifest_sha256": "b4336213e30120071b365db4e04e1ed5c34e37dbc3695671cdfebc33c621f9ce",
+  "zip_sha256": "17d4c9e311d5e6951feb9b10878a189372eb0e04841e81f7fed01009062f3577",
+  "zip_bytes": 140083,
+  "dos_bytes": 693004,
+  "fits_720k_data_disk": true,
+  "allocated_720k_bytes": 723968,
+  "module_count": 61,
+  "expected_rows": 14211,
+  "all_prior_cases_preserved": true,
+  "new_case_count": 76,
+  "new_cases": [
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-same-exponent-s0-FADD-mask63",
+      "code": [
+        "d8 c1"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "3FFF4000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A32",
+      "crc16": "A2CC",
+      "compiled_code_le": "D8C1",
+      "record_sha256": "b7c69d7a8670cfbd6df2c4de7d8598da6dde94a743af75bad61189b9fc2c584b"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-same-exponent-s0-FADD-mask47",
+      "code": [
+        "d8 c1"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "3FFF4000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A33",
+      "crc16": "D36A",
+      "compiled_code_le": "D8C1",
+      "record_sha256": "2ff730b2a18482818b8ca48e738cd049cd0db29d285c9ac0b3b2e1304ae851c3"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-same-exponent-s0-FSUB-mask63",
+      "code": [
+        "d8 e1"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "3FFF4000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A34",
+      "crc16": "923B",
+      "compiled_code_le": "D8E1",
+      "record_sha256": "c0c9cdc6f9d97cf993db5f876852e080e1e61727710f1f4e7bdcf7a13b5b4aba"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-same-exponent-s0-FSUB-mask47",
+      "code": [
+        "d8 e1"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "3FFF4000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A35",
+      "crc16": "E39D",
+      "compiled_code_le": "D8E1",
+      "record_sha256": "63ad66733919b30e3cf8ea374965af8b72d865029bfded38641670264fc8de59"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-same-exponent-s0-FSUBR-mask63",
+      "code": [
+        "d8 e9"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "3FFF4000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A36",
+      "crc16": "1F40",
+      "compiled_code_le": "D8E9",
+      "record_sha256": "e736c25486c1b4cff8d0416a366457f3126b6296cbbead4ab1f0905dc34145eb"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-same-exponent-s0-FSUBR-mask47",
+      "code": [
+        "d8 e9"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "3FFF4000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A37",
+      "crc16": "6EE6",
+      "compiled_code_le": "D8E9",
+      "record_sha256": "47b89145af3f2188b4c52ed49b5d99ad91949f6db608f9adb0bb0a26f67efa39"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-same-exponent-s1-FADD-mask63",
+      "code": [
+        "d8 c1"
+      ],
+      "stack80": [
+        "BFFF8000000000000000",
+        "3FFF4000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A38",
+      "crc16": "A429",
+      "compiled_code_le": "D8C1",
+      "record_sha256": "81db36d2e09e3e5ca716de597760983ec38feff9fd9b108e2a15e06a2957d0b1"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-same-exponent-s1-FADD-mask47",
+      "code": [
+        "d8 c1"
+      ],
+      "stack80": [
+        "BFFF8000000000000000",
+        "3FFF4000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A39",
+      "crc16": "D58F",
+      "compiled_code_le": "D8C1",
+      "record_sha256": "82429ac0cb5bd9901fc7173d7efb5e95f9e2fb4d5f26d7e8906351f1145c4c2e"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-same-exponent-s1-FSUB-mask63",
+      "code": [
+        "d8 e1"
+      ],
+      "stack80": [
+        "BFFF8000000000000000",
+        "3FFF4000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A3A",
+      "crc16": "8C38",
+      "compiled_code_le": "D8E1",
+      "record_sha256": "94bfc662c3421c44eb7396afaaf48d9692988d0cde22c3c279de65698d5d5e8d"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-same-exponent-s1-FSUB-mask47",
+      "code": [
+        "d8 e1"
+      ],
+      "stack80": [
+        "BFFF8000000000000000",
+        "3FFF4000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A3B",
+      "crc16": "FD9E",
+      "compiled_code_le": "D8E1",
+      "record_sha256": "89cd98433d3dce3a2af04f3db102748b641ff28efc9f95784b9abff8334b5156"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-same-exponent-s1-FSUBR-mask63",
+      "code": [
+        "d8 e9"
+      ],
+      "stack80": [
+        "BFFF8000000000000000",
+        "3FFF4000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A3C",
+      "crc16": "19A5",
+      "compiled_code_le": "D8E9",
+      "record_sha256": "590f6852d449351567c7590e4ee38aa9f5b84ffdcf50c90c827d7673cab23b7b"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-same-exponent-s1-FSUBR-mask47",
+      "code": [
+        "d8 e9"
+      ],
+      "stack80": [
+        "BFFF8000000000000000",
+        "3FFF4000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A3D",
+      "crc16": "6803",
+      "compiled_code_le": "D8E9",
+      "record_sha256": "32a4f65372822c402ff7b2f0cb34e7cd4cb79821bbcbf85394bc74fc18901039"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-raw-exponent-inversion-s0-FADD-mask63",
+      "code": [
+        "d8 c1"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40080020000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A3E",
+      "crc16": "105A",
+      "compiled_code_le": "D8C1",
+      "record_sha256": "0b90cab954223d279396bf64b3d5019d9d26ff6d4d52b5f7c7a2e87d6a9c7fdf"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-raw-exponent-inversion-s0-FADD-mask47",
+      "code": [
+        "d8 c1"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40080020000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A3F",
+      "crc16": "61FC",
+      "compiled_code_le": "D8C1",
+      "record_sha256": "5b37afb931c2b32f3233b3717fde1e75715b07f955d5314571cf4cf0f608af22"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-raw-exponent-inversion-s0-FSUB-mask63",
+      "code": [
+        "d8 e1"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40080020000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A40",
+      "crc16": "2B88",
+      "compiled_code_le": "D8E1",
+      "record_sha256": "a319d6a60e1c15856aef566986c724a531011b87b027993ccf6c767210c594ed"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-raw-exponent-inversion-s0-FSUB-mask47",
+      "code": [
+        "d8 e1"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40080020000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A41",
+      "crc16": "5A2E",
+      "compiled_code_le": "D8E1",
+      "record_sha256": "62f4e1188bc9b29945c255fe7ba0fdd195f8cfcb323212ff20a2209f3ec7270e"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-raw-exponent-inversion-s0-FSUBR-mask63",
+      "code": [
+        "d8 e9"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40080020000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A42",
+      "crc16": "A6F3",
+      "compiled_code_le": "D8E9",
+      "record_sha256": "f58567545cdca030a6f08f6bde5fb9c75de872e81d473ffe486c88ff7b95269c"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-raw-exponent-inversion-s0-FSUBR-mask47",
+      "code": [
+        "d8 e9"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40080020000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A43",
+      "crc16": "D755",
+      "compiled_code_le": "D8E9",
+      "record_sha256": "a96f1324f427745e2a0223b28c99fb3ad13eb2a1473fd6023eb0ee70c403ef76"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-raw-exponent-inversion-s1-FADD-mask63",
+      "code": [
+        "d8 c1"
+      ],
+      "stack80": [
+        "BFFF8000000000000000",
+        "40080020000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A44",
+      "crc16": "2C56",
+      "compiled_code_le": "D8C1",
+      "record_sha256": "25ca01dffdefd769b94525adb05e5b0b100a602b9a7770cf3bb5eef37e05f8ec"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-raw-exponent-inversion-s1-FADD-mask47",
+      "code": [
+        "d8 c1"
+      ],
+      "stack80": [
+        "BFFF8000000000000000",
+        "40080020000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A45",
+      "crc16": "5DF0",
+      "compiled_code_le": "D8C1",
+      "record_sha256": "7443d67e58275dfb69d0670f5e17897028f794b7bdc6b57ff2035cfcd55fd2ef"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-raw-exponent-inversion-s1-FSUB-mask63",
+      "code": [
+        "d8 e1"
+      ],
+      "stack80": [
+        "BFFF8000000000000000",
+        "40080020000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A46",
+      "crc16": "0447",
+      "compiled_code_le": "D8E1",
+      "record_sha256": "dd35da222eee5076c59361586704b8be30113f51087ef6c87fe08a5d95e26511"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-raw-exponent-inversion-s1-FSUB-mask47",
+      "code": [
+        "d8 e1"
+      ],
+      "stack80": [
+        "BFFF8000000000000000",
+        "40080020000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A47",
+      "crc16": "75E1",
+      "compiled_code_le": "D8E1",
+      "record_sha256": "1f460bd362fa5ccdcf075fe404b0d0ef286aea141a3e0394e8b0ad00655020ef"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-raw-exponent-inversion-s1-FSUBR-mask63",
+      "code": [
+        "d8 e9"
+      ],
+      "stack80": [
+        "BFFF8000000000000000",
+        "40080020000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A48",
+      "crc16": "A016",
+      "compiled_code_le": "D8E9",
+      "record_sha256": "eff8689b9b419534e7ab403ed279f4f2132ee6327e7ce0ae0442f64b5e0fa4a0"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-raw-exponent-inversion-s1-FSUBR-mask47",
+      "code": [
+        "d8 e9"
+      ],
+      "stack80": [
+        "BFFF8000000000000000",
+        "40080020000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A49",
+      "crc16": "D1B0",
+      "compiled_code_le": "D8E9",
+      "record_sha256": "1d6cecb6d28adb0fa2da66d23e9b935fa35bb592dfb7ae9eebaa1df96a93a9c9"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-minimum-cancellation-s0-FADD-mask63",
+      "code": [
+        "d8 c1"
+      ],
+      "stack80": [
+        "00018000000000000000",
+        "00017FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A4A",
+      "crc16": "78A7",
+      "compiled_code_le": "D8C1",
+      "record_sha256": "5a41b2130c7e088bc79e4c3ec04ae84befd2df43580fa477c73f5106e2efbdea"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-minimum-cancellation-s0-FADD-mask47",
+      "code": [
+        "d8 c1"
+      ],
+      "stack80": [
+        "00018000000000000000",
+        "00017FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A4B",
+      "crc16": "0901",
+      "compiled_code_le": "D8C1",
+      "record_sha256": "5efc43672337a7c783a8f7dfc7afddb0e1c0d3dd44dd6d77dcc91d5e9ea47a65"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-minimum-cancellation-s0-FSUB-mask63",
+      "code": [
+        "d8 e1"
+      ],
+      "stack80": [
+        "00018000000000000000",
+        "00017FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A4C",
+      "crc16": "4850",
+      "compiled_code_le": "D8E1",
+      "record_sha256": "4b47a093676503c771713da6aa7bcd1cc42139de23b13276bff27355421b0c27"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-minimum-cancellation-s0-FSUB-mask47",
+      "code": [
+        "d8 e1"
+      ],
+      "stack80": [
+        "00018000000000000000",
+        "00017FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A4D",
+      "crc16": "39F6",
+      "compiled_code_le": "D8E1",
+      "record_sha256": "623b2f9ca95170162f925cb64e7e61343768be0ffc29e75e9a5ed93b54f67d15"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-minimum-cancellation-s0-FSUBR-mask63",
+      "code": [
+        "d8 e9"
+      ],
+      "stack80": [
+        "00018000000000000000",
+        "00017FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A4E",
+      "crc16": "C52B",
+      "compiled_code_le": "D8E9",
+      "record_sha256": "1195a42a28c3ddd38e49fc683769d1db0d029db808eb32cf72d9806ff0e8b760"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-minimum-cancellation-s0-FSUBR-mask47",
+      "code": [
+        "d8 e9"
+      ],
+      "stack80": [
+        "00018000000000000000",
+        "00017FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A4F",
+      "crc16": "B48D",
+      "compiled_code_le": "D8E9",
+      "record_sha256": "e58d80fc838213fe46b7d4df2b279bb9fbf79a3965c259af18ec2757c703938c"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-minimum-cancellation-s1-FADD-mask63",
+      "code": [
+        "d8 c1"
+      ],
+      "stack80": [
+        "80018000000000000000",
+        "00017FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A50",
+      "crc16": "1DDA",
+      "compiled_code_le": "D8C1",
+      "record_sha256": "b5dec4ba2a48058bc1d3f9fee6b1f3ad5b9c946432b36a05afc44316be186abf"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-minimum-cancellation-s1-FADD-mask47",
+      "code": [
+        "d8 c1"
+      ],
+      "stack80": [
+        "80018000000000000000",
+        "00017FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A51",
+      "crc16": "6C7C",
+      "compiled_code_le": "D8C1",
+      "record_sha256": "b6278a1f2de81c9a87817e7410234aaba7ca6f74d37a706dc545713ee447b65f"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-minimum-cancellation-s1-FSUB-mask63",
+      "code": [
+        "d8 e1"
+      ],
+      "stack80": [
+        "80018000000000000000",
+        "00017FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A52",
+      "crc16": "35CB",
+      "compiled_code_le": "D8E1",
+      "record_sha256": "98bb492b03b0e6188d5f8f0dd4efe2e2c0498d3eaa1082b29d3a83559824da79"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-minimum-cancellation-s1-FSUB-mask47",
+      "code": [
+        "d8 e1"
+      ],
+      "stack80": [
+        "80018000000000000000",
+        "00017FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A53",
+      "crc16": "446D",
+      "compiled_code_le": "D8E1",
+      "record_sha256": "94dae2390b844fb6f1c4319c7db6b28fd7e0f9f1bfe579953c4a73ceeedc0850"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-minimum-cancellation-s1-FSUBR-mask63",
+      "code": [
+        "d8 e9"
+      ],
+      "stack80": [
+        "80018000000000000000",
+        "00017FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A54",
+      "crc16": "A056",
+      "compiled_code_le": "D8E9",
+      "record_sha256": "ad761e53dcac4479472286f9d32410b135afd7bf339fabed13abe0885c8b9cdd"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-minimum-cancellation-s1-FSUBR-mask47",
+      "code": [
+        "d8 e9"
+      ],
+      "stack80": [
+        "80018000000000000000",
+        "00017FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A55",
+      "crc16": "D1F0",
+      "compiled_code_le": "D8E9",
+      "record_sha256": "e8a9d9f427cb149c134206ebeb2b354f89f45104d914ca2b84bed4305a87e39b"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-overflow-s0-FADD-mask63",
+      "code": [
+        "d8 c1"
+      ],
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "7FFE7FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A56",
+      "crc16": "E97B",
+      "compiled_code_le": "D8C1",
+      "record_sha256": "b2d5ece812535e48654cb11ee5913b055d4ab70c0154cfd3931d0b1d0f43e513"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-overflow-s0-FADD-mask47",
+      "code": [
+        "d8 c1"
+      ],
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "7FFE7FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A57",
+      "crc16": "98DD",
+      "compiled_code_le": "D8C1",
+      "record_sha256": "b2e5d5416210ea639a7d3c9c5c50bab9f8e7602002f705bbc3f94b41cde773a5"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-overflow-s0-FSUB-mask63",
+      "code": [
+        "d8 e1"
+      ],
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "7FFE7FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A58",
+      "crc16": "E840",
+      "compiled_code_le": "D8E1",
+      "record_sha256": "076b98cef25425e4396f0127f70e98ec9b60664b74f4873ff0b26e5d32826d57"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-overflow-s0-FSUB-mask47",
+      "code": [
+        "d8 e1"
+      ],
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "7FFE7FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A59",
+      "crc16": "99E6",
+      "compiled_code_le": "D8E1",
+      "record_sha256": "75d859cbef035656a6f3ac8c2da17580197e284dfbbe6b4d92249e8803ae5429"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-overflow-s0-FSUBR-mask63",
+      "code": [
+        "d8 e9"
+      ],
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "7FFE7FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A5A",
+      "crc16": "653B",
+      "compiled_code_le": "D8E9",
+      "record_sha256": "c6bca1bfe00de295e2514ecd4ba874db2d7aa0a1983389b573619da5af4fe67d"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-overflow-s0-FSUBR-mask47",
+      "code": [
+        "d8 e9"
+      ],
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "7FFE7FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A5B",
+      "crc16": "149D",
+      "compiled_code_le": "D8E9",
+      "record_sha256": "95baa481635fac2737a111ce5a8b85f94c9081a0ef92cc50ed98bb30c6b27907"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-overflow-s1-FADD-mask63",
+      "code": [
+        "d8 c1"
+      ],
+      "stack80": [
+        "FFFEFFFFFFFFFFFFFFFF",
+        "7FFE7FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A5C",
+      "crc16": "EF9E",
+      "compiled_code_le": "D8C1",
+      "record_sha256": "3dd1bb39e0d427468b876f31ec9bbb871f19bff1584a9338f0e561dd65d764c6"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-overflow-s1-FADD-mask47",
+      "code": [
+        "d8 c1"
+      ],
+      "stack80": [
+        "FFFEFFFFFFFFFFFFFFFF",
+        "7FFE7FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A5D",
+      "crc16": "9E38",
+      "compiled_code_le": "D8C1",
+      "record_sha256": "142eb861b961e8999565252b999282cc4bdef864a7c7889603f836d72eba7629"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-overflow-s1-FSUB-mask63",
+      "code": [
+        "d8 e1"
+      ],
+      "stack80": [
+        "FFFEFFFFFFFFFFFFFFFF",
+        "7FFE7FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A5E",
+      "crc16": "C78F",
+      "compiled_code_le": "D8E1",
+      "record_sha256": "bf4fb92f8862a24ab936b31a346b0407cb160b30aec0d2a8fc39f0da42753ae3"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-overflow-s1-FSUB-mask47",
+      "code": [
+        "d8 e1"
+      ],
+      "stack80": [
+        "FFFEFFFFFFFFFFFFFFFF",
+        "7FFE7FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A5F",
+      "crc16": "B629",
+      "compiled_code_le": "D8E1",
+      "record_sha256": "d262da56136e618324abea4c6ed6ac29ab62091a80229798cc39221834f6f2c7"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-overflow-s1-FSUBR-mask63",
+      "code": [
+        "d8 e9"
+      ],
+      "stack80": [
+        "FFFEFFFFFFFFFFFFFFFF",
+        "7FFE7FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A60",
+      "crc16": "C776",
+      "compiled_code_le": "D8E9",
+      "record_sha256": "d02bea974eff11a6f3fed092403a7d3a7ffdb1159a9ddbdbaea5c5bf8cb4256c"
+    },
+    {
+      "group": "ARI",
+      "name": "normal-dominant-unnormal-overflow-s1-FSUBR-mask47",
+      "code": [
+        "d8 e9"
+      ],
+      "stack80": [
+        "FFFEFFFFFFFFFFFFFFFF",
+        "7FFE7FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03EF",
+      "timing": false,
+      "note": "observation; no chip answer embedded",
+      "id": "1A61",
+      "crc16": "B6D0",
+      "compiled_code_le": "D8E9",
+      "record_sha256": "a7711b13f5b5b468d5c96d94068fbd07af35272a6e6d42982aee0d2eaa3dbc5e"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-F2XM1-positive-zero-rc0",
+      "code": [
+        "d9 f0"
+      ],
+      "stack80": [
+        "00000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31B0",
+      "crc16": "C14E",
+      "compiled_code_le": "D9F0",
+      "record_sha256": "813cb68b49affbd7b1fdaa3a6c06c1e98fb3ed82bfda598784c41c4f06fe51ce"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-F2XM1-positive-zero-rc1",
+      "code": [
+        "d9 f0"
+      ],
+      "stack80": [
+        "00000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07FF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31B1",
+      "crc16": "E41F",
+      "compiled_code_le": "D9F0",
+      "record_sha256": "65439c594b7a24772a9f4bb9d741101439006635df0cfae068527bd15bd0c799"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-F2XM1-positive-zero-rc2",
+      "code": [
+        "d9 f0"
+      ],
+      "stack80": [
+        "00000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BFF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31B2",
+      "crc16": "8BEC",
+      "compiled_code_le": "D9F0",
+      "record_sha256": "ea239fd169aa472533c10030455b3db8f991b9dbc034c404c1309cd99b211a33"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-F2XM1-positive-zero-rc3",
+      "code": [
+        "d9 f0"
+      ],
+      "stack80": [
+        "00000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FFF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31B3",
+      "crc16": "AEBD",
+      "compiled_code_le": "D9F0",
+      "record_sha256": "db0e0569af2af0bbe7849b6e3209031f4d910b8c070d313b65403c9d02c9c7a9"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-F2XM1-negative-zero-rc0",
+      "code": [
+        "d9 f0"
+      ],
+      "stack80": [
+        "80000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31B4",
+      "crc16": "9DAF",
+      "compiled_code_le": "D9F0",
+      "record_sha256": "b87686f83bb5848b9012cde1d892d7ba1fbb764a2aeac7918d947e586d58c422"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-F2XM1-negative-zero-rc1",
+      "code": [
+        "d9 f0"
+      ],
+      "stack80": [
+        "80000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07FF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31B5",
+      "crc16": "B8FE",
+      "compiled_code_le": "D9F0",
+      "record_sha256": "82f4434ffdc5c1eb0ed623189852afb0fadbddcccb825a7261eea38176d26e51"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-F2XM1-negative-zero-rc2",
+      "code": [
+        "d9 f0"
+      ],
+      "stack80": [
+        "80000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BFF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31B6",
+      "crc16": "D70D",
+      "compiled_code_le": "D9F0",
+      "record_sha256": "1f116ac3f4824d292b15b7c487ff1638789c995542a77e609aec1739862c58b2"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-F2XM1-negative-zero-rc3",
+      "code": [
+        "d9 f0"
+      ],
+      "stack80": [
+        "80000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FFF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31B7",
+      "crc16": "F25C",
+      "compiled_code_le": "D9F0",
+      "record_sha256": "5473ccb77d8ac93d4c7fc3b7debb754d4a5a177c33d6c8c5ebf665de62bb20fb"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FPATAN-Y-zero-rc0",
+      "code": [
+        "d9 f3"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "00000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31B8",
+      "crc16": "9AFB",
+      "compiled_code_le": "D9F3",
+      "record_sha256": "b0397ef4ddc58ca2d9886d4764debcb44dbcf2ae419df28c8012397754a9b44b"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FPATAN-Y-zero-rc1",
+      "code": [
+        "d9 f3"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "00000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07FF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31B9",
+      "crc16": "8682",
+      "compiled_code_le": "D9F3",
+      "record_sha256": "c6bd8f7d47cde6b0496f27372c12d1db52f69069702725c84c854fccba71e92c"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FPATAN-Y-zero-rc2",
+      "code": [
+        "d9 f3"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "00000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BFF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31BA",
+      "crc16": "A209",
+      "compiled_code_le": "D9F3",
+      "record_sha256": "fe7b7a0b882078fe59907644bffa068aef10c4b96067ba0dfd1bbf2e1281e1e1"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FPATAN-Y-zero-rc3",
+      "code": [
+        "d9 f3"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "00000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FFF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31BB",
+      "crc16": "BE70",
+      "compiled_code_le": "D9F3",
+      "record_sha256": "83e36a79c533b9ad988d92e2818974c4fbd420af58b75fb4158a96c7bf897ae3"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FPATAN-Y-equals-X-rc0",
+      "code": [
+        "d9 f3"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "3FFF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31BC",
+      "crc16": "9015",
+      "compiled_code_le": "D9F3",
+      "record_sha256": "44baedc3efef8943f8110c20daac210b981e91ba7ed92186f0764d512f494616"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FPATAN-Y-equals-X-rc1",
+      "code": [
+        "d9 f3"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "3FFF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07FF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31BD",
+      "crc16": "8C6C",
+      "compiled_code_le": "D9F3",
+      "record_sha256": "3de633aacede10012b0bfff59c7eeb896c54a2d7ae51013a03e9b074332789a7"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FPATAN-Y-equals-X-rc2",
+      "code": [
+        "d9 f3"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "3FFF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BFF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31BE",
+      "crc16": "A8E7",
+      "compiled_code_le": "D9F3",
+      "record_sha256": "3ec7ff990e0e9905fb872cc2d65712b64780365f86841de2df49f1c1d212924f"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FPATAN-Y-equals-X-rc3",
+      "code": [
+        "d9 f3"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "3FFF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FFF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31BF",
+      "crc16": "B49E",
+      "compiled_code_le": "D9F3",
+      "record_sha256": "f3ecffdb4e61a17cf52658b3a89d72d11f38da909d69a9258eb967eaf8f96938"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FPATAN-both-zero-rc0",
+      "code": [
+        "d9 f3"
+      ],
+      "stack80": [
+        "00000000000000000000",
+        "00000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31C0",
+      "crc16": "1139",
+      "compiled_code_le": "D9F3",
+      "record_sha256": "cdfe60f42981972d5cf9e92684a1745adcf3602a11e01c0efd4cfb7e2cbced66"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FPATAN-both-zero-rc1",
+      "code": [
+        "d9 f3"
+      ],
+      "stack80": [
+        "00000000000000000000",
+        "00000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07FF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31C1",
+      "crc16": "0D40",
+      "compiled_code_le": "D9F3",
+      "record_sha256": "6e55a2bc7eeb190c7e15317a883cd7a6b58a03aecee8ac410e2e8518b2ab799c"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FPATAN-both-zero-rc2",
+      "code": [
+        "d9 f3"
+      ],
+      "stack80": [
+        "00000000000000000000",
+        "00000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BFF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31C2",
+      "crc16": "29CB",
+      "compiled_code_le": "D9F3",
+      "record_sha256": "6bfde213f45cf93f7a77fc804b63600e844428c6c3c2b2450b7ae7c0cefb6996"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FPATAN-both-zero-rc3",
+      "code": [
+        "d9 f3"
+      ],
+      "stack80": [
+        "00000000000000000000",
+        "00000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FFF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31C3",
+      "crc16": "35B2",
+      "compiled_code_le": "D9F3",
+      "record_sha256": "60fef97f111e6c6fbf4ee12a28952e65872abb681707b4a829027d4fdb93f7c1"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FYL2XP1-positive-zero-rc0",
+      "code": [
+        "d9 f9"
+      ],
+      "stack80": [
+        "00000000000000000000",
+        "3FFF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31C4",
+      "crc16": "BA9D",
+      "compiled_code_le": "D9F9",
+      "record_sha256": "7630a99f189215bc5c202c9405c6d05250e4d9acf4f0cdc36938a03b43f3e26c"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FYL2XP1-positive-zero-rc1",
+      "code": [
+        "d9 f9"
+      ],
+      "stack80": [
+        "00000000000000000000",
+        "3FFF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07FF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31C5",
+      "crc16": "A6E4",
+      "compiled_code_le": "D9F9",
+      "record_sha256": "41730158cc32dda2ff027742f0a02114e085af40a48bb9715994e2adff553875"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FYL2XP1-positive-zero-rc2",
+      "code": [
+        "d9 f9"
+      ],
+      "stack80": [
+        "00000000000000000000",
+        "3FFF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BFF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31C6",
+      "crc16": "826F",
+      "compiled_code_le": "D9F9",
+      "record_sha256": "302c419949fc7f669f1fca9d862da1c258615e3738eca02bf99aea51da8dd7d9"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FYL2XP1-positive-zero-rc3",
+      "code": [
+        "d9 f9"
+      ],
+      "stack80": [
+        "00000000000000000000",
+        "3FFF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FFF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31C7",
+      "crc16": "9E16",
+      "compiled_code_le": "D9F9",
+      "record_sha256": "1b309e0bdc376e5d1c5c5e3f13671be6abae5f39c9a19794bc6ed12290a95f5e"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FYL2XP1-negative-zero-rc0",
+      "code": [
+        "d9 f9"
+      ],
+      "stack80": [
+        "80000000000000000000",
+        "3FFF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31C8",
+      "crc16": "A8ED",
+      "compiled_code_le": "D9F9",
+      "record_sha256": "5aa06ccc0d46029eef7c7ca451fba9c3df1e06b8b7a745ef752ddc15358889d1"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FYL2XP1-negative-zero-rc1",
+      "code": [
+        "d9 f9"
+      ],
+      "stack80": [
+        "80000000000000000000",
+        "3FFF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07FF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31C9",
+      "crc16": "B494",
+      "compiled_code_le": "D9F9",
+      "record_sha256": "b868ac05d7f3667c91b5c9fb6c661e1954d0137b664d1a36fd4eb0c909160dad"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FYL2XP1-negative-zero-rc2",
+      "code": [
+        "d9 f9"
+      ],
+      "stack80": [
+        "80000000000000000000",
+        "3FFF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BFF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31CA",
+      "crc16": "901F",
+      "compiled_code_le": "D9F9",
+      "record_sha256": "48210ee5b4d708f7af22471664f2bf3ca27ae3136dc0c27bfde99b50f9a084f6"
+    },
+    {
+      "group": "TRN",
+      "name": "original-domain-FYL2XP1-negative-zero-rc3",
+      "code": [
+        "d9 f9"
+      ],
+      "stack80": [
+        "80000000000000000000",
+        "3FFF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FFF",
+      "timing": false,
+      "note": "1981 manual/1983 designer-domain qualification; collect raw result and flags without assumed answer",
+      "id": "31CB",
+      "crc16": "8C66",
+      "compiled_code_le": "D9F9",
+      "record_sha256": "25bcdd8be946a877568f9e7b568274d7edacdef1d5a5922d4a2ad1167525005d"
+    }
+  ],
+  "runner_check": {
+    "schema": "palim8087-suite-runner-check-v1",
+    "passed": true,
+    "synthetic_only": true,
+    "pointer_markers_checked": 28,
+    "original_hardware": false,
+    "numerical_oracle": false,
+    "all_fpu_instructions_intercepted": true,
+    "guard_delay_accelerated": true,
+    "batch_executed": false,
+    "batch_subset_model_checks": 67,
+    "unicorn_version": "2.1.4",
+    "unicorn_native_sha256": {
+      "lib\\unicorn.dll": "010d85dce84b8f6ffaec3d5420f1b5f7768f859eb831be574c7da23e656ee8f1"
+    },
+    "manifest_sha256": "b4336213e30120071b365db4e04e1ed5c34e37dbc3695671cdfebc33c621f9ce",
+    "modules": [
+      {
+        "tag": "CTL00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 2895,
+        "waits_intercepted": 2376,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 39168
+      },
+      {
+        "tag": "REG00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5187,
+        "waits_intercepted": 4464,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "REG01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4163,
+        "waits_intercepted": 3560,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 50736
+      },
+      {
+        "tag": "FMT00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4377,
+        "waits_intercepted": 3654,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 61288
+      },
+      {
+        "tag": "FMT01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 62960
+      },
+      {
+        "tag": "FMT02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 64040
+      },
+      {
+        "tag": "FMT03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 65416
+      },
+      {
+        "tag": "FMT04",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 63912
+      },
+      {
+        "tag": "FMT05",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 65712
+      },
+      {
+        "tag": "FMT06",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 66616
+      },
+      {
+        "tag": "FMT07",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 66616
+      },
+      {
+        "tag": "FMT08",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 345,
+        "waits_intercepted": 288,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 5122
+      },
+      {
+        "tag": "ARI00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4200,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4140,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4176,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4164,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI04",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4152,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI05",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4188,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI06",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4140,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI07",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4200,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI08",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4140,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI09",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4176,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI10",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4164,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI11",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4152,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI12",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5715,
+        "waits_intercepted": 4704,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI13",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 7083,
+        "waits_intercepted": 5520,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI14",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 7083,
+        "waits_intercepted": 5520,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI15",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 7083,
+        "waits_intercepted": 5520,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI16",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 7083,
+        "waits_intercepted": 5520,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI17",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 3795,
+        "waits_intercepted": 3024,
+        "pending_exception_polls": 24,
+        "expected_synthetic_timeouts": [],
+        "bytes": 36568
+      },
+      {
+        "tag": "MEM00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "MEM01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "MEM02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "MEM03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 963,
+        "waits_intercepted": 816,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 12280
+      },
+      {
+        "tag": "CMP00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "CMP01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 2483,
+        "waits_intercepted": 2108,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 31508
+      },
+      {
+        "tag": "SPC00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4542,
+        "waits_intercepted": 3819,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4549,
+        "waits_intercepted": 3826,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4542,
+        "waits_intercepted": 3819,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4549,
+        "waits_intercepted": 3826,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC04",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4549,
+        "waits_intercepted": 3826,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC05",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4801,
+        "waits_intercepted": 4077,
+        "pending_exception_polls": 124,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC06",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 164,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC07",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5021,
+        "waits_intercepted": 4298,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC08",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5043,
+        "waits_intercepted": 4320,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC09",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5043,
+        "waits_intercepted": 4320,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC10",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5043,
+        "waits_intercepted": 4320,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC11",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5043,
+        "waits_intercepted": 4320,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC12",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4897,
+        "waits_intercepted": 4174,
+        "pending_exception_polls": 82,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC13",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4835,
+        "waits_intercepted": 4112,
+        "pending_exception_polls": 108,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC14",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 16895,
+        "waits_intercepted": 16292,
+        "pending_exception_polls": 1,
+        "expected_synthetic_timeouts": [],
+        "bytes": 61768
+      },
+      {
+        "tag": "SPC15",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5283,
+        "waits_intercepted": 4560,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 62776
+      },
+      {
+        "tag": "SPC16",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5283,
+        "waits_intercepted": 4560,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 62776
+      },
+      {
+        "tag": "SPC17",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4732,
+        "waits_intercepted": 4089,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 55990
+      },
+      {
+        "tag": "TRN00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4755,
+        "waits_intercepted": 4032,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "TRN01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4763,
+        "waits_intercepted": 4040,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "TRN02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 1747,
+        "waits_intercepted": 1480,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 22400
+      },
+      {
+        "tag": "EXC00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 1261,
+        "waits_intercepted": 1065,
+        "pending_exception_polls": 42,
+        "expected_synthetic_timeouts": [],
+        "bytes": 16760
+      },
+      {
+        "tag": "ENV00",
+        "exit_code": 2,
+        "fpu_instructions_intercepted": 3969,
+        "waits_intercepted": 2465,
+        "pending_exception_polls": 28,
+        "expected_synthetic_timeouts": [
+          "325F",
+          "3260",
+          "3261",
+          "3262"
+        ],
+        "bytes": 48495
+      },
+      {
+        "tag": "TIM00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 3411,
+        "waits_intercepted": 3072,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 44664
+      },
+      {
+        "tag": "P87BCD",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 6971,
+        "waits_intercepted": 5896,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 65450
+      }
+    ],
+    "fault_checks": [
+      {
+        "injection": {
+          "absent": true
+        },
+        "exit_code": 1
+      },
+      {
+        "injection": {
+          "write_error": true
+        },
+        "exit_code": 3
+      },
+      {
+        "injection": {
+          "timeout_case": 5
+        },
+        "exit_code": 2
+      },
+      {
+        "rejected": "CRC"
+      },
+      {
+        "rejected": "duplicate"
+      },
+      {
+        "rejected": "missing"
+      },
+      {
+        "rejected": "suite-ID"
+      },
+      {
+        "rejected": "truncated-save"
+      }
+    ],
+    "rows": 14211
+  },
+  "runner_check_sha256": "9d66ec5f0abfe643887dd8c215fc7ef3119712b143436ad43f83280536041c0a",
+  "prior_delivery_sha256": {
+    "P87DOS.zip": "0b89d165cd029de24844147142c5ffdf54c7e7186b36396215ebad423a52888a",
+    "manifest.json": "702ed0d2eb41925597d816ecb19e07f79111526475d2b4e198834fe1a730012e",
+    "verificacion-sintetica.json": "3da12469bec4d0c82d3c3d1ef8db1c5167cc97363273313f49f0efbc177f5380",
+    "INSTRUCCIONES.md": "60f639c68b939c7524e1eafc0765e21ed12359b47d75c080a8a7835ea81e695c"
+  },
+  "delivery_sha256": {
+    "P87DOS.zip": "17d4c9e311d5e6951feb9b10878a189372eb0e04841e81f7fed01009062f3577",
+    "manifest.json": "b4336213e30120071b365db4e04e1ed5c34e37dbc3695671cdfebc33c621f9ce",
+    "verificacion-sintetica.json": "9d66ec5f0abfe643887dd8c215fc7ef3119712b143436ad43f83280536041c0a",
+    "INSTRUCCIONES.md": "e902d7fb76244382fc75119e8e715268d59911620bdd6e421d6e694fb09df6f3"
+  }
+}

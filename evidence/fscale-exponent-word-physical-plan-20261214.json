@@ -1,0 +1,3580 @@
+{
+  "schema": "palim8087-fscale-exponent-word-physical-plan-v1",
+  "capture_pending": true,
+  "added_to_dos_package": false,
+  "existing_campaign_id": "7C727934DB7EA379",
+  "existing_manifest_sha256": "ceaffa8db4140eb97fc07348808d7986b8fb00c4b6e4eb777dd397bb79a982b0",
+  "previous_plans_sha256": {
+    "fscale-denormal-finite-physical-plan-20261214.json": "dec294f667643e30bad435de02f8672f2fed8699992e39676ec9ad4c6f00ab50",
+    "fscale-denormal-range-physical-plan-20261214.json": "2e5a2b518be69e7c23d427e753301a0c8913bd63cac6053b3662d325b5764abf"
+  },
+  "software_reference": "E8087 1.3; E8087 1.1 comparison included with recorded input CC",
+  "capture_sha256": "01ebc5199502947cc10f919de6d7485e6cb1f3f5a594ab415410710bc4076abe",
+  "existing_recipes": [],
+  "retained_previous_extreme_cases": [
+    {
+      "id": "SDR-193",
+      "family": "U-unmasked",
+      "factor": "-32768",
+      "software": {
+        "flags": 18,
+        "result": "E0017FFFFFFFFFFFFFFF",
+        "sw": "5912",
+        "tag": 0
+      },
+      "native_result": null
+    },
+    {
+      "id": "SDR-194",
+      "family": "U-unmasked",
+      "factor": "-32768",
+      "software": {
+        "flags": 18,
+        "result": "E0010000000000000001",
+        "sw": "5012",
+        "tag": 0
+      },
+      "native_result": null
+    },
+    {
+      "id": "SDR-195",
+      "family": "U-unmasked",
+      "factor": "-32768",
+      "software": {
+        "flags": 18,
+        "result": "E0010000000000000001",
+        "sw": "5012",
+        "tag": 0
+      },
+      "native_result": null
+    },
+    {
+      "id": "SDR-196",
+      "family": "U-unmasked",
+      "factor": "-32768",
+      "software": {
+        "flags": 18,
+        "result": "E0012826409F03150CF2",
+        "sw": "2012",
+        "tag": 0
+      },
+      "native_result": null
+    },
+    {
+      "id": "SDR-197",
+      "family": "U-unmasked",
+      "factor": "-32768",
+      "software": {
+        "flags": 18,
+        "result": "E0010000000000000001",
+        "sw": "5912",
+        "tag": 0
+      },
+      "native_result": null
+    },
+    {
+      "id": "SDR-198",
+      "family": "U-unmasked",
+      "factor": "-32768",
+      "software": {
+        "flags": 18,
+        "result": "E0010000000000000001",
+        "sw": "5912",
+        "tag": 0
+      },
+      "native_result": null
+    },
+    {
+      "id": "SDR-199",
+      "family": "U-unmasked",
+      "factor": "-32768",
+      "software": {
+        "flags": 18,
+        "result": "E0017FFFFFFFFFFFFFFF",
+        "sw": "5012",
+        "tag": 0
+      },
+      "native_result": null
+    },
+    {
+      "id": "SDR-200",
+      "family": "U-unmasked",
+      "factor": "-32768",
+      "software": {
+        "flags": 18,
+        "result": "E0010000000000000001",
+        "sw": "5912",
+        "tag": 0
+      },
+      "native_result": null
+    },
+    {
+      "id": "SDR-201",
+      "family": "U-unmasked",
+      "factor": "-24577",
+      "software": {
+        "flags": 18,
+        "result": "000058157D536F5A3BE7",
+        "sw": "2012",
+        "tag": 0
+      },
+      "native_result": null
+    },
+    {
+      "id": "SDR-202",
+      "family": "U-unmasked",
+      "factor": "-24577",
+      "software": {
+        "flags": 18,
+        "result": "00000000000000000001",
+        "sw": "5012",
+        "tag": 0
+      },
+      "native_result": null
+    },
+    {
+      "id": "SDR-203",
+      "family": "U-unmasked",
+      "factor": "-24577",
+      "software": {
+        "flags": 18,
+        "result": "00000000000000000001",
+        "sw": "4012",
+        "tag": 0
+      },
+      "native_result": null
+    },
+    {
+      "id": "SDR-204",
+      "family": "U-unmasked",
+      "factor": "-24577",
+      "software": {
+        "flags": 18,
+        "result": "0000775882E95E0F814D",
+        "sw": "5012",
+        "tag": 0
+      },
+      "native_result": null
+    },
+    {
+      "id": "SDR-205",
+      "family": "U-unmasked",
+      "factor": "-24577",
+      "software": {
+        "flags": 18,
+        "result": "80000000000000000001",
+        "sw": "4912",
+        "tag": 0
+      },
+      "native_result": null
+    },
+    {
+      "id": "SDR-206",
+      "family": "U-unmasked",
+      "factor": "-24577",
+      "software": {
+        "flags": 18,
+        "result": "80007FFFFFFFFFFFFFFF",
+        "sw": "2012",
+        "tag": 0
+      },
+      "native_result": null
+    },
+    {
+      "id": "SDR-207",
+      "family": "U-unmasked",
+      "factor": "-24577",
+      "software": {
+        "flags": 18,
+        "result": "80000000000000000001",
+        "sw": "1912",
+        "tag": 0
+      },
+      "native_result": null
+    },
+    {
+      "id": "SDR-208",
+      "family": "U-unmasked",
+      "factor": "-24577",
+      "software": {
+        "flags": 18,
+        "result": "8000755017949CAAA460",
+        "sw": "5912",
+        "tag": 0
+      },
+      "native_result": null
+    }
+  ],
+  "counts": {
+    "boundary": 96,
+    "D-before-U": 10,
+    "fractional": 10
+  },
+  "rows": [
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF000009080045235511563400200100000000000000000000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00EF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0010000000000000001",
+        "sw": "0912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "E0010000000000000001",
+        "sw": "0912",
+        "tag": 0
+      },
+      "id": "SDW-001",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1C0078008045235511563400205555555555555555000000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CCF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0015555555555555555",
+        "sw": "7812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 8,
+        "result": "E0015555555555555555",
+        "sw": "7812",
+        "tag": 0
+      },
+      "id": "SDW-002",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF02005D80004523551156340020FFFFFFFFFFFFFF7F000000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02EF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0017FFFFFFFFFFFFFFF",
+        "sw": "5912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 9,
+        "result": "E0017FFFFFFFFFFFFFFF",
+        "sw": "5912",
+        "tag": 0
+      },
+      "id": "SDW-003",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1E000B08004523551156340020FFFFFFFFFFFFFF7F000000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EEF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0017FFFFFFFFFFFFFFF",
+        "sw": "0912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "E0017FFFFFFFFFFFFFFF",
+        "sw": "0912",
+        "tag": 0
+      },
+      "id": "SDW-004",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF030009080045235511563400200100000000000000000000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03EF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0010000000000000001",
+        "sw": "0912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "E0010000000000000001",
+        "sw": "0912",
+        "tag": 0
+      },
+      "id": "SDW-005",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1F004202004523551156340020FFFFFFFFFFFFFF7F000000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FCF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0017FFFFFFFFFFFFFFF",
+        "sw": "4012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 8,
+        "result": "E0017FFFFFFFFFFFFFFF",
+        "sw": "4012",
+        "tag": 0
+      },
+      "id": "SDW-006",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF040065000245235511563400205555555555555555008000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04EF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0015555555555555555",
+        "sw": "6112",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 9,
+        "result": "E0015555555555555555",
+        "sw": "6102",
+        "tag": 0
+      },
+      "id": "SDW-007",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1C0076002045235511563400200100000000000000008000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CCF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0010000000000000001",
+        "sw": "7012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 8,
+        "result": "E0010000000000000001",
+        "sw": "7012",
+        "tag": 0
+      },
+      "id": "SDW-008",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF020000020045235511563400200100000000000000008000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02CF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0010000000000000001",
+        "sw": "0012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 0,
+        "result": "E0010000000000000001",
+        "sw": "0012",
+        "tag": 0
+      },
+      "id": "SDW-009",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1A002D000845235511563400200100000000000000008000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1AEF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0010000000000000001",
+        "sw": "2912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 1,
+        "result": "E0010000000000000001",
+        "sw": "2902",
+        "tag": 0
+      },
+      "id": "SDW-010",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF07006600024523551156340020FFFFFFFFFFFFFF7F008000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07CF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0017FFFFFFFFFFFFFFF",
+        "sw": "6012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "E0017FFFFFFFFFFFFFFF",
+        "sw": "6002",
+        "tag": 0
+      },
+      "id": "SDW-011",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1F000B08004523551156340020FFFFFFFFFFFFFF7F008000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FEF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0017FFFFFFFFFFFFFFF",
+        "sw": "0912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "E0017FFFFFFFFFFFFFFF",
+        "sw": "0912",
+        "tag": 0
+      },
+      "id": "SDW-012",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF00000A0800452355115634002055555555555555550000000000000000FEFF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00CF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "factor": "-32767",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0025555555555555555",
+        "sw": "0812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 0,
+        "result": "E0025555555555555555",
+        "sw": "0812",
+        "tag": 0
+      },
+      "id": "SDW-013",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1C004B08004523551156340020FFFFFFFFFFFFFF7F0000000000000000FEFF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CEF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "-32767",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0027FFFFFFFFFFFFFFF",
+        "sw": "4912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 9,
+        "result": "E0027FFFFFFFFFFFFFFF",
+        "sw": "4912",
+        "tag": 0
+      },
+      "id": "SDW-014",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF0600522000452355115634002001000000000000000000000000000000FEFF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06CF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "-32767",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0020000000000000001",
+        "sw": "5012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "E0020000000000000001",
+        "sw": "5002",
+        "tag": 0
+      },
+      "id": "SDW-015",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1E000202004523551156340020FFFFFFFFFFFFFF7F0000000000000000FEFF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1ECF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "factor": "-32767",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0027FFFFFFFFFFFFFFF",
+        "sw": "0012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 0,
+        "result": "E0027FFFFFFFFFFFFFFF",
+        "sw": "0012",
+        "tag": 0
+      },
+      "id": "SDW-016",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF0300132000452355115634002055555555555555550000000000000000FEFF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03EF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "-32767",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0025555555555555555",
+        "sw": "1112",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "E0025555555555555555",
+        "sw": "1112",
+        "tag": 0
+      },
+      "id": "SDW-017",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1B00240002452355115634002001000000000000000000000000000000FEFF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1BCF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "factor": "-32767",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0020000000000000001",
+        "sw": "2012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "E0020000000000000001",
+        "sw": "2002",
+        "tag": 0
+      },
+      "id": "SDW-018",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF04005C8000452355115634002055555555555555550080000000000000FEFF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04CF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "-32767",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0025555555555555555",
+        "sw": "5812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "E0025555555555555555",
+        "sw": "5802",
+        "tag": 0
+      },
+      "id": "SDW-019",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF18003000204523551156340020FFFFFFFFFFFFFF7F0080000000000000FEFF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "18CF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "-32767",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0027FFFFFFFFFFFFFFF",
+        "sw": "3012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "E0027FFFFFFFFFFFFFFF",
+        "sw": "3002",
+        "tag": 0
+      },
+      "id": "SDW-020",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF06002600024523551156340020FFFFFFFFFFFFFF7F0080000000000000FEFF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06CF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-32767",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0027FFFFFFFFFFFFFFF",
+        "sw": "2012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "E0027FFFFFFFFFFFFFFF",
+        "sw": "2002",
+        "tag": 0
+      },
+      "id": "SDW-021",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1A002E0008452355115634002055555555555555550080000000000000FEFF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1ACF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-32767",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0025555555555555555",
+        "sw": "2812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "E0025555555555555555",
+        "sw": "2802",
+        "tag": 0
+      },
+      "id": "SDW-022",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF03004A0800452355115634002055555555555555550080000000000000FEFF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03CF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "-32767",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0025555555555555555",
+        "sw": "4812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 8,
+        "result": "E0025555555555555555",
+        "sw": "4812",
+        "tag": 0
+      },
+      "id": "SDW-023",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1F000202004523551156340020FFFFFFFFFFFFFF7F0080000000000000FEFF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FCF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "factor": "-32767",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0027FFFFFFFFFFFFFFF",
+        "sw": "0012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 0,
+        "result": "E0027FFFFFFFFFFFFFFF",
+        "sw": "0012",
+        "tag": 0
+      },
+      "id": "SDW-024",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF04001B800045235511563400200100000000000000000000000000000060EA0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04EF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "-30000",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "EAD10000000000000001",
+        "sw": "1912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 1,
+        "result": "EAD10000000000000001",
+        "sw": "1902",
+        "tag": 0
+      },
+      "id": "SDW-025",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1C004202004523551156340020FFFFFFFFFFFFFF7F000000000000000060EA0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CCF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "-30000",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "EAD17FFFFFFFFFFFFFFF",
+        "sw": "4012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 8,
+        "result": "EAD17FFFFFFFFFFFFFFF",
+        "sw": "4012",
+        "tag": 0
+      },
+      "id": "SDW-026",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF06005B800045235511563400200100000000000000000000000000000060EA0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06EF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "-30000",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "EAD10000000000000001",
+        "sw": "5912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 9,
+        "result": "EAD10000000000000001",
+        "sw": "5902",
+        "tag": 0
+      },
+      "id": "SDW-027",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1E007F008045235511563400200100000000000000000000000000000060EA0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EEF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "-30000",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "EAD10000000000000001",
+        "sw": "7912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 9,
+        "result": "EAD10000000000000001",
+        "sw": "7912",
+        "tag": 0
+      },
+      "id": "SDW-028",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF07001B800045235511563400200100000000000000000000000000000060EA0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07EF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "-30000",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "EAD10000000000000001",
+        "sw": "1912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 1,
+        "result": "EAD10000000000000001",
+        "sw": "1902",
+        "tag": 0
+      },
+      "id": "SDW-029",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1F004202004523551156340020FFFFFFFFFFFFFF7F000000000000000060EA0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FCF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "-30000",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "EAD17FFFFFFFFFFFFFFF",
+        "sw": "4012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 8,
+        "result": "EAD17FFFFFFFFFFFFFFF",
+        "sw": "4012",
+        "tag": 0
+      },
+      "id": "SDW-030",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF04005C800045235511563400205555555555555555008000000000000060EA0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04CF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "-30000",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "EAD15555555555555555",
+        "sw": "5812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "EAD15555555555555555",
+        "sw": "5802",
+        "tag": 0
+      },
+      "id": "SDW-031",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF18003900804523551156340020FFFFFFFFFFFFFF7F008000000000000060EA0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "18EF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "-30000",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "EAD17FFFFFFFFFFFFFFF",
+        "sw": "3912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 1,
+        "result": "EAD17FFFFFFFFFFFFFFF",
+        "sw": "3902",
+        "tag": 0
+      },
+      "id": "SDW-032",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF020009080045235511563400200100000000000000008000000000000060EA0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02EF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "-30000",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "EAD10000000000000001",
+        "sw": "0912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "EAD10000000000000001",
+        "sw": "0912",
+        "tag": 0
+      },
+      "id": "SDW-033",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1E0041020045235511563400205555555555555555008000000000000060EA0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EEF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "-30000",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "EAD15555555555555555",
+        "sw": "4112",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 9,
+        "result": "EAD15555555555555555",
+        "sw": "4112",
+        "tag": 0
+      },
+      "id": "SDW-034",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF030040020045235511563400200100000000000000008000000000000060EA0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03CF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "-30000",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "EAD10000000000000001",
+        "sw": "4012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 8,
+        "result": "EAD10000000000000001",
+        "sw": "4012",
+        "tag": 0
+      },
+      "id": "SDW-035",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1F0038008045235511563400205555555555555555008000000000000060EA0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FCF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "-30000",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "EAD15555555555555555",
+        "sw": "3812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 0,
+        "result": "EAD15555555555555555",
+        "sw": "3812",
+        "tag": 0
+      },
+      "id": "SDW-036",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF000000020045235511563400200100000000000000000000000000000006C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00CF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "-24579",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFE0000000000000001",
+        "sw": "0012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 0,
+        "result": "FFFE0000000000000001",
+        "sw": "0012",
+        "tag": 0
+      },
+      "id": "SDW-037",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1C004B08004523551156340020FFFFFFFFFFFFFF7F000000000000000006C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CEF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "-24579",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFE7FFFFFFFFFFFFFFF",
+        "sw": "4912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 9,
+        "result": "FFFE7FFFFFFFFFFFFFFF",
+        "sw": "4912",
+        "tag": 0
+      },
+      "id": "SDW-038",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF02005420004523551156340020FFFFFFFFFFFFFF7F000000000000000006C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02CF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "-24579",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFE7FFFFFFFFFFFFFFF",
+        "sw": "5012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 8,
+        "result": "FFFE7FFFFFFFFFFFFFFF",
+        "sw": "5012",
+        "tag": 0
+      },
+      "id": "SDW-039",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1A006D000845235511563400200100000000000000000000000000000006C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1AEF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "-24579",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFE0000000000000001",
+        "sw": "6912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 9,
+        "result": "FFFE0000000000000001",
+        "sw": "6902",
+        "tag": 0
+      },
+      "id": "SDW-040",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF030009080045235511563400200100000000000000000000000000000006C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03EF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "-24579",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFE0000000000000001",
+        "sw": "0912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "FFFE0000000000000001",
+        "sw": "0912",
+        "tag": 0
+      },
+      "id": "SDW-041",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1F0036002045235511563400200100000000000000000000000000000006C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FCF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-24579",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFE0000000000000001",
+        "sw": "3012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 0,
+        "result": "FFFE0000000000000001",
+        "sw": "3012",
+        "tag": 0
+      },
+      "id": "SDW-042",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF00005D80004523551156340020FFFFFFFFFFFFFF7F008000000000000006C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00EF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "-24579",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFE7FFFFFFFFFFFFFFF",
+        "sw": "5912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 9,
+        "result": "FFFE7FFFFFFFFFFFFFFF",
+        "sw": "5912",
+        "tag": 0
+      },
+      "id": "SDW-043",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1C000B08004523551156340020FFFFFFFFFFFFFF7F008000000000000006C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CEF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "-24579",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFE7FFFFFFFFFFFFFFF",
+        "sw": "0912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "FFFE7FFFFFFFFFFFFFFF",
+        "sw": "0912",
+        "tag": 0
+      },
+      "id": "SDW-044",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF02000A080045235511563400205555555555555555008000000000000006C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02CF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "factor": "-24579",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFE5555555555555555",
+        "sw": "0812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 0,
+        "result": "FFFE5555555555555555",
+        "sw": "0812",
+        "tag": 0
+      },
+      "id": "SDW-045",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1E0041020045235511563400205555555555555555008000000000000006C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EEF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "-24579",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFE5555555555555555",
+        "sw": "4112",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 9,
+        "result": "FFFE5555555555555555",
+        "sw": "4112",
+        "tag": 0
+      },
+      "id": "SDW-046",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF030053200045235511563400205555555555555555008000000000000006C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03EF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "-24579",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFE5555555555555555",
+        "sw": "5112",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 9,
+        "result": "FFFE5555555555555555",
+        "sw": "5112",
+        "tag": 0
+      },
+      "id": "SDW-047",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1B0077002045235511563400205555555555555555008000000000000006C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1BEF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "-24579",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFE5555555555555555",
+        "sw": "7112",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 9,
+        "result": "FFFE5555555555555555",
+        "sw": "7102",
+        "tag": 0
+      },
+      "id": "SDW-048",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF000013200045235511563400205555555555555555000000000000000004C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00EF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "-24578",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFF5555555555555555",
+        "sw": "1112",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "FFFF5555555555555555",
+        "sw": "1112",
+        "tag": 0
+      },
+      "id": "SDW-049",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF180037002045235511563400205555555555555555000000000000000004C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "18EF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "factor": "-24578",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFF5555555555555555",
+        "sw": "3112",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 1,
+        "result": "FFFF5555555555555555",
+        "sw": "3102",
+        "tag": 0
+      },
+      "id": "SDW-050",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF06006F00084523551156340020FFFFFFFFFFFFFF7F000000000000000004C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06EF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "-24578",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFF7FFFFFFFFFFFFFFF",
+        "sw": "6912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 9,
+        "result": "FFFF7FFFFFFFFFFFFFFF",
+        "sw": "6902",
+        "tag": 0
+      },
+      "id": "SDW-051",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1A0064000245235511563400200100000000000000000000000000000004C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1ACF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "-24578",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFF0000000000000001",
+        "sw": "6012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "FFFF0000000000000001",
+        "sw": "6002",
+        "tag": 0
+      },
+      "id": "SDW-052",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF030009080045235511563400200100000000000000000000000000000004C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03EF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "-24578",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFF0000000000000001",
+        "sw": "0912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "FFFF0000000000000001",
+        "sw": "0912",
+        "tag": 0
+      },
+      "id": "SDW-053",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1B007900804523551156340020FFFFFFFFFFFFFF7F000000000000000004C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1BEF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "-24578",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFF7FFFFFFFFFFFFFFF",
+        "sw": "7912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 9,
+        "result": "FFFF7FFFFFFFFFFFFFFF",
+        "sw": "7902",
+        "tag": 0
+      },
+      "id": "SDW-054",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF000049080045235511563400200100000000000000008000000000000004C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00EF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "-24578",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFF0000000000000001",
+        "sw": "4912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 9,
+        "result": "FFFF0000000000000001",
+        "sw": "4912",
+        "tag": 0
+      },
+      "id": "SDW-055",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1C000202004523551156340020FFFFFFFFFFFFFF7F008000000000000004C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CCF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "factor": "-24578",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFF7FFFFFFFFFFFFFFF",
+        "sw": "0012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 0,
+        "result": "FFFF7FFFFFFFFFFFFFFF",
+        "sw": "0012",
+        "tag": 0
+      },
+      "id": "SDW-056",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF020009080045235511563400200100000000000000008000000000000004C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02EF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "-24578",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFF0000000000000001",
+        "sw": "0912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "FFFF0000000000000001",
+        "sw": "0912",
+        "tag": 0
+      },
+      "id": "SDW-057",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1A002E000845235511563400205555555555555555008000000000000004C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1ACF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-24578",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFF5555555555555555",
+        "sw": "2812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "FFFF5555555555555555",
+        "sw": "2802",
+        "tag": 0
+      },
+      "id": "SDW-058",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF03005D80004523551156340020FFFFFFFFFFFFFF7F008000000000000004C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03EF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "-24578",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFF7FFFFFFFFFFFFFFF",
+        "sw": "5912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 9,
+        "result": "FFFF7FFFFFFFFFFFFFFF",
+        "sw": "5912",
+        "tag": 0
+      },
+      "id": "SDW-059",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1B006D000845235511563400200100000000000000008000000000000004C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1BEF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "-24578",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFF0000000000000001",
+        "sw": "6912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 9,
+        "result": "FFFF0000000000000001",
+        "sw": "6902",
+        "tag": 0
+      },
+      "id": "SDW-060",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF04002600024523551156340020FFFFFFFFFFFFFF7F000000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04CF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00007FFFFFFFFFFFFFFF",
+        "sw": "2012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "00007FFFFFFFFFFFFFFF",
+        "sw": "2002",
+        "tag": 0
+      },
+      "id": "SDW-061",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF180024000245235511563400200100000000000000000000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "18CF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00000000000000000001",
+        "sw": "2012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "00000000000000000001",
+        "sw": "2002",
+        "tag": 0
+      },
+      "id": "SDW-062",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF02004A080045235511563400205555555555555555000000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02CF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00005555555555555555",
+        "sw": "4812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 8,
+        "result": "00005555555555555555",
+        "sw": "4812",
+        "tag": 0
+      },
+      "id": "SDW-063",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1E000B08004523551156340020FFFFFFFFFFFFFF7F000000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EEF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00007FFFFFFFFFFFFFFF",
+        "sw": "0912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "00007FFFFFFFFFFFFFFF",
+        "sw": "0912",
+        "tag": 0
+      },
+      "id": "SDW-064",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF07002600024523551156340020FFFFFFFFFFFFFF7F000000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07CF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00007FFFFFFFFFFFFFFF",
+        "sw": "2012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "00007FFFFFFFFFFFFFFF",
+        "sw": "2002",
+        "tag": 0
+      },
+      "id": "SDW-065",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1F0041020045235511563400205555555555555555000000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FEF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00005555555555555555",
+        "sw": "4112",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 9,
+        "result": "00005555555555555555",
+        "sw": "4112",
+        "tag": 0
+      },
+      "id": "SDW-066",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF04006F00084523551156340020FFFFFFFFFFFFFF7F008000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04EF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80007FFFFFFFFFFFFFFF",
+        "sw": "6912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 9,
+        "result": "80007FFFFFFFFFFFFFFF",
+        "sw": "6902",
+        "tag": 0
+      },
+      "id": "SDW-067",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1C0001020045235511563400205555555555555555008000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CEF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80005555555555555555",
+        "sw": "0112",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "80005555555555555555",
+        "sw": "0112",
+        "tag": 0
+      },
+      "id": "SDW-068",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF02000A080045235511563400205555555555555555008000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02CF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80005555555555555555",
+        "sw": "0812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 0,
+        "result": "80005555555555555555",
+        "sw": "0812",
+        "tag": 0
+      },
+      "id": "SDW-069",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1E004202004523551156340020FFFFFFFFFFFFFF7F008000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1ECF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80007FFFFFFFFFFFFFFF",
+        "sw": "4012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 8,
+        "result": "80007FFFFFFFFFFFFFFF",
+        "sw": "4012",
+        "tag": 0
+      },
+      "id": "SDW-070",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF070052200045235511563400200100000000000000008000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07CF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80000000000000000001",
+        "sw": "5012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "80000000000000000001",
+        "sw": "5002",
+        "tag": 0
+      },
+      "id": "SDW-071",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1B006D000845235511563400200100000000000000008000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1BEF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80000000000000000001",
+        "sw": "6912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 9,
+        "result": "80000000000000000001",
+        "sw": "6902",
+        "tag": 0
+      },
+      "id": "SDW-072",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF040012200045235511563400200100000000000000000000000000000000C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04CF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "factor": "-24576",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00010000000000000001",
+        "sw": "1012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "00010000000000000001",
+        "sw": "1002",
+        "tag": 0
+      },
+      "id": "SDW-073",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1C0078008045235511563400205555555555555555000000000000000000C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CCF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "-24576",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00015555555555555555",
+        "sw": "7812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 8,
+        "result": "00015555555555555555",
+        "sw": "7812",
+        "tag": 0
+      },
+      "id": "SDW-074",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF06005C800045235511563400205555555555555555000000000000000000C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06CF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "-24576",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00015555555555555555",
+        "sw": "5812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "00015555555555555555",
+        "sw": "5802",
+        "tag": 0
+      },
+      "id": "SDW-075",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1E000B08004523551156340020FFFFFFFFFFFFFF7F000000000000000000C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EEF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "-24576",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00017FFFFFFFFFFFFFFF",
+        "sw": "0912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "00017FFFFFFFFFFFFFFF",
+        "sw": "0912",
+        "tag": 0
+      },
+      "id": "SDW-076",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF07002600024523551156340020FFFFFFFFFFFFFF7F000000000000000000C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07CF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-24576",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00017FFFFFFFFFFFFFFF",
+        "sw": "2012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "00017FFFFFFFFFFFFFFF",
+        "sw": "2002",
+        "tag": 0
+      },
+      "id": "SDW-077",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1F004B08004523551156340020FFFFFFFFFFFFFF7F000000000000000000C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FEF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "-24576",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00017FFFFFFFFFFFFFFF",
+        "sw": "4912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 9,
+        "result": "00017FFFFFFFFFFFFFFF",
+        "sw": "4912",
+        "tag": 0
+      },
+      "id": "SDW-078",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF04006F00084523551156340020FFFFFFFFFFFFFF7F008000000000000000C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04EF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "-24576",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80017FFFFFFFFFFFFFFF",
+        "sw": "6912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 9,
+        "result": "80017FFFFFFFFFFFFFFF",
+        "sw": "6902",
+        "tag": 0
+      },
+      "id": "SDW-079",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1C0001020045235511563400205555555555555555008000000000000000C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CEF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "-24576",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80015555555555555555",
+        "sw": "0112",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "80015555555555555555",
+        "sw": "0112",
+        "tag": 0
+      },
+      "id": "SDW-080",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF02000A080045235511563400205555555555555555008000000000000000C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02CF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "factor": "-24576",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80015555555555555555",
+        "sw": "0812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 0,
+        "result": "80015555555555555555",
+        "sw": "0812",
+        "tag": 0
+      },
+      "id": "SDW-081",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1A002E000845235511563400205555555555555555008000000000000000C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1ACF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-24576",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80015555555555555555",
+        "sw": "2812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "80015555555555555555",
+        "sw": "2802",
+        "tag": 0
+      },
+      "id": "SDW-082",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF07006600024523551156340020FFFFFFFFFFFFFF7F008000000000000000C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07CF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "-24576",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80017FFFFFFFFFFFFFFF",
+        "sw": "6012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "80017FFFFFFFFFFFFFFF",
+        "sw": "6002",
+        "tag": 0
+      },
+      "id": "SDW-083",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1F000202004523551156340020FFFFFFFFFFFFFF7F008000000000000000C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FCF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "factor": "-24576",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80017FFFFFFFFFFFFFFF",
+        "sw": "0012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 0,
+        "result": "80017FFFFFFFFFFFFFFF",
+        "sw": "0012",
+        "tag": 0
+      },
+      "id": "SDW-084",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF0000132000452355115634002055555555555555550000000000000000FEBF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00EF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "-24575",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00025555555555555555",
+        "sw": "1112",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "00025555555555555555",
+        "sw": "1112",
+        "tag": 0
+      },
+      "id": "SDW-085",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1C003F0080452355115634002001000000000000000000000000000000FEBF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CEF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "factor": "-24575",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00020000000000000001",
+        "sw": "3912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "00020000000000000001",
+        "sw": "3912",
+        "tag": 0
+      },
+      "id": "SDW-086",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF06005B8000452355115634002001000000000000000000000000000000FEBF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06EF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "-24575",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00020000000000000001",
+        "sw": "5912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 9,
+        "result": "00020000000000000001",
+        "sw": "5902",
+        "tag": 0
+      },
+      "id": "SDW-087",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1A003000204523551156340020FFFFFFFFFFFFFF7F0000000000000000FEBF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1ACF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "-24575",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00027FFFFFFFFFFFFFFF",
+        "sw": "3012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "00027FFFFFFFFFFFFFFF",
+        "sw": "3002",
+        "tag": 0
+      },
+      "id": "SDW-088",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF0300090800452355115634002001000000000000000000000000000000FEBF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03EF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "-24575",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00020000000000000001",
+        "sw": "0912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "00020000000000000001",
+        "sw": "0912",
+        "tag": 0
+      },
+      "id": "SDW-089",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF1F00360020452355115634002001000000000000000000000000000000FEBF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FCF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-24575",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00020000000000000001",
+        "sw": "3012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 0,
+        "result": "00020000000000000001",
+        "sw": "3012",
+        "tag": 0
+      },
+      "id": "SDW-090",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF04005C8000452355115634002055555555555555550080000000000000FEBF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04CF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "-24575",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80025555555555555555",
+        "sw": "5812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "80025555555555555555",
+        "sw": "5802",
+        "tag": 0
+      },
+      "id": "SDW-091",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1C00010200452355115634002055555555555555550080000000000000FEBF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CEF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "-24575",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80025555555555555555",
+        "sw": "0112",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "80025555555555555555",
+        "sw": "0112",
+        "tag": 0
+      },
+      "id": "SDW-092",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "CF0200000200452355115634002001000000000000000080000000000000FEBF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02CF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "-24575",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80020000000000000001",
+        "sw": "0012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 0,
+        "result": "80020000000000000001",
+        "sw": "0012",
+        "tag": 0
+      },
+      "id": "SDW-093",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1E003F0080452355115634002001000000000000000080000000000000FEBF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EEF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "factor": "-24575",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80020000000000000001",
+        "sw": "3912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 1,
+        "result": "80020000000000000001",
+        "sw": "3912",
+        "tag": 0
+      },
+      "id": "SDW-094",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF0300490800452355115634002001000000000000000080000000000000FEBF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03EF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "-24575",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80020000000000000001",
+        "sw": "4912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 9,
+        "result": "80020000000000000001",
+        "sw": "4912",
+        "tag": 0
+      },
+      "id": "SDW-095",
+      "native_result": null
+    },
+    {
+      "family": "boundary",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1B00770020452355115634002055555555555555550080000000000000FEBF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1BEF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "-24575",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80025555555555555555",
+        "sw": "7112",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 9,
+        "result": "80025555555555555555",
+        "sw": "7102",
+        "tag": 0
+      },
+      "id": "SDW-096",
+      "native_result": null
+    },
+    {
+      "family": "D-before-U",
+      "opcode_le": "D9FD",
+      "memory_le": "ED0E003700204523551156340020FDFFFFFFFFFFFF7F0000000000000080FFFF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EED",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "factor": "-131071/4",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 2,
+        "result": "00007FFFFFFFFFFFFFFD",
+        "sw": "3102",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 1,
+        "result": "00007FFFFFFFFFFFFFFD",
+        "sw": "3102",
+        "tag": 2
+      },
+      "id": "SDW-097",
+      "native_result": null
+    },
+    {
+      "family": "fractional",
+      "opcode_le": "D9FD",
+      "memory_le": "EF0B006A00084523551156340020FDFFFFFFFFFFFF7F0000000000000080FFFF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0BEF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "-131071/4",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0027FFFFFFFFFFFFFFD",
+        "sw": "6812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 34,
+        "input_cc": 8,
+        "result": "E0027FFFFFFFFFFFFFFD",
+        "sw": "6822",
+        "tag": 0
+      },
+      "id": "SDW-098",
+      "native_result": null
+    },
+    {
+      "family": "D-before-U",
+      "opcode_le": "D9FD",
+      "memory_le": "ED0B002600024523551156340020FDFFFFFFFFFFFF7F0080000000000080FFFF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0BED",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-131071/4",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 2,
+        "result": "80007FFFFFFFFFFFFFFD",
+        "sw": "2002",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "80007FFFFFFFFFFFFFFD",
+        "sw": "2002",
+        "tag": 2
+      },
+      "id": "SDW-099",
+      "native_result": null
+    },
+    {
+      "family": "fractional",
+      "opcode_le": "D9FD",
+      "memory_le": "EF0B002E00084523551156340020FDFFFFFFFFFFFF7F0080000000000080FFFF0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0BEF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-131071/4",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "E0027FFFFFFFFFFFFFFD",
+        "sw": "2812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 34,
+        "input_cc": 0,
+        "result": "E0027FFFFFFFFFFFFFFD",
+        "sw": "2822",
+        "tag": 0
+      },
+      "id": "SDW-100",
+      "native_result": null
+    },
+    {
+      "family": "D-before-U",
+      "opcode_le": "D9FD",
+      "memory_le": "ED00004002004523551156340020FDFFFFFFFFFFFF7F000000000000008060EA0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00ED",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "-120001/4",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 2,
+        "result": "00007FFFFFFFFFFFFFFD",
+        "sw": "4002",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "00007FFFFFFFFFFFFFFD",
+        "sw": "4002",
+        "tag": 2
+      },
+      "id": "SDW-101",
+      "native_result": null
+    },
+    {
+      "family": "fractional",
+      "opcode_le": "D9FD",
+      "memory_le": "EF0C007B00804523551156340020FDFFFFFFFFFFFF7F000000000000008060EA0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CEF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "-120001/4",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "EAD17FFFFFFFFFFFFFFD",
+        "sw": "7912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 50,
+        "input_cc": 9,
+        "result": "EAD17FFFFFFFFFFFFFFD",
+        "sw": "7932",
+        "tag": 0
+      },
+      "id": "SDW-102",
+      "native_result": null
+    },
+    {
+      "family": "D-before-U",
+      "opcode_le": "D9FD",
+      "memory_le": "ED0E007300204523551156340020FDFFFFFFFFFFFF7F008000000000008060EA0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EED",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "-120001/4",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 2,
+        "result": "80007FFFFFFFFFFFFFFD",
+        "sw": "7102",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 9,
+        "result": "80007FFFFFFFFFFFFFFD",
+        "sw": "7102",
+        "tag": 2
+      },
+      "id": "SDW-103",
+      "native_result": null
+    },
+    {
+      "family": "fractional",
+      "opcode_le": "D9FD",
+      "memory_le": "EF07005D80004523551156340020FDFFFFFFFFFFFF7F008000000000008060EA0DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07EF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "-120001/4",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "EAD17FFFFFFFFFFFFFFD",
+        "sw": "5912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 34,
+        "input_cc": 9,
+        "result": "EAD17FFFFFFFFFFFFFFD",
+        "sw": "5922",
+        "tag": 0
+      },
+      "id": "SDW-104",
+      "native_result": null
+    },
+    {
+      "family": "D-before-U",
+      "opcode_le": "D9FD",
+      "memory_le": "ED06001520004523551156340020FDFFFFFFFFFFFF7F000000000000000005C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06ED",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "factor": "-49157/2",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 2,
+        "result": "00007FFFFFFFFFFFFFFD",
+        "sw": "1102",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 1,
+        "result": "00007FFFFFFFFFFFFFFD",
+        "sw": "1102",
+        "tag": 2
+      },
+      "id": "SDW-105",
+      "native_result": null
+    },
+    {
+      "family": "fractional",
+      "opcode_le": "D9FD",
+      "memory_le": "EF00000808004523551156340020FDFFFFFFFFFFFF7F000000000000000005C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00EF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "-49157/2",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFF7FFFFFFFFFFFFFFD",
+        "sw": "0812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 50,
+        "input_cc": 0,
+        "result": "FFFF7FFFFFFFFFFFFFFD",
+        "sw": "0832",
+        "tag": 0
+      },
+      "id": "SDW-106",
+      "native_result": null
+    },
+    {
+      "family": "D-before-U",
+      "opcode_le": "D9FD",
+      "memory_le": "ED00004402004523551156340020FDFFFFFFFFFFFF7F008000000000000005C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00ED",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "-49157/2",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 2,
+        "result": "80007FFFFFFFFFFFFFFD",
+        "sw": "4002",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "80007FFFFFFFFFFFFFFD",
+        "sw": "4002",
+        "tag": 2
+      },
+      "id": "SDW-107",
+      "native_result": null
+    },
+    {
+      "family": "fractional",
+      "opcode_le": "D9FD",
+      "memory_le": "EF06001980004523551156340020FDFFFFFFFFFFFF7F008000000000000005C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06EF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "-49157/2",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "FFFF7FFFFFFFFFFFFFFD",
+        "sw": "1912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 34,
+        "input_cc": 1,
+        "result": "FFFF7FFFFFFFFFFFFFFD",
+        "sw": "1922",
+        "tag": 0
+      },
+      "id": "SDW-108",
+      "native_result": null
+    },
+    {
+      "family": "D-before-U",
+      "opcode_le": "D9FD",
+      "memory_le": "ED0E007700204523551156340020FDFFFFFFFFFFFF7F000000000000008003C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EED",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "-98311/4",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 2,
+        "result": "00007FFFFFFFFFFFFFFD",
+        "sw": "7102",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 9,
+        "result": "00007FFFFFFFFFFFFFFD",
+        "sw": "7102",
+        "tag": 2
+      },
+      "id": "SDW-109",
+      "native_result": null
+    },
+    {
+      "family": "fractional",
+      "opcode_le": "D9FD",
+      "memory_le": "EF0A006E00084523551156340020FDFFFFFFFFFFFF7F000000000000008003C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0AEF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "-98311/4",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00007FFFFFFFFFFFFFFD",
+        "sw": "6812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 34,
+        "input_cc": 8,
+        "result": "00007FFFFFFFFFFFFFFD",
+        "sw": "6822",
+        "tag": 0
+      },
+      "id": "SDW-110",
+      "native_result": null
+    },
+    {
+      "family": "D-before-U",
+      "opcode_le": "D9FD",
+      "memory_le": "ED03004402004523551156340020FDFFFFFFFFFFFF7F008000000000008003C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03ED",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "-98311/4",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 2,
+        "result": "80007FFFFFFFFFFFFFFD",
+        "sw": "4002",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "80007FFFFFFFFFFFFFFD",
+        "sw": "4002",
+        "tag": 2
+      },
+      "id": "SDW-111",
+      "native_result": null
+    },
+    {
+      "family": "fractional",
+      "opcode_le": "D9FD",
+      "memory_le": "EF08002E00084523551156340020FDFFFFFFFFFFFF7F008000000000008003C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08EF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-98311/4",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80007FFFFFFFFFFFFFFD",
+        "sw": "2812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 34,
+        "input_cc": 0,
+        "result": "80007FFFFFFFFFFFFFFD",
+        "sw": "2822",
+        "tag": 0
+      },
+      "id": "SDW-112",
+      "native_result": null
+    },
+    {
+      "family": "D-before-U",
+      "opcode_le": "D9FD",
+      "memory_le": "ED0B006200024523551156340020FDFFFFFFFFFFFF7F000000000000008000C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0BED",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "-98305/4",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 2,
+        "result": "00007FFFFFFFFFFFFFFD",
+        "sw": "6002",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "00007FFFFFFFFFFFFFFD",
+        "sw": "6002",
+        "tag": 2
+      },
+      "id": "SDW-113",
+      "native_result": null
+    },
+    {
+      "family": "fractional",
+      "opcode_le": "D9FD",
+      "memory_le": "EF03004808004523551156340020FDFFFFFFFFFFFF7F000000000000008000C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03EF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "-98305/4",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "00017FFFFFFFFFFFFFFD",
+        "sw": "4812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 50,
+        "input_cc": 8,
+        "result": "00017FFFFFFFFFFFFFFD",
+        "sw": "4832",
+        "tag": 0
+      },
+      "id": "SDW-114",
+      "native_result": null
+    },
+    {
+      "family": "D-before-U",
+      "opcode_le": "D9FD",
+      "memory_le": "ED04005520004523551156340020FDFFFFFFFFFFFF7F008000000000008000C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04ED",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "-98305/4",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 2,
+        "result": "80007FFFFFFFFFFFFFFD",
+        "sw": "5102",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 9,
+        "result": "80007FFFFFFFFFFFFFFD",
+        "sw": "5102",
+        "tag": 2
+      },
+      "id": "SDW-115",
+      "native_result": null
+    },
+    {
+      "family": "fractional",
+      "opcode_le": "D9FD",
+      "memory_le": "EF0C007F00804523551156340020FDFFFFFFFFFFFF7F008000000000008000C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CEF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "-98305/4",
+      "capture_bytes": 94,
+      "software": {
+        "flags": 18,
+        "result": "80017FFFFFFFFFFFFFFD",
+        "sw": "7912",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 50,
+        "input_cc": 9,
+        "result": "80017FFFFFFFFFFFFFFD",
+        "sw": "7932",
+        "tag": 0
+      },
+      "id": "SDW-116",
+      "native_result": null
+    }
+  ],
+  "sequence": "Use quiet FRSTOR/FNSAVE control and trap capture from the finite-denormal plan. Compare the two bytes of the high word as stored, all 64 significand bits, the valid tag, TOP and the raw D/U flags."
+}

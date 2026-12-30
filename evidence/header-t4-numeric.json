@@ -1,0 +1,211 @@
+{
+  "sources_sha256": {
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "sim/load_convert_tb.sv": "8ecb932eea5d684fd3a1a7ec289fa292b300fcc25c39fccd14d59d6f9d15b6f9",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "sim/load_decode_tb.sv": "ecb6420e23b304ca898f0b4b07e59620859632cbebb275d25381301686eef487",
+    "rtl/palim8087_numeric_slice.sv": "b83a160441734816187191f7bf3f145ba158d66f2cec4565455605e22ff0a17b",
+    "sim/numeric_slice_tb.sv": "350b33c6fe2318ae4f027093b10894177f2abd1dcdd1bbe44ed01885f8b5d18a",
+    "rtl/palim8087_arithmetic.sv": "6de6820a276125e241c25583a3f53d81b2904ee5d5a6803ef87d1a62a2c2f009",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_store_convert.sv": "889a72667f69a0cace482823f2c11bd38caf76670577a991fa12fd1631ef8e78",
+    "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_transfer_decode.sv": "8ceefe944587bfd2bb734d751a4af5a44df20cbd453ebaad63f2051b47f5d5f0",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_round_integer.sv": "44f71d5106a5608e9de66544fda62d052e07c00e7a1f73f3e02d2ee973295176",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_scale.sv": "a9e28e84e99d1759d170a7a626760775c342bd67582c5c3a75ab274cfd75ce56",
+    "rtl/palim8087_remainder.sv": "7d1a3e72ffcea8d291333829b5deeaeaa3ea11a9737e3e92285c0196c98bc390",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/load-encodings.json": "3fa55d8f2c0daffbe7b2022c501f94e2891017fc72e5ea91896e5a7d0d127466",
+    "tools/check_numeric.py": "3f889bf64631193c887ebedb4345167ebe15e070b7536010781394c19420220d",
+    "docs/numeric-loads.md": "c25596a914614232153fd39102c1940146e5fa6f758e09b262aea3df3ba3f94c",
+    "docs/open-fidelity-questions.md": "1566766c03286581dd7324194446fbfc290fd69aa4ad8bc617f681f7a2e01189",
+    "docs/sources.json": "e61d0be817d0444d971f68deec4a0d9b8eacb06df0fea5d2f10964b4f1b5c15a",
+    "rtl/palim8087_context_header_check.sv": "3614a28f067cfd6638cee1f2ac95812001bc49b09fac3f88c1d87182631005ed",
+    "rtl/palim8087_context_slice.sv": "5c9b317cf0a36664c578ace5268610eaf3d45ccbd13374804626a831afbfaf32",
+    "rtl/palim8087_context_transfer.sv": "f623ebe16ac0eb917fe1890a731396f9849f364bd7d83aaba0fe2375de0f3d00",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "reference_vector_sha256": "207bec8737785aea2af5238f1b78527b878386306310bed4bb34d54a957a7ed4",
+  "conversion_vectors": 95623,
+  "load_decode_vector_sha256": "3a68858f34a85865c3d2bea020e976cf260f873e20f27acf50752892df749ea1",
+  "load_sequence_vector_sha256": "f5bc3564a367db75338f1f692bb5d3345d77bece9c334c94cb9d821dbf31ce28",
+  "decoded_load_byte_pairs": 168,
+  "steps": [
+    {
+      "name": "version",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-V"
+      ],
+      "exit_code": 0,
+      "log_sha256": "bf20b19345b419d2dcc3c25cbc90486443fc65bd78046ef96c95532d5d98e8a5"
+    },
+    {
+      "name": "load-convert-compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "load_convert_tb",
+        "-o",
+        "<repo>\\build\\header-t4-numeric-final\\convert.vvp",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_load_convert.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\sim\\load_convert_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "179d0a68e481818b0c2dc82a4943ad01a9ab6a78b9ebf8326067f4fb8d20f22d"
+    },
+    {
+      "name": "load-convert-simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\header-t4-numeric-final\\convert.vvp",
+        "+vectors=<repo>\\build\\header-t4-numeric-final\\load-conversion.hex",
+        "+count=95623"
+      ],
+      "exit_code": 0,
+      "log_sha256": "9eacf5b18dd86de351c7e0319e6a4060118cebf499cde017341d73338c5d234c",
+      "checks": 1192254,
+      "latency_enabled_edges": {
+        "0": {
+          "min": 0,
+          "max": 20
+        },
+        "1": {
+          "min": 0,
+          "max": 36
+        },
+        "2": {
+          "min": 0,
+          "max": 68
+        },
+        "3": {
+          "min": 0,
+          "max": 0
+        },
+        "4": {
+          "min": 0,
+          "max": 0
+        },
+        "5": {
+          "min": 0,
+          "max": 0
+        },
+        "6": {
+          "min": 1,
+          "max": 82
+        },
+        "7": {
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "name": "load-decode-compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "load_decode_tb",
+        "-o",
+        "<repo>\\build\\header-t4-numeric-final\\decode.vvp",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_load_decode.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\sim\\load_decode_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "load-decode-simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\header-t4-numeric-final\\decode.vvp",
+        "+decode_vectors=<repo>\\build\\header-t4-numeric-final\\load-decode.hex"
+      ],
+      "exit_code": 0,
+      "log_sha256": "31c42aee97c243a2cdd83abf1134d8d6f0f91cacde0b02f234f7dc7f0c94d6e2",
+      "checks": 65536,
+      "latency_enabled_edges": {}
+    },
+    {
+      "name": "numeric-slice-compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "numeric_slice_tb",
+        "-o",
+        "<repo>\\build\\header-t4-numeric-final\\slice.vvp",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_load_convert.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_load_decode.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_numeric_slice.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_arithmetic.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_arithmetic_decode.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_arithmetic_special.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_store_convert.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_store_decode.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_sqrt.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_transfer_decode.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_compare.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_compare_decode.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_memory_decode.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_round_integer.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_extract.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_scale.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_remainder.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_serial_control_slice.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_control_decode.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_control_state.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_serial_register_file.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_context_header_check.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_context_slice.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_context_transfer.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_environment_codec.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_context_decode.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\rtl\\palim8087_pointer_state.sv",
+        "<repo>\\build\\header-t4-numeric-final\\source\\sim\\numeric_slice_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "1a9421182e77084819721186450f53d05fa172b807ec6216d81cb82f52f17822"
+    },
+    {
+      "name": "numeric-slice-simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\header-t4-numeric-final\\slice.vvp",
+        "+sequences=<repo>\\build\\header-t4-numeric-final\\load-sequences.hex"
+      ],
+      "exit_code": 0,
+      "log_sha256": "4a4e01d3d9f0743585337ce3bec1f1151da96dae387b15f805f8ede6598e6c9d",
+      "checks": 860,
+      "latency_enabled_edges": {}
+    }
+  ],
+  "passed": true,
+  "original_8087_hardware_vectors": false,
+  "original_instruction_timing": false,
+  "board_tested": false,
+  "checks": 1258650
+}

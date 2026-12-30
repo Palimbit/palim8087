@@ -1,0 +1,65 @@
+{
+  "schema": "palim8087-p87next-c1-summary-v1",
+  "passed": true,
+  "rtl_modified": false,
+  "physical_baseline": "PC1512/MiSTer P87NEXT, 30 raw differences only at C1",
+  "original_chip_tested": false,
+  "native_timing": false,
+  "software_runtime": "1.3",
+  "linked_image_sha256": "b76db2e371ad46e2337ba8f622eb1ce7f13863132c35cc109fe33ae3a75d2ccd",
+  "groups": {
+    "arithmetic": {
+      "cases": 576,
+      "fields_matched": 576,
+      "c1_matched": 576,
+      "c1_set": 132,
+      "each_prior_c1": {
+        "0": 288,
+        "1": 288
+      }
+    },
+    "frndint": {
+      "cases": 128,
+      "fields_matched": 128,
+      "c1_matched": 128,
+      "c1_set": 36,
+      "each_prior_c1": {
+        "0": 64,
+        "1": 64
+      }
+    },
+    "integer-store": {
+      "cases": 384,
+      "fields_matched": 384,
+      "c1_matched": 384,
+      "c1_set": 108,
+      "each_prior_c1": {
+        "0": 192,
+        "1": 192
+      }
+    }
+  },
+  "hypothesis": "in tested masked normal finite operations, C1 equals actual magnitude increment during destination rounding, independent of seeded C1",
+  "exclusions": [
+    "other precision and range-exception boundaries",
+    "special or malformed inputs",
+    "transcendental internal rounder/C1",
+    "original 8087 silicon"
+  ],
+  "evidence_path": "<builds>\\palim8087-p87next-fixes-20261203\\build\\c1-reference\\result.json",
+  "evidence_sha256": "ff9dfd794d6fb4396c4d4fc6bfc84057b790368afe54a0af0e66752d15228094",
+  "frozen_plan_sha256": "216322b2e9418a2227b3999b82ad58e2daeeb3284a98db494a99dbbf2c5ff584",
+  "sources_sha256": {
+    "tools/probe_p87next_c1.py": "a5f94ee80f34358f443e37d48158225b3be1050fc6058ce466c2d68b68121012",
+    "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e",
+    "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+    "tools/audit_e8087_objects.py": "505fdb85f25db4866b8559118b3aad869f87edbb43f6664e0f7f8b7f68ab2b47",
+    "tools/link_omf16.py": "4b0b6aeabb368fdaa1a734b823a52c5edec6bc6782c038651bba4d2c370a7687",
+    "tools/inspect_omf16.py": "cd41415a62717aca789fab3204d3c2e2b01303362e9dc8c95269912d76642063",
+    "verification/arithmetic_reference.py": "02e8ad0b6c7e9c15175c3dfed2aab1ad3a035372ec3007be2c4e1bc820cdd5a0",
+    "verification/round_integer_reference.py": "4ef2c5097c261520ca7666afe8e37fa8ae2ca506aac8cab9e8fb63478cadb9cc",
+    "verification/store_reference.py": "a34d588085f04e5f4161695b1448860f92df4c599bc89400da3d193a1ee3c02d",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/bcd_store_reference.py": "be5ec28bffdb82b0beceab6019b0590efbb835b0ac81c3ee1cb5f7a9a4c3839e"
+  }
+}

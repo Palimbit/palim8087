@@ -1,0 +1,323 @@
+{
+  "sources_sha256": {
+    "rtl/palim8087_arithmetic.sv": "5ceb5f2a2758ac24a8683f494839f2ad202a80e611f5c16ab20738507d0fb0dd",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_context_slice.sv": "9f503ecbe4334a06930f68607462695c52c7c2fd39345ff58533d1cd6691b3d3",
+    "rtl/palim8087_context_transfer.sv": "a20d2026fcf63e06380944917014c949193c4912ce57eb5fe06b93dafca5efd6",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_numeric_slice.sv": "bd359ac9bfb6d8ff01e22baf7f3acaa95d199fc31708b245129dc4361f54c8e4",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "a489aa5fa35b2cd4624d4319618467e2611c2386908a05fed48aa9b12bfe2045",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_round_integer.sv": "b1b0c5834559f2141828b4f9e0085131d4c618e497e0dec2fac877daf6b5fc28",
+    "rtl/palim8087_scale.sv": "a004e01c633ae666f36d1f6d2231693442a9a0e62d7cc3c4490257f7fe9307fb",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "81862d0d105d6f33f07ee6d741293fcdf26b4c6c7cbc68e35cc67125e7660b52",
+    "rtl/palim8087_store_decode.sv": "b38f16ab532b4e2b2a8fbeb5bfdcd4d8d142c25ea54819d88714667b1bdc6852",
+    "rtl/palim8087_transfer_decode.sv": "8ceefe944587bfd2bb734d751a4af5a44df20cbd453ebaad63f2051b47f5d5f0"
+  },
+  "runner_sha256": "43dda68b501e6ed4de834c38976fdef011306840be2f1a0971a23e723a7e1137",
+  "tool_sha256": "8987e8fbc4c0e884e4df18bc716c4bfced2973f84ff124ba63f1a747e8191c10",
+  "steps": [
+    {
+      "case": "pointer_state",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_pointer_state",
+        "<repo>\\rtl\\palim8087_pointer_state.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "bd2c771d8fffa3c72396c5c82b85eda9c2eaf770684c7301c58a4667cb8cc59e"
+    },
+    {
+      "case": "context_decode",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_context_decode",
+        "<repo>\\rtl\\palim8087_context_decode.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ae225f37962e7bb584b6588c9d2622401402b2c6425d8cb74ffd840a24940b2e"
+    },
+    {
+      "case": "context_slice",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_context_slice",
+        "<repo>\\rtl\\palim8087_context_slice.sv",
+        "<repo>\\rtl\\palim8087_context_transfer.sv",
+        "<repo>\\rtl\\palim8087_environment_codec.sv",
+        "<repo>\\rtl\\palim8087_serial_control_slice.sv",
+        "<repo>\\rtl\\palim8087_serial_register_file.sv",
+        "<repo>\\rtl\\palim8087_control_state.sv",
+        "<repo>\\rtl\\palim8087_control_decode.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "d2fd8794073a6ec8c7067263c3150c676f521c1305917cf5e244b7e6989b2f9f"
+    },
+    {
+      "case": "environment_codec",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_environment_codec",
+        "<repo>\\rtl\\palim8087_environment_codec.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "89a079e31ec41ac5c4fd73d6a35266020e294ce5fc667bb29c999f04df7a46c8"
+    },
+    {
+      "case": "context_transfer",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_context_transfer",
+        "<repo>\\rtl\\palim8087_context_transfer.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "2f52bc3b1142cb4299fd5d1d7309e1157968d4806a9dcda54f732ff95d3a311b"
+    },
+    {
+      "case": "control_slice",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_control_slice",
+        "<repo>\\rtl\\palim8087_control_slice.sv",
+        "<repo>\\rtl\\palim8087_control_state.sv",
+        "<repo>\\rtl\\palim8087_control_decode.sv",
+        "<repo>\\rtl\\palim8087_register_file.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "3387e5bf3567b6de9b5918b97f6756e6a176442ffd7a27bd713e971b60671955"
+    },
+    {
+      "case": "serial_register_file",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_serial_register_file",
+        "<repo>\\rtl\\palim8087_serial_register_file.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "936e208dde4305948fd5ac9f5c360c2e7e6cfb5237eaab917c5a85465a054960"
+    },
+    {
+      "case": "serial_control_slice",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_serial_control_slice",
+        "<repo>\\rtl\\palim8087_serial_control_slice.sv",
+        "<repo>\\rtl\\palim8087_control_state.sv",
+        "<repo>\\rtl\\palim8087_control_decode.sv",
+        "<repo>\\rtl\\palim8087_serial_register_file.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "623eddf8344c28973913d5b3d7b2732cc3c3e3b57c72f9e892a7e55e87237ba8"
+    },
+    {
+      "case": "load_convert",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_load_convert",
+        "<repo>\\rtl\\palim8087_load_convert.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "c34d03cdb542c91e0b63ed7d93a279e5e390c66d671a7f732a31c8b899b8be4a"
+    },
+    {
+      "case": "arithmetic",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_arithmetic",
+        "<repo>\\rtl\\palim8087_arithmetic.sv",
+        "<repo>\\rtl\\palim8087_round.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "1a2a139df1dde863a776e49577fc88256b48d0e18f4f8bd3f8b1405c796b3130"
+    },
+    {
+      "case": "store_convert",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_store_convert",
+        "<repo>\\rtl\\palim8087_store_convert.sv",
+        "<repo>\\rtl\\palim8087_round.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "011091513bcd0d5725d7f5ecd69654ccf12af9aebe390ad4bf879f2bfda33ab9"
+    },
+    {
+      "case": "sqrt",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_sqrt",
+        "<repo>\\rtl\\palim8087_sqrt.sv",
+        "<repo>\\rtl\\palim8087_transfer_decode.sv",
+        "<repo>\\rtl\\palim8087_compare.sv",
+        "<repo>\\rtl\\palim8087_compare_decode.sv",
+        "<repo>\\rtl\\palim8087_memory_decode.sv",
+        "<repo>\\rtl\\palim8087_round_integer.sv",
+        "<repo>\\rtl\\palim8087_extract.sv",
+        "<repo>\\rtl\\palim8087_round.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "f0b62f0758a814354a258a8b01b9abb7db3cfbc603249e050cb235ff8f4a7572"
+    },
+    {
+      "case": "round_integer",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_round_integer",
+        "<repo>\\rtl\\palim8087_round_integer.sv",
+        "<repo>\\rtl\\palim8087_extract.sv",
+        "<repo>\\rtl\\palim8087_round.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "273c48b7fd6ee278bf9020e0d28d1ad32185fae4f5be2115446c1092add28514"
+    },
+    {
+      "case": "remainder",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_remainder",
+        "<repo>\\rtl\\palim8087_remainder.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ee2c9c54d7800cf37386341208ca987a33e77337bde95c1d9dc6e87bdba71b76"
+    },
+    {
+      "case": "scale",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_scale",
+        "<repo>\\rtl\\palim8087_scale.sv",
+        "<repo>\\rtl\\palim8087_round.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "f1167dc48c93214e7dd4caf81e94d84fccc84f6062f2f9bb3b72bb059708cb18"
+    },
+    {
+      "case": "extract",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_extract",
+        "<repo>\\rtl\\palim8087_extract.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "67655f424d2c4443f93e847ed51d47bf7ab2556c988bd9df52913fadeda66bec"
+    },
+    {
+      "case": "compare",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_compare",
+        "<repo>\\rtl\\palim8087_compare.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "1faf7c6fa0505d49bb4501657bca26432da52153f079daf5915cca37a86fd6f6"
+    },
+    {
+      "case": "numeric_slice",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_numeric_slice",
+        "<repo>\\rtl\\palim8087_numeric_slice.sv",
+        "<repo>\\rtl\\palim8087_load_convert.sv",
+        "<repo>\\rtl\\palim8087_context_slice.sv",
+        "<repo>\\rtl\\palim8087_context_transfer.sv",
+        "<repo>\\rtl\\palim8087_environment_codec.sv",
+        "<repo>\\rtl\\palim8087_context_decode.sv",
+        "<repo>\\rtl\\palim8087_pointer_state.sv",
+        "<repo>\\rtl\\palim8087_remainder.sv",
+        "<repo>\\rtl\\palim8087_scale.sv",
+        "<repo>\\rtl\\palim8087_store_convert.sv",
+        "<repo>\\rtl\\palim8087_store_decode.sv",
+        "<repo>\\rtl\\palim8087_sqrt.sv",
+        "<repo>\\rtl\\palim8087_transfer_decode.sv",
+        "<repo>\\rtl\\palim8087_compare.sv",
+        "<repo>\\rtl\\palim8087_compare_decode.sv",
+        "<repo>\\rtl\\palim8087_memory_decode.sv",
+        "<repo>\\rtl\\palim8087_round_integer.sv",
+        "<repo>\\rtl\\palim8087_extract.sv",
+        "<repo>\\rtl\\palim8087_arithmetic.sv",
+        "<repo>\\rtl\\palim8087_round.sv",
+        "<repo>\\rtl\\palim8087_arithmetic_decode.sv",
+        "<repo>\\rtl\\palim8087_arithmetic_special.sv",
+        "<repo>\\rtl\\palim8087_load_decode.sv",
+        "<repo>\\rtl\\palim8087_serial_control_slice.sv",
+        "<repo>\\rtl\\palim8087_control_state.sv",
+        "<repo>\\rtl\\palim8087_control_decode.sv",
+        "<repo>\\rtl\\palim8087_serial_register_file.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "c6a468934c555a23e9e3027aeb31c02aed330612861a89b8ce9c18b890fc39d3"
+    }
+  ],
+  "passed": true,
+  "note": "One local UNUSEDPARAM waiver: RAM_STYLE is consumed by Quartus synthesis attributes."
+}

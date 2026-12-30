@@ -1,0 +1,30 @@
+{
+  "schema": "palim8087-source-consultation-v1",
+  "date": "2026-10-29",
+  "originals_preserved": false,
+  "images_preserved": false,
+  "original_hardware": false,
+  "python": "3.12.14",
+  "packages": {
+    "pypdf": "6.10.0",
+    "pypdfium2": "5.14.0",
+    "Pillow": "12.3.0"
+  },
+  "sources": [
+    {
+      "id": "nave-intel-transcendentals-1983",
+      "url": "https://ethw-images.s3.us-east-va.perf.cloud.ovh.us/ieee/8/8b/Nave_implenent_transcendental_algos_1983.pdf",
+      "sha256": "1bf32980bd8989c3e0ad77bd23f2822150ed32386e2b05b306a8227eca88b2f5",
+      "size_bytes": 423925,
+      "consultation": "PDF read as an in-memory byte stream, pypdf found no extractable text. Embedded TIFF pages 222-225 converted to PNG in memory and actually viewed. No PDF/image saved or redistributed; title/edition checked against publisher metadata."
+    },
+    {
+      "id": "intel-numerics-supplement-1980-visual",
+      "url": "https://ethw-images.s3.us-east-va.perf.cloud.ovh.us/ieee/2/2f/Intel_8086_family_users_numeric_supp.pdf",
+      "sha256": "4c888c52ae4c56a9537ea769602e1ef381c11f26b3400e029f3d9ac60fdc2bba",
+      "size_bytes": 6389199,
+      "consultation": "In-memory urllib/PdfReader access succeeded where web open failed. 132 pages. PDFium full-page render of S-70 (PDF page 84), S-76 (90), S-80 (94), grayscale/bilevel display, actually inspected. Initial embedded-image extraction produced blank/black layers and was NOT accepted as visual verification. No PDF/image written or preserved."
+    }
+  ],
+  "custody": "Link-only references; bytes and render buffers read in memory, no original/image files acquired."
+}

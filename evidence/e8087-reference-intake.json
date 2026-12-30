@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-30",
+  "classification": "identified manufacturer development-reference objects",
+  "canonical_available": false,
+  "originals_immutable": true,
+  "objects": [
+    {
+      "id": "e8087-1.1",
+      "path": "e8087-1.1.obj",
+      "source_url": "https://mark-ogden.uk/files/intel/Intel86/libraries.86/e8087/1.1/e8087",
+      "bytes": 20782,
+      "sha256": "a6dab8947b66d6e3c58c386b50ed9538a3d0b17071cf8da790aaace99c7b534e",
+      "distribution": "unknown",
+      "security": "clean",
+      "preservation": "private development reference"
+    },
+    {
+      "id": "e8087-1.3",
+      "path": "e8087-1.3.obj",
+      "source_url": "https://mark-ogden.uk/files/intel/Intel86/libraries.86/e8087/1.3/e8087",
+      "bytes": 21136,
+      "sha256": "efc9d6abf13ffe5b91be9d14006e12b3f3539b0898a4c1b8dcc4f3692d0f2165",
+      "distribution": "unknown",
+      "security": "clean",
+      "preservation": "private development reference"
+    },
+    {
+      "id": "e8087-interface-1.3",
+      "path": "e8087-interface-1.3.obj",
+      "source_url": "https://mark-ogden.uk/files/intel/Intel86/libraries.86/e8087.lib/1.3/e8087.lib",
+      "bytes": 1825,
+      "sha256": "74000566275fdbacd4a7bd9bc42f43e3b8bcf40bd5bff46dea4f696b150e13f2",
+      "distribution": "unknown",
+      "security": "clean",
+      "preservation": "private development reference"
+    }
+  ],
+  "security_scan": {
+    "tool": "Microsoft Defender MpCmdRun.exe",
+    "command": "-Scan -ScanType 3 -File private/e8087/originals -DisableRemediation",
+    "exit_code": 0,
+    "observed_result": "found no threats",
+    "engine": "1.1.26100.4",
+    "signatures": "1.463.34.0",
+    "signature_date": "2026-10-30",
+    "original_hashes_unchanged": true
+  },
+  "schema": "palim8087-e8087-reference-intake-v1",
+  "base_commit": "54099c9a9389a15dc1f6293da67102b96e1aa7ff",
+  "originals_read_only_verified": true,
+  "original_bytes_redistributed": false,
+  "executed_object_ids": [
+    "e8087-1.3",
+    "e8087-interface-1.3"
+  ]
+}

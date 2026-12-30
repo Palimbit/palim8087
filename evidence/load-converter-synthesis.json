@@ -1,0 +1,69 @@
+{
+  "kind": "isolated-synthesis-only",
+  "top": "palim8087_load_convert",
+  "sources_sha256": {
+    "rtl/palim8087_load_convert.sv": "d6e993bb2fed1a05853b10894b572ef78db404aa668fbac52e77a4f112f0a854"
+  },
+  "runner_sha256": "b4c771b692d51a3ebfa8c04bdd33ba368d3d3b13a42ca479577fa348b57b5064",
+  "tool_sha256": "c675f7d5c08c16c55daafd9dc468316ae0d14710a78acbe2c6c92d60743cafa8",
+  "tool_version": "Quartus Prime Analysis & Synthesis\r\nVersion 21.1.0 Build 842 10/21/2021 SJ Lite Edition\r\nCopyright (C) 2021  Intel Corporation. All rights reserved.",
+  "constraint_service_mhz": 48,
+  "cases": [
+    {
+      "device": "EP4CE22F17C8",
+      "exit_code": 0,
+      "metrics": {
+        "Total logic elements": 490,
+        "Total combinational functions": 489,
+        "Total registers": 104,
+        "Total memory bits": 0,
+        "Inferred M9K instances": 0
+      },
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": 13024,
+          "message": "Output pins are stuck at VCC or GND"
+        }
+      ],
+      "synthesis_log_sha256": "2cb1bbf7020bc3c599c8a6ec917d9591a205e13fb8c670a0e7a31d7d22b1c8ed",
+      "report_sha256": "6a42dfd2fbbf7186062d7a715f04e6bcea65fcc98a37e5acf70a6c2e291c3937",
+      "qsf_sha256": "72dafb8e1fdcfca5e2923bb9f3fdb4bb6da56b1265efb0bb1a74e2f87d1ba2ca",
+      "sdc_sha256": "483ebd2e8a916ffa42fdf6a5787e69e1991b66dc92bc2742b003c38c58b86409"
+    },
+    {
+      "device": "EP4CE55F23C8",
+      "exit_code": 0,
+      "metrics": {
+        "Total logic elements": 490,
+        "Total combinational functions": 489,
+        "Total registers": 104,
+        "Total memory bits": 0,
+        "Inferred M9K instances": 0
+      },
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": 13024,
+          "message": "Output pins are stuck at VCC or GND"
+        }
+      ],
+      "synthesis_log_sha256": "7acf8267d90f6e7732549eca6a54681040e7bfef614ca08766bbda556b638198",
+      "report_sha256": "5e5f4ffa6aa794c72a66efe35b33c5489229e3910a44ac84d1c11670eafb3987",
+      "qsf_sha256": "e8292554d4f4bf8ac2b6fb0d7a5c8fbd4a4c560e1e1933f10a29e065e9dd1585",
+      "sdc_sha256": "483ebd2e8a916ffa42fdf6a5787e69e1991b66dc92bc2742b003c38c58b86409"
+    }
+  ],
+  "passed": true,
+  "fitter": false,
+  "timing_qualified": false,
+  "board_tested": false,
+  "includes_arithmetic": false,
+  "includes_machine_core": false,
+  "includes_load_conversion": true,
+  "includes_load_sequencer": false,
+  "note": "Virtual data ports; E55 is a resource comparison, not a supported board.",
+  "date": "2026-10-27",
+  "schema": "palim8087-validation-v1",
+  "local_run": "load-convert-area-limb-r1"
+}

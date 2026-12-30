@@ -1,0 +1,739 @@
+{
+  "schema": "palim8087-dos-residual-pairs-v1",
+  "date": "2026-11-01",
+  "suite_id": "CFB3D7025E502433",
+  "expected_rows": 22719,
+  "modules": 49,
+  "new_case_count": 5160,
+  "coverage": {
+    "suite_id": "CFB3D7025E502433",
+    "new_cases": 5160,
+    "original_inputs": 440,
+    "residual_inputs": 430,
+    "residual_PC_RC_combinations": 5160,
+    "prior_cases_preserved": true,
+    "bcd_unchanged": true,
+    "manifest_sha256": "681ebed9ebd60e743b29ea04956c44b04d34fc17d4712ca7cd10336f37c0335e"
+  },
+  "prior_generic_cases": 16487,
+  "all_prior_generic_cases_preserved": true,
+  "bcd_binary_unchanged": true,
+  "module_case_limit": 512,
+  "maximum_binary_bytes": 52821,
+  "fits_720k_data_disk": false,
+  "allocated_720k_bytes": 874496,
+  "transport_media": {
+    "schema": "palim8087-data-transports-v1",
+    "passed": true,
+    "suite_id": "CFB3D7025E502433",
+    "media": [
+      {
+        "archive": "DISCO1.zip",
+        "allocated_FAT12_bytes": 722944,
+        "sha256": "e8021d231b8c7b6bf35f09a748316d99d51db1608773eedd3b49f9d840d03c46",
+        "files": {
+          "ARI00.COM": "c5e5a3f1aa8a5650826aa416f1b136ad2d3de860530582a662040514b8975bc1",
+          "ARI01.COM": "60c7e817bf2d2a2583dc69fccb9161708581a89bd66450a56aefe234c6016d6f",
+          "ARI02.COM": "8f9f91f6e3f348eaccc4eeb0a39c3885954f2a65e5791126119d7f3bd59fd6bc",
+          "ARI03.COM": "0014731337d5522b344d3430704e830d5b8c60e64b53ff0f029cfec5723663b3",
+          "ARI04.COM": "79826d4d313039de3cbd0d17fd27dcbe2d84831ba39dc989c9ba7be72e36c92f",
+          "ARI05.COM": "b8834f20bc85a97b7f2e0403ea83ef951a19847d790c9b181691759093d614e3",
+          "ARI06.COM": "05b5296da4bf47b7bd35a66bf26ede93f9a8ede1a41dc05516b33b5a9c230e1c",
+          "ARI07.COM": "14d6325cb7dc5681091fe91865661c120056e62a53d076167354fdf81198ba16",
+          "ARI08.COM": "fb214c64f9227a808756b36e4f2e85034758402d066c99c16dcbf524e44c937f",
+          "CMP00.COM": "a63915411149c88595b6b541abc2aa09b58d83b5f5146621e46d3961d6c39a33",
+          "CTL00.COM": "4188f1aafddc277229651cc123f8f0feadf0f825c73d3c7b50af6e6d4dc8544c",
+          "ENV00.COM": "8260051ddee7d0e7d7bf002892919fe9b374d201832ddc296b97d46a09ad167e",
+          "EXC00.COM": "d31fdaae5c03180560c34a074325cbb217ca24e39e7343fa6517ebde200a0adb",
+          "EXC01.COM": "6b101f86aa61f3cd308dc5fbf47dc5651de320a2ad277fcb3844c9d347fdd4ce",
+          "EXC02.COM": "4a86d68982675e32ca76acb82878ef710bf7e704d135df7facfebdb4d6f4842e",
+          "EXC03.COM": "aa93afcd4d56c30e564990d3ebbe2405bd4108f8004927a434b6005eb72ab2c5",
+          "EXC04.COM": "192fe5214bdfe3442257fd7b66044c5cd298a89c7e0b8a8189fe557972fffcd2",
+          "EXC05.COM": "058dbe27135bce9671338a47f849ab7574d1c7dba4a46fc3a3fec378266d9211",
+          "EXC06.COM": "51ca595a856be5340c45dad965706915aec5ae3766a8660d42d233d2ba30b9a7",
+          "EXC07.COM": "493189cab46692bf0fde5dc551fa4bcbfb056d62f81074e07b2fad783361d0a5",
+          "EXC08.COM": "d02dcfe0e935444a7b2c9115c3df80eabd4e50881b2f389265a012f97feffd1a",
+          "EXC09.COM": "97dc683b0c1b89bd8fb7c284c0a4881fb4407713f3ee40b8b06fff49660ce634",
+          "EXC10.COM": "a9b6ff13ee47399fbe538d1f7271b914a9a65fa6049c88fc68eceb954a4447b9",
+          "EXC11.COM": "0222ba494f7be300278aaa299e48996d3a324bc015eaedc1875d2971c8a9daa3",
+          "EXC12.COM": "c1d0f6325a8ef2374368335d32ae0a1bd7dcc047c686f2e6f4fc8732ec02ebfb",
+          "EXC13.COM": "dca211da2632d38815228ae86f51cf06d657a078e3ab4dab1f8cd3f87e4b3af5",
+          "EXC14.COM": "6952ac6562bc3c725c4b13b4f290b1e17a79f93ba0c32c5faa6bbe0b25536a86",
+          "EXC15.COM": "539ea3b4d1b7ed6294f582acdd64b6b394b0c2101d628c69a901cd5daf4ddd3e",
+          "EXC16.COM": "e6a86e417c036a2521d71209a1b3d85ec70ac66d4667f80c7b9ee19988291e1f",
+          "FILES.LST": "da3e30d30a7b407ef7b7bda0506675d1f8f5dc038f253460b50082b461af95ac",
+          "FMT00.COM": "5f702aa8b301ff086ffa6d5c4f7d1a24a697367b078e15ed9856267a8ca649cc",
+          "FMT01.COM": "c7029c83c43645269b7b744f1463bcae3572278a8dfbf08e45adffd1b6a3ae85",
+          "FMT02.COM": "454dfebfdc24d95be19cf5a52d696975b6c80587da9836ed00c3aada9d9725d1",
+          "FMT03.COM": "04c8c0509a15a5dea5cfef30d9246ab1b0c2d114b25a7a908057e5043daad14c",
+          "LEEME.TXT": "5b72b3cd5a4f65cd2cc7ff431e1f1dc468e84c054539374913a4bd7960dbff22",
+          "LICENSE.TXT": "34a2ca638894f265058923023f2ca2999fc9c366b9b5bee4d2934b60fdf6cb36",
+          "MEM00.COM": "f8ea6a68c1dc5544c9b72f3e5fb777ee0da0411ab24ba5ceaf2b0386f82ddea0",
+          "MEM01.COM": "7def96820bc39348dcae691ba3a06079c1929cff2f7d59582aa5642368288ee3",
+          "P87ALL.BAT": "85219cbd63e603613864e9d2480dec2bda7d0c7a5faf97bd80a4262f2fc3feb4",
+          "P87BCD.COM": "09f0ecc956c5f10b5860716ddb5b48ddbd46243994b332794e2e7509a91d98d5",
+          "REG00.COM": "ddcd5f99adfd814e44245229394cacf0720b2b6d9fb780fbec38813f2d02121d",
+          "SPC00.COM": "3a256942cd819e54611677e37f4fe80928f01c9f650132bb229c271231efab1f",
+          "SPC01.COM": "5229b5a1a0167c4c593b970f1d481ba3efbd498c123412ebd84be042959f76d8",
+          "SPC02.COM": "69a579fb1a3c6ba37293fa4bb56e53bb412fde1b1af7b8684cb6ec46555454cd",
+          "SPC03.COM": "43a8536385d240a203957820677fb9b234c2f0a894e8cc36c9c1f9f860cc782d"
+        }
+      },
+      {
+        "archive": "DISCO2.zip",
+        "allocated_FAT12_bytes": 152576,
+        "sha256": "92cc314aca45b5217307892342937a35af6696d6a4b55170e9c5ab0456b85820",
+        "files": {
+          "SPC04.COM": "ba09e4a9ab47290d1454024158cdc05843c1e3e96a1dfd77538b7af282aa9fb8",
+          "SPC05.COM": "dc747a829bd4972cf9311e7ac12ad8478c041b9ad8d3d7355cb704a17de36cab",
+          "SPC06.COM": "584881f8ad68c1213af342eef02d45a18ed8f6eb9a0fe902aa281763c8c33ced",
+          "SPC07.COM": "a5de066d3961b1c6828c8b5b0391e2303991143e35e227841ef3874a76c54ad9",
+          "SPC08.COM": "d3d43e10ea6cd0362f8a908828f506ff36ada022e5e437f9e99662b2a35a44d3",
+          "SUITE.ID": "8b8c2fa3b996c2f142e2a11cc5b1baba9c3b78ffe771826617c9efde1c3773bf",
+          "TIM00.COM": "c536817944703383fcefb3f2803b743cb66a09fc0145177aa7fab6ee01b8d6cc",
+          "TRN00.COM": "f87d95b2993aaac6f01437c9fe31433ee694ce758f58b0558d62a07c6e26b2f1",
+          "TRN01.COM": "802b4f418cae684d88c6658246d9cad7875f3cc55d62e7babe33b351f353c0ee"
+        }
+      }
+    ],
+    "all_files_preserved": true,
+    "roundtrip_files": 54,
+    "single_collection_after_merge": true,
+    "source_git_lf_sha256": {
+      "tools/package_8087_media.py": "594398649f912730ade593d05c6adba402874e995e2138a1b052a968868ace52"
+    },
+    "input_manifest_sha256": "681ebed9ebd60e743b29ea04956c44b04d34fc17d4712ca7cd10336f37c0335e",
+    "qualification": "Data transport archives only; unzip on preparation PC, copy both P87DOS contents to same writable DOS hard-disk folder before P87ALL. No boot sector, DOS or native execution included."
+  },
+  "manifest_sha256": "681ebed9ebd60e743b29ea04956c44b04d34fc17d4712ca7cd10336f37c0335e",
+  "zip_sha256": "015ae97153b746bba30691a3fe209a0914c56267d0c376874882574309b94d5f",
+  "synthetic_check": {
+    "schema": "palim8087-suite-runner-check-v1",
+    "passed": true,
+    "synthetic_only": true,
+    "pointer_markers_checked": 28,
+    "original_hardware": false,
+    "numerical_oracle": false,
+    "all_fpu_instructions_intercepted": true,
+    "guard_delay_accelerated": true,
+    "batch_executed": false,
+    "batch_subset_model_checks": 55,
+    "unicorn_version": "2.1.4",
+    "unicorn_native_sha256": {
+      "lib\\unicorn.dll": "010d85dce84b8f6ffaec3d5420f1b5f7768f859eb831be574c7da23e656ee8f1"
+    },
+    "manifest_sha256": "681ebed9ebd60e743b29ea04956c44b04d34fc17d4712ca7cd10336f37c0335e",
+    "modules": [
+      {
+        "tag": "CTL00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 2895,
+        "waits_intercepted": 2376,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 39168
+      },
+      {
+        "tag": "REG00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9347,
+        "waits_intercepted": 8024,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 111456
+      },
+      {
+        "tag": "FMT00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9545,
+        "waits_intercepted": 8006,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 132592
+      },
+      {
+        "tag": "FMT01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9731,
+        "waits_intercepted": 8192,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 137800
+      },
+      {
+        "tag": "FMT02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9731,
+        "waits_intercepted": 8192,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 139120
+      },
+      {
+        "tag": "FMT03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 7641,
+        "waits_intercepted": 6432,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 111490
+      },
+      {
+        "tag": "ARI00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 10243,
+        "waits_intercepted": 8892,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "ARI01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 10243,
+        "waits_intercepted": 8888,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "ARI02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 10243,
+        "waits_intercepted": 8884,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "ARI03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 10243,
+        "waits_intercepted": 8892,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "ARI04",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 10243,
+        "waits_intercepted": 8892,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "ARI05",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 10699,
+        "waits_intercepted": 9144,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "ARI06",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 15107,
+        "waits_intercepted": 11776,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "ARI07",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 15107,
+        "waits_intercepted": 11776,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "ARI08",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 3323,
+        "waits_intercepted": 2656,
+        "pending_exception_polls": 24,
+        "expected_synthetic_timeouts": [],
+        "bytes": 32520
+      },
+      {
+        "tag": "MEM00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 10243,
+        "waits_intercepted": 8704,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "MEM01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5123,
+        "waits_intercepted": 4352,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 64904
+      },
+      {
+        "tag": "CMP00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 7283,
+        "waits_intercepted": 6188,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 92228
+      },
+      {
+        "tag": "SPC00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9689,
+        "waits_intercepted": 8150,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "SPC01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9696,
+        "waits_intercepted": 8157,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "SPC02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 10058,
+        "waits_intercepted": 8518,
+        "pending_exception_polls": 201,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "SPC03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 10589,
+        "waits_intercepted": 9050,
+        "pending_exception_polls": 87,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "SPC04",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 10755,
+        "waits_intercepted": 9216,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "SPC05",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 10661,
+        "waits_intercepted": 9122,
+        "pending_exception_polls": 47,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "SPC06",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 22331,
+        "waits_intercepted": 20912,
+        "pending_exception_polls": 144,
+        "expected_synthetic_timeouts": [],
+        "bytes": 130456
+      },
+      {
+        "tag": "SPC07",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 11267,
+        "waits_intercepted": 9728,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 133768
+      },
+      {
+        "tag": "SPC08",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4874,
+        "waits_intercepted": 4201,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 58392
+      },
+      {
+        "tag": "TRN00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 10147,
+        "waits_intercepted": 8608,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "TRN01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4119,
+        "waits_intercepted": 3484,
+        "pending_exception_polls": 33,
+        "expected_synthetic_timeouts": [],
+        "bytes": 52760
+      },
+      {
+        "tag": "EXC00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9773,
+        "waits_intercepted": 8233,
+        "pending_exception_polls": 50,
+        "expected_synthetic_timeouts": [],
+        "bytes": 130104
+      },
+      {
+        "tag": "EXC01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9731,
+        "waits_intercepted": 8192,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "EXC02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9731,
+        "waits_intercepted": 8192,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "EXC03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9731,
+        "waits_intercepted": 8192,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "EXC04",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9731,
+        "waits_intercepted": 8192,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "EXC05",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9731,
+        "waits_intercepted": 8192,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "EXC06",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9731,
+        "waits_intercepted": 8192,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "EXC07",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9731,
+        "waits_intercepted": 8192,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "EXC08",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9731,
+        "waits_intercepted": 8192,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "EXC09",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9731,
+        "waits_intercepted": 8192,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "EXC10",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9731,
+        "waits_intercepted": 8192,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "EXC11",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9731,
+        "waits_intercepted": 8192,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "EXC12",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9731,
+        "waits_intercepted": 8192,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "EXC13",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9731,
+        "waits_intercepted": 8192,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "EXC14",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9731,
+        "waits_intercepted": 8192,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "EXC15",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 9731,
+        "waits_intercepted": 8192,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 129672
+      },
+      {
+        "tag": "EXC16",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 3841,
+        "waits_intercepted": 3232,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 51242
+      },
+      {
+        "tag": "ENV00",
+        "exit_code": 2,
+        "fpu_instructions_intercepted": 3969,
+        "waits_intercepted": 2465,
+        "pending_exception_polls": 28,
+        "expected_synthetic_timeouts": [
+          "539B",
+          "539C",
+          "539D",
+          "539E"
+        ],
+        "bytes": 48495
+      },
+      {
+        "tag": "TIM00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 3411,
+        "waits_intercepted": 3072,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 44664
+      },
+      {
+        "tag": "P87BCD",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 6971,
+        "waits_intercepted": 5896,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 65450
+      }
+    ],
+    "fault_checks": [
+      {
+        "injection": {
+          "absent": true
+        },
+        "exit_code": 1
+      },
+      {
+        "injection": {
+          "write_error": true
+        },
+        "exit_code": 3
+      },
+      {
+        "injection": {
+          "timeout_case": 5
+        },
+        "exit_code": 2
+      },
+      {
+        "rejected": "CRC"
+      },
+      {
+        "rejected": "duplicate"
+      },
+      {
+        "rejected": "missing"
+      },
+      {
+        "rejected": "suite-ID"
+      },
+      {
+        "rejected": "truncated-save"
+      }
+    ],
+    "rows": 22719
+  },
+  "synthetic_DOS_output_bytes": 5597327,
+  "parser_unit_tests": {
+    "passed": 9
+  },
+  "source_sha256": {
+    "diagnostics/suite_runner.asm": "bd85ccd910035e9d77629721ad238e3caecf619e65631b8c9f3a12bc1d5d09f8",
+    "verification/probe_suite_cases.py": "0812a3d2dad420599ec800109d98b13e2a11073490dacf3919f764083ef41a7b",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "tools/build_8087_suite.py": "60bd989f4c8c14ddf51d1bb97eeaff72df85d05e4ba61fe2c71e90d6a50ab519",
+    "tools/analyze_8087_suite.py": "1da517f95067054a571e225e30aea076d40bf089dca6acd49b299942f10af5ed",
+    "tools/build_8087_probe.py": "3f74d46885c39d91588644b68b0d1a6a343585ea3aa8a0dbd0f9f192c55ec0ed",
+    "tools/analyze_8087_probe.py": "c2ed3bf966fbc68c324c7d5a1e976ea343dbfbb231a5e80f91e86c3ce920f268",
+    "diagnostics/probe_bcd.asm": "c6315da8614a6f1c92bfa13335b325b28e5b80177d8789fe70eee6a06006b6c9",
+    "verification/store_reference.py": "a34d588085f04e5f4161695b1448860f92df4c599bc89400da3d193a1ee3c02d",
+    "verification/bcd_store_reference.py": "be5ec28bffdb82b0beceab6019b0590efbb835b0ac81c3ee1cb5f7a9a4c3839e",
+    "verification/arithmetic_reference.py": "5eb299ceb96ddcbb5bb7c6844d898042d2a1f047c4656718bbb776da07395de6",
+    "verification/test_probe_analysis.py": "597e8d204bbaf891a5c2a30566bb67994a10a29a1bd403b9e33435231a090cbc",
+    "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+    "verification/constant_reference.py": "a9f62e6c16361c2295528b0c760b0e6bd14ce1ed281c2930fd992377f259f1e1",
+    "verification/suite_dos_harness.py": "32555f4ee09c1b0bdda9136ec1929ff7083cc58c3aafc0f5b94c9f9c3aef4d45",
+    "verification/suite_batch_harness.py": "b4257d9c70ba43e04e63fe9ceb0c961f670b10e5d96dc333c9a11489f553e01f",
+    "tools/check_8087_suite.py": "885844c0839a978b078f795a5be3c9c1de00241a4e594f5073287835483f84ee",
+    "docs/diagnostic-suite.md": "9f74c5349339184e0fcd0dd545e86514b647a75efeb626ab8aa4b0d414ac727b",
+    "LICENSE": "b2acff68393bed55796164c1e09f6b234c4a0ca775526dfb8057a32ae207a77c"
+  },
+  "source_git_lf_sha256": {
+    "diagnostics/suite_runner.asm": "bd85ccd910035e9d77629721ad238e3caecf619e65631b8c9f3a12bc1d5d09f8",
+    "verification/probe_suite_cases.py": "0812a3d2dad420599ec800109d98b13e2a11073490dacf3919f764083ef41a7b",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "tools/build_8087_suite.py": "60bd989f4c8c14ddf51d1bb97eeaff72df85d05e4ba61fe2c71e90d6a50ab519",
+    "tools/analyze_8087_suite.py": "1da517f95067054a571e225e30aea076d40bf089dca6acd49b299942f10af5ed",
+    "tools/build_8087_probe.py": "3f74d46885c39d91588644b68b0d1a6a343585ea3aa8a0dbd0f9f192c55ec0ed",
+    "tools/analyze_8087_probe.py": "c2ed3bf966fbc68c324c7d5a1e976ea343dbfbb231a5e80f91e86c3ce920f268",
+    "diagnostics/probe_bcd.asm": "c6315da8614a6f1c92bfa13335b325b28e5b80177d8789fe70eee6a06006b6c9",
+    "verification/store_reference.py": "a34d588085f04e5f4161695b1448860f92df4c599bc89400da3d193a1ee3c02d",
+    "verification/bcd_store_reference.py": "be5ec28bffdb82b0beceab6019b0590efbb835b0ac81c3ee1cb5f7a9a4c3839e",
+    "verification/arithmetic_reference.py": "5eb299ceb96ddcbb5bb7c6844d898042d2a1f047c4656718bbb776da07395de6",
+    "verification/test_probe_analysis.py": "597e8d204bbaf891a5c2a30566bb67994a10a29a1bd403b9e33435231a090cbc",
+    "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+    "verification/constant_reference.py": "e79aa645f36699096fa103bdae8148265c51cdf89614860dcc7568072c7ea510",
+    "verification/suite_dos_harness.py": "32555f4ee09c1b0bdda9136ec1929ff7083cc58c3aafc0f5b94c9f9c3aef4d45",
+    "verification/suite_batch_harness.py": "b4257d9c70ba43e04e63fe9ceb0c961f670b10e5d96dc333c9a11489f553e01f",
+    "tools/check_8087_suite.py": "885844c0839a978b078f795a5be3c9c1de00241a4e594f5073287835483f84ee",
+    "docs/diagnostic-suite.md": "9f74c5349339184e0fcd0dd545e86514b647a75efeb626ab8aa4b0d414ac727b",
+    "LICENSE": "b2acff68393bed55796164c1e09f6b234c4a0ca775526dfb8057a32ae207a77c"
+  },
+  "nasm_sha256": "52b00344d54c5e79ec8b501351246acd3efe285e73ae712ad6f976ced53f49a6",
+  "ndisasm_sha256": "5789e415cc0a62b2211dd11c2bbd87225ce300ac45afb8e899f6dc8557bdcbbb",
+  "delivery_directory": "<downloads>\\palim8087-pruebas-PCS86-20261101-F2XM1-RESIDUOS",
+  "delivery_sha256": {
+    "DISCO1.zip": "e8021d231b8c7b6bf35f09a748316d99d51db1608773eedd3b49f9d840d03c46",
+    "DISCO2.zip": "92cc314aca45b5217307892342937a35af6696d6a4b55170e9c5ab0456b85820",
+    "INSTRUCCIONES.md": "fbc0c33e66c88b4e749d067c6436d761490efb75c2cba503866015482282d04a",
+    "manifest.json": "681ebed9ebd60e743b29ea04956c44b04d34fc17d4712ca7cd10336f37c0335e",
+    "P87DOS.zip": "015ae97153b746bba30691a3fe209a0914c56267d0c376874882574309b94d5f",
+    "verificacion-sintetica.json": "f6f40a85954a98421fa55a259baf70a4b04dbf356bff804549dcd1b016d6f3a4"
+  },
+  "prior_deliveries_unchanged": [
+    {
+      "receipt": "evidence/dos-campaign-f2xm1-envelope.json",
+      "directory": "<downloads>\\palim8087-pruebas-PCS86-20261031-F2XM1-TINY",
+      "files_verified": 4
+    },
+    {
+      "receipt": "evidence/dos-campaign-f2xm1-factor-transfers.json",
+      "directory": "<downloads>\\palim8087-pruebas-PCS86-20261101-F2XM1-FACTORES",
+      "files_verified": 4
+    },
+    {
+      "receipt": "evidence/dos-campaign-f2xm1-grs.json",
+      "directory": "<downloads>\\palim8087-pruebas-PCS86-20261101-F2XM1-GRS",
+      "files_verified": 4
+    },
+    {
+      "receipt": "evidence/dos-campaign-f2xm1-instruction.json",
+      "directory": "<downloads>\\palim8087-pruebas-PCS86-20261031-F2XM1-INSTRUCTION",
+      "files_verified": 4
+    },
+    {
+      "receipt": "evidence/dos-campaign-f2xm1-precisions.json",
+      "directory": "<downloads>\\palim8087-pruebas-PCS86-20261031-F2XM1-PRECISIONES",
+      "files_verified": 4
+    },
+    {
+      "receipt": "evidence/dos-campaign-f2xm1-preparation-cells.json",
+      "directory": "<downloads>\\palim8087-pruebas-PCS86-20261101-F2XM1-CELDAS",
+      "files_verified": 4
+    },
+    {
+      "receipt": "evidence/dos-campaign-f2xm1-reconstruction-words.json",
+      "directory": "<downloads>\\palim8087-pruebas-PCS86-20261031-F2XM1-TRANSFERENCIAS",
+      "files_verified": 4
+    },
+    {
+      "receipt": "evidence/dos-campaign-f2xm1-reconstruction.json",
+      "directory": "<downloads>\\palim8087-pruebas-PCS86-20261031-F2XM1-RECONSTRUCCION",
+      "files_verified": 4
+    },
+    {
+      "receipt": "evidence/dos-campaign-f2xm1-seed-pair.json",
+      "directory": "<downloads>\\palim8087-pruebas-PCS86-20261031-F2XM1-ND",
+      "files_verified": 4
+    },
+    {
+      "receipt": "evidence/dos-campaign-f2xm1-seed.json",
+      "directory": "<downloads>\\palim8087-pruebas-PCS86-20261031-F2XM1-SEMILLA",
+      "files_verified": 4
+    },
+    {
+      "receipt": "evidence/dos-campaign-f2xm1-short-product.json",
+      "directory": "<downloads>\\palim8087-pruebas-PCS86-20261101-F2XM1-PRODUCTO-CORTO",
+      "files_verified": 4
+    },
+    {
+      "receipt": "evidence/dos-campaign-f2xm1.json",
+      "directory": "<downloads>\\palim8087-pruebas-PCS86-20261031-F2XM1",
+      "files_verified": 4
+    },
+    {
+      "receipt": "evidence/dos-campaign-tangent-product.json",
+      "directory": "<downloads>\\palim8087-pruebas-PCS86-20261029",
+      "files_verified": 4
+    }
+  ],
+  "original_hardware": false,
+  "numerical_pass": false,
+  "hardware_timing_measured": false,
+  "qualification": "Two720KB data transports merged on writable DOS hard disk before a single collection. Complete folder exceeds one720KB medium. All prior semantic cases and BCD unchanged, all FPU intercepted in synthetic tests, batch modeled.8MB free output space; no chip results expected."
+}

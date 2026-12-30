@@ -1,0 +1,388 @@
+{
+  "schema": "palimPC1512-mister-p87next-r3b-physical-v1",
+  "date": "2026-12-04",
+  "integration_branch": "research/mister-8087-r3-compact-20261203",
+  "integration_commit": "3dcf256461d3493462deda7e0fa2892f197b17f4",
+  "fit_commit": "3d252bde2281b440cbf533a260e94872f96f139c",
+  "delivery_commit": "739c06257d0c50fc40f45511205beee37b23edc3",
+  "first_collection_commit": "72b42bc3bd03fb0db18439591fc11db7ef86cdf6",
+  "components": {
+    "palim8086": "96245f29f89317548ebfe5161199a2f154b979b0",
+    "palimPCPeripherals": "8d783d29f3d9e10c5f4d6766efddb1ddb51481df",
+    "palimEMS": "dd698d738c250d0c34bc19b1df06c6d65654c2e4",
+    "palimXT-HDC": "a7123ab012e678889c22a41b7ff05c6b33d29784",
+    "palimDriveSound": "888947e4c057fa859c5ac4d256bcee538cc9d34a",
+    "palim8087": "7a0ea98c04995068246a388dd05e7e03e66e90be"
+  },
+  "profile": {
+    "CPU_MHz": 8,
+    "cache_KiB": 8,
+    "VDU_MHz": 48,
+    "SDRAM_MHz": 48,
+    "seed": 10,
+    "CPU_COMPACT_EXECUTION_UNIT": true,
+    "EXPERIMENTAL_ROUND_C1": true
+  },
+  "remote_mister": "local network address, removed from this record",
+  "active_core_name": "PC1512",
+  "owner_report": "ya esta",
+  "owner_instructed_to_select_R3_and_repeat_on_R3B": true,
+  "loaded_bitstream_independently_read_back": false,
+  "R3_behavioral_fingerprint_matches_prediction": true,
+  "R3_behavioral_qualification": "pass-selected-308-case-campaign",
+  "remote_R3_rbf_sha256_reverified": "cd4c26a6a8098df22f4dede06b4cfb9d1dd999573d9bf001aa1311b5be7d9735",
+  "prior_R2_and_R3_first_capture_hashes_reverified": true,
+  "prior_R3_first_capture_remains_inconclusive": true,
+  "capture": {
+    "capture_image_sha256": "fd2a4eab1daf2b40f714eb9c5b23a80d719dc8fd885aaee6dfbba366a99ae5a5",
+    "capture_text_sha256": "03956d8d1f5f798b6641e54ac8fcbe091a9a69c6537305110359aac74093f64b",
+    "clean_image_sha256": "41a2fae626cd6863744c6ffffcc746f10968b441303a1e8767de0168dec3f6d9",
+    "read_only_fat12": true,
+    "COM_and_BAT_identical": true,
+    "remote_before_after_hash_matched": true
+  },
+  "manifest_sha256": "7a3d3a4050cabcd17ab174180ffd70fca835e94743abbd93caf719fb56b78740",
+  "complete": true,
+  "rows": 308,
+  "timeouts": [],
+  "recovery_failures": [],
+  "dos_version_ax": "1403",
+  "equipment_ax": "426F",
+  "cs": "0B91",
+  "selected_field_counts": {
+    "match": 304,
+    "documented-constant-profile": 4
+  },
+  "remaining_selected_numeric_field_differences": 0,
+  "rational_matches": 175,
+  "rational_cases": 175,
+  "raw_cc_differences": [],
+  "C1_corrections": [
+    "033B",
+    "033F",
+    "0433",
+    "0437",
+    "052B",
+    "052F",
+    "0A10",
+    "0D2A",
+    "0D2E",
+    "111A",
+    "111E",
+    "150A",
+    "150E",
+    "1EE8",
+    "1FB0",
+    "2078",
+    "2140",
+    "2208",
+    "22D0",
+    "313F",
+    "3296",
+    "329C",
+    "540F",
+    "5410",
+    "5411",
+    "5412",
+    "542F",
+    "5430",
+    "5431",
+    "5432"
+  ],
+  "raw_C1_changes_in_all_three_status_observations": {
+    "poll_sw": [
+      "033B",
+      "033F",
+      "0433",
+      "0437",
+      "052B",
+      "052F",
+      "0A10",
+      "0D2A",
+      "0D2E",
+      "111A",
+      "111E",
+      "150A",
+      "150E",
+      "1EE8",
+      "1FB0",
+      "2078",
+      "2140",
+      "2208",
+      "22D0",
+      "313F",
+      "3296",
+      "329C",
+      "540F",
+      "5410",
+      "5411",
+      "5412",
+      "542F",
+      "5430",
+      "5431",
+      "5432"
+    ],
+    "env_le": [
+      "033B",
+      "033F",
+      "0433",
+      "0437",
+      "052B",
+      "052F",
+      "0A10",
+      "0D2A",
+      "0D2E",
+      "111A",
+      "111E",
+      "150A",
+      "150E",
+      "1EE8",
+      "1FB0",
+      "2078",
+      "2140",
+      "2208",
+      "22D0",
+      "313F",
+      "3296",
+      "329C",
+      "540F",
+      "5410",
+      "5411",
+      "5412",
+      "542F",
+      "5430",
+      "5431",
+      "5432"
+    ],
+    "save_le": [
+      "033B",
+      "033F",
+      "0433",
+      "0437",
+      "052B",
+      "052F",
+      "0A10",
+      "0D2A",
+      "0D2E",
+      "111A",
+      "111E",
+      "150A",
+      "150E",
+      "1EE8",
+      "1FB0",
+      "2078",
+      "2140",
+      "2208",
+      "22D0",
+      "313F",
+      "3296",
+      "329C",
+      "540F",
+      "5410",
+      "5411",
+      "5412",
+      "542F",
+      "5430",
+      "5431",
+      "5432"
+    ]
+  },
+  "other_raw_fields_changed_excluding_PIT": [],
+  "previously_corrected_cases_unchanged": [
+    "3118",
+    "3284"
+  ],
+  "timing_samples": 98,
+  "dedicated_timing": {
+    "NOP": [
+      {
+        "samples": [
+          28,
+          25,
+          27,
+          29
+        ],
+        "min": 25,
+        "max": 29,
+        "median": 27.5
+      },
+      {
+        "samples": [
+          28,
+          26,
+          28,
+          26
+        ],
+        "min": 26,
+        "max": 28,
+        "median": 27.0
+      }
+    ],
+    "FADD": [
+      {
+        "samples": [
+          27,
+          26,
+          26,
+          27
+        ],
+        "min": 26,
+        "max": 27,
+        "median": 26.5
+      },
+      {
+        "samples": [
+          27,
+          26,
+          29,
+          27
+        ],
+        "min": 26,
+        "max": 29,
+        "median": 27.0
+      }
+    ],
+    "FMUL": [
+      {
+        "samples": [
+          27,
+          28,
+          28,
+          29
+        ],
+        "min": 27,
+        "max": 29,
+        "median": 28.0
+      },
+      {
+        "samples": [
+          29,
+          28,
+          28,
+          26
+        ],
+        "min": 26,
+        "max": 29,
+        "median": 28.0
+      }
+    ],
+    "FDIV": [
+      {
+        "samples": [
+          27,
+          26,
+          26,
+          28
+        ],
+        "min": 26,
+        "max": 28,
+        "median": 26.5
+      },
+      {
+        "samples": [
+          27,
+          28,
+          30,
+          28
+        ],
+        "min": 27,
+        "max": 30,
+        "median": 28.0
+      }
+    ],
+    "FSQRT": [
+      {
+        "samples": [
+          27,
+          28,
+          30,
+          27
+        ],
+        "min": 27,
+        "max": 30,
+        "median": 27.5
+      },
+      {
+        "samples": [
+          27,
+          30,
+          29,
+          27
+        ],
+        "min": 27,
+        "max": 30,
+        "median": 28.0
+      }
+    ],
+    "FRNDINT": [
+      {
+        "samples": [
+          29,
+          27,
+          27,
+          28
+        ],
+        "min": 27,
+        "max": 29,
+        "median": 27.5
+      },
+      {
+        "samples": [
+          28,
+          29,
+          29,
+          27
+        ],
+        "min": 27,
+        "max": 29,
+        "median": 28.5
+      }
+    ],
+    "F2XM1": [
+      {
+        "samples": [
+          27,
+          28,
+          27,
+          30
+        ],
+        "min": 27,
+        "max": 30,
+        "median": 27.5
+      },
+      {
+        "samples": [
+          27,
+          26,
+          29,
+          30
+        ],
+        "min": 26,
+        "max": 30,
+        "median": 28.0
+      }
+    ]
+  },
+  "original_instruction_timing_qualified": false,
+  "original_chip_tested": false,
+  "full_isa_qualified": false,
+  "refit_final_completed": false,
+  "frozen_reference_sha256": "cdca006410a4d6f5a9e06e16f8a1cc7ff08bacf73996f9b25f72ed662b16cc98",
+  "frozen_rational_sha256": "36fd4a7e5a7294c8030223ec498a838eccb732ce961e4bc500e6e05f482d1055",
+  "comparison_negative_control_first_collection_detected": true,
+  "transition_replay_byte_identical": true,
+  "capture_files_sha256": {
+    "P87NEXT-R3B-physical.IMG": "fd2a4eab1daf2b40f714eb9c5b23a80d719dc8fd885aaee6dfbba366a99ae5a5",
+    "P87NEXT.TXT": "03956d8d1f5f798b6641e54ac8fcbe091a9a69c6537305110359aac74093f64b",
+    "extraction.json": "86bbfac857cb16462580e1e3b507f5ded24c70f513a06ca9e30431be557b414e",
+    "parsed.json": "1721226d58ac9bc5910ed54b3fa1e9741e3198abf34bbbb77d0102e2d815c4f1",
+    "comparison.json": "4b255c87d2ff87b496fc1cfdead800f04198338dc5ab0756254a8098a44eb723",
+    "remote-sha256.txt": "80bad9989f13c3f86a2c3e212d66ca5c7e04147fcb44fc10804762738171956f",
+    "c1-transition.json": "f429f58be8f00cc9e35effef81994a000e6ee3f05626a58d43d8310c1a6f2a76",
+    "r3-first-negative-control.json": "4b249799410847ec3ca8d17ed8799f21d12b75b93388c413352ec11e068b1441"
+  },
+  "transition_tool_sha256": "0e43958a3d3df63fadbe28b6594693510b35f634ecb4b5a32488a1b674664374",
+  "compare_tool_sha256": "17fe5d7310607a4287f2a8c00989af7df4087dc84d32201cfa7854672d7556b6",
+  "github_push": false,
+  "SiDi_changed": false
+}

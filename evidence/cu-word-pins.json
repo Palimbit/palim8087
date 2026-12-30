@@ -1,0 +1,4291 @@
+{
+  "schema": "palim8087-CU-word-WAIT-v1",
+  "passed": true,
+  "base_commit": "8229417cd6277ae1443e6a1b69412d696c93ece3",
+  "prior_frontend_git_sha256": "8a3b66888dacffe94029705fe9c65cbe2f42195bf5e5d6b0ebbbdd57ecb073ed",
+  "baselines": {
+    "host0-extra0": {
+      "checks": 100627,
+      "normal_cases": 42,
+      "cancellation_cases": 20,
+      "CPU_8088": false,
+      "service_edges_per_CPU_CLK": 8,
+      "wave_sha256": "d135e8ae3f0ed84664f763be0d2ef377df9bcc83aca720a83fa2973ea9af3370",
+      "public_wave": {
+        "windows": [
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 1,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 1,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 1,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 1,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 2,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 2,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 2,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 2,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 3,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 3,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 3,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 3,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 111825000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 118985000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 126945000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 127505000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 134745000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 135305000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 1,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 142705000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 1,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 149865000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 1,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 157825000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 158385000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 1,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 165625000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 166185000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 2,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 173585000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 2,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 180745000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 2,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 188705000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 189265000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 2,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 196505000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 197065000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 204465000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 211625000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 219585000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 220145000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 227385000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 227945000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 1,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 235345000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 1,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 242505000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 1,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 250465000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 251025000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 1,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 258265000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 258825000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 2,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 266225000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 2,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 273385000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 2,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 281345000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 281905000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 2,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 289145000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 289705000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 70,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 70,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 60,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 60,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 60,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 60,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 352175000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 361465000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 370755000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 389095000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 398705000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 399025000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 408635000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 408955000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 426655000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 435945000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 445235000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 463575000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 473185000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 473505000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 483115000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 483435000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          }
+        ],
+        "normal_cases": 42,
+        "cancellation_cases": 20,
+        "qualification": "Public pins/status/responses plus stimulus labels. Internal accepting-edge/T4 checks in bench; no native timing inferred. Unpaused FLDCW need not produce a fabricated minimum pad pulse."
+      }
+    },
+    "host0-extra2": {
+      "checks": 145555,
+      "normal_cases": 42,
+      "cancellation_cases": 20,
+      "CPU_8088": false,
+      "service_edges_per_CPU_CLK": 12,
+      "wave_sha256": "2b3e0c88997e43424b171f8f8fb489fe1f07e492c15ff5f3ec178656a8fc1da1",
+      "public_wave": {
+        "windows": [
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 1,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 1,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 1,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 1,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 2,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 2,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 2,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 2,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 3,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 3,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 3,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 3,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 165085000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 175565000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 187245000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 188085000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 198685000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 199525000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 1,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 210365000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 1,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 220845000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 1,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 232525000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 233365000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 1,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 243965000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 244805000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 2,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 255645000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 2,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 266125000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 2,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 277805000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 278645000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 2,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 289245000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 290085000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 300925000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 311405000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 323085000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 323925000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 334525000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 335365000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 1,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 346205000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 1,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 356685000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 1,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 368365000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 369205000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 1,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 379805000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 380645000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 2,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 391485000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 2,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 401965000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 2,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 413645000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 414485000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 2,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 425085000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 425925000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 70,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 70,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 60,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 60,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 60,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 60,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 517115000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 530565000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 544015000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 570555000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 584485000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 584965000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 598895000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 599375000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 624955000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 638405000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 651855000,
+                "address": 393216,
+                "lanes": 3,
+                "bytes": 2
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 678395000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 692325000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 692805000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 706735000,
+                "address": 1048575,
+                "lanes": 2,
+                "bytes": 1
+              },
+              {
+                "time": 707215000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          }
+        ],
+        "normal_cases": 42,
+        "cancellation_cases": 20,
+        "qualification": "Public pins/status/responses plus stimulus labels. Internal accepting-edge/T4 checks in bench; no native timing inferred. Unpaused FLDCW need not produce a fabricated minimum pad pulse."
+      }
+    },
+    "host1-extra0": {
+      "checks": 131884,
+      "normal_cases": 42,
+      "cancellation_cases": 20,
+      "CPU_8088": true,
+      "service_edges_per_CPU_CLK": 8,
+      "wave_sha256": "ea856574c9bcc8041371ae1733437cd094a563c6a36526154cae99491b6e2c1d",
+      "public_wave": {
+        "windows": [
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 1,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 1,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 1,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 1,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 2,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 2,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 2,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 2,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 3,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 3,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 3,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 3,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 152785000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 153345000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 162825000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 163385000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 173345000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 173905000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 183385000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 183945000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 1,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 193905000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 194465000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 1,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 203945000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 204505000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 1,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 214465000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 215025000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 1,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 224505000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 225065000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 2,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 235025000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 235585000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 2,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 245065000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 245625000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 2,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 255585000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 256145000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 2,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 265625000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 266185000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 276145000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 276705000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 286185000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 286745000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 296705000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 297265000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 306745000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 307305000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 1,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 317265000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 317825000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 1,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 327305000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 327865000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 1,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 337825000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 338385000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 1,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 347865000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 348425000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 2,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 358385000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 358945000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 2,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 368425000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 368985000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 2,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 378945000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 379505000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 2,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 388985000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 389545000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 70,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 70,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 60,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 60,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 60,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 60,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 471535000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 483385000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 483705000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 495555000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 495875000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 518695000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 530545000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 530865000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 542715000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 543035000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 565855000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 577705000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 578025000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 589875000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 590195000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 613015000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 624865000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 625185000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 637035000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 637355000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          }
+        ],
+        "normal_cases": 42,
+        "cancellation_cases": 20,
+        "qualification": "Public pins/status/responses plus stimulus labels. Internal accepting-edge/T4 checks in bench; no native timing inferred. Unpaused FLDCW need not produce a fabricated minimum pad pulse."
+      }
+    },
+    "host1-extra2": {
+      "checks": 192204,
+      "normal_cases": 42,
+      "cancellation_cases": 20,
+      "CPU_8088": true,
+      "service_edges_per_CPU_CLK": 12,
+      "wave_sha256": "fc88d667817460bdc52c201ddc1f5ec4647efd49414f084e38cba75d1a017aff",
+      "public_wave": {
+        "windows": [
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 1,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 1,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 1,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 1,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 2,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 2,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 2,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 2,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 3,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 3,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 3,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 50,
+            "operation": 0,
+            "flags": 3,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 226525000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 227365000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 241325000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 242165000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 256845000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 257685000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 271645000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 272485000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 1,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 287165000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 288005000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 1,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 301965000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 302805000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 1,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 317485000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 318325000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 1,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 332285000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 333125000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 2,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 347805000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 348645000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 2,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 362605000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 363445000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 2,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 378125000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 378965000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 51,
+            "operation": 1,
+            "flags": 2,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 392925000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 393765000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 408445000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 409285000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 423245000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 424085000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 438765000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 439605000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 453565000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 454405000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 1,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 469085000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 469925000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 1,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 483885000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 484725000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 1,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 499405000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 500245000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 1,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 514205000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 515045000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 2,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 529725000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 530565000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 2,
+            "odd": false,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 544525000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 545365000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 2,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 560045000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 560885000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 52,
+            "operation": 2,
+            "flags": 2,
+            "odd": true,
+            "pause": true,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 574845000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 575685000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 70,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 70,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 1,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 60,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 60,
+            "operation": 0,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 60,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 60,
+            "operation": 0,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 696155000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 713445000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 713925000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 731215000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 731695000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 764955000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 782245000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 782725000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 61,
+            "operation": 1,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 800015000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 800495000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 833755000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 851045000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 851525000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": false,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 868815000,
+                "address": 393216,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 869295000,
+                "address": 393217,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": []
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 902555000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 919845000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 920325000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          },
+          {
+            "scenario": 62,
+            "operation": 2,
+            "flags": 0,
+            "odd": true,
+            "pause": false,
+            "responses": 2,
+            "busy_seen": true,
+            "cycles": [
+              {
+                "time": 937615000,
+                "address": 1048575,
+                "lanes": 1,
+                "bytes": 1
+              },
+              {
+                "time": 938095000,
+                "address": 0,
+                "lanes": 1,
+                "bytes": 1
+              }
+            ]
+          }
+        ],
+        "normal_cases": 42,
+        "cancellation_cases": 20,
+        "qualification": "Public pins/status/responses plus stimulus labels. Internal accepting-edge/T4 checks in bench; no native timing inferred. Unpaused FLDCW need not produce a fabricated minimum pad pulse."
+      }
+    }
+  },
+  "steps": [
+    {
+      "name": "host0-extra0",
+      "exit_code": 0,
+      "log_sha256": "04a4669263f98c5717f753143efad2ad4593ffa13b1c6f904daca60283952fde",
+      "expected_rejection": false
+    },
+    {
+      "name": "host0-extra2",
+      "exit_code": 0,
+      "log_sha256": "fe0bd5dc83991635178976c8d8917b4db5547793dbb50e5b914f17e7de273972",
+      "expected_rejection": false
+    },
+    {
+      "name": "host1-extra0",
+      "exit_code": 0,
+      "log_sha256": "ab9353a1e17db6ee14285b991b789d69c496c9e1c355aa481bd37c4c723f0fc5",
+      "expected_rejection": false
+    },
+    {
+      "name": "host1-extra2",
+      "exit_code": 0,
+      "log_sha256": "c6fae9b4255bebf8b81f6d1edb0ff076936bf22c4b9f5a9e67dcf222ba47d90d",
+      "expected_rejection": false
+    },
+    {
+      "name": "prior-missing-CU-BUSY",
+      "exit_code": 1,
+      "log_sha256": "4b4eaae1aa44e2cb80e8869653e75ca43b2037dcbf7a22cfff96d43ff6e6ff97",
+      "expected_rejection": true,
+      "failure": "FATAL: <repo>\\build\\cu-word-pins-final\\source\\sim\\pin_cu_word_tb.sv:56: scenario 50 write 0 odd 0 cycles 0: CU word BUSY/B must cover admitted paused instruction"
+    },
+    {
+      "name": "omit-CU-BUSY",
+      "exit_code": 1,
+      "log_sha256": "4b4eaae1aa44e2cb80e8869653e75ca43b2037dcbf7a22cfff96d43ff6e6ff97",
+      "expected_rejection": true,
+      "failure": "FATAL: <repo>\\build\\cu-word-pins-final\\source\\sim\\pin_cu_word_tb.sv:56: scenario 50 write 0 odd 0 cycles 0: CU word BUSY/B must cover admitted paused instruction"
+    },
+    {
+      "name": "omit-CU-status-B",
+      "exit_code": 1,
+      "log_sha256": "4b4eaae1aa44e2cb80e8869653e75ca43b2037dcbf7a22cfff96d43ff6e6ff97",
+      "expected_rejection": true,
+      "failure": "FATAL: <repo>\\build\\cu-word-pins-final\\source\\sim\\pin_cu_word_tb.sv:56: scenario 50 write 0 odd 0 cycles 0: CU word BUSY/B must cover admitted paused instruction"
+    },
+    {
+      "name": "release-after-capture-before-CW-commit",
+      "exit_code": 1,
+      "log_sha256": "703240765628ea23251613501f37b33767095cf1d65685703cc72a00432ea872",
+      "expected_rejection": true,
+      "failure": "FATAL: <repo>\\build\\cu-word-pins-final\\source\\sim\\pin_cu_word_tb.sv:56: scenario 50 write 0 odd 0 cycles 0: FLDCW stays BUSY after captured bytes before CW commit"
+    },
+    {
+      "name": "hold-BUSY-until-diagnostic-consumption",
+      "exit_code": 1,
+      "log_sha256": "898a6d8eefcf13267ea22c748582c428f6091454a6945851aef9ea31e7a66078",
+      "expected_rejection": true,
+      "failure": "FATAL: <repo>\\build\\cu-word-pins-final\\source\\sim\\pin_cu_word_tb.sv:56: scenario 50 write 0 odd 0 cycles 0: held diagnostic response does not prolong CU BUSY; IR still holds it"
+    },
+    {
+      "name": "reread-CPU-first-word",
+      "exit_code": 1,
+      "log_sha256": "a7d8422b7ed434afc7252ac7bf20f75464ef2c3116e9be8caf9abfe35a46ad80",
+      "expected_rejection": true,
+      "failure": "FATAL: <repo>\\build\\cu-word-pins-final\\source\\sim\\pin_cu_word_tb.sv:56: scenario 50 write 0 odd 0 cycles 0: FLDCW uses CPU-captured word despite poisoned memory"
+    },
+    {
+      "name": "FNSTSW-stores-own-active-B",
+      "exit_code": 1,
+      "log_sha256": "cd53c2dd9fe09a6a0e7a18e319afa83eeb7456368573d21a9f13d58ec0928529",
+      "expected_rejection": true,
+      "failure": "FATAL: <repo>\\build\\cu-word-pins-final\\source\\sim\\pin_cu_word_tb.sv:56: scenario 52 write 1 odd 0 cycles 1: CU store snapshot ignores CPU dummy data and own BUSY overlay"
+    },
+    {
+      "name": "early-write-byte-ack",
+      "exit_code": 1,
+      "log_sha256": "bceed7b26f7b8d9e712922c0c98995b5d33480a900aef07efba8f01acee0cd93",
+      "expected_rejection": true,
+      "failure": "FATAL: <repo>\\build\\cu-word-pins-final\\source\\sim\\pin_cu_word_tb.sv:56: scenario 51 write 1 odd 0 cycles 0: high write byte requires the physically committed prefix"
+    },
+    {
+      "name": "ignore-READY",
+      "exit_code": 1,
+      "log_sha256": "b6932bfe4e2c9751a10f48f96f95d0ab07e3f228f58fc0eb1f9961d0b8628195",
+      "expected_rejection": true,
+      "failure": "FATAL: <repo>\\build\\cu-word-pins-final\\source\\sim\\pin_cu_word_tb.sv:56: scenario 51 write 1 odd 0 cycles 1: CU store WAIT holds through READY with no physical commit"
+    },
+    {
+      "name": "ignore-FNINIT-packet-cancel",
+      "exit_code": 1,
+      "log_sha256": "ffa53cf0fb77385c0ab38199eb695c6beee5604d54d18860128c23f62aca21aa",
+      "expected_rejection": true,
+      "failure": "FATAL: <repo>\\build\\cu-word-pins-final\\source\\sim\\pin_cu_word_tb.sv:56: scenario 60 write 0 odd 0 cycles 1: no old byte acknowledgement after FNINIT"
+    }
+  ],
+  "mutants_rejected": 9,
+  "source_git_lf_sha256": {
+    "rtl/palim8087_arithmetic.sv": "6de6820a276125e241c25583a3f53d81b2904ee5d5a6803ef87d1a62a2c2f009",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_context_header_check.sv": "3614a28f067cfd6638cee1f2ac95812001bc49b09fac3f88c1d87182631005ed",
+    "rtl/palim8087_context_memory_transfer.sv": "0f3c3f9f58d38663023c01b8e85416dba7986905adbbaedbdee8388483486aa8",
+    "rtl/palim8087_context_slice.sv": "89020175c34110d15f5c1f2413a90d223dec452cbb937383c2efca2957a7ba2d",
+    "rtl/palim8087_context_transfer.sv": "da02711aaad7399492eb2c9b27dffc359df8d832eb8c51e6a871455a6ace1550",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_cpu_bus_capture.sv": "d55fa01d8684d2c9a559143e0e7c5a047e1c7b79bbb92e8d8cd87ec475375959",
+    "rtl/palim8087_cpu_first_word.sv": "9b95b73733dd0c0dff71797db4f404a69264c0d6c32189cbdb55cd3699ecbc4f",
+    "rtl/palim8087_cpu_pin_sampler.sv": "7c0540db4ccdedbfddc45c8dcd206e0ae33e64591e1a1fec88d24a6c21cc3aab",
+    "rtl/palim8087_cpu_tracker.sv": "4480aac2ccec4b68eb8fa104fe571a8942029bd454a69162ab49a6d16d5f4092",
+    "rtl/palim8087_cpu_tracking_slice.sv": "b5bd449feefb35201dd2c9740fe9e1cbb6263a97ec109fe55920e290d5f8e7eb",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_grs_add.sv": "90aefa1e6056d9f89ae06dfc7622dd2c44bbdf319323555fdd97f4a599e3d2be",
+    "rtl/palim8087_grs_shift.sv": "8ea0a56c0587868a1603415cca7f0b030ceeab51dd16633df3fa8513878f695e",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_arbiter.sv": "9bfae3102081f35141372d11c73c4407758a4f9101beeeba381656b6e4d51b13",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_memory_word_port.sv": "65c07038e30dea3e1d8625b335f78155d12bde8e08618787d043f45107876f56",
+    "rtl/palim8087_numeric_context_memory_slice.sv": "e9a33afd0bd62e13339e6d8c02c9ef296f589a1e8bfe83a59d814c67bbbf4a2e",
+    "rtl/palim8087_numeric_memory_slice.sv": "ccecaa3adf53a7731220b65e5f43b372cb166c17490b666530860de7cce26646",
+    "rtl/palim8087_numeric_slice.sv": "e67df8b66d48c446aef0ae28cde87288f9094a6a5b263cbc14a57ee1e32b5368",
+    "rtl/palim8087_operand_memory_transfer.sv": "2dbf41673e1e6b2126393cf813068f12f8402e905c865bebe68fcf2d67d3e4fa",
+    "rtl/palim8087_pin_burst_bridge.sv": "0a778dd6ac6c4e999e50d7402682817191935eb2f3b8c395a1e71d8fba2a7b03",
+    "rtl/palim8087_pin_odd_bridge.sv": "6abdffd50b35075b65de279a1eb7944cc56f95659c574532a422d563f580aa35",
+    "rtl/palim8087_pin_slice.sv": "93d3cc991def90ab1e75c4d8092b369be4d8664369134ae471b3a2d8ea65f7c8",
+    "rtl/palim8087_pin_word_bridge.sv": "7d901ae0fecc5f63b4aef6cc5e4d6af4d3f31819cc5c50d13432d45519b7ab5c",
+    "rtl/palim8087_pin_word_master.sv": "67e18b52230796c264d4580ee842c0ca04defc92f94a29f24811ed2d81db9085",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "0a38325ff5a8649d627809605f1446d0a54076d367777057341315a93e14f050",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_round_integer.sv": "44f71d5106a5608e9de66544fda62d052e07c00e7a1f73f3e02d2ee973295176",
+    "rtl/palim8087_rqgt.sv": "d7ff0cee6a27e4e48396a37225b2cea2769347d82e4bfad50bee7c29e0659336",
+    "rtl/palim8087_scale.sv": "5bf7a5fcaecb4aed46ed5b8190ad88cf7c78e505a07e859d6384474e012e4fea",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "889a72667f69a0cace482823f2c11bd38caf76670577a991fa12fd1631ef8e78",
+    "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+    "rtl/palim8087_temporary64.sv": "3d3e2dd1fe1417bb86a2a56fb1656f83e702b2dea308e34d2e4d005a763d695b",
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "rtl/palim8087_transfer_decode.sv": "acd6313f47eb213f6ac025b26e6c9393abbeeadbf430e1757150151799c8deef",
+    "sim/pin_cu_word_tb.sv": "4c677f74e436e4039a052a4914db9072b9eb132668b5908d0fd5a8be212fe58c",
+    "tools/check_cu_word_wait.py": "2da8f9a3e772595ffb82bec5e351a8ae696e16f240bedf427816977c49320af0",
+    "tools/check_pin_cadence.py": "875b22f36d27d9f9dea8cfb25636fd8baa28b7a39ace52599309c6b955e0dde4"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "qualification": "Own serialized frontend/pin CU word profile. Quiet, recorded masked flags, canonical pending, FLDCW unmask/remask/IEM and WAIT, aligned/odd/wrapped, READY and retirement pauses, held response, captured-word reuse and FNINIT/new FLD1. No native IRQ/B-snapshot/abort-edge or original latency qualification; no artificial minimum pulse/delay added."
+}

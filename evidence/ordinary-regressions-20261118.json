@@ -1,0 +1,56 @@
+{
+  "schema": "palim8087-ordinary-regressions-v1",
+  "passed": true,
+  "tested_rtl_revision": "145f795",
+  "native_8087": false,
+  "physical_board": false,
+  "tests": {
+    "arithmetic": {
+      "path": "<builds>\\palim8087-f2xm1-20261118\\build\\arithmetic-fpatan-gradual-default\\result.json",
+      "sha256": "8a1f0f4263825e5a3d515d805e99779024ae881bb112e7c388219d59158dd787",
+      "vectors": 21285,
+      "checks": 3471011
+    },
+    "lint": {
+      "path": "<builds>\\palim8087-f2xm1-20261118\\build\\lint-final-coprocessor\\result.json",
+      "sha256": "6e793ba6e3684027409a9823e96461549062ea3271aa2a72fc31dd95a91305a4",
+      "lint_cases": 71
+    },
+    "frstor": {
+      "path": "<builds>\\palim8087-f2xm1-20261118\\build\\frstor-current-default-pins\\result.json",
+      "sha256": "f722a745beb872db38b3884296490667bc92d03cc548cef8d195c34e41131bce",
+      "contract_revision": "25f632784b3ea6f1eb2511b8a1ba6e2312c2647e",
+      "mutants_rejected": 5,
+      "profiles": [
+        {
+          "checks": 1274580,
+          "admitted": 96,
+          "bounded_rejections": 136,
+          "CPU_8088": false,
+          "service_edges_per_CPU_CLK": 8
+        },
+        {
+          "checks": 1824340,
+          "admitted": 96,
+          "bounded_rejections": 136,
+          "CPU_8088": false,
+          "service_edges_per_CPU_CLK": 12
+        },
+        {
+          "checks": 2202880,
+          "admitted": 96,
+          "bounded_rejections": 136,
+          "CPU_8088": true,
+          "service_edges_per_CPU_CLK": 8
+        },
+        {
+          "checks": 3207168,
+          "admitted": 96,
+          "bounded_rejections": 136,
+          "CPU_8088": true,
+          "service_edges_per_CPU_CLK": 12
+        }
+      ]
+    }
+  }
+}

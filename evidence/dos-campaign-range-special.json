@@ -1,0 +1,878 @@
+{
+  "schema": "palim8087-dos-campaign-checkpoint-v1",
+  "date": "2026-10-29",
+  "base_commit": "da2cb12",
+  "suite_id": "AC513C8CB854B1FC",
+  "replaces_suite_id": "6CC104975E8CA37C",
+  "original_hardware": false,
+  "numerical_pass": null,
+  "clock_identification": false,
+  "dos_command_com_tested": false,
+  "source_sha256": {
+    "diagnostics/suite_runner.asm": "bd85ccd910035e9d77629721ad238e3caecf619e65631b8c9f3a12bc1d5d09f8",
+    "verification/probe_suite_cases.py": "5cbe317992b6b59a6cdd554942ca0915ffe21f4ed55e870b81fd791ff0aebd4c",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "tools/build_8087_suite.py": "5410d7f8eedb7e90db1daea7aac51b3d0416e71846ce324ce0895c34cad8e614",
+    "tools/analyze_8087_suite.py": "1da517f95067054a571e225e30aea076d40bf089dca6acd49b299942f10af5ed",
+    "tools/build_8087_probe.py": "6d7ff5cd36a9fc3a17a567fa89e9696b91ab7cb75b256b10905925ac89903cca",
+    "tools/analyze_8087_probe.py": "7334b502bd57661b606ed2fe045ca958f5485796d80c73e0487d699149a50e33",
+    "diagnostics/probe_bcd.asm": "c6315da8614a6f1c92bfa13335b325b28e5b80177d8789fe70eee6a06006b6c9",
+    "verification/store_reference.py": "a7511cf49c9fb5aa622401204a414730f4744897ace3fe79967a9838685c81fe",
+    "verification/arithmetic_reference.py": "3542c90ddb8e5e499b593d3188693d53c46154614bb2f23f517ad3442568ff64",
+    "verification/test_probe_analysis.py": "f62f4a065e6fc9ea5727d6e6acc941b8dc976ca9ae8dd6b32fbc919a841bf61d",
+    "verification/suite_dos_harness.py": "32555f4ee09c1b0bdda9136ec1929ff7083cc58c3aafc0f5b94c9f9c3aef4d45",
+    "verification/suite_batch_harness.py": "b4257d9c70ba43e04e63fe9ceb0c961f670b10e5d96dc333c9a11489f553e01f",
+    "tools/check_8087_suite.py": "885844c0839a978b078f795a5be3c9c1de00241a4e594f5073287835483f84ee",
+    "docs/diagnostic-suite.md": "22ef85eb2d2cc97badb85baf2e9b3facae76bde1b69e50bec3e4ad2dc6b3b159",
+    "LICENSE": "b2acff68393bed55796164c1e09f6b234c4a0ca775526dfb8057a32ae207a77c"
+  },
+  "nasm_sha256": "52b00344d54c5e79ec8b501351246acd3efe285e73ae712ad6f976ced53f49a6",
+  "ndisasm_sha256": "5789e415cc0a62b2211dd11c2bbd87225ce300ac45afb8e899f6dc8557bdcbbb",
+  "manifest_sha256": "3c8de75b59472557f2715616ee92f3757b798bbeccfb0873fbc64df612d38a09",
+  "zip_sha256": "571225884665cce3b47eb2d4811b83dc9ed2f9f9ce01913ffac5e2013adf91af",
+  "zip_bytes": 138509,
+  "dos_bytes": 683794,
+  "fits_720k_data_disk": true,
+  "allocated_720k_bytes": 714752,
+  "module_case_limit": 240,
+  "module_count": 61,
+  "expected_rows": 13909,
+  "all_prior_cases_preserved": true,
+  "new_case_count": 56,
+  "new_cases": [
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q4097-signs0-oldCC0"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q4097-signs0-oldCCF"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q4097-signs1-oldCC0"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q4097-signs1-oldCCF"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q4097-signs2-oldCC0"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q4097-signs2-oldCCF"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q4097-signs3-oldCC0"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q4097-signs3-oldCCF"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q4098-signs0-oldCC0"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q4098-signs0-oldCCF"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q4098-signs1-oldCC0"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q4098-signs1-oldCCF"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q4098-signs2-oldCC0"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q4098-signs2-oldCCF"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q4098-signs3-oldCC0"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q4098-signs3-oldCCF"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q65-signs0-oldCC0"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q65-signs0-oldCCF"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q65-signs1-oldCC0"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q65-signs1-oldCCF"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q65-signs2-oldCC0"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q65-signs2-oldCCF"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q65-signs3-oldCC0"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q65-signs3-oldCCF"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q66-signs0-oldCC0"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q66-signs0-oldCCF"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q66-signs1-oldCC0"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q66-signs1-oldCCF"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q66-signs2-oldCC0"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q66-signs2-oldCCF"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q66-signs3-oldCC0"
+    ],
+    [
+      "SPC",
+      "FPREM-quotient-erratum-q66-signs3-oldCCF"
+    ],
+    [
+      "SPC",
+      "FPREM-special-denormal-nan-CW03FC"
+    ],
+    [
+      "SPC",
+      "FPREM-special-denormal-nan-CW03FD"
+    ],
+    [
+      "SPC",
+      "FPREM-special-denormal-nan-CW03FE"
+    ],
+    [
+      "SPC",
+      "FPREM-special-denormal-nan-CW03FF"
+    ],
+    [
+      "SPC",
+      "FPREM-special-nan-denormal-CW03FC"
+    ],
+    [
+      "SPC",
+      "FPREM-special-nan-denormal-CW03FD"
+    ],
+    [
+      "SPC",
+      "FPREM-special-nan-denormal-CW03FE"
+    ],
+    [
+      "SPC",
+      "FPREM-special-nan-denormal-CW03FF"
+    ],
+    [
+      "SPC",
+      "FPREM-special-nan-negative-tie-CW03FC"
+    ],
+    [
+      "SPC",
+      "FPREM-special-nan-negative-tie-CW03FD"
+    ],
+    [
+      "SPC",
+      "FPREM-special-nan-negative-tie-CW03FE"
+    ],
+    [
+      "SPC",
+      "FPREM-special-nan-negative-tie-CW03FF"
+    ],
+    [
+      "SPC",
+      "FPREM-special-nan-negative-tie-reversed-CW03FC"
+    ],
+    [
+      "SPC",
+      "FPREM-special-nan-negative-tie-reversed-CW03FD"
+    ],
+    [
+      "SPC",
+      "FPREM-special-nan-negative-tie-reversed-CW03FE"
+    ],
+    [
+      "SPC",
+      "FPREM-special-nan-negative-tie-reversed-CW03FF"
+    ],
+    [
+      "SPC",
+      "FPREM-special-negative-zero-negative-infinite-modulus-CW03FC"
+    ],
+    [
+      "SPC",
+      "FPREM-special-negative-zero-negative-infinite-modulus-CW03FD"
+    ],
+    [
+      "SPC",
+      "FPREM-special-negative-zero-negative-infinite-modulus-CW03FE"
+    ],
+    [
+      "SPC",
+      "FPREM-special-negative-zero-negative-infinite-modulus-CW03FF"
+    ],
+    [
+      "SPC",
+      "FPREM-special-zero-infinite-modulus-CW03FC"
+    ],
+    [
+      "SPC",
+      "FPREM-special-zero-infinite-modulus-CW03FD"
+    ],
+    [
+      "SPC",
+      "FPREM-special-zero-infinite-modulus-CW03FE"
+    ],
+    [
+      "SPC",
+      "FPREM-special-zero-infinite-modulus-CW03FF"
+    ]
+  ],
+  "runner_check": {
+    "schema": "palim8087-suite-runner-check-v1",
+    "passed": true,
+    "synthetic_only": true,
+    "pointer_markers_checked": 28,
+    "original_hardware": false,
+    "numerical_oracle": false,
+    "all_fpu_instructions_intercepted": true,
+    "guard_delay_accelerated": true,
+    "batch_executed": false,
+    "batch_subset_model_checks": 67,
+    "unicorn_version": "2.1.4",
+    "unicorn_native_sha256": {
+      "lib\\unicorn.dll": "010d85dce84b8f6ffaec3d5420f1b5f7768f859eb831be574c7da23e656ee8f1"
+    },
+    "manifest_sha256": "3c8de75b59472557f2715616ee92f3757b798bbeccfb0873fbc64df612d38a09",
+    "modules": [
+      {
+        "tag": "CTL00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 2895,
+        "waits_intercepted": 2376,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 39168
+      },
+      {
+        "tag": "REG00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5187,
+        "waits_intercepted": 4464,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "REG01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4163,
+        "waits_intercepted": 3560,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 50736
+      },
+      {
+        "tag": "FMT00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4377,
+        "waits_intercepted": 3654,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 61288
+      },
+      {
+        "tag": "FMT01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 62960
+      },
+      {
+        "tag": "FMT02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 64040
+      },
+      {
+        "tag": "FMT03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 65416
+      },
+      {
+        "tag": "FMT04",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 63912
+      },
+      {
+        "tag": "FMT05",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 65712
+      },
+      {
+        "tag": "FMT06",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 66616
+      },
+      {
+        "tag": "FMT07",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 66616
+      },
+      {
+        "tag": "FMT08",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 41,
+        "waits_intercepted": 32,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 690
+      },
+      {
+        "tag": "ARI00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4200,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4140,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4176,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4164,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI04",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4152,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI05",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4188,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI06",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4140,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI07",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4200,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI08",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4140,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI09",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4176,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI10",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4164,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI11",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4152,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI12",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5715,
+        "waits_intercepted": 4704,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI13",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 7083,
+        "waits_intercepted": 5520,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI14",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 7083,
+        "waits_intercepted": 5520,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI15",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 7083,
+        "waits_intercepted": 5520,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI16",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 7083,
+        "waits_intercepted": 5520,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI17",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 2835,
+        "waits_intercepted": 2208,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 24424
+      },
+      {
+        "tag": "MEM00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "MEM01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "MEM02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "MEM03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 963,
+        "waits_intercepted": 816,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 12280
+      },
+      {
+        "tag": "CMP00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "CMP01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 2483,
+        "waits_intercepted": 2108,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 31508
+      },
+      {
+        "tag": "SPC00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4542,
+        "waits_intercepted": 3819,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4549,
+        "waits_intercepted": 3826,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4542,
+        "waits_intercepted": 3819,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4549,
+        "waits_intercepted": 3826,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC04",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4549,
+        "waits_intercepted": 3826,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC05",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4801,
+        "waits_intercepted": 4077,
+        "pending_exception_polls": 124,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC06",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 164,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC07",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5021,
+        "waits_intercepted": 4298,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC08",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5043,
+        "waits_intercepted": 4320,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC09",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5043,
+        "waits_intercepted": 4320,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC10",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5043,
+        "waits_intercepted": 4320,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC11",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5043,
+        "waits_intercepted": 4320,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC12",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4897,
+        "waits_intercepted": 4174,
+        "pending_exception_polls": 82,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC13",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 16843,
+        "waits_intercepted": 16240,
+        "pending_exception_polls": 11,
+        "expected_synthetic_timeouts": [],
+        "bytes": 61448
+      },
+      {
+        "tag": "SPC14",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5283,
+        "waits_intercepted": 4560,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 62776
+      },
+      {
+        "tag": "SPC15",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5283,
+        "waits_intercepted": 4560,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 62776
+      },
+      {
+        "tag": "SPC16",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5283,
+        "waits_intercepted": 4560,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 62776
+      },
+      {
+        "tag": "SPC17",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 332,
+        "waits_intercepted": 289,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 3790
+      },
+      {
+        "tag": "TRN00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4755,
+        "waits_intercepted": 4032,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "TRN01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4763,
+        "waits_intercepted": 4040,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "TRN02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 1195,
+        "waits_intercepted": 1012,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 15316
+      },
+      {
+        "tag": "EXC00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 1073,
+        "waits_intercepted": 907,
+        "pending_exception_polls": 37,
+        "expected_synthetic_timeouts": [],
+        "bytes": 13990
+      },
+      {
+        "tag": "ENV00",
+        "exit_code": 2,
+        "fpu_instructions_intercepted": 3969,
+        "waits_intercepted": 2465,
+        "pending_exception_polls": 28,
+        "expected_synthetic_timeouts": [
+          "3131",
+          "3132",
+          "3133",
+          "3134"
+        ],
+        "bytes": 48495
+      },
+      {
+        "tag": "TIM00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 3411,
+        "waits_intercepted": 3072,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 44664
+      },
+      {
+        "tag": "P87BCD",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 6971,
+        "waits_intercepted": 5896,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 65450
+      }
+    ],
+    "fault_checks": [
+      {
+        "injection": {
+          "absent": true
+        },
+        "exit_code": 1
+      },
+      {
+        "injection": {
+          "write_error": true
+        },
+        "exit_code": 3
+      },
+      {
+        "injection": {
+          "timeout_case": 5
+        },
+        "exit_code": 2
+      },
+      {
+        "rejected": "CRC"
+      },
+      {
+        "rejected": "duplicate"
+      },
+      {
+        "rejected": "missing"
+      },
+      {
+        "rejected": "suite-ID"
+      },
+      {
+        "rejected": "truncated-save"
+      }
+    ],
+    "rows": 13909
+  },
+  "runner_check_sha256": "77def20c98e0fe3dec59ea3c2b455ee26c6d010c1ab4a645e066b9097455721f"
+}

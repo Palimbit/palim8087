@@ -1,0 +1,28 @@
+{
+  "schema": "palim8087-pcs86-physical-capture-v1",
+  "date": "2026-12-16",
+  "suite_id": "2EA1ADBEBDDA5C77",
+  "modules": 464,
+  "rows": 57524,
+  "timeouts": 0,
+  "host": "Olivetti PCS 86, NEC V30, 10 MHz as stated by the owner",
+  "coprocessor": "Intel D8087-2 (8 MHz rated), lot L04111256 as read by the owner, mask (C) 1980",
+  "clock_note": "PIT samples agree with about 10 MHz if channel 0 is in mode 3 as the BIOS programs it; odd counter readings leave this open",
+  "transport": "RES1.ZIP was unreadable in 4 KiB of the result floppy. FMT11-FMT13 were copied again from the machine and match the CRC-32 values in its central directory. RES1.ZIP here is rebuilt from the same 116 texts.",
+  "manifest_sha256": "9ed2efbca8a8526207c1453b28d9ac41923bee572cd27aebcece526e968ac9b4",
+  "manifest_change": {
+    "date": "2026-12-29",
+    "change": "Three absolute build paths in the steps of the BCD module are now relative to the source checkout (build\\ready\\bcd\\source\\...). Nothing else changed: cases, binary hashes and suite id are the same.",
+    "original_manifest_sha256": "8dfdaea2e131abd20ecedfb92df04ff8ad32ea67ec1526827bb4f427e5f0c03e",
+    "original_manifest_xz_sha256": "a7c5893b5e80e5fe1d47e5b4d24f6264a8ec164d56b75b65200ce6a3fd30b810",
+    "note": "evidence/pcs86-floppy-compact-20261216.json keeps the original SHA-256, because it describes the disks as they were delivered."
+  },
+  "files": {
+    "manifest.json.xz": "fd8fcd17cff72eaef6c3f41499ac6e21783708430682702f6d6b847c289a4b52",
+    "R/RES1.ZIP": "2a9f5907deb7b22ccc803d2fc0e4f84d8460e4260714c0544e3b9cbefb2f7ed4",
+    "R/RES2.ZIP": "95b151f38340c63219f456fb0558cdcf41fff5fcfd9daaa8b99064c0fbad479f",
+    "R/RES3.ZIP": "99fc6c5809af7993125d4fee6cd1f33e1682a9877821bcfa979dc563ee52dabb",
+    "R/RES4.ZIP": "78510491a8f2785311ec3658849dcd3cba09289cd958476c4149cfdc9fdfb566",
+    "SUITE.ID": "63f9f69d3aa116a3b19c037c0ff0ce751253cd115e73841eb65933a8ce61c84e"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "kind": "isolated-virtual-port-fit",
+  "top": "palim8087_tangent_kernel",
+  "sources_sha256": {
+    "rtl/experimental/palim8087_tangent_kernel.sv": "bbda53cad384d5562d714cfc520d282cc49aee63eaa11cfd9b06ae98f341dfc6"
+  },
+  "runner_sha256": "e6c3969c7757412aeba19b8a1f3de8b2f644d4159e09b3af2c110968517a38e9",
+  "tool_sha256": "c675f7d5c08c16c55daafd9dc468316ae0d14710a78acbe2c6c92d60743cafa8",
+  "tool_version": "Quartus Prime Analysis & Synthesis\r\nVersion 21.1.0 Build 842 10/21/2021 SJ Lite Edition\r\nCopyright (C) 2021  Intel Corporation. All rights reserved.",
+  "constraint_service_mhz": 48,
+  "cases": [
+    {
+      "device": "EP4CE22F17C8",
+      "exit_code": 0,
+      "metrics": {
+        "Total logic elements": 10959,
+        "Total combinational functions": 10954,
+        "Total registers": 1625,
+        "Total memory bits": 0,
+        "Embedded Multiplier 9-bit elements": 0,
+        "Inferred M9K instances": 0
+      },
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": 10764,
+          "message": "Verilog HDL warning at palim8087_tangent_kernel.sv(82): converting signed shift amount to unsigned File: <repo>/build/sidi-tangent-q128-7d6fa46-20261029/EP4CE22F17C8/palim8087_tangent_kernel.sv Line: 82"
+        },
+        {
+          "severity": "Warning",
+          "code": 10764,
+          "message": "Verilog HDL warning at palim8087_tangent_kernel.sv(84): converting signed shift amount to unsigned File: <repo>/build/sidi-tangent-q128-7d6fa46-20261029/EP4CE22F17C8/palim8087_tangent_kernel.sv Line: 84"
+        },
+        {
+          "severity": "Warning",
+          "code": 10764,
+          "message": "Verilog HDL warning at palim8087_tangent_kernel.sv(86): converting signed shift amount to unsigned File: <repo>/build/sidi-tangent-q128-7d6fa46-20261029/EP4CE22F17C8/palim8087_tangent_kernel.sv Line: 86"
+        },
+        {
+          "severity": "Warning",
+          "code": 13024,
+          "message": "Output pins are stuck at VCC or GND"
+        }
+      ],
+      "synthesis_log_sha256": "96b5bb83b55fb322f08321eaf856d8ef07341aedd5a9f9e94853a1fec61078de",
+      "report_sha256": "d73d12e82c08a4e5ffcf694886dcb518a5f228eaaadba0a82df43d8da14441a4",
+      "qsf_sha256": "aa26745619500bd514fde7afa54afd690d227a6ff2ff651cc764ecee9e1c81b8",
+      "sdc_sha256": "483ebd2e8a916ffa42fdf6a5787e69e1991b66dc92bc2742b003c38c58b86409",
+      "fit_steps": [
+        {
+          "name": "fit",
+          "exit_code": 0,
+          "log_sha256": "9ca9fefeff419f3ac4d528f51a6ce6a50ad032c18483202a750f551e628040c1"
+        },
+        {
+          "name": "timing",
+          "exit_code": 0,
+          "log_sha256": "b680b8071b37909ec4643362732aa6b4f9c4ee6bc51fbd0322b0122b41ed7c06"
+        }
+      ],
+      "fit_metrics": {
+        "Total logic elements": 10968,
+        "Total registers": 1625,
+        "Total block memory bits": 0,
+        "M9Ks": 0,
+        "Embedded Multiplier 9-bit elements": 0
+      },
+      "fit_warnings": [
+        {
+          "severity": "Warning",
+          "code": 292013,
+          "message": "Feature LogicLock is only available with a valid subscription license. You can purchase a software subscription to gain full access to this feature."
+        },
+        {
+          "severity": "Warning",
+          "code": 15714,
+          "message": "Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details"
+        },
+        {
+          "severity": "Critical Warning",
+          "code": 169085,
+          "message": "No exact pin location assignment(s) for 1 pins of 1 total pins. For the list of pins please refer to the I/O Assignment Warnings table in the fitter report."
+        },
+        {
+          "severity": "Warning",
+          "code": 114001,
+          "message": "Time value \"20.833333 ns\" truncated to \"20.833 ns\""
+        },
+        {
+          "severity": "Warning",
+          "code": 114001,
+          "message": "Time value \"20.833333 ns\" truncated to \"20.833 ns\""
+        }
+      ],
+      "fitted_ram_clock_mode": null,
+      "timing_reports": {
+        "slow_setup": {
+          "model": "Slow 1200mV 85C Model",
+          "report_sha256": "4946160fac056ff3935eae627f8088e02033cc474430aae2571daf92103334b7"
+        },
+        "slow_hold": {
+          "model": "Slow 1200mV 85C Model",
+          "report_sha256": "14b374f4b5b7965a5a4235b94c94d67f16ea66b10c24db07aa33ad807ae20b65"
+        },
+        "fast_setup": {
+          "model": "Fast 1200mV 0C Model",
+          "report_sha256": "4afc5616e1e6fdf448e82f1be0b7794716c73b1e3d364a6b121ece274a08c957"
+        },
+        "fast_hold": {
+          "model": "Fast 1200mV 0C Model",
+          "report_sha256": "5762079bd6b67fa177e376b65bdf7f00fd3f8ea30896cf7cc3d62044b9134a4d"
+        }
+      },
+      "internal_slack_ns": {
+        "slow_setup": -23.484,
+        "slow_hold": 0.434,
+        "fast_setup": 1.308,
+        "fast_hold": 0.178
+      },
+      "internal_timing_passed": false,
+      "fit_report_sha256": "2b40bfd7b4a7c0f4b04a14e4a03cef152d270d22394142da59594e6737c1ca91",
+      "timing_recipe_sha256": "95437b433ee187c3dc2b4d3ac1578e3bbd205542626169fb7c67556b50ae2083"
+    }
+  ],
+  "passed": false,
+  "fitter": true,
+  "timing_qualified": false,
+  "board_tested": false,
+  "includes_arithmetic": false,
+  "includes_machine_core": false,
+  "includes_load_conversion": false,
+  "includes_load_sequencer": false,
+  "includes_experimental_tangent": true,
+  "numeric_FPTAN": false,
+  "note": "Virtual data ports; E55 is a resource comparison, not a supported board."
+}

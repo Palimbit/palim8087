@@ -1,0 +1,77 @@
+{
+  "schema": "palim8087-f2xm1-j14-fdiv-controls-v1",
+  "passed": true,
+  "metadata_checks": 12,
+  "assets": {
+    "listing": {
+      "url": "https://raw.githubusercontent.com/a-mcego/granite/58a1c5a0edba10a63124359a85ad2cb77eee7b35/tools/8087mc/bin/8087mc_out.txt",
+      "bytes": 101452,
+      "sha256": "74fc33b8d01e1fc00fdc2f37256fd3383337e5f18dacce34ae86af6deeb0c088",
+      "retained": false
+    },
+    "documentation": {
+      "url": "https://raw.githubusercontent.com/a-mcego/granite/745f0a9c6d4fdfc1b5d6c41b6ae0d2a98a4be03d/tools/8087mc/bin/8087.md",
+      "bytes": 7489,
+      "sha256": "b3e2cbb165d3aab8d15d7b7a32f9c98edb34f1db3d55354ce4141cb9b8f1ad52",
+      "retained": false
+    }
+  },
+  "current_main_content": {
+    "listing": {
+      "url": "https://raw.githubusercontent.com/a-mcego/granite/main/tools/8087mc/bin/8087mc_out.txt",
+      "sha256": "74fc33b8d01e1fc00fdc2f37256fd3383337e5f18dacce34ae86af6deeb0c088",
+      "bytes": 101452,
+      "matches_pinned_content": true,
+      "retained": false,
+      "latest_commit_not_claimed": true
+    },
+    "documentation": {
+      "url": "https://raw.githubusercontent.com/a-mcego/granite/main/tools/8087mc/bin/8087.md",
+      "sha256": "b3e2cbb165d3aab8d15d7b7a32f9c98edb34f1db3d55354ce4141cb9b8f1ad52",
+      "bytes": 7489,
+      "matches_pinned_content": true,
+      "retained": false,
+      "latest_commit_not_claimed": true
+    }
+  },
+  "consulted_windows": {
+    "FDIV": [
+      410,
+      438
+    ],
+    "J14": [
+      859,
+      867
+    ]
+  },
+  "global_search_scope": "Exact control equality and counts across the pinned words; no other routine bodies inspected.",
+  "findings": {
+    "entry_controls_identical": false,
+    "entry_control_hamming_distance": 2,
+    "J14_entry_control_occurrences": 1,
+    "shared_control_occurrences": 7,
+    "shared_control_order_relative_to_subtract_differs": true,
+    "explicit_precision_helper_calls": {
+      "FDIV": 1,
+      "J14": 0
+    },
+    "explicit_exponent_write_in_FDIV": true,
+    "explicit_exponent_write_in_J14": false,
+    "quotient_destination_selectors_differ": true
+  },
+  "complete_FDIV_J14_equivalence_established": false,
+  "opaque_control_semantics_qualified": false,
+  "precision_latency_scale_qualified": false,
+  "inference": "J14 cannot be assigned the complete FDIV contract solely from a quotient read or a shared control. Explicit differences require a separate nanomachine/rounding-state contract; their numeric effects remain unknown.",
+  "native_capture": false,
+  "RTL_changed": false,
+  "new_numeric_profile_selected": false,
+  "original_listing_or_ROM_retained": false,
+  "translated_microprogram_distributed": false,
+  "third_party_decoder_read": false,
+  "rights": "Granite GPL-3.0 repository, original Intel ROM rights separate/unknown. Aggregate factual metadata only retained; exposure acknowledged, no unexposed clean-room claim.",
+  "source_git_lf_sha256": {
+    "tools/audit_f2xm1_j14_fdiv_controls.py": "608d2a1c554b82ceccd08ce3707ef443af3f0b3c8e873c3cdf0435145dc870d0",
+    "tools/audit_f2xm1_grs_controls.py": "6e288f14b42129eb424837dbc8d051d6f8c9311866e4af3212c6a257762d4444"
+  }
+}

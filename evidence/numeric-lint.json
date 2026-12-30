@@ -1,0 +1,47 @@
+{
+  "sources_sha256": {
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "07cad278ab29d9bf5acd4e97f9288abc752cb43ab0d217e1f9d9f9953d37c696",
+    "rtl/palim8087_control_state.sv": "ed3cfdf87c224f5b5aeca949a7f0c7c88d9ccf0b3c9c74b36ec7395afaa23db1",
+    "rtl/palim8087_load_convert.sv": "d6e993bb2fed1a05853b10894b572ef78db404aa668fbac52e77a4f112f0a854",
+    "rtl/palim8087_load_decode.sv": "2cbbfa57f658701bf10b849d02900cc5e4bc25fc84608311dfa1663ba9b5789f",
+    "rtl/palim8087_numeric_slice.sv": "e611c9aeeb8f415e0f1879695509b23de4814cbac6f2cea70997a30979430505",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_serial_control_slice.sv": "e1f7af8fb08f502a911dd41d3d34664975aa04d0354b6476012d656b8f718a98",
+    "rtl/palim8087_serial_register_file.sv": "6f3971de10947e33b883409c5330cad2405fd0e9e280fefeb006d9bac849863e"
+  },
+  "runner_sha256": "3465d88d263b3aa1f38359927eefd2a6ba88a330dfcb1fa5f41a7db88aed7421",
+  "tool_sha256": "8987e8fbc4c0e884e4df18bc716c4bfced2973f84ff124ba63f1a747e8191c10",
+  "steps": [
+    {
+      "case": "control_slice",
+      "exit_code": 0,
+      "log_sha256": "c895796e8d2266f32f2ed08f458aaae9e2ffa7be7cebe6c36faef8adc6fd2e12"
+    },
+    {
+      "case": "serial_register_file",
+      "exit_code": 0,
+      "log_sha256": "a7ba67cd71b54681125aef7e27df8cb7668f30531600a8c3b138692dddbc8666"
+    },
+    {
+      "case": "serial_control_slice",
+      "exit_code": 0,
+      "log_sha256": "84101f4ef0dd91d18d9332b91988ba63cda9a39e1f11380f4267c152238dca46"
+    },
+    {
+      "case": "load_convert",
+      "exit_code": 0,
+      "log_sha256": "2eb65d96fdd3768a5b93040cfc743b51a861818bac75c88df235ca34c55a17d7"
+    },
+    {
+      "case": "numeric_slice",
+      "exit_code": 0,
+      "log_sha256": "ea80f5efd3271b9fcc2cd7fd1c38cfbd72701211b47efc20ec80270737424f71"
+    }
+  ],
+  "passed": true,
+  "note": "One local UNUSEDPARAM waiver: RAM_STYLE is consumed by Quartus synthesis attributes.",
+  "date": "2026-10-27",
+  "schema": "palim8087-validation-v1",
+  "local_run": "numeric-limb-lint-r1"
+}

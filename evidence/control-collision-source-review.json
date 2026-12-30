@@ -1,0 +1,37 @@
+{
+  "schema": "palim8087-control-collision-source-review-v1",
+  "date": "2026-11-04",
+  "source": {
+    "id": "intel-iapx-users-manual-1981-transcription",
+    "author": "Intel Corporation",
+    "title": "iAPX 86, 88 Users Manual, August 1981",
+    "url": "https://manuals.plus/m/4f47d7ff57d4906deb323c86d1672e0670c9e45e7570680c5282bcc4fba27c90",
+    "edition": "August 1981; AFN01300C1 displayed in transcribed title pages",
+    "custody": "link-only manufacturer transcription, not locally preserved original",
+    "distribution": "restricted",
+    "sha256": null,
+    "sections": [
+      "S-23 synchronization",
+      "S-39 processor control/INIT"
+    ]
+  },
+  "manufacturer_constraints": [
+    "CPU executes WAIT; it must not pause coprocessor service",
+    "Numeric operation remains BUSY until its synchronized work is done",
+    "INIT can preempt and preserves fetch synchronization; source warns of bus abort without providing its per-pin edges"
+  ],
+  "project_observation": "Pinned prior frontend can drive BUSY=0 while a long numeric operand fetch is in progress; exact final bench detects that WAIT failure.",
+  "inferred_implementation": "Include pending numeric operand fetch/issue in frontend BUSY and status B; no new per-clock instruction latency or CU-only/context BUSY rule.",
+  "unqualified": [
+    "Precise FNINIT truncation/READY/release edges; existing conservative announced-cycle completion retained",
+    "Original wait/interrupt polling/handler timing, arbitrary service ratios, simultaneous priority and analog apertures",
+    "Quiet CU/context BUSY schedules and no-wait CU overlap beyond the implemented INIT path"
+  ],
+  "failed_original_link": {
+    "url": "https://ethw.org/w/images/2/2f/Intel_8086_family_users_numeric_supp.pdf",
+    "result": "404, no original acquired"
+  },
+  "phase_reference": "evidence/pin-bus-source-intake.json",
+  "native_hardware_executed": false,
+  "excluded_source_used": false
+}

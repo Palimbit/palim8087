@@ -1,0 +1,121 @@
+{
+  "schema": "palim8087-f2xm1-software-words-rtl-v1",
+  "passed": true,
+  "vectors": 6580,
+  "unique_observed": 5077,
+  "pc24_observed_arguments": 977,
+  "checks": 1222096,
+  "init_stages": 12,
+  "pc3_rc0_observations": {
+    "archived": 2322,
+    "new-neighbors": 554,
+    "stratified": 965,
+    "fresh-rc0": 1242
+  },
+  "control_capture_comparisons": {
+    "(0, True)": 1242,
+    "(1, True)": 1242,
+    "(2, True)": 1242,
+    "(3, True)": 1242
+  },
+  "rtl_compared_control_word": "03FF",
+  "pc24_enable_tested": true,
+  "native_capture": false,
+  "original_timing": false,
+  "default_isa_changed": false,
+  "sources_sha256": {
+    "rtl/experimental/palim8087_exponential_reduce.sv": "36d381f20e2543c671b410ae56977adb3ce811db8fee4bb0058d8cb5abcb71c4",
+    "rtl/experimental/palim8087_f2xm1_software_words.sv": "47983b2a3dce3c357ff5bb90665a1c5dd6e484aa810a7ec891563d34dbbd22f2",
+    "sim/f2xm1_software_words_tb.sv": "cad68ac2fe670ee8fcca436c45bdb83fbc1aaefeb9ddf0bebc3d665a57a28bee",
+    "tools/audit_e8087_objects.py": "505fdb85f25db4866b8559118b3aad869f87edbb43f6664e0f7f8b7f68ab2b47",
+    "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e",
+    "tools/check_f2xm1_division_order.py": "58a5a954544810d2a9dbb8c03eaf07eccfb15cc03259d3893c48dcbf45f71649",
+    "tools/check_f2xm1_factor_transfers.py": "76f6443b958965b678e82474881f92c9cf1a936572a52fc825b5a331e1127171",
+    "tools/check_f2xm1_neighborhood.py": "f5449160178833d8b3ea68cb498ff8939b595a0329f9fd350e42e50d70a37359",
+    "tools/check_f2xm1_software_words.py": "bb36f8ac17052c817b3f56ea41930521dd2577bf5ee1c77f0722d19564ea3792",
+    "tools/inspect_omf16.py": "cd41415a62717aca789fab3204d3c2e2b01303362e9dc8c95269912d76642063",
+    "tools/link_omf16.py": "4b0b6aeabb368fdaa1a734b823a52c5edec6bc6782c038651bba4d2c370a7687",
+    "tools/probe_f2xm1_neighborhood.py": "61c077f9accb46600c33eca2231827c16daef8b0450bf371903ad1cdc6851b5f",
+    "tools/probe_f2xm1_reduced_software.py": "f7613c28f1df050baa8c45121cae80aabcb41912ebd3b9ce966894de7bc2bb55",
+    "tools/probe_f2xm1_reference.py": "a7e0499d3c069ac983d8097f5e30f2ff129c12c97ac365af16412f2a38f83a95",
+    "tools/probe_f2xm1_residual_pairs.py": "400f85db03c30d8942a22e6052a47f71afa07fbb0738f4d7242e8eaa49a7cbd7",
+    "tools/probe_f2xm1_short_product.py": "69a94b408cedeb23d422ff46ae6d46f5ee1a1e529bb0f5f7f5ce9b100ef5c18b",
+    "tools/probe_f2xm1_software_words.py": "ddc8801b9aa5705a30257559c0bd6758c3cdccc3f12faea577f7803ead685ab9",
+    "tools/probe_fptan_precision.py": "15d728d439a534d3643378e10ec1f37c08fde91112f2305acb331fc54159f317",
+    "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+    "verification/constant_reference.py": "e79aa645f36699096fa103bdae8148265c51cdf89614860dcc7568072c7ea510",
+    "verification/cordic_reduce_reference.py": "dfbff03db525b21aa4ff0155d2ea658434acfb8c4df2e56c5065da153f5c03fd",
+    "verification/f2xm1_reciprocal_seed_reference.py": "b4607415b7dd5f082872d7e4127563f6109aac629929ecbb025519ea8dfd7ed9",
+    "verification/f2xm1_reconstruction_reference.py": "cf6e51617c5b7b9aaa6d33e8b1f4f0f01f5c3b556609394d73261aca8ddcfc9d",
+    "verification/f2xm1_reconstruction_words_reference.py": "1a146557b28aaa4efa1275cbfb47778543abec1c14e8c233e8b5cf0f65a8a06b",
+    "verification/f2xm1_reduced_software_reference.py": "7272140939b021a1dce0c5a2207d86ba7562ee1c52227872a13d2652cee8b200",
+    "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+    "verification/f2xm1_residual_pair_reference.py": "dd323ffd58c0b26dfaff7e7167935b999141fa9c85eb12540a33c9b8897033ba",
+    "verification/f2xm1_seed_constraints.py": "c3b9d255b1bf1bc04ef9145a23942a10f1d861144220686cd8bb1ae6045e7282",
+    "verification/f2xm1_short_product_reference.py": "fa5a54ecdb413c755be7fd52438e6be3121d9727250c22763a542927d4295c6e",
+    "verification/f2xm1_software_words_reference.py": "37cfa3be959f04af54614c1cc01cc01bc06135bda3059ef7e34f74494d11abe2",
+    "verification/fptan_constant_isolation_reference.py": "ea17c1ed995c5d4d0ac05f0bdb0c78d74ff817d80cbc847a7356ea57ae32c305",
+    "verification/fptan_reconstruction_reference.py": "21189414f366ac6c4a4fd53ff65f6a04950c1521c006acdfd6e1ea780059e83b",
+    "verification/fptan_software_candidate_reference.py": "780933b2cf0c9c7810fc7564ff4fa5d0e56b528f3ad32492ecd622f474c3a605",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+    "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd"
+  },
+  "fixture_sha256": "c066496f3160cc94d42d24a617ff7b6ad1e14c170fe03fef6bd7c58ab3b8a611",
+  "inputs_sha256": {
+    "<repo>\\evidence\\f2xm1-precision-domain.json": "13086c702ad448a23424b1bd5852e9d9ff8344882bf27181ac47296c44ef8b87",
+    "<repo>\\evidence\\f2xm1-quadratic32-followup.json": "916199c6840676b40a488eed73139f5eccf0b26b1dfac5ee10ef32efe19f9e6f",
+    "<repo>\\evidence\\f2xm1-reconstruction-observations.json": "fb944d2d34d7487e81829c2b39e0e2ee9c49bbd269c1ad2b902471974b266a1a",
+    "<repo>\\evidence\\f2xm1-reconstruction-words-followup.json": "5dd7e180711e3d9b5943d4a4a12c1139fc66c3413a98ca3b1df584b53521cd66",
+    "<repo>\\evidence\\f2xm1-reference.json": "8ade9b98861af4e04ebda6f287b8ce65424a5e60bb376596361a8fe32915fecc",
+    "<repo>\\evidence\\f2xm1-seed-alias-capture.json": "77a1d121bc06e66eef3a34e1f71ae50cb6935771359848d87a6c84584a8c5099",
+    "<repo>\\evidence\\f2xm1-seed-followup.json": "30cd5459bc7ce36e7ea0b3f97c641d15cd5fdb1cde3700d926f9ba9db6ba7f49",
+    "<repo>\\evidence\\f2xm1-short-product-followup.json": "7e25519cb28f0605ee2835448780835074c622bbc26c40f835fcd324f0295e0f",
+    "<builds>\\palim8087-f2xm1-20261118\\build\\f2xm1-reduced-final\\result.json": "b75ba48fe9b6fc8165a476a6ff42ce49f02f5bd807d53fa75b426394ae7ba598",
+    "<builds>\\palim8087-f2xm1-20261118\\build\\neighborhood-final\\result.json": "1c7fc8be0c7067a6ac92ffc2f26533f822aae06ffba5879f951fde8c0c01cfbc",
+    "<builds>\\palim8087-f2xm1-20261118\\build\\software-words-holdout\\result.json": "396524aba4e1537d2dd5a09504213f3f292ce86a6aae0a6e70476af2082b6025",
+    "<builds>\\palim8087-f2xm1-20261118\\build\\validation-final\\result.json": "de8666aace9de2d0ce325e414054c17cf32c005c91eca161daab1ed9d0e3a311"
+  },
+  "lint": {
+    "command": [
+      "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+      "--lint-only",
+      "-Wall",
+      "--top-module",
+      "palim8087_f2xm1_software_words",
+      "-GENABLE_PC24=1'b1",
+      "<builds>\\palim8087-f2xm1-20261118\\build\\f2xm1-pc24-producer\\source\\rtl\\experimental\\palim8087_f2xm1_software_words.sv",
+      "<builds>\\palim8087-f2xm1-20261118\\build\\f2xm1-pc24-producer\\source\\rtl\\experimental\\palim8087_exponential_reduce.sv"
+    ],
+    "log_sha256": "4e38053142bc9ad9c2808d6d485f308ce004eb19cd0225703e62b457f124244f",
+    "exit_code": 0
+  },
+  "compile": {
+    "command": [
+      "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+      "-g2012",
+      "-Wall",
+      "-s",
+      "f2xm1_software_words_tb",
+      "-Pf2xm1_software_words_tb.ENABLE_PC24=1",
+      "-o",
+      "<builds>\\palim8087-f2xm1-20261118\\build\\f2xm1-pc24-producer\\sim.vvp",
+      "<builds>\\palim8087-f2xm1-20261118\\build\\f2xm1-pc24-producer\\source\\rtl\\experimental\\palim8087_f2xm1_software_words.sv",
+      "<builds>\\palim8087-f2xm1-20261118\\build\\f2xm1-pc24-producer\\source\\rtl\\experimental\\palim8087_exponential_reduce.sv",
+      "<builds>\\palim8087-f2xm1-20261118\\build\\f2xm1-pc24-producer\\source\\sim\\f2xm1_software_words_tb.sv"
+    ],
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "exit_code": 0
+  },
+  "simulate": {
+    "command": [
+      "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+      "<builds>\\palim8087-f2xm1-20261118\\build\\f2xm1-pc24-producer\\sim.vvp",
+      "+vectors=<builds>\\palim8087-f2xm1-20261118\\build\\f2xm1-pc24-producer\\vectors.hex",
+      "+count=6580"
+    ],
+    "log_sha256": "aa6f9bfb248f7199f0793945d53caabbf608c7259a35ff976cff8302e772771d",
+    "exit_code": 0
+  }
+}

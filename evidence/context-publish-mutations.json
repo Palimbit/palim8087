@@ -1,0 +1,63 @@
+{
+  "schema": "palim8087-context-publication-mutation-v1",
+  "base_commit": "1dd7c9e",
+  "original_hardware": false,
+  "passed": true,
+  "mutations": [
+    {
+      "name": "partial-physical-tags",
+      "source": "rtl/palim8087_serial_register_file.sv",
+      "replace": "tag_word<=context_tags;",
+      "with_text": "tag_word[1:0]<=context_tags[1:0];",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "e13feaed827b06b9647d3ab9fd5fb8b856070e258f4bc17214f8a6f2f0830a14",
+      "log_sha256": "e36a67969b45b719215d568b80fa9b6950f62cd34ecdddf630a81255aca5cf46",
+      "failure": "FATAL: sim\\context_publish_tb.sv:40: TOP and all physical tags in same edge (check 83)"
+    },
+    {
+      "name": "stale-control",
+      "source": "rtl/palim8087_control_state.sv",
+      "replace": "control_word<=operand_word;",
+      "with_text": "control_word<=control_word;",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "14807374a3cf79f3461ee24023caedf8714cde6e972fff110b377ffc8a2cf06d",
+      "log_sha256": "452e71d92f2b08a5b6fa6ab0f9dc2e594ddcfc1e578d0054a91f9d50b5928752",
+      "failure": "FATAL: sim\\context_publish_tb.sv:40: CW/SW publication in one edge (check 2622162)"
+    },
+    {
+      "name": "bypass-admission",
+      "source": "rtl/palim8087_serial_control_slice.sv",
+      "replace": "context_restore_ready && context_restore_supported;",
+      "with_text": "context_restore_ready;",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "0ea2f77b6feb4a13812c067db9e5e5609a873816d916dc9e291f711e82d53174",
+      "log_sha256": "f7dbb4d86bc5bd2d43da1c949aefd7bc8a62179a556fd5d58fc5b34155d42ed2",
+      "failure": "FATAL: sim\\context_publish_tb.sv:40: rejected image changes no architectural field (check 2949847)"
+    },
+    {
+      "name": "ignore-pending-reply",
+      "source": "rtl/palim8087_serial_control_slice.sv",
+      "replace": "&& !payload_response_valid;",
+      "with_text": ";",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "99cc6bdcc6d5671e9de12c173d050f751033b8c5283ccb5612f858636ec9500b",
+      "log_sha256": "302887298d7eb1c31226191a1dd948f8718248854ecc410055e77a7a3d0bcfd5",
+      "failure": "FATAL: sim\\context_publish_tb.sv:40: pending payload reply blocks restore (check 3085287)"
+    }
+  ],
+  "sources_sha256": {
+    "rtl/palim8087_serial_control_slice.sv": "b927c17a0f4778b01f8e063fc4710d3874d5dd42827ec0cb5833fc65f18a2184",
+    "rtl/palim8087_control_state.sv": "b3eea8c1fb4a5a523376835f0b95b1d32eca74a1434a00bba7182dbad7bc4e8d",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "sim/context_publish_tb.sv": "b6988ef76cd1004f577ce18fa0d19ed78fdae08ed7b91e2b51146ac34f79f69c"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "passed": true,
+  "schema": "palim8087-unnormal-dominant-stress-v1",
+  "base_commit": "0a72e44a2fccc551c7aeaf303795f78476092b14",
+  "legacy_normal_oracle_commit": "9e27656f00e4fc5c92a0fd006a92e49e754161f0",
+  "legacy_normal_oracle_sha256": "234da65c2312f3436c7ee1136e5fe9794c924036bec4e8742f59dcc00a17225f",
+  "statistics": {
+    "groups": 8192,
+    "requests": 49152,
+    "admitted": 1577,
+    "rejected": 6615,
+    "dense_targets": 6566,
+    "normal_B": 1601,
+    "unnormal_B": 6591,
+    "lower_raw_exponent_B": 3276,
+    "PC": {
+      "0": 2731,
+      "2": 2731,
+      "3": 2730
+    }
+  },
+  "steps": [
+    {
+      "name": "current",
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "b9235ed0aa1589368534dee0df4bc0457800a863a7d77396ca5b29484342d526",
+      "compile_log_sha256": "e11579a98eddb0641d70316c580264aea85214f7d02913457835f38d2148e130",
+      "checks": 2265219,
+      "cases": 49152
+    },
+    {
+      "name": "stale-mode",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "e8b490786b712a17e93329ff664e3788d404354e5f960e2cb780fc40100b06c4",
+      "compile_log_sha256": "e11579a98eddb0641d70316c580264aea85214f7d02913457835f38d2148e130",
+      "failure": "FATAL: <builds>\\palim8087-decoder-control-20261118\\build\\dense-c\\stress_tb.sv:30: exact rational rounded payload vector 1 op 0 check 98 got=00000000000000000000 expected=3fff8000000000000000"
+    },
+    {
+      "name": "lose-restore-tail",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "3d528b36d9bb4e70deac8083888d4f2074acf33b3a2e6215c1ab56be2006aee2",
+      "compile_log_sha256": "e11579a98eddb0641d70316c580264aea85214f7d02913457835f38d2148e130",
+      "failure": "FATAL: <builds>\\palim8087-decoder-control-20261118\\build\\dense-c\\stress_tb.sv:30: exact rational rounded payload vector 48 op 1 check 2218 got=4008007db012a9615d8e expected=00000000000000000000"
+    },
+    {
+      "name": "wrong-dominant",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "8a005151cc08b516055d6a0fa4976b6bfea00316c95c19d21d80b6910bb47176",
+      "compile_log_sha256": "e11579a98eddb0641d70316c580264aea85214f7d02913457835f38d2148e130",
+      "failure": "FATAL: <builds>\\palim8087-decoder-control-20261118\\build\\dense-c\\stress_tb.sv:30: exact rational rounded payload vector 168 op 0 check 7806 got=c01b0000000b3f711800 expected=00000000000000000000"
+    },
+    {
+      "name": "live-leading",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "308e9f94ed329e29046c4dd697153da566a293ea688fd9fd72de2cc496552fd5",
+      "compile_log_sha256": "e11579a98eddb0641d70316c580264aea85214f7d02913457835f38d2148e130",
+      "failure": "FATAL: <builds>\\palim8087-decoder-control-20261118\\build\\dense-c\\stress_tb.sv:30: exact rational rounded payload vector 1 op 0 check 99 got=3fe78000000000000000 expected=3fff8000000000000000"
+    },
+    {
+      "name": "live-normalization",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "5c994f2fb0114365cbc973a850735d566063b88304a406f581a6f7d4ace392d2",
+      "compile_log_sha256": "e11579a98eddb0641d70316c580264aea85214f7d02913457835f38d2148e130",
+      "failure": "FATAL: <builds>\\palim8087-decoder-control-20261118\\build\\dense-c\\stress_tb.sv:30: exact rational rounded payload vector 12 op 0 check 568 got=0004145a8149535acea4 expected=000422f07c2405ef940f"
+    },
+    {
+      "name": "live-operation",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "f861e3fa8c4ce2b8bfbcfa8309cf910df62e302c2a7ae70d8b21ee2e69b2d65e",
+      "compile_log_sha256": "e11579a98eddb0641d70316c580264aea85214f7d02913457835f38d2148e130",
+      "failure": "FATAL: <builds>\\palim8087-decoder-control-20261118\\build\\dense-c\\stress_tb.sv:30: exact rational rounded payload vector 66 op 1 check 3081 got=000c0011b9c1a2d95faa expected=00000000000000000000"
+    }
+  ],
+  "new_path_state_cancellations": 10,
+  "new_path_held_completion_cancellations": 1,
+  "same_edge_new_to_normal_handoffs": 1,
+  "mutants_rejected": 6,
+  "preparation_pauses": 4,
+  "derived_bench_sha256": "5eecb8208c1aef847891d3b30536af0a524b1626b2b6a2618ecc38c2c66cbd1c",
+  "fixtures_sha256": {
+    "stress.hex": "13ddf076101be187adb433ca1bd9fca65bab93f9aea34e3da27a88e4af6a5319"
+  },
+  "source_git_lf_sha256": {
+    "rtl/palim8087_arithmetic.sv": "0667dac7f9154a8bc516c90d010e5f6bac2d885a56ca7115082e29a88c94ceb4",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "sim/arithmetic_tb.sv": "30baca3aee15a236b6da5fabbcf63c4de497efc9e9f8229d1480e17238869f6e",
+    "tools/check_unnormal_dominant_stress.py": "335309ba5644c65b867a643faecedfd02596c055aea2f0472688585d8840f38b",
+    "verification/unnormal_dominant_stress_reference.py": "2a55aac74068ffb0b6813a4f8b950cc2c1bb9ee1d2f7a125ade04e665b8958c8",
+    "verification/unnormal_dominant_reference.py": "4ddae90c97432d42b871d321107291773156ff679a9534a726f60ccd8d017d79",
+    "verification/unnormal_dominant_observations.py": "d08ff5aa65235f24692647fb6599d410b20dcd1b098836ce57ba42358752a2bb",
+    "verification/arithmetic_reference.py": "2e08e24da023e2f162db0322c4da6af2b1bfde6ea0b52d0d75a6835551967db2",
+    "verification/unnormal_add_reference.py": "60a622e594fce1109917e86fe32126d7eb74f267f2c5af45bc54a086e2665f27",
+    "verification/memory_reference.py": "4af373e76bfc4542007e6eb4f8fe802389c521f851c5732584b0734fcb5c7885",
+    "verification/compare_reference.py": "3a778a181e7d75214612d6997fb7fe81d9191ed96b30a8b4ee1b001ad0a08ef5",
+    "verification/special_reference.py": "e17a6e955c1f1d7b232cb779dece8097a94cfb4aaddc381a0e59c7bae2d635bb",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/scale_nan_remainder_c2_reference.py": "cffbd55b4193b43b9c391b0475e80e4460611a2a4052d7298cda42f2f4b77389",
+    "verification/context_reference.py": "98ee1784535289fb5585c021bfe615c76729604d993198a045c43f486ee6b8a2",
+    "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "hardware_executed": false,
+  "numerical_oracle": "Own exact Fraction for new raw-grid domain; frozen prior project model for interleaved old paths",
+  "qualification": "Deterministic dense fractions/carries/cancellation and exponent/PC/RC/mask variation; six request types interleaved without INIT, poisoned live inputs, pauses/held responses. Directed new ALIGN/ADD/NORMALIZE/RANGE/ROUND/RESTORE and held-completion INIT cancellation with normal recovery; same-edge successor acceptance. Not chip timing, hardware or FPGA fit."
+}

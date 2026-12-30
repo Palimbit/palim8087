@@ -1,0 +1,194 @@
+{
+  "schema": "palim8087-transcendental-boundaries-verification-v1",
+  "base": "f921c01",
+  "passed": true,
+  "native_capture": false,
+  "board_tested": false,
+  "default_enabled": false,
+  "reports": {
+    "fpatan-sequencer": {
+      "path": "<builds>\\palim8087-transcendental-boundaries-20261119\\build\\fpatan-sequencer\\result.json",
+      "sha256": "557863830d41302e4664bc1e46c66081dfa3631709c8bc58330f699b430d90f3"
+    },
+    "fyl2x-sequencer": {
+      "path": "<builds>\\palim8087-transcendental-boundaries-20261119\\build\\fyl2x-sequencer\\result.json",
+      "sha256": "eb221bcd8262ad42c5d086afdbb3d7d4af56de02913dc5495cae782d0a182e19"
+    },
+    "fyl2x-unit": {
+      "path": "<builds>\\palim8087-transcendental-boundaries-20261119\\build\\fyl2x-unit\\result.json",
+      "sha256": "fc96334849009f75929bb3400b2d96cce3cd957f8c0e6978e064ead0be970d8e"
+    },
+    "ordinary-arithmetic": {
+      "path": "<builds>\\palim8087-transcendental-boundaries-20261119\\build\\ordinary-arithmetic\\result.json",
+      "sha256": "f62533404aea9563534e9e233111613ef8b1f14f3974b47aa0f7d5105ec35f58"
+    },
+    "pins": {
+      "path": "<builds>\\palim8087-transcendental-boundaries-20261119\\build\\pins\\result.json",
+      "sha256": "8eab1dbddfb6217e3ecb4aa62b7063a4b9d3aea8d8845ca882ce3b3154179786"
+    },
+    "mister-48": {
+      "path": "<builds>\\palim8087-transcendental-boundaries-20261119\\build\\mister-48\\result.json",
+      "sha256": "971821f45f95029ab4830aef5f93d886f51c6a63dc8e7987378e494ce64eeecc"
+    },
+    "mister-50": {
+      "path": "<builds>\\palim8087-transcendental-boundaries-20261119\\build\\mister-50\\result.json",
+      "sha256": "2de5f8b0e714e407f0b6b1d9c3346d08e8e05511f9eb58b1f140db27808e302d"
+    },
+    "FPATAN gradation": {
+      "path": "<builds>\\palim8087-fpatan-masked-zero-20261119\\build\\software-boundaries\\result.json",
+      "sha256": "e9cdf6de8035a4d27c380199a91f0f9091a449122125151d367d1de653efcba1",
+      "summary": {
+        "exact-tie-agree": 448,
+        "near-one-agree": 1487,
+        "pseudo-denormal-agree": 6,
+        "tie-neighbor-agree": 3503,
+        "upper-significand-agree": 1048
+      },
+      "observations": 6492
+    },
+    "FYL2X general overflow": {
+      "path": "<builds>\\palim8087-fyl2x-general-overflow-20261119\\build\\software-full\\result.json",
+      "sha256": "289d80a5243db29faf209988d4393af9db5a9e587e258e948c33fb4838f3e202",
+      "summary": {
+        "1": 144,
+        "2": 144,
+        "3": 144,
+        "4": 144,
+        "5": 144,
+        "6": 144,
+        "7": 144,
+        "8": 144,
+        "9": 144,
+        "10": 144,
+        "11": 144,
+        "12": 144,
+        "13": 144
+      },
+      "observations": 1872
+    },
+    "FPATAN vectoring": {
+      "path": "<builds>\\palim8087-fpatan-general-20261119\\build\\vectoring\\result.json",
+      "sha256": "3f78f95d06ddf9d5165510a858060b94a8ce2d56d7aadbb23b4eb867aae4c85d",
+      "summary": {
+        "divide": 228,
+        "exact": 946,
+        "exact-internal-nearest64": 1304,
+        "ideal": 948,
+        "ideal-internal-nearest64": 1324,
+        "q66": 636,
+        "q66-internal-nearest64": 800,
+        "q67": 673,
+        "q67-internal-nearest64": 872,
+        "q70": 809,
+        "q70-internal-nearest64": 1080,
+        "q76": 892,
+        "q76-internal-nearest64": 1228,
+        "stack-and-P": 4284,
+        "total": 4284
+      },
+      "observations": 4284
+    },
+    "General logarithm factors": {
+      "path": "<builds>\\palim8087-log-general-20261119\\build\\factors\\result.json",
+      "sha256": "e18640115582b527ae3491c6df6ac40e8c29d695a21ac90b38acf7c37a2b13e0",
+      "summary": {
+        "66-floor": 1645,
+        "67-floor": 1678,
+        "67-nearest": 1784,
+        "72-nearest": 1913,
+        "80-nearest": 1995,
+        "exact": 1996,
+        "rational": 1995,
+        "status": 2116,
+        "total": 2116
+      },
+      "observations": 2116
+    },
+    "Multiplier intervals": {
+      "path": "<builds>\\palim8087-log-general-20261119\\build\\interval-holdout\\result.json",
+      "sha256": "755bcd532063611beb15bf3d2e6ef5a1c9ace7bd343fc929ae27b19080051874",
+      "summary": {
+        "common_PC_intersections": 42,
+        "single_PC_intersections": 186
+      },
+      "observations": 3720
+    },
+    "FNSTENV E8087": {
+      "path": "<builds>\\palim8087-fnstenv-pending-20261119\\build\\environment-holdout\\result.json",
+      "sha256": "19e924a1cbfa39321ca07dd69c8c92851bb52a9fcc663c2a882eddf77b118b11",
+      "summary": {
+        "pending_before": 24,
+        "pending_retained": 24,
+        "ran": 48
+      },
+      "observations": 48
+    },
+    "FNSTENV pin regression": {
+      "path": "<builds>\\palim8087-fpatan-masked-zero-20261119\\build\\fnstenv-default-pins\\result.json",
+      "sha256": "28cddfae4fcb96a17363434b7135cbb559a26cfb3a25bd8e75d88b3e99bb61e9",
+      "summary": null
+    }
+  },
+  "pins": {
+    "scenarios": 4496,
+    "checks": 20633040,
+    "physical_cycles": 312472,
+    "bus_returns_T4_plus_one": 4496
+  },
+  "sequencer": {
+    "fpatan-sequencer": {
+      "profile-0": {
+        "checks": 1824,
+        "vectors": 48
+      },
+      "profile-1": {
+        "checks": 1103298,
+        "vectors": 24155
+      }
+    },
+    "fyl2x-sequencer": {
+      "profile-0": {
+        "checks": 1848,
+        "vectors": 48
+      },
+      "profile-1": {
+        "checks": 333574,
+        "vectors": 7160
+      }
+    }
+  },
+  "fit": {
+    "48": {
+      "metrics": {
+        "Total registers": 8554,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 14896,
+        "M10K blocks": 2
+      },
+      "slack_ns": {
+        "slow_setup": 2.04,
+        "slow_hold": 0.259,
+        "fast_setup": 12.245,
+        "fast_hold": 0.121
+      }
+    },
+    "50": {
+      "metrics": {
+        "Total registers": 8554,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 14921,
+        "M10K blocks": 2
+      },
+      "slack_ns": {
+        "slow_setup": 1.162,
+        "slow_hold": 0.252,
+        "fast_setup": 11.235,
+        "fast_hold": 0.12
+      }
+    }
+  },
+  "prior_core_controls": {
+    "path": "<builds>\\palim8087-transcendental-boundaries-20261119\\build\\prior-core-controls\\summary.json",
+    "sha256": "1ce71967f62e7da4842dc3bba21351c39a5d874609e1adfe56997674c07e314e"
+  }
+}

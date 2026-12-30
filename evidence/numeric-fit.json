@@ -1,0 +1,231 @@
+{
+  "kind": "isolated-virtual-port-fit",
+  "top": "palim8087_numeric_slice",
+  "sources_sha256": {
+    "rtl/palim8087_numeric_slice.sv": "e611c9aeeb8f415e0f1879695509b23de4814cbac6f2cea70997a30979430505",
+    "rtl/palim8087_load_convert.sv": "d6e993bb2fed1a05853b10894b572ef78db404aa668fbac52e77a4f112f0a854",
+    "rtl/palim8087_load_decode.sv": "2cbbfa57f658701bf10b849d02900cc5e4bc25fc84608311dfa1663ba9b5789f",
+    "rtl/palim8087_serial_control_slice.sv": "e1f7af8fb08f502a911dd41d3d34664975aa04d0354b6476012d656b8f718a98",
+    "rtl/palim8087_control_state.sv": "ed3cfdf87c224f5b5aeca949a7f0c7c88d9ccf0b3c9c74b36ec7395afaa23db1",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_serial_register_file.sv": "6f3971de10947e33b883409c5330cad2405fd0e9e280fefeb006d9bac849863e"
+  },
+  "runner_sha256": "b4c771b692d51a3ebfa8c04bdd33ba368d3d3b13a42ca479577fa348b57b5064",
+  "tool_sha256": "c675f7d5c08c16c55daafd9dc468316ae0d14710a78acbe2c6c92d60743cafa8",
+  "tool_version": "Quartus Prime Analysis & Synthesis\r\nVersion 21.1.0 Build 842 10/21/2021 SJ Lite Edition\r\nCopyright (C) 2021  Intel Corporation. All rights reserved.",
+  "constraint_service_mhz": 48,
+  "cases": [
+    {
+      "device": "EP4CE22F17C8",
+      "exit_code": 0,
+      "metrics": {
+        "Total logic elements": 901,
+        "Total combinational functions": 889,
+        "Total registers": 219,
+        "Total memory bits": 1024,
+        "Inferred M9K instances": 1
+      },
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": 276027,
+          "message": "Inferred dual-clock RAM node \"palim8087_serial_control_slice:control|palim8087_serial_register_file:stack_bank|payload_rtl_0\" from synchronous design logic.  The read-during-write behavior of a dual-clock RAM is undefined and may not match the behavior of the original design."
+        },
+        {
+          "severity": "Warning",
+          "code": 13024,
+          "message": "Output pins are stuck at VCC or GND"
+        }
+      ],
+      "synthesis_log_sha256": "17a49ceccb3146f054eb9ab8f6ec9621ad27bedf13c9efb72454caf78bf29f5a",
+      "report_sha256": "998e54f5bb08bf423d87a368bf2e4355fadd768b9487ef077c2ae5e758742141",
+      "qsf_sha256": "9108bb1796b3921a626a72b9e66a788698a5bbfd22462895c62ed61dc649fe8b",
+      "sdc_sha256": "483ebd2e8a916ffa42fdf6a5787e69e1991b66dc92bc2742b003c38c58b86409",
+      "fit_steps": [
+        {
+          "name": "fit",
+          "exit_code": 0,
+          "log_sha256": "b3ddee82a5b2c864697bf8f69e0c26595712ce1ddacc827214e3aaade3fb6e71"
+        },
+        {
+          "name": "timing",
+          "exit_code": 0,
+          "log_sha256": "8a69092ea9ba791e5573f2e4b8ab2fdf391b9f144ea20a4105dddb8c95df2c51"
+        }
+      ],
+      "fit_metrics": {
+        "Total logic elements": 895,
+        "Total registers": 219,
+        "Total block memory bits": 1024,
+        "M9Ks": 1
+      },
+      "fit_warnings": [
+        {
+          "severity": "Warning",
+          "code": 292013,
+          "message": "Feature LogicLock is only available with a valid subscription license. You can purchase a software subscription to gain full access to this feature."
+        },
+        {
+          "severity": "Warning",
+          "code": 15714,
+          "message": "Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details"
+        },
+        {
+          "severity": "Critical Warning",
+          "code": 169085,
+          "message": "No exact pin location assignment(s) for 1 pins of 1 total pins. For the list of pins please refer to the I/O Assignment Warnings table in the fitter report."
+        },
+        {
+          "severity": "Warning",
+          "code": 114001,
+          "message": "Time value \"20.833333 ns\" truncated to \"20.833 ns\""
+        },
+        {
+          "severity": "Warning",
+          "code": 114001,
+          "message": "Time value \"20.833333 ns\" truncated to \"20.833 ns\""
+        }
+      ],
+      "fitted_ram_clock_mode": "Single Clock",
+      "timing_reports": {
+        "slow_setup": {
+          "model": "Slow 1200mV 85C Model",
+          "report_sha256": "d18ca66dd5dc8a1711c6bad9a3fdc2b8a30c561cd59da98aaaf1fe7a4818c868"
+        },
+        "slow_hold": {
+          "model": "Slow 1200mV 85C Model",
+          "report_sha256": "758bdb5444a666b2129fb0c407cb709f73ec25d8f27588aeb7badf13d1b92172"
+        },
+        "fast_setup": {
+          "model": "Fast 1200mV 0C Model",
+          "report_sha256": "abd256c65149ed6004acb96ea7a333b51a7272a3ba49b7e16e59b18ec7e9aeb1"
+        },
+        "fast_hold": {
+          "model": "Fast 1200mV 0C Model",
+          "report_sha256": "818ae8b5e6f69fd9a6418cbb9ed1d6ecfc90cd4869dd2a7a474fb52b91c7b1f8"
+        }
+      },
+      "internal_slack_ns": {
+        "slow_setup": 6.215,
+        "slow_hold": 0.454,
+        "fast_setup": 14.4,
+        "fast_hold": 0.186
+      },
+      "internal_timing_passed": true,
+      "fit_report_sha256": "1a845f26522b0989527d51281f9e13ee5ec3cbd08fa10c9e1ae00546fe1adfa5",
+      "timing_recipe_sha256": "95437b433ee187c3dc2b4d3ac1578e3bbd205542626169fb7c67556b50ae2083"
+    },
+    {
+      "device": "EP4CE55F23C8",
+      "exit_code": 0,
+      "metrics": {
+        "Total logic elements": 901,
+        "Total combinational functions": 889,
+        "Total registers": 219,
+        "Total memory bits": 1024,
+        "Inferred M9K instances": 1
+      },
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": 276027,
+          "message": "Inferred dual-clock RAM node \"palim8087_serial_control_slice:control|palim8087_serial_register_file:stack_bank|payload_rtl_0\" from synchronous design logic.  The read-during-write behavior of a dual-clock RAM is undefined and may not match the behavior of the original design."
+        },
+        {
+          "severity": "Warning",
+          "code": 13024,
+          "message": "Output pins are stuck at VCC or GND"
+        }
+      ],
+      "synthesis_log_sha256": "3045fc86dbce8754d6cc0caebfaa8afb9a62a1983313c357f5179f7d69b88464",
+      "report_sha256": "7e89b8ca573122663a386f5a0a42a33228d117e67199f20d136af7af3c659245",
+      "qsf_sha256": "905e0574ea4b1480f5bae60adf590ce36774c5be25c4c41de772e08683394eab",
+      "sdc_sha256": "483ebd2e8a916ffa42fdf6a5787e69e1991b66dc92bc2742b003c38c58b86409",
+      "fit_steps": [
+        {
+          "name": "fit",
+          "exit_code": 0,
+          "log_sha256": "26a4bd6ba164d35366f54e3af49e0067edadf973f76af55988cca745cd4b3f2e"
+        },
+        {
+          "name": "timing",
+          "exit_code": 0,
+          "log_sha256": "f82ec07f9a975df4dc4b08af4415f5f487e553b93dccdca095276a6f0e248fae"
+        }
+      ],
+      "fit_metrics": {
+        "Total logic elements": 895,
+        "Total registers": 219,
+        "Total block memory bits": 1024,
+        "M9Ks": 1
+      },
+      "fit_warnings": [
+        {
+          "severity": "Warning",
+          "code": 292013,
+          "message": "Feature LogicLock is only available with a valid subscription license. You can purchase a software subscription to gain full access to this feature."
+        },
+        {
+          "severity": "Warning",
+          "code": 15714,
+          "message": "Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details"
+        },
+        {
+          "severity": "Critical Warning",
+          "code": 169085,
+          "message": "No exact pin location assignment(s) for 1 pins of 1 total pins. For the list of pins please refer to the I/O Assignment Warnings table in the fitter report."
+        },
+        {
+          "severity": "Warning",
+          "code": 114001,
+          "message": "Time value \"20.833333 ns\" truncated to \"20.833 ns\""
+        },
+        {
+          "severity": "Warning",
+          "code": 114001,
+          "message": "Time value \"20.833333 ns\" truncated to \"20.833 ns\""
+        }
+      ],
+      "fitted_ram_clock_mode": "Single Clock",
+      "timing_reports": {
+        "slow_setup": {
+          "model": "Slow 1200mV 85C Model",
+          "report_sha256": "2f245b06f6d814aae770354cdb712c6646fda238719ad61433e13771df01c0d6"
+        },
+        "slow_hold": {
+          "model": "Slow 1200mV 85C Model",
+          "report_sha256": "78e0b473392f147d86e375fbebcab066daace26843ec5ab82050ac7e19bd06cd"
+        },
+        "fast_setup": {
+          "model": "Fast 1200mV 0C Model",
+          "report_sha256": "c7e66f8b66e6315aeca4105e9b8776a148ecb5bb8a53a8756d2fc595a014ba25"
+        },
+        "fast_hold": {
+          "model": "Fast 1200mV 0C Model",
+          "report_sha256": "7fa8160bfbc2e650d3d61271b0b2d6516abbf8187dc096af97e38add94c6fe5b"
+        }
+      },
+      "internal_slack_ns": {
+        "slow_setup": 7.273,
+        "slow_hold": 0.45,
+        "fast_setup": 14.805,
+        "fast_hold": 0.185
+      },
+      "internal_timing_passed": true,
+      "fit_report_sha256": "8a67ccf5bcb97666c10b4892aa70b73d35a0948d56f610e64e6b25d5d72c98e4",
+      "timing_recipe_sha256": "95437b433ee187c3dc2b4d3ac1578e3bbd205542626169fb7c67556b50ae2083"
+    }
+  ],
+  "passed": true,
+  "fitter": true,
+  "timing_qualified": false,
+  "board_tested": false,
+  "includes_arithmetic": false,
+  "includes_machine_core": false,
+  "includes_load_conversion": true,
+  "includes_load_sequencer": true,
+  "note": "Virtual data ports; E55 is a resource comparison, not a supported board.",
+  "date": "2026-10-27",
+  "schema": "palim8087-validation-v1",
+  "local_run": "numeric-fit-limb-r1"
+}

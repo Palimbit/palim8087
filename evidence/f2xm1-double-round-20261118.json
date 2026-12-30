@@ -1,0 +1,1204 @@
+{
+  "schema": "palim8087-f2xm1-double-round-verification-v1",
+  "passed": true,
+  "base": "eb567bc",
+  "native_capture": false,
+  "board_tested": false,
+  "original_timing": false,
+  "software_nearest": {
+    "path": "<builds>\\palim8087-f2xm1-nearest-20261118\\build\\nearest-capture\\result.json",
+    "sha256": "d2d73a847bfc9d22ee8e8698f878648a86057ff6b187afa63d36d18042f707c4",
+    "counts": {
+      "0": {
+        "observed": 2819,
+        "by_class": {
+          "agreement": 2430,
+          "rounding-order-or-interval": 372,
+          "normal-boundary": 17
+        },
+        "repeats": 34,
+        "by_input_family": {
+          "interior": 384,
+          "midpoint": 801,
+          "eighth-grid": 800,
+          "grid-wrap": 801,
+          "minimum-normal": 33
+        }
+      },
+      "2": {
+        "observed": 2821,
+        "by_class": {
+          "agreement": 2406,
+          "rounding-order-or-interval": 398,
+          "normal-boundary": 17
+        },
+        "repeats": 34,
+        "by_input_family": {
+          "interior": 384,
+          "midpoint": 802,
+          "eighth-grid": 801,
+          "grid-wrap": 801,
+          "minimum-normal": 33
+        }
+      }
+    },
+    "plan_sha256": "95cf29c4c8a032027c618821922cd5b47325c99dd087e22c58f72bb2b3a56121",
+    "sources_sha256": {
+      "tools/probe_f2xm1_masked_underflow.py": "06a0c57c6ee74bac1d20cca2a939f1e3dbac628c34c31b30c7c73f929c59da33",
+      "tools/probe_f2xm1_minimum_exponent.py": "9a384d59df2d2d1e9d7e0df831ce47fb2ba385cf4d8746ac271f484bc268965c",
+      "tools/probe_f2xm1_nearest_underflow.py": "4de30b7c213d3875544979e73a6dec84fa3534a0a186d490e7e72df94e4f52ff",
+      "tools/probe_f2xm1_neighborhood.py": "61c077f9accb46600c33eca2231827c16daef8b0450bf371903ad1cdc6851b5f",
+      "tools/probe_f2xm1_reduced_underflow.py": "5cfb648410f2d6f09b1a217f9d45b3bc16ac8f088b27d6c6fdc27467d2dbd6dc",
+      "tools/probe_f2xm1_reference.py": "a7e0499d3c069ac983d8097f5e30f2ff129c12c97ac365af16412f2a38f83a95",
+      "tools/probe_fptan_precision.py": "15d728d439a534d3643378e10ec1f37c08fde91112f2305acb331fc54159f317",
+      "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+      "verification/f2xm1_masked_underflow_reference.py": "d0882cd2f943e8973ee4e8844af2b57ef4963b68ab57872353614d4dc84fe32c",
+      "verification/f2xm1_nearest_underflow_reference.py": "2db18649624f2d125de8cd02592c29fb61b5fa54bf3534140d2f94d6f5975599",
+      "verification/f2xm1_reduced_underflow_reference.py": "0ea11599515ed9794eb8121b43bd86164c72ef7d2e7a3bd52870d0ba76b24d3a",
+      "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+      "verification/f2xm1_tiny_interval_reference.py": "75647bed6d73c75a4436460e45134c397868bb5b4af134057b5c993728996197",
+      "verification/f2xm1_tiny_precision_reference.py": "0ec17d66cc244e9b33a97494ac57b938cb4b645eac7313454b879dbf8f71cbf5",
+      "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e"
+    },
+    "guarded_counts": {
+      "0": {
+        "tested": 2819,
+        "subnormal": 1941,
+        "c1_known": 1535,
+        "outside_reduced_nearest_profile": 861,
+        "c1_uncertain": 423,
+        "promoted": 17
+      },
+      "2": {
+        "tested": 2821,
+        "outside_reduced_nearest_profile": 876,
+        "subnormal": 1928,
+        "c1_known": 1526,
+        "c1_uncertain": 419,
+        "promoted": 17
+      }
+    }
+  },
+  "software_promotion": {
+    "path": "<builds>\\palim8087-f2xm1-nearest-20261118\\build\\promotion-capture\\result.json",
+    "sha256": "46e91a24163909164c2aeffac89dc51b0682765447041dcb60ce43d4a76518c5",
+    "counts": {
+      "0": {
+        "by_class": {
+          "before-promotion": 8,
+          "promotion": 1088,
+          "normal": 8
+        },
+        "interval": {
+          "interval_first": "0001B8AA3A70B1DCC760",
+          "interval_last": "0001B8AA3B295C17F0BB",
+          "interval_length": 793129986396
+        },
+        "repeated": 14
+      },
+      "2": {
+        "by_class": {
+          "before-promotion": 8,
+          "promotion": 1477,
+          "normal": 8
+        },
+        "interval": {
+          "interval_first": "0001B8AA3B295C17EAF7",
+          "interval_last": "0001B8AA3B295C17F0BB",
+          "interval_length": 1477
+        },
+        "repeated": 18
+      }
+    },
+    "plan_sha256": "e99e1497607fdfdc0b09319dda67259cc5593253de25d3036c89ec923d1f0845",
+    "sources_sha256": {
+      "tools/probe_f2xm1_minimum_exponent.py": "9a384d59df2d2d1e9d7e0df831ce47fb2ba385cf4d8746ac271f484bc268965c",
+      "tools/probe_f2xm1_neighborhood.py": "61c077f9accb46600c33eca2231827c16daef8b0450bf371903ad1cdc6851b5f",
+      "tools/probe_f2xm1_promotion.py": "47dabb63cd5d36fae0f073a96112cbf3efa4d54c7b9548d87a3e1928aedfefe3",
+      "tools/probe_f2xm1_reference.py": "a7e0499d3c069ac983d8097f5e30f2ff129c12c97ac365af16412f2a38f83a95",
+      "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+      "verification/f2xm1_nearest_underflow_reference.py": "2db18649624f2d125de8cd02592c29fb61b5fa54bf3534140d2f94d6f5975599",
+      "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+      "verification/f2xm1_tiny_interval_reference.py": "75647bed6d73c75a4436460e45134c397868bb5b4af134057b5c993728996197"
+    },
+    "guarded_counts": {
+      "0": {
+        "tested": 1104,
+        "outside_reduced_nearest_profile": 551,
+        "promoted": 553,
+        "c1_known": 553
+      },
+      "2": {
+        "tested": 1493,
+        "outside_reduced_nearest_profile": 754,
+        "promoted": 739,
+        "c1_known": 739
+      }
+    }
+  },
+  "software_seeded_c1": {
+    "path": "<builds>\\palim8087-f2xm1-nearest-20261118\\build\\conditions-v2\\result.json",
+    "sha256": "768713c0ccc7c6c05610682ac1932be3dbfb6b473b84896c2ded9674c7acfbba",
+    "counts": {
+      "uncertain_c1": 3,
+      "promotion_fsave_equal": 34,
+      "stable_c1": 256
+    },
+    "plan_sha256": "e356b6aee308ef979642bbac748c14628cc7a48128f2cba951cd291bc322fc95",
+    "sources_sha256": {
+      "tools/audit_f2xm1_nearest_conditions.py": "24f402d3a52a8d28325fc32e3156364c500e606659674baa21b4890523690412",
+      "tools/probe_f2xm1_masked_underflow.py": "06a0c57c6ee74bac1d20cca2a939f1e3dbac628c34c31b30c7c73f929c59da33",
+      "tools/probe_f2xm1_minimum_exponent.py": "9a384d59df2d2d1e9d7e0df831ce47fb2ba385cf4d8746ac271f484bc268965c",
+      "tools/probe_f2xm1_nearest_underflow.py": "4de30b7c213d3875544979e73a6dec84fa3534a0a186d490e7e72df94e4f52ff",
+      "tools/probe_f2xm1_neighborhood.py": "61c077f9accb46600c33eca2231827c16daef8b0450bf371903ad1cdc6851b5f",
+      "tools/probe_f2xm1_reduced_underflow.py": "5cfb648410f2d6f09b1a217f9d45b3bc16ac8f088b27d6c6fdc27467d2dbd6dc",
+      "tools/probe_f2xm1_reference.py": "a7e0499d3c069ac983d8097f5e30f2ff129c12c97ac365af16412f2a38f83a95",
+      "tools/probe_fptan_precision.py": "15d728d439a534d3643378e10ec1f37c08fde91112f2305acb331fc54159f317",
+      "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+      "verification/context_reference.py": "98ee1784535289fb5585c021bfe615c76729604d993198a045c43f486ee6b8a2",
+      "verification/f2xm1_masked_underflow_reference.py": "d0882cd2f943e8973ee4e8844af2b57ef4963b68ab57872353614d4dc84fe32c",
+      "verification/f2xm1_nearest_underflow_reference.py": "2db18649624f2d125de8cd02592c29fb61b5fa54bf3534140d2f94d6f5975599",
+      "verification/f2xm1_reduced_underflow_reference.py": "0ea11599515ed9794eb8121b43bd86164c72ef7d2e7a3bd52870d0ba76b24d3a",
+      "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+      "verification/f2xm1_tiny_interval_reference.py": "75647bed6d73c75a4436460e45134c397868bb5b4af134057b5c993728996197",
+      "verification/f2xm1_tiny_precision_reference.py": "0ec17d66cc244e9b33a97494ac57b938cb4b645eac7313454b879dbf8f71cbf5",
+      "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e"
+    }
+  },
+  "software_quarters": {
+    "path": "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\software-quarters\\result.json",
+    "sha256": "47ee1f2468d29fadb9ec5cac7672de3fa68870e31954bece339f3625bf5cd59a",
+    "counts": {
+      "0": {
+        "cases": 707,
+        "selected": 453,
+        "c1_known": 320,
+        "repeats": 6,
+        "by_family": {
+          "quarter": 205,
+          "half": 11,
+          "half-plus-full": 207,
+          "three-quarters": 205,
+          "half-minus-full": 13,
+          "early-promotion": 66
+        },
+        "accepted_by_family": {
+          "quarter": 139,
+          "half": 7,
+          "half-plus-full": 102,
+          "three-quarters": 168,
+          "half-minus-full": 5,
+          "early-promotion": 32
+        },
+        "coarse_disagrees": {
+          "coarse_first_64_eq": 5,
+          "coarse_direct_eq": 12,
+          "coarse_twice_eq": 12
+        }
+      },
+      "2": {
+        "cases": 715,
+        "selected": 459,
+        "c1_known": 325,
+        "repeats": 6,
+        "by_family": {
+          "quarter": 208,
+          "half-plus-full": 210,
+          "three-quarters": 206,
+          "half": 11,
+          "half-minus-full": 15,
+          "early-promotion": 65
+        },
+        "accepted_by_family": {
+          "quarter": 140,
+          "half-plus-full": 104,
+          "three-quarters": 170,
+          "half-minus-full": 7,
+          "half": 6,
+          "early-promotion": 32
+        },
+        "coarse_disagrees": {
+          "coarse_first_64_eq": 5,
+          "coarse_direct_eq": 10,
+          "coarse_twice_eq": 13
+        }
+      }
+    },
+    "plan_sha256": "94611d69c781d46a6b0ce2c7080b1908394bf0b175227242ff03938f89ade539",
+    "sources_sha256": {
+      "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e",
+      "tools/probe_f2xm1_double_round.py": "5fab2d0d5df07625ed84a27429f8d549d317b570dbcb0fc994e9eaf84dc5de0f",
+      "tools/probe_f2xm1_minimum_exponent.py": "9a384d59df2d2d1e9d7e0df831ce47fb2ba385cf4d8746ac271f484bc268965c",
+      "tools/probe_f2xm1_neighborhood.py": "61c077f9accb46600c33eca2231827c16daef8b0450bf371903ad1cdc6851b5f",
+      "tools/probe_f2xm1_reference.py": "a7e0499d3c069ac983d8097f5e30f2ff129c12c97ac365af16412f2a38f83a95",
+      "tools/probe_fptan_precision.py": "15d728d439a534d3643378e10ec1f37c08fde91112f2305acb331fc54159f317",
+      "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+      "verification/f2xm1_nearest_boundary_reference.py": "3f0f4be2316bcb3cfdc981e1319c1b88f4a415732e28ca519c1dc9323d27b856",
+      "verification/f2xm1_nearest_underflow_reference.py": "2db18649624f2d125de8cd02592c29fb61b5fa54bf3534140d2f94d6f5975599",
+      "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+      "verification/f2xm1_tiny_interval_reference.py": "75647bed6d73c75a4436460e45134c397868bb5b4af134057b5c993728996197"
+    },
+    "linked_image_sha256": "b76db2e371ad46e2337ba8f622eb1ce7f13863132c35cc109fe33ae3a75d2ccd",
+    "replay_after_whitespace_cleanup": {
+      "path": "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\software-quarters-lf\\result.json",
+      "sha256": "ef5f198f6219fdc4825c88c754e49bacef6f938bc9358d3701870377c137c385",
+      "source_git_lf_sha256": {
+        "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e",
+        "tools/probe_f2xm1_double_round.py": "92a6ad77d1468922966f404405aab1750238f66014e467faba8f7d99aa4e1bbb",
+        "tools/probe_f2xm1_minimum_exponent.py": "9a384d59df2d2d1e9d7e0df831ce47fb2ba385cf4d8746ac271f484bc268965c",
+        "tools/probe_f2xm1_neighborhood.py": "61c077f9accb46600c33eca2231827c16daef8b0450bf371903ad1cdc6851b5f",
+        "tools/probe_f2xm1_reference.py": "a7e0499d3c069ac983d8097f5e30f2ff129c12c97ac365af16412f2a38f83a95",
+        "tools/probe_fptan_precision.py": "15d728d439a534d3643378e10ec1f37c08fde91112f2305acb331fc54159f317",
+        "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+        "verification/f2xm1_nearest_boundary_reference.py": "3f0f4be2316bcb3cfdc981e1319c1b88f4a415732e28ca519c1dc9323d27b856",
+        "verification/f2xm1_nearest_underflow_reference.py": "2db18649624f2d125de8cd02592c29fb61b5fa54bf3534140d2f94d6f5975599",
+        "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+        "verification/f2xm1_tiny_interval_reference.py": "75647bed6d73c75a4436460e45134c397868bb5b4af134057b5c993728996197"
+      },
+      "frozen_plan_and_observations_equal": true
+    }
+  },
+  "software_division": {
+    "path": "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\division-controls\\result.json",
+    "sha256": "f638fda9a266434a54aef69372fbf60117fddeec384ff617b6aeb75bf1a675f4",
+    "count": 113,
+    "counts": {
+      "PC0-ceiling-direct-word-agrees": 48,
+      "PC0-ceiling-direct-word-and-c1-agree": 42,
+      "PC0-ceiling-direct-word-differs": 9,
+      "PC0-ceiling-split-64-word-agrees": 57,
+      "PC0-ceiling-split-64-word-and-c1-agree": 57,
+      "PC0-ceiling-split-pc-word-agrees": 30,
+      "PC0-ceiling-split-pc-word-and-c1-agree": 24,
+      "PC0-ceiling-split-pc-word-differs": 27,
+      "PC0-fldl2e-direct-word-agrees": 48,
+      "PC0-fldl2e-direct-word-and-c1-agree": 42,
+      "PC0-fldl2e-direct-word-differs": 9,
+      "PC0-fldl2e-split-64-word-agrees": 57,
+      "PC0-fldl2e-split-64-word-and-c1-agree": 57,
+      "PC0-fldl2e-split-pc-word-agrees": 30,
+      "PC0-fldl2e-split-pc-word-and-c1-agree": 24,
+      "PC0-fldl2e-split-pc-word-differs": 27,
+      "PC0-floor-direct-word-agrees": 47,
+      "PC0-floor-direct-word-and-c1-agree": 39,
+      "PC0-floor-direct-word-differs": 10,
+      "PC0-floor-split-64-word-agrees": 57,
+      "PC0-floor-split-64-word-and-c1-agree": 57,
+      "PC0-floor-split-pc-word-agrees": 30,
+      "PC0-floor-split-pc-word-and-c1-agree": 22,
+      "PC0-floor-split-pc-word-differs": 27,
+      "PC2-ceiling-direct-word-agrees": 47,
+      "PC2-ceiling-direct-word-and-c1-agree": 41,
+      "PC2-ceiling-direct-word-differs": 9,
+      "PC2-ceiling-split-64-word-agrees": 56,
+      "PC2-ceiling-split-64-word-and-c1-agree": 56,
+      "PC2-ceiling-split-pc-word-agrees": 33,
+      "PC2-ceiling-split-pc-word-and-c1-agree": 27,
+      "PC2-ceiling-split-pc-word-differs": 23,
+      "PC2-fldl2e-direct-word-agrees": 47,
+      "PC2-fldl2e-direct-word-and-c1-agree": 41,
+      "PC2-fldl2e-direct-word-differs": 9,
+      "PC2-fldl2e-split-64-word-agrees": 56,
+      "PC2-fldl2e-split-64-word-and-c1-agree": 56,
+      "PC2-fldl2e-split-pc-word-agrees": 33,
+      "PC2-fldl2e-split-pc-word-and-c1-agree": 27,
+      "PC2-fldl2e-split-pc-word-differs": 23,
+      "PC2-floor-direct-word-agrees": 46,
+      "PC2-floor-direct-word-and-c1-agree": 40,
+      "PC2-floor-direct-word-differs": 10,
+      "PC2-floor-split-64-word-agrees": 56,
+      "PC2-floor-split-64-word-and-c1-agree": 56,
+      "PC2-floor-split-pc-word-agrees": 32,
+      "PC2-floor-split-pc-word-and-c1-agree": 26,
+      "PC2-floor-split-pc-word-differs": 24
+    },
+    "plan_sha256": "5bc0ea696b0ff6e1a31ab230ba16fe193243ea20841c2be93225751445c70b66",
+    "sources_sha256": {
+      "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e",
+      "tools/probe_f2xm1_division_boundary.py": "ffbbdbeb93c5e7bf0c380dbca32f2e62c4115fe87cf2ebeefd81fdbb02cafb93",
+      "tools/probe_f2xm1_double_round.py": "5fab2d0d5df07625ed84a27429f8d549d317b570dbcb0fc994e9eaf84dc5de0f",
+      "tools/probe_f2xm1_minimum_exponent.py": "9a384d59df2d2d1e9d7e0df831ce47fb2ba385cf4d8746ac271f484bc268965c",
+      "tools/probe_f2xm1_neighborhood.py": "61c077f9accb46600c33eca2231827c16daef8b0450bf371903ad1cdc6851b5f",
+      "tools/probe_f2xm1_reference.py": "a7e0499d3c069ac983d8097f5e30f2ff129c12c97ac365af16412f2a38f83a95",
+      "tools/probe_fptan_precision.py": "15d728d439a534d3643378e10ec1f37c08fde91112f2305acb331fc54159f317",
+      "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+      "verification/f2xm1_nearest_boundary_reference.py": "3f0f4be2316bcb3cfdc981e1319c1b88f4a415732e28ca519c1dc9323d27b856",
+      "verification/f2xm1_nearest_underflow_reference.py": "2db18649624f2d125de8cd02592c29fb61b5fa54bf3534140d2f94d6f5975599",
+      "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+      "verification/f2xm1_tiny_interval_reference.py": "75647bed6d73c75a4436460e45134c397868bb5b4af134057b5c993728996197"
+    },
+    "linked_image_sha256": "b76db2e371ad46e2337ba8f622eb1ce7f13863132c35cc109fe33ae3a75d2ccd",
+    "word_flags_c1_match_split64_per_divisor": 113,
+    "literal_neighbors_change_precalculated_word": 113,
+    "replay_after_whitespace_cleanup": {
+      "path": "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\division-controls-lf\\result.json",
+      "sha256": "27676d2a240cfbe234df674c04c146251131e931b583e566cc22de3b86c45b44",
+      "source_git_lf_sha256": {
+        "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e",
+        "tools/probe_f2xm1_division_boundary.py": "98e6d41696289d39401850735f628a19c330f918a1bbd47ce1f7e0a52ca56829",
+        "tools/probe_f2xm1_double_round.py": "92a6ad77d1468922966f404405aab1750238f66014e467faba8f7d99aa4e1bbb",
+        "tools/probe_f2xm1_minimum_exponent.py": "9a384d59df2d2d1e9d7e0df831ce47fb2ba385cf4d8746ac271f484bc268965c",
+        "tools/probe_f2xm1_neighborhood.py": "61c077f9accb46600c33eca2231827c16daef8b0450bf371903ad1cdc6851b5f",
+        "tools/probe_f2xm1_reference.py": "a7e0499d3c069ac983d8097f5e30f2ff129c12c97ac365af16412f2a38f83a95",
+        "tools/probe_fptan_precision.py": "15d728d439a534d3643378e10ec1f37c08fde91112f2305acb331fc54159f317",
+        "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+        "verification/f2xm1_nearest_boundary_reference.py": "3f0f4be2316bcb3cfdc981e1319c1b88f4a415732e28ca519c1dc9323d27b856",
+        "verification/f2xm1_nearest_underflow_reference.py": "2db18649624f2d125de8cd02592c29fb61b5fa54bf3534140d2f94d6f5975599",
+        "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+        "verification/f2xm1_tiny_interval_reference.py": "75647bed6d73c75a4436460e45134c397868bb5b4af134057b5c993728996197"
+      },
+      "frozen_plan_and_observations_equal": true
+    }
+  },
+  "software_divisor_discrimination": {
+    "path": "<builds>\\palim8087-f2xm1-divisor-20261118\\build\\binary-neighbors\\result.json",
+    "sha256": "c1b3481df48cee3323c981e8c67488a3a6e7d161a641a14324bd4b375c53f8bf",
+    "counts": {
+      "PC0-ceiling-exact-final": 128,
+      "PC0-ceiling-exact-lifted": 128,
+      "PC0-ceiling-same-as-f2xm1": 84,
+      "PC0-floor-exact-final": 128,
+      "PC0-floor-exact-lifted": 128,
+      "PC0-floor-same-as-f2xm1": 44,
+      "PC0-pairs-E8087-alternatives-distinct": 128,
+      "PC2-ceiling-exact-final": 128,
+      "PC2-ceiling-exact-lifted": 128,
+      "PC2-ceiling-same-as-f2xm1": 84,
+      "PC2-floor-exact-final": 128,
+      "PC2-floor-exact-lifted": 128,
+      "PC2-floor-same-as-f2xm1": 44,
+      "PC2-pairs-E8087-alternatives-distinct": 128
+    },
+    "plan_sha256": "813c76014f5284f76009ab9964d4d9e5273dda9ce448198ea984c860fbcce6c8",
+    "sources_sha256": {
+      "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e",
+      "tools/probe_f2xm1_division_boundary.py": "ffbbdbeb93c5e7bf0c380dbca32f2e62c4115fe87cf2ebeefd81fdbb02cafb93",
+      "tools/probe_f2xm1_divisor_bits.py": "e4a2fa23207ebd9403effdc32f100b97dc54d84d4f6eb6c69c025f423f00be7c",
+      "tools/probe_f2xm1_minimum_exponent.py": "9a384d59df2d2d1e9d7e0df831ce47fb2ba385cf4d8746ac271f484bc268965c",
+      "tools/probe_f2xm1_neighborhood.py": "61c077f9accb46600c33eca2231827c16daef8b0450bf371903ad1cdc6851b5f",
+      "tools/probe_f2xm1_reference.py": "a7e0499d3c069ac983d8097f5e30f2ff129c12c97ac365af16412f2a38f83a95",
+      "tools/probe_fptan_precision.py": "15d728d439a534d3643378e10ec1f37c08fde91112f2305acb331fc54159f317",
+      "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+      "verification/f2xm1_nearest_underflow_reference.py": "2db18649624f2d125de8cd02592c29fb61b5fa54bf3534140d2f94d6f5975599",
+      "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d"
+    },
+    "linked_image_sha256": "b76db2e371ad46e2337ba8f622eb1ce7f13863132c35cc109fe33ae3a75d2ccd",
+    "replay_after_whitespace_cleanup": {
+      "path": "<builds>\\palim8087-f2xm1-divisor-20261118\\build\\binary-neighbors-lf\\result.json",
+      "sha256": "cdbb62e24ec456a3dd46d7e09f928a005d7400b0f8a9993b497300080727c49b",
+      "source_git_lf_sha256": {
+        "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e",
+        "tools/probe_f2xm1_division_boundary.py": "98e6d41696289d39401850735f628a19c330f918a1bbd47ce1f7e0a52ca56829",
+        "tools/probe_f2xm1_divisor_bits.py": "43d534bda3e8e412268f9c01501c89c6bf6b5f009a2902d86959fa19ed764ad6",
+        "tools/probe_f2xm1_minimum_exponent.py": "9a384d59df2d2d1e9d7e0df831ce47fb2ba385cf4d8746ac271f484bc268965c",
+        "tools/probe_f2xm1_neighborhood.py": "61c077f9accb46600c33eca2231827c16daef8b0450bf371903ad1cdc6851b5f",
+        "tools/probe_f2xm1_reference.py": "a7e0499d3c069ac983d8097f5e30f2ff129c12c97ac365af16412f2a38f83a95",
+        "tools/probe_fptan_precision.py": "15d728d439a534d3643378e10ec1f37c08fde91112f2305acb331fc54159f317",
+        "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+        "verification/f2xm1_nearest_underflow_reference.py": "2db18649624f2d125de8cd02592c29fb61b5fa54bf3534140d2f94d6f5975599",
+        "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d"
+      },
+      "frozen_plan_and_observations_equal": true
+    }
+  },
+  "synthetic_fields": {
+    "path": "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\fields\\result.json",
+    "sha256": "d09090c8ef5bcec165de51ace7f5b714ae1ada1d256e2e1b086d7394e727d75c",
+    "vectors": 9344,
+    "sources_sha256": {
+      "rtl/experimental/palim8087_f2xm1_tiny_precision_envelope.sv": "7773deb703d6838d15eef136c365ff7510c6e3dbbcaaef695ef6575f041e4bc4",
+      "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+      "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+      "sim/f2xm1_nearest_fields_tb.sv": "54cfe05180f65cad04168e050d856521f0c9ed2bcbbcb4ccffb28b2a33ca9710",
+      "verification/f2xm1_nearest_underflow_reference.py": "2db18649624f2d125de8cd02592c29fb61b5fa54bf3534140d2f94d6f5975599",
+      "verification/f2xm1_nearest_boundary_reference.py": "3f0f4be2316bcb3cfdc981e1319c1b88f4a415732e28ca519c1dc9323d27b856",
+      "tools/check_f2xm1_nearest_fields.py": "492236165732ed5802c5a395422c9dd6b9d8eb488656b883bc628fab477a4d4b"
+    },
+    "fixture_sha256": "cd44c58e59ae00d2831ed2e41de1377bf66c850b803ecf4b53cdd9b10267570d"
+  },
+  "option_disabled": {
+    "path": "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\result.json",
+    "sha256": "89d220d39e01e70742bfbf3b6ab3c6fb0c9ee48b746eeaf64208021ca817a139",
+    "vectors": 4680,
+    "RTL_checks": 214733,
+    "detected_faults": {
+      "shift-coefficient": {
+        "command": [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\shift-coefficient.vvp",
+          "+vectors=<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\frames.hex",
+          "+count=4680"
+        ],
+        "exit_code": 1,
+        "log_sha256": "5bbc1943ddea7fd0777347ad1e04f82406a7d6d9c53e2e0d959a84efde0aed13"
+      },
+      "accept-ambiguity": {
+        "command": [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\accept-ambiguity.vvp",
+          "+vectors=<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\frames.hex",
+          "+count=4680"
+        ],
+        "exit_code": 1,
+        "log_sha256": "40c4f20d09b784fb8aeceba7f63b5da8a6e28eee213c297e87b08bc3cbf17a38"
+      },
+      "lose-zero-sign": {
+        "command": [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\lose-zero-sign.vvp",
+          "+vectors=<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\frames.hex",
+          "+count=4680"
+        ],
+        "exit_code": 1,
+        "log_sha256": "ecfff06d1316e8c68cc70e71dc281ad441d80eb37c91db2cf543aaf5be8a4a4f"
+      },
+      "ignore-rounding": {
+        "command": [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\ignore-rounding.vvp",
+          "+vectors=<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\frames.hex",
+          "+count=4680"
+        ],
+        "exit_code": 1,
+        "log_sha256": "bf4a0f911de4f2df4500e964ae1cbb287aa81def7f49ba1ae61e00d99d781f61"
+      },
+      "wrong-exponent": {
+        "command": [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\wrong-exponent.vvp",
+          "+vectors=<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\frames.hex",
+          "+count=4680"
+        ],
+        "exit_code": 1,
+        "log_sha256": "668b44796d38813a5942a8a2fab5f888fe1487928e46a0823f1212f9a2d51475"
+      },
+      "live-input": {
+        "command": [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\live-input.vvp",
+          "+vectors=<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\frames.hex",
+          "+count=4680"
+        ],
+        "exit_code": 1,
+        "log_sha256": "7848fa7c6246d3c9893bf964990630511911d345f79fa3d2b14d6abdf611eb57"
+      },
+      "lose-low-product": {
+        "command": [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\lose-low-product.vvp",
+          "+vectors=<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\frames.hex",
+          "+count=4680"
+        ],
+        "exit_code": 1,
+        "log_sha256": "7848fa7c6246d3c9893bf964990630511911d345f79fa3d2b14d6abdf611eb57"
+      },
+      "uncanceled-child": {
+        "command": [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\uncanceled-child.vvp",
+          "+vectors=<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\frames.hex",
+          "+count=4680"
+        ],
+        "exit_code": 1,
+        "log_sha256": "42de58eb23fb4d74de4acb321ac1c8887dbf352abf687cbd9fa1174a0bb84e0d"
+      },
+      "ignore-precision": {
+        "command": [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\ignore-precision.vvp",
+          "+vectors=<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\frames.hex",
+          "+count=4680"
+        ],
+        "exit_code": 1,
+        "log_sha256": "668b44796d38813a5942a8a2fab5f888fe1487928e46a0823f1212f9a2d51475"
+      },
+      "drop-PC24-sticky": {
+        "command": [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\drop-PC24-sticky.vvp",
+          "+vectors=<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\frames.hex",
+          "+count=4680"
+        ],
+        "exit_code": 1,
+        "log_sha256": "417ad375475a462a2488a64819d7d934f51c5c6028046264de4879c5644c8680"
+      },
+      "wrong-cut-position": {
+        "command": [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\wrong-cut-position.vvp",
+          "+vectors=<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\frames.hex",
+          "+count=4680"
+        ],
+        "exit_code": 1,
+        "log_sha256": "668b44796d38813a5942a8a2fab5f888fe1487928e46a0823f1212f9a2d51475"
+      },
+      "old-domain-limit": {
+        "command": [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\old-domain-limit.vvp",
+          "+vectors=<builds>\\palim8087-f2xm1-double-round-20261118\\build\\unit-off\\frames.hex",
+          "+count=4680"
+        ],
+        "exit_code": 1,
+        "log_sha256": "3727feaebb9e0c42d985156923797cf4eac8969a536194c43ffd8f9190a5ad41"
+      }
+    },
+    "fixture_sha256": "68da2ec37b3cc52c8f87dc040105d879eaf1b544f40584a7cb41ed3da8a597d9"
+  },
+  "sequencer": {
+    "path": "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\seq-quarters\\result.json",
+    "sha256": "df4fd9526eb9d15eb277c9ca5c2354e2dbafd2b59c3a3b0ac2423f349519b17c",
+    "experimental_vectors": 16120,
+    "RTL_checks": 3741374,
+    "nearest_vectors": 316,
+    "detected_faults": [
+      "allow-early-promotion",
+      "discard-unmasked-result",
+      "drop-denormal-tag",
+      "drop-reduced-precision",
+      "drop-underflow-flag",
+      "ignore-rejection",
+      "ignore-unmasked-P",
+      "ignore-unmasked-U",
+      "ignore-widened-upper-nearest",
+      "live-RC",
+      "lose-reduced-boundary-guard",
+      "normalize-promotion-word",
+      "omit-lower-double-rounding",
+      "omit-upper-double-rounding",
+      "precision-on-zero",
+      "premature-P",
+      "premature-c1",
+      "publish-uncertain-c1",
+      "uncanceled-child",
+      "wrong-data"
+    ],
+    "fixture_sha256": "df6c936f1960a3125d2892ebe0afc362d9ce1d371c9c972ff7adb10fd5989317",
+    "source_git_lf_sha256": {
+      "rtl/palim8087_arithmetic.sv": "03dd74c4027a05c0e57621a51c4cb4ff819cd158621dee5ca35a69ea4d314574",
+      "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+      "rtl/palim8087_arithmetic_special.sv": "718eba92b0d8de8d874dbdc5aabebf2c801e112b66a3bd03cab5329b2f8a9956",
+      "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+      "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+      "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+      "rtl/palim8087_context_header_check.sv": "3614a28f067cfd6638cee1f2ac95812001bc49b09fac3f88c1d87182631005ed",
+      "rtl/palim8087_context_memory_transfer.sv": "0f3c3f9f58d38663023c01b8e85416dba7986905adbbaedbdee8388483486aa8",
+      "rtl/palim8087_context_slice.sv": "89020175c34110d15f5c1f2413a90d223dec452cbb937383c2efca2957a7ba2d",
+      "rtl/palim8087_context_transfer.sv": "da02711aaad7399492eb2c9b27dffc359df8d832eb8c51e6a871455a6ace1550",
+      "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+      "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+      "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+      "rtl/palim8087_cpu_bus_capture.sv": "d55fa01d8684d2c9a559143e0e7c5a047e1c7b79bbb92e8d8cd87ec475375959",
+      "rtl/palim8087_cpu_first_word.sv": "9b95b73733dd0c0dff71797db4f404a69264c0d6c32189cbdb55cd3699ecbc4f",
+      "rtl/palim8087_cpu_pin_sampler.sv": "7c0540db4ccdedbfddc45c8dcd206e0ae33e64591e1a1fec88d24a6c21cc3aab",
+      "rtl/palim8087_cpu_tracker.sv": "4480aac2ccec4b68eb8fa104fe571a8942029bd454a69162ab49a6d16d5f4092",
+      "rtl/palim8087_cpu_tracking_slice.sv": "047497ff15a78038f6306f0929ded8944fe22bcee175e89672deebffb1fd3eb9",
+      "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+      "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+      "rtl/palim8087_grs_add.sv": "90aefa1e6056d9f89ae06dfc7622dd2c44bbdf319323555fdd97f4a599e3d2be",
+      "rtl/palim8087_grs_shift.sv": "8ea0a56c0587868a1603415cca7f0b030ceeab51dd16633df3fa8513878f695e",
+      "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+      "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+      "rtl/palim8087_memory_arbiter.sv": "9bfae3102081f35141372d11c73c4407758a4f9101beeeba381656b6e4d51b13",
+      "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+      "rtl/palim8087_memory_word_port.sv": "65c07038e30dea3e1d8625b335f78155d12bde8e08618787d043f45107876f56",
+      "rtl/palim8087_numeric_context_memory_slice.sv": "e9a33afd0bd62e13339e6d8c02c9ef296f589a1e8bfe83a59d814c67bbbf4a2e",
+      "rtl/palim8087_numeric_memory_slice.sv": "90f061e9591d6017d70bc159359742981cb4e47d9bc1428bd9d380b28970d677",
+      "rtl/palim8087_numeric_slice.sv": "b83ef288c20a745b9578faf993c1ba12cbe69ad618d77f3d091be30cc9d898a4",
+      "rtl/palim8087_operand_memory_transfer.sv": "2dbf41673e1e6b2126393cf813068f12f8402e905c865bebe68fcf2d67d3e4fa",
+      "rtl/palim8087_pin_burst_bridge.sv": "0a778dd6ac6c4e999e50d7402682817191935eb2f3b8c395a1e71d8fba2a7b03",
+      "rtl/palim8087_pin_odd_bridge.sv": "6abdffd50b35075b65de279a1eb7944cc56f95659c574532a422d563f580aa35",
+      "rtl/palim8087_pin_slice.sv": "8aa1ad5956617ec27a3a470048ee2e8e769757d0e5273107a21f39490663646f",
+      "rtl/palim8087_pin_word_bridge.sv": "7d901ae0fecc5f63b4aef6cc5e4d6af4d3f31819cc5c50d13432d45519b7ab5c",
+      "rtl/palim8087_pin_word_master.sv": "67e18b52230796c264d4580ee842c0ca04defc92f94a29f24811ed2d81db9085",
+      "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+      "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+      "rtl/palim8087_remainder.sv": "136b8528eb483f3755ba77f01088acae10ffd21559fc31729f04d5f8ac332ab4",
+      "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+      "rtl/palim8087_round_integer.sv": "e76f188c6105a1e83fd89c589cc1f5cf750272567374493b36ddd091b22ae816",
+      "rtl/palim8087_rqgt.sv": "d7ff0cee6a27e4e48396a37225b2cea2769347d82e4bfad50bee7c29e0659336",
+      "rtl/palim8087_scale.sv": "1318f11894c85d4068fdce8610aae30fff4faedeb21415db3f004d749a9dc918",
+      "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+      "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+      "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+      "rtl/palim8087_store_convert.sv": "ecae3a30a9f971a20c2d604b494cae1b986acf808fef9b5e75fc37182fcf2091",
+      "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+      "rtl/palim8087_temporary64.sv": "3d3e2dd1fe1417bb86a2a56fb1656f83e702b2dea308e34d2e4d005a763d695b",
+      "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+      "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+      "rtl/palim8087_transfer_decode.sv": "acd6313f47eb213f6ac025b26e6c9393abbeeadbf430e1757150151799c8deef",
+      "rtl/experimental/palim8087_fptan_software_profile.sv": "435bcaac8aa3ee50892658f977c236860a7c5d12ebc1f4afb80dc8acd282424b",
+      "rtl/experimental/palim8087_f2xm1_tiny_envelope.sv": "dd17fbc6c0ec3508aec31ce39026e9ff34ca047339e36c60852756fa87843811",
+      "rtl/experimental/palim8087_numeric_transcendental_slice.sv": "90222be80ee46e9d4278736e0d9bc02f7ab7bbc8c1cdbff75bafd1a87e2596e4",
+      "sim/f2xm1_numeric_slice_tb.sv": "2461b18c6a6e228f2369665309985d52644f7ce5bc6e768cc93e26a87d87282a",
+      "sim/tangent_stack_tb.sv": "539a42e1ee151a6129ee530923ef36c207aee9abe62cc4e0ccb0c0c478f0df5f",
+      "sim/numeric_slice_tb.sv": "bb9ee32bbd2ded2f4419145d63078dff4972b56bd1f214d71b0070dfe42d5a9a",
+      "tools/check_f2xm1_numeric_slice.py": "0a84134c392ad9897e78fc450eaf762d9d068b94b8cdf10d4cbddcd5e9868b0b",
+      "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+      "tools/check_numeric.py": "3f889bf64631193c887ebedb4345167ebe15e070b7536010781394c19420220d",
+      "verification/f2xm1_tiny_interval_reference.py": "75647bed6d73c75a4436460e45134c397868bb5b4af134057b5c993728996197",
+      "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+      "verification/f2xm1_tiny_precision_reference.py": "0ec17d66cc244e9b33a97494ac57b938cb4b645eac7313454b879dbf8f71cbf5",
+      "rtl/experimental/palim8087_f2xm1_tiny_precision_envelope.sv": "7773deb703d6838d15eef136c365ff7510c6e3dbbcaaef695ef6575f041e4bc4",
+      "rtl/experimental/palim8087_numeric_f2xm1_precision_slice.sv": "424dd1e864062388af08d6df12ecb5a51236a56d6bc9cd85e89751ad8d9e0c8e",
+      "rtl/experimental/palim8087_f2xm1_software_words.sv": "47983b2a3dce3c357ff5bb90665a1c5dd6e484aa810a7ec891563d34dbbd22f2",
+      "rtl/experimental/palim8087_exponential_reduce.sv": "36d381f20e2543c671b410ae56977adb3ce811db8fee4bb0058d8cb5abcb71c4",
+      "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e",
+      "verification/f2xm1_masked_underflow_reference.py": "d0882cd2f943e8973ee4e8844af2b57ef4963b68ab57872353614d4dc84fe32c",
+      "verification/f2xm1_reduced_underflow_reference.py": "0ea11599515ed9794eb8121b43bd86164c72ef7d2e7a3bd52870d0ba76b24d3a",
+      "verification/f2xm1_nearest_underflow_reference.py": "2db18649624f2d125de8cd02592c29fb61b5fa54bf3534140d2f94d6f5975599",
+      "verification/f2xm1_nearest_boundary_reference.py": "3f0f4be2316bcb3cfdc981e1319c1b88f4a415732e28ca519c1dc9323d27b856"
+    }
+  },
+  "pins": {
+    "path": "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\pins-quarters\\result.json",
+    "sha256": "1171101423d9b3d0692fababf10d6d3eabe505950f821c40208f1dbeb636818b",
+    "results": [
+      {
+        "service_mhz": 48,
+        "external_mhz": 8,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 337,
+        "checks": 1272754,
+        "simulated_bus": {
+          "physical_cycles": 15838,
+          "leases": 337,
+          "clock_pairs_checked": 100188,
+          "requested_average_service_edges_per_CPU_clock": "6/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 12132,
+            "5": 2666,
+            "6": 559,
+            "7": 121,
+            "8": 18,
+            "9": 3,
+            "10": 2
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 167
+          },
+          "return_after_T4_end_clocks": {
+            "1": 337
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7710,
+          "terminal_READY_low_after_valid_sample": 3442
+        },
+        "detailed_bus_sha256": "bf794b4bffbf408a471a7d05e13ebced8912002da61bb402296523f8377a6c0f",
+        "compile_log_sha256": "b2df591da5552af58d1353c59b64038df48f9c62fc297335b3914b40b4122bad",
+        "sim_log_sha256": "9c5a99a851e22374fda6e0807d759386fbbaf05d1aeb6c4f9b243bf2db269695",
+        "raw_wave_sha256": "fdc8214df7e174737544ff7438091bedcb869867e2036ca20831e319baa5739c",
+        "wave_archive_sha256": "e6cd896d33319fc911b0e698af318dba12a59dc110dd81fb32f370c35599d5cb"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 8,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 337,
+        "checks": 2085829,
+        "simulated_bus": {
+          "physical_cycles": 31004,
+          "leases": 337,
+          "clock_pairs_checked": 165557,
+          "requested_average_service_edges_per_CPU_clock": "6/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 24145,
+            "5": 5115,
+            "6": 1109,
+            "7": 259,
+            "8": 32,
+            "9": 6,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 339
+          },
+          "return_after_T4_end_clocks": {
+            "1": 337
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 14881,
+          "terminal_READY_low_after_valid_sample": 6694
+        },
+        "detailed_bus_sha256": "5c1e1b01fd59c9fdfedd78674f338eb14a03f7de938e677839d156ebd5fd0eb3",
+        "compile_log_sha256": "b2df591da5552af58d1353c59b64038df48f9c62fc297335b3914b40b4122bad",
+        "sim_log_sha256": "62cbe496f71f7d41b413d8154cb1a2f0c616fd4236d5c2a31041a0a05d9f4211",
+        "raw_wave_sha256": "0ee4fd4a9b4d65939ea1d6d52f35f24b77f5e89a119cd55fd112d311f1b5831b",
+        "wave_archive_sha256": "922bdd047b31bb9b94e7685b95f24f88969ec97a8d7cdb313a3a94987b80ef6f"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 10,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 337,
+        "checks": 1072826,
+        "simulated_bus": {
+          "physical_cycles": 15838,
+          "leases": 337,
+          "clock_pairs_checked": 104495,
+          "requested_average_service_edges_per_CPU_clock": "24/5",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 12162,
+            "5": 2604,
+            "6": 589,
+            "7": 117,
+            "8": 23,
+            "9": 6
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 390
+          },
+          "return_after_T4_end_clocks": {
+            "1": 337
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7757,
+          "terminal_READY_low_after_valid_sample": 3422
+        },
+        "detailed_bus_sha256": "079f66c4cad675916daec00e92c0f6cc6c84d2cddb8469221ef01ee2e87c5f07",
+        "compile_log_sha256": "b2df591da5552af58d1353c59b64038df48f9c62fc297335b3914b40b4122bad",
+        "sim_log_sha256": "a9ea6dbfd13c168db858e78d4e3c42545449ab0334abe8051d4702a16711155a",
+        "raw_wave_sha256": "7bf70c5df5827ce791bdb2751d727ce56eac3b08f35b60a9194b04e14198cf8d",
+        "wave_archive_sha256": "57ac5d2b694ed19b7fb86e030eb48ac8083174266b55cab153bf0f74404afd68"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 10,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 337,
+        "checks": 1731253,
+        "simulated_bus": {
+          "physical_cycles": 31004,
+          "leases": 337,
+          "clock_pairs_checked": 170091,
+          "requested_average_service_edges_per_CPU_clock": "24/5",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 23852,
+            "5": 5360,
+            "6": 1174,
+            "7": 227,
+            "8": 44,
+            "9": 9,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 823
+          },
+          "return_after_T4_end_clocks": {
+            "1": 337
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 15196,
+          "terminal_READY_low_after_valid_sample": 6594
+        },
+        "detailed_bus_sha256": "a81a60797a72a4d48a3e281a9c06814db8b77632d689b6c0aa22342b6f84668a",
+        "compile_log_sha256": "b2df591da5552af58d1353c59b64038df48f9c62fc297335b3914b40b4122bad",
+        "sim_log_sha256": "cd68b292c625d81b729188f09c478d970865e68c9077d9b3ab6fc6e316d9d442",
+        "raw_wave_sha256": "35d4efe6f44645531c27faa6b3777ed4908a05b9ec733dd180011a5634030841",
+        "wave_archive_sha256": "98d79e7dd2d7cefc7c9d05fcab282f0fe487b46c7dbdc6d7a76eaaf11e83bf25"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 8,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 337,
+        "checks": 1316118,
+        "simulated_bus": {
+          "physical_cycles": 15838,
+          "leases": 337,
+          "clock_pairs_checked": 99635,
+          "requested_average_service_edges_per_CPU_clock": "25/4",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 12183,
+            "5": 2585,
+            "6": 571,
+            "7": 135,
+            "8": 21,
+            "9": 5,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 149
+          },
+          "return_after_T4_end_clocks": {
+            "1": 337
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7581,
+          "terminal_READY_low_after_valid_sample": 3389
+        },
+        "detailed_bus_sha256": "dad167d9e9f1cc806e83e7dc905917d31e5e6e5b02dcb9082d48823ca5de66c3",
+        "compile_log_sha256": "b2df591da5552af58d1353c59b64038df48f9c62fc297335b3914b40b4122bad",
+        "sim_log_sha256": "0cb441227e64edbad9d07338b58251d99fb584518170800e6d96a644f4c9128b",
+        "raw_wave_sha256": "9ff6417fec1301ac3a3741ddbd13f872d0ddfdd96ee388a93abcd3c60bbb097a",
+        "wave_archive_sha256": "2e50d9cfdc9f1b784a1417e02082170fb9f072516b370c8c66e05cb17d7f32b8"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 8,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 337,
+        "checks": 2165181,
+        "simulated_bus": {
+          "physical_cycles": 31004,
+          "leases": 337,
+          "clock_pairs_checked": 165272,
+          "requested_average_service_edges_per_CPU_clock": "25/4",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 23960,
+            "5": 5227,
+            "6": 1175,
+            "7": 259,
+            "8": 40,
+            "9": 5,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 276
+          },
+          "return_after_T4_end_clocks": {
+            "1": 337
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 14999,
+          "terminal_READY_low_after_valid_sample": 6749
+        },
+        "detailed_bus_sha256": "b93b5e29df1f3135b1a9be6fcebebf2d3d3a54ad164101f74a1ab43d7e49fe8a",
+        "compile_log_sha256": "b2df591da5552af58d1353c59b64038df48f9c62fc297335b3914b40b4122bad",
+        "sim_log_sha256": "82de816421457eb1fc1fa246ab6cd3a216a295dad1c4b1010c6535fc7ff10f9f",
+        "raw_wave_sha256": "54bd53af3bf4bf3063844dcd455239e7c6e07fa5cc3334316329409e08323b06",
+        "wave_archive_sha256": "67f4c33fe445347b38fefc64f8fde9752c8fbe65ef52cabd8bc9237480713cdf"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 10,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 337,
+        "checks": 1105190,
+        "simulated_bus": {
+          "physical_cycles": 15838,
+          "leases": 337,
+          "clock_pairs_checked": 103537,
+          "requested_average_service_edges_per_CPU_clock": "5/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 12124,
+            "5": 2677,
+            "6": 556,
+            "7": 120,
+            "8": 20,
+            "9": 4
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 328
+          },
+          "return_after_T4_end_clocks": {
+            "1": 337
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7711,
+          "terminal_READY_low_after_valid_sample": 3415
+        },
+        "detailed_bus_sha256": "e885dfdf956004a43356b6d5c8c2aafcaf44f37e7b109d5350eda044e50f257a",
+        "compile_log_sha256": "b2df591da5552af58d1353c59b64038df48f9c62fc297335b3914b40b4122bad",
+        "sim_log_sha256": "b83d1402a04ef64ec3644a238309e302a3b0bc4965f85d074f3d8ac817fd40a0",
+        "raw_wave_sha256": "182152096852066a6c964071d97ba39018705aceba46df594063ec875cf2cded",
+        "wave_archive_sha256": "d813b9cfc2cb3bcf7448e9abb39554068108e74838d5cb1e0893a24e80e0cf3f"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 10,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 337,
+        "checks": 1787077,
+        "simulated_bus": {
+          "physical_cycles": 31004,
+          "leases": 337,
+          "clock_pairs_checked": 168861,
+          "requested_average_service_edges_per_CPU_clock": "5/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 24119,
+            "5": 5178,
+            "6": 1122,
+            "7": 201,
+            "8": 41,
+            "9": 5,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 669
+          },
+          "return_after_T4_end_clocks": {
+            "1": 337
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 14874,
+          "terminal_READY_low_after_valid_sample": 6569
+        },
+        "detailed_bus_sha256": "fa53019791751e2f061893f4b2685699888ac147610f5d3fc9aada4563b55eae",
+        "compile_log_sha256": "b2df591da5552af58d1353c59b64038df48f9c62fc297335b3914b40b4122bad",
+        "sim_log_sha256": "f0ebc92549aadcaa0d74e0058bd8bb572d9444675425c09a09999fa58e01ad6b",
+        "raw_wave_sha256": "966b55bf031b2bfee43db4cc4c340eb8087354c323ee67403227f95f0a380985",
+        "wave_archive_sha256": "d546ae9e3820611502e4863bebfdb3f82232ff4c23938d5f9b7d8c48aa564bd0"
+      }
+    ],
+    "fixture_sha256": "d1e41122df77af6cd49ed19bdc9efb1e4bb77b86bc5350664668fb77bd5aa54e",
+    "sources_sha256": {
+      "rtl/experimental/palim8087_exponential_reduce.sv": "36d381f20e2543c671b410ae56977adb3ce811db8fee4bb0058d8cb5abcb71c4",
+      "rtl/experimental/palim8087_f2xm1_software_words.sv": "47983b2a3dce3c357ff5bb90665a1c5dd6e484aa810a7ec891563d34dbbd22f2",
+      "rtl/experimental/palim8087_f2xm1_tiny_precision_envelope.sv": "7773deb703d6838d15eef136c365ff7510c6e3dbbcaaef695ef6575f041e4bc4",
+      "rtl/palim8087_arithmetic.sv": "03dd74c4027a05c0e57621a51c4cb4ff819cd158621dee5ca35a69ea4d314574",
+      "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+      "rtl/palim8087_arithmetic_special.sv": "718eba92b0d8de8d874dbdc5aabebf2c801e112b66a3bd03cab5329b2f8a9956",
+      "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+      "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+      "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+      "rtl/palim8087_context_header_check.sv": "3614a28f067cfd6638cee1f2ac95812001bc49b09fac3f88c1d87182631005ed",
+      "rtl/palim8087_context_memory_transfer.sv": "0f3c3f9f58d38663023c01b8e85416dba7986905adbbaedbdee8388483486aa8",
+      "rtl/palim8087_context_slice.sv": "89020175c34110d15f5c1f2413a90d223dec452cbb937383c2efca2957a7ba2d",
+      "rtl/palim8087_context_transfer.sv": "da02711aaad7399492eb2c9b27dffc359df8d832eb8c51e6a871455a6ace1550",
+      "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+      "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+      "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+      "rtl/palim8087_cpu_bus_capture.sv": "d55fa01d8684d2c9a559143e0e7c5a047e1c7b79bbb92e8d8cd87ec475375959",
+      "rtl/palim8087_cpu_first_word.sv": "9b95b73733dd0c0dff71797db4f404a69264c0d6c32189cbdb55cd3699ecbc4f",
+      "rtl/palim8087_cpu_pin_sampler.sv": "7c0540db4ccdedbfddc45c8dcd206e0ae33e64591e1a1fec88d24a6c21cc3aab",
+      "rtl/palim8087_cpu_tracker.sv": "4480aac2ccec4b68eb8fa104fe571a8942029bd454a69162ab49a6d16d5f4092",
+      "rtl/palim8087_cpu_tracking_slice.sv": "047497ff15a78038f6306f0929ded8944fe22bcee175e89672deebffb1fd3eb9",
+      "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+      "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+      "rtl/palim8087_grs_add.sv": "90aefa1e6056d9f89ae06dfc7622dd2c44bbdf319323555fdd97f4a599e3d2be",
+      "rtl/palim8087_grs_shift.sv": "8ea0a56c0587868a1603415cca7f0b030ceeab51dd16633df3fa8513878f695e",
+      "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+      "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+      "rtl/palim8087_memory_arbiter.sv": "9bfae3102081f35141372d11c73c4407758a4f9101beeeba381656b6e4d51b13",
+      "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+      "rtl/palim8087_memory_word_port.sv": "65c07038e30dea3e1d8625b335f78155d12bde8e08618787d043f45107876f56",
+      "rtl/palim8087_numeric_context_memory_slice.sv": "e9a33afd0bd62e13339e6d8c02c9ef296f589a1e8bfe83a59d814c67bbbf4a2e",
+      "rtl/palim8087_numeric_memory_slice.sv": "90f061e9591d6017d70bc159359742981cb4e47d9bc1428bd9d380b28970d677",
+      "rtl/palim8087_numeric_slice.sv": "b83ef288c20a745b9578faf993c1ba12cbe69ad618d77f3d091be30cc9d898a4",
+      "rtl/palim8087_operand_memory_transfer.sv": "2dbf41673e1e6b2126393cf813068f12f8402e905c865bebe68fcf2d67d3e4fa",
+      "rtl/palim8087_pin_burst_bridge.sv": "0a778dd6ac6c4e999e50d7402682817191935eb2f3b8c395a1e71d8fba2a7b03",
+      "rtl/palim8087_pin_odd_bridge.sv": "6abdffd50b35075b65de279a1eb7944cc56f95659c574532a422d563f580aa35",
+      "rtl/palim8087_pin_slice.sv": "8aa1ad5956617ec27a3a470048ee2e8e769757d0e5273107a21f39490663646f",
+      "rtl/palim8087_pin_word_bridge.sv": "7d901ae0fecc5f63b4aef6cc5e4d6af4d3f31819cc5c50d13432d45519b7ab5c",
+      "rtl/palim8087_pin_word_master.sv": "67e18b52230796c264d4580ee842c0ca04defc92f94a29f24811ed2d81db9085",
+      "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+      "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+      "rtl/palim8087_remainder.sv": "136b8528eb483f3755ba77f01088acae10ffd21559fc31729f04d5f8ac332ab4",
+      "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+      "rtl/palim8087_round_integer.sv": "e76f188c6105a1e83fd89c589cc1f5cf750272567374493b36ddd091b22ae816",
+      "rtl/palim8087_rqgt.sv": "d7ff0cee6a27e4e48396a37225b2cea2769347d82e4bfad50bee7c29e0659336",
+      "rtl/palim8087_scale.sv": "1318f11894c85d4068fdce8610aae30fff4faedeb21415db3f004d749a9dc918",
+      "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+      "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+      "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+      "rtl/palim8087_store_convert.sv": "ecae3a30a9f971a20c2d604b494cae1b986acf808fef9b5e75fc37182fcf2091",
+      "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+      "rtl/palim8087_temporary64.sv": "3d3e2dd1fe1417bb86a2a56fb1656f83e702b2dea308e34d2e4d005a763d695b",
+      "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+      "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+      "rtl/palim8087_transfer_decode.sv": "acd6313f47eb213f6ac025b26e6c9393abbeeadbf430e1757150151799c8deef",
+      "sim/pin_nan_c2_tb.sv": "d097619ec567b83de2812975b5a1b7fab0ed3c6d7f67fb388acea0defc73f8cf",
+      "tools/check_f2xm1_pins.py": "69622ed8ef0a0c7178a15641b874cd5d19f6d7c6747a5c8b2d24c70c289533f1",
+      "tools/check_pin_cadence.py": "875b22f36d27d9f9dea8cfb25636fd8baa28b7a39ace52599309c6b955e0dde4",
+      "verification/context_reference.py": "98ee1784535289fb5585c021bfe615c76729604d993198a045c43f486ee6b8a2",
+      "verification/f2xm1_masked_underflow_reference.py": "d0882cd2f943e8973ee4e8844af2b57ef4963b68ab57872353614d4dc84fe32c",
+      "verification/f2xm1_nearest_boundary_reference.py": "3f0f4be2316bcb3cfdc981e1319c1b88f4a415732e28ca519c1dc9323d27b856",
+      "verification/f2xm1_nearest_underflow_reference.py": "2db18649624f2d125de8cd02592c29fb61b5fa54bf3534140d2f94d6f5975599",
+      "verification/f2xm1_reduced_underflow_reference.py": "0ea11599515ed9794eb8121b43bd86164c72ef7d2e7a3bd52870d0ba76b24d3a",
+      "verification/pin_ratio_reference.py": "09e63d36615060f0960376db4ebdd92f34e0ea64d5204e362d9a8575683733c9",
+      "verification/scale_nan_remainder_c2_reference.py": "cffbd55b4193b43b9c391b0475e80e4460611a2a4052d7298cda42f2f4b77389"
+    },
+    "scenarios": 2696,
+    "checks": 12536228,
+    "bus_cycles": 187368
+  },
+  "mister": {
+    "48": {
+      "path": "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\mister-48\\result.json",
+      "sha256": "4ca916d7df3dac44fa1362ba75d492533aed061960e5eef407bd5e8f560b1c7f",
+      "top": "palim8087_pin_slice",
+      "tool_version": "Quartus Prime Analysis & Synthesis\r\nVersion 21.1.0 Build 842 10/21/2021 SJ Lite Edition\r\nCopyright (C) 2021  Intel Corporation. All rights reserved.",
+      "sources_sha256": {
+        "rtl/palim8087_pin_slice.sv": "8aa1ad5956617ec27a3a470048ee2e8e769757d0e5273107a21f39490663646f",
+        "rtl/palim8087_arithmetic.sv": "03dd74c4027a05c0e57621a51c4cb4ff819cd158621dee5ca35a69ea4d314574",
+        "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+        "rtl/palim8087_arithmetic_special.sv": "718eba92b0d8de8d874dbdc5aabebf2c801e112b66a3bd03cab5329b2f8a9956",
+        "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+        "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+        "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+        "rtl/palim8087_context_header_check.sv": "3614a28f067cfd6638cee1f2ac95812001bc49b09fac3f88c1d87182631005ed",
+        "rtl/palim8087_context_memory_transfer.sv": "0f3c3f9f58d38663023c01b8e85416dba7986905adbbaedbdee8388483486aa8",
+        "rtl/palim8087_context_slice.sv": "89020175c34110d15f5c1f2413a90d223dec452cbb937383c2efca2957a7ba2d",
+        "rtl/palim8087_context_transfer.sv": "da02711aaad7399492eb2c9b27dffc359df8d832eb8c51e6a871455a6ace1550",
+        "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+        "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+        "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+        "rtl/palim8087_cpu_bus_capture.sv": "d55fa01d8684d2c9a559143e0e7c5a047e1c7b79bbb92e8d8cd87ec475375959",
+        "rtl/palim8087_cpu_first_word.sv": "9b95b73733dd0c0dff71797db4f404a69264c0d6c32189cbdb55cd3699ecbc4f",
+        "rtl/palim8087_cpu_pin_sampler.sv": "7c0540db4ccdedbfddc45c8dcd206e0ae33e64591e1a1fec88d24a6c21cc3aab",
+        "rtl/palim8087_cpu_tracker.sv": "4480aac2ccec4b68eb8fa104fe571a8942029bd454a69162ab49a6d16d5f4092",
+        "rtl/palim8087_cpu_tracking_slice.sv": "047497ff15a78038f6306f0929ded8944fe22bcee175e89672deebffb1fd3eb9",
+        "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+        "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+        "rtl/palim8087_grs_add.sv": "90aefa1e6056d9f89ae06dfc7622dd2c44bbdf319323555fdd97f4a599e3d2be",
+        "rtl/palim8087_grs_shift.sv": "8ea0a56c0587868a1603415cca7f0b030ceeab51dd16633df3fa8513878f695e",
+        "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+        "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+        "rtl/palim8087_memory_arbiter.sv": "9bfae3102081f35141372d11c73c4407758a4f9101beeeba381656b6e4d51b13",
+        "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+        "rtl/palim8087_memory_word_port.sv": "65c07038e30dea3e1d8625b335f78155d12bde8e08618787d043f45107876f56",
+        "rtl/palim8087_numeric_context_memory_slice.sv": "e9a33afd0bd62e13339e6d8c02c9ef296f589a1e8bfe83a59d814c67bbbf4a2e",
+        "rtl/palim8087_numeric_memory_slice.sv": "90f061e9591d6017d70bc159359742981cb4e47d9bc1428bd9d380b28970d677",
+        "rtl/palim8087_numeric_slice.sv": "b83ef288c20a745b9578faf993c1ba12cbe69ad618d77f3d091be30cc9d898a4",
+        "rtl/palim8087_operand_memory_transfer.sv": "2dbf41673e1e6b2126393cf813068f12f8402e905c865bebe68fcf2d67d3e4fa",
+        "rtl/palim8087_pin_burst_bridge.sv": "0a778dd6ac6c4e999e50d7402682817191935eb2f3b8c395a1e71d8fba2a7b03",
+        "rtl/palim8087_pin_odd_bridge.sv": "6abdffd50b35075b65de279a1eb7944cc56f95659c574532a422d563f580aa35",
+        "rtl/palim8087_pin_word_bridge.sv": "7d901ae0fecc5f63b4aef6cc5e4d6af4d3f31819cc5c50d13432d45519b7ab5c",
+        "rtl/palim8087_pin_word_master.sv": "67e18b52230796c264d4580ee842c0ca04defc92f94a29f24811ed2d81db9085",
+        "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+        "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+        "rtl/palim8087_remainder.sv": "136b8528eb483f3755ba77f01088acae10ffd21559fc31729f04d5f8ac332ab4",
+        "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+        "rtl/palim8087_round_integer.sv": "e76f188c6105a1e83fd89c589cc1f5cf750272567374493b36ddd091b22ae816",
+        "rtl/palim8087_rqgt.sv": "d7ff0cee6a27e4e48396a37225b2cea2769347d82e4bfad50bee7c29e0659336",
+        "rtl/palim8087_scale.sv": "1318f11894c85d4068fdce8610aae30fff4faedeb21415db3f004d749a9dc918",
+        "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+        "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+        "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+        "rtl/palim8087_store_convert.sv": "ecae3a30a9f971a20c2d604b494cae1b986acf808fef9b5e75fc37182fcf2091",
+        "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+        "rtl/palim8087_temporary64.sv": "3d3e2dd1fe1417bb86a2a56fb1656f83e702b2dea308e34d2e4d005a763d695b",
+        "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+        "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+        "rtl/palim8087_transfer_decode.sv": "8ceefe944587bfd2bb734d751a4af5a44df20cbd453ebaad63f2051b47f5d5f0",
+        "rtl/experimental/palim8087_f2xm1_software_words.sv": "47983b2a3dce3c357ff5bb90665a1c5dd6e484aa810a7ec891563d34dbbd22f2",
+        "rtl/experimental/palim8087_exponential_reduce.sv": "36d381f20e2543c671b410ae56977adb3ce811db8fee4bb0058d8cb5abcb71c4",
+        "rtl/experimental/palim8087_f2xm1_tiny_precision_envelope.sv": "7773deb703d6838d15eef136c365ff7510c6e3dbbcaaef695ef6575f041e4bc4",
+        "rtl/experimental/palim8087_fptan_software_profile.sv": "435bcaac8aa3ee50892658f977c236860a7c5d12ebc1f4afb80dc8acd282424b",
+        "rtl/experimental/palim8087_fyl2x_power_two.sv": "8504b736605c0138a79f04e546871e6c0ec07c28b5a80175718007ae599fa9c2",
+        "rtl/experimental/palim8087_fbstp_fractional.sv": "0b47381817b225c1ee31e47f86ab9d2901ad455e06a3b8f663b6b851fe3ace83"
+      },
+      "constraint_service_mhz": 48.0,
+      "device": "5CSEBA6U23I7",
+      "fit_metrics": {
+        "Total registers": 8546,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 14779,
+        "M10K blocks": 2
+      },
+      "internal_slack_ns": {
+        "slow_setup": 1.553,
+        "slow_hold": 0.25,
+        "fast_setup": 12.27,
+        "fast_hold": 0.119
+      },
+      "fit_report_sha256": "7f0fea8ae258298fddc550280c2687ec22108475218e17793290d056ee3a5bef",
+      "timing_recipe_sha256": "95437b433ee187c3dc2b4d3ac1578e3bbd205542626169fb7c67556b50ae2083",
+      "fitted_ram_clock_mode": null
+    },
+    "50": {
+      "path": "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\mister-50\\result.json",
+      "sha256": "311c381832edd466738f7ff891a85007a0c19b3cd2ec8a6680bbbcd46db34574",
+      "top": "palim8087_pin_slice",
+      "tool_version": "Quartus Prime Analysis & Synthesis\r\nVersion 21.1.0 Build 842 10/21/2021 SJ Lite Edition\r\nCopyright (C) 2021  Intel Corporation. All rights reserved.",
+      "sources_sha256": {
+        "rtl/palim8087_pin_slice.sv": "8aa1ad5956617ec27a3a470048ee2e8e769757d0e5273107a21f39490663646f",
+        "rtl/palim8087_arithmetic.sv": "03dd74c4027a05c0e57621a51c4cb4ff819cd158621dee5ca35a69ea4d314574",
+        "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+        "rtl/palim8087_arithmetic_special.sv": "718eba92b0d8de8d874dbdc5aabebf2c801e112b66a3bd03cab5329b2f8a9956",
+        "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+        "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+        "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+        "rtl/palim8087_context_header_check.sv": "3614a28f067cfd6638cee1f2ac95812001bc49b09fac3f88c1d87182631005ed",
+        "rtl/palim8087_context_memory_transfer.sv": "0f3c3f9f58d38663023c01b8e85416dba7986905adbbaedbdee8388483486aa8",
+        "rtl/palim8087_context_slice.sv": "89020175c34110d15f5c1f2413a90d223dec452cbb937383c2efca2957a7ba2d",
+        "rtl/palim8087_context_transfer.sv": "da02711aaad7399492eb2c9b27dffc359df8d832eb8c51e6a871455a6ace1550",
+        "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+        "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+        "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+        "rtl/palim8087_cpu_bus_capture.sv": "d55fa01d8684d2c9a559143e0e7c5a047e1c7b79bbb92e8d8cd87ec475375959",
+        "rtl/palim8087_cpu_first_word.sv": "9b95b73733dd0c0dff71797db4f404a69264c0d6c32189cbdb55cd3699ecbc4f",
+        "rtl/palim8087_cpu_pin_sampler.sv": "7c0540db4ccdedbfddc45c8dcd206e0ae33e64591e1a1fec88d24a6c21cc3aab",
+        "rtl/palim8087_cpu_tracker.sv": "4480aac2ccec4b68eb8fa104fe571a8942029bd454a69162ab49a6d16d5f4092",
+        "rtl/palim8087_cpu_tracking_slice.sv": "047497ff15a78038f6306f0929ded8944fe22bcee175e89672deebffb1fd3eb9",
+        "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+        "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+        "rtl/palim8087_grs_add.sv": "90aefa1e6056d9f89ae06dfc7622dd2c44bbdf319323555fdd97f4a599e3d2be",
+        "rtl/palim8087_grs_shift.sv": "8ea0a56c0587868a1603415cca7f0b030ceeab51dd16633df3fa8513878f695e",
+        "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+        "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+        "rtl/palim8087_memory_arbiter.sv": "9bfae3102081f35141372d11c73c4407758a4f9101beeeba381656b6e4d51b13",
+        "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+        "rtl/palim8087_memory_word_port.sv": "65c07038e30dea3e1d8625b335f78155d12bde8e08618787d043f45107876f56",
+        "rtl/palim8087_numeric_context_memory_slice.sv": "e9a33afd0bd62e13339e6d8c02c9ef296f589a1e8bfe83a59d814c67bbbf4a2e",
+        "rtl/palim8087_numeric_memory_slice.sv": "90f061e9591d6017d70bc159359742981cb4e47d9bc1428bd9d380b28970d677",
+        "rtl/palim8087_numeric_slice.sv": "b83ef288c20a745b9578faf993c1ba12cbe69ad618d77f3d091be30cc9d898a4",
+        "rtl/palim8087_operand_memory_transfer.sv": "2dbf41673e1e6b2126393cf813068f12f8402e905c865bebe68fcf2d67d3e4fa",
+        "rtl/palim8087_pin_burst_bridge.sv": "0a778dd6ac6c4e999e50d7402682817191935eb2f3b8c395a1e71d8fba2a7b03",
+        "rtl/palim8087_pin_odd_bridge.sv": "6abdffd50b35075b65de279a1eb7944cc56f95659c574532a422d563f580aa35",
+        "rtl/palim8087_pin_word_bridge.sv": "7d901ae0fecc5f63b4aef6cc5e4d6af4d3f31819cc5c50d13432d45519b7ab5c",
+        "rtl/palim8087_pin_word_master.sv": "67e18b52230796c264d4580ee842c0ca04defc92f94a29f24811ed2d81db9085",
+        "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+        "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+        "rtl/palim8087_remainder.sv": "136b8528eb483f3755ba77f01088acae10ffd21559fc31729f04d5f8ac332ab4",
+        "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+        "rtl/palim8087_round_integer.sv": "e76f188c6105a1e83fd89c589cc1f5cf750272567374493b36ddd091b22ae816",
+        "rtl/palim8087_rqgt.sv": "d7ff0cee6a27e4e48396a37225b2cea2769347d82e4bfad50bee7c29e0659336",
+        "rtl/palim8087_scale.sv": "1318f11894c85d4068fdce8610aae30fff4faedeb21415db3f004d749a9dc918",
+        "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+        "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+        "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+        "rtl/palim8087_store_convert.sv": "ecae3a30a9f971a20c2d604b494cae1b986acf808fef9b5e75fc37182fcf2091",
+        "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+        "rtl/palim8087_temporary64.sv": "3d3e2dd1fe1417bb86a2a56fb1656f83e702b2dea308e34d2e4d005a763d695b",
+        "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+        "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+        "rtl/palim8087_transfer_decode.sv": "8ceefe944587bfd2bb734d751a4af5a44df20cbd453ebaad63f2051b47f5d5f0",
+        "rtl/experimental/palim8087_f2xm1_software_words.sv": "47983b2a3dce3c357ff5bb90665a1c5dd6e484aa810a7ec891563d34dbbd22f2",
+        "rtl/experimental/palim8087_exponential_reduce.sv": "36d381f20e2543c671b410ae56977adb3ce811db8fee4bb0058d8cb5abcb71c4",
+        "rtl/experimental/palim8087_f2xm1_tiny_precision_envelope.sv": "7773deb703d6838d15eef136c365ff7510c6e3dbbcaaef695ef6575f041e4bc4",
+        "rtl/experimental/palim8087_fptan_software_profile.sv": "435bcaac8aa3ee50892658f977c236860a7c5d12ebc1f4afb80dc8acd282424b",
+        "rtl/experimental/palim8087_fyl2x_power_two.sv": "8504b736605c0138a79f04e546871e6c0ec07c28b5a80175718007ae599fa9c2",
+        "rtl/experimental/palim8087_fbstp_fractional.sv": "0b47381817b225c1ee31e47f86ab9d2901ad455e06a3b8f663b6b851fe3ace83"
+      },
+      "constraint_service_mhz": 50.0,
+      "device": "5CSEBA6U23I7",
+      "fit_metrics": {
+        "Total registers": 8546,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 14801,
+        "M10K blocks": 2
+      },
+      "internal_slack_ns": {
+        "slow_setup": 1.451,
+        "slow_hold": 0.25,
+        "fast_setup": 11.756,
+        "fast_hold": 0.12
+      },
+      "fit_report_sha256": "8db46e7bafc20c6fe4a369a31a34da2c2f139d5f85b89b348318bde000e75081",
+      "timing_recipe_sha256": "95437b433ee187c3dc2b4d3ac1578e3bbd205542626169fb7c67556b50ae2083",
+      "fitted_ram_clock_mode": null
+    }
+  },
+  "synthetic_dos_analysis": {
+    "path": "<builds>\\palim8087-f2xm1-double-round-20261118\\build\\dos-analysis.json",
+    "sha256": "4902404133b87824c7fc7cc4c90096b040a059aa1966b073c491c82ed6749120"
+  }
+}

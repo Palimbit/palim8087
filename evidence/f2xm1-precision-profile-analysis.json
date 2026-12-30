@@ -1,0 +1,56 @@
+{
+  "schema": "palim8087-f2xm1-precision-profile-check-v1",
+  "passed": true,
+  "checks": 26024,
+  "admitted": 3009,
+  "ambiguous": 3,
+  "deliberate_model_fault_witnesses": {
+    "ignore-PC": 1808,
+    "final-PC-grid": 1548,
+    "drop-reduced-sticky": 498,
+    "old-domain-limit": 1581
+  },
+  "unmodeled_survey": [
+    {
+      "pc": 0,
+      "angles": 35,
+      "observations": 140,
+      "RC_invariant_angles": 35,
+      "encodings": {
+        "normal": 140
+      },
+      "within_mathematical_three_units64": 0
+    },
+    {
+      "pc": 2,
+      "angles": 35,
+      "observations": 140,
+      "RC_invariant_angles": 35,
+      "encodings": {
+        "unnormal": 116,
+        "normal": 24
+      },
+      "within_mathematical_three_units64": 0
+    },
+    {
+      "pc": 3,
+      "angles": 35,
+      "observations": 140,
+      "RC_invariant_angles": 35,
+      "encodings": {
+        "normal": 140
+      },
+      "within_mathematical_three_units64": 140
+    }
+  ],
+  "observations_sha256": "13086c702ad448a23424b1bd5852e9d9ff8344882bf27181ac47296c44ef8b87",
+  "source_git_lf_sha256": {
+    "verification/f2xm1_tiny_precision_reference.py": "fc12765b5c7c8852598e91f376fcb82d9213a1518e1854b9b01da1f0498990bb",
+    "verification/f2xm1_tiny_interval_reference.py": "75647bed6d73c75a4436460e45134c397868bb5b4af134057b5c993728996197",
+    "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+    "tools/check_f2xm1_precision_profile.py": "ef611e6db130860137d1c00f4e96639a0aeb2323489f6eb619660aa7e27b9c73"
+  },
+  "original_controls_qualified": false,
+  "native_capture": false,
+  "qualification": "New software validation only. PC3 equivalence is checked in the old range. Unmodeled survey does not determine silicon results or permit extending the linear profile above exponent -64."
+}

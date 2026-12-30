@@ -1,0 +1,20 @@
+{
+  "schema": "palim8087-f2xm1-precision-source-review-v1",
+  "date": "2026-10-31",
+  "source_id": "intel-numerics-supplement-1980-visual",
+  "url": "https://ethw-images.s3.us-east-va.perf.cloud.ovh.us/ieee/2/2f/Intel_8086_family_users_numeric_supp.pdf",
+  "source_sha256": "4c888c52ae4c56a9537ea769602e1ef381c11f26b3400e029f3d9ac60fdc2bba",
+  "pdf_pages_one_based": [
+    31,
+    32
+  ],
+  "printed_pages": [
+    "S-17",
+    "S-18"
+  ],
+  "consultation": "SHA-pinned original fetched in RAM; pdftotext -f31 -l32 -layout - - through pipes, text reviewed. No PDF/image retained, no new visual claim.",
+  "tool_sha256": "a2d96df4ed9b6c8577a51fdf32128704cd9e82811ff5dc4f7d4105a93cbf2ec7",
+  "tool_version": "pdftotext version 26.07.0",
+  "conclusion": "Generic PC/RC description does not establish that E8087 pre-normalization cuts or reduced-PC F2XM1 words match silicon. No inference of instruction-specific PC scope from later FPUs.",
+  "native_controls_qualified": false
+}

@@ -1,0 +1,116 @@
+{
+  "passed": true,
+  "native_capture": false,
+  "cases": 624,
+  "counts": {
+    "general-no-factors": {
+      "0": {
+        "observed": 96,
+        "same_word": 96,
+        "same_word_status_tag": 96,
+        "integer_bit_1.1": 96,
+        "integer_bit_1.3": 96
+      },
+      "2": {
+        "observed": 96,
+        "same_word": 96,
+        "same_word_status_tag": 96,
+        "integer_bit_1.1": 0,
+        "integer_bit_1.3": 0
+      },
+      "3": {
+        "observed": 96,
+        "same_word": 96,
+        "same_word_status_tag": 96,
+        "integer_bit_1.1": 96,
+        "integer_bit_1.3": 96
+      }
+    },
+    "general-factors": {
+      "0": {
+        "observed": 96,
+        "same_word": 96,
+        "same_word_status_tag": 96,
+        "integer_bit_1.1": 96,
+        "integer_bit_1.3": 96
+      },
+      "2": {
+        "observed": 96,
+        "same_word": 96,
+        "same_word_status_tag": 96,
+        "integer_bit_1.1": 96,
+        "integer_bit_1.3": 96
+      },
+      "3": {
+        "observed": 96,
+        "same_word": 96,
+        "same_word_status_tag": 96,
+        "integer_bit_1.1": 96,
+        "integer_bit_1.3": 96
+      }
+    },
+    "minimum": {
+      "0": {
+        "observed": 16,
+        "same_word": 16,
+        "same_word_status_tag": 16,
+        "integer_bit_1.1": 8,
+        "integer_bit_1.3": 8
+      },
+      "2": {
+        "observed": 16,
+        "same_word": 16,
+        "same_word_status_tag": 16,
+        "integer_bit_1.1": 8,
+        "integer_bit_1.3": 8
+      },
+      "3": {
+        "observed": 16,
+        "same_word": 16,
+        "same_word_status_tag": 16,
+        "integer_bit_1.1": 5,
+        "integer_bit_1.3": 5
+      }
+    }
+  },
+  "plan_sha256": "5f3c73d23e3338e011f59776e809c6beb46fe2a128ab33e59032b480ecd147f4",
+  "sources_sha256": {
+    "tools/audit_e8087_objects.py": "505fdb85f25db4866b8559118b3aad869f87edbb43f6664e0f7f8b7f68ab2b47",
+    "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e",
+    "tools/check_e8087_revision_controls.py": "a3abce9d67795bddc20cd8adbbb2c143df2340a6d171f34875d694eff321748d",
+    "tools/inspect_omf16.py": "cd41415a62717aca789fab3204d3c2e2b01303362e9dc8c95269912d76642063",
+    "tools/link_omf16.py": "4b0b6aeabb368fdaa1a734b823a52c5edec6bc6782c038651bba4d2c370a7687",
+    "tools/probe_f2xm1_neighborhood.py": "61c077f9accb46600c33eca2231827c16daef8b0450bf371903ad1cdc6851b5f",
+    "tools/probe_f2xm1_reference.py": "a7e0499d3c069ac983d8097f5e30f2ff129c12c97ac365af16412f2a38f83a95",
+    "tools/probe_fptan_precision.py": "15d728d439a534d3643378e10ec1f37c08fde91112f2305acb331fc54159f317",
+    "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+    "verification/f2xm1_reconstruction_words_reference.py": "1a146557b28aaa4efa1275cbfb47778543abec1c14e8c233e8b5cf0f65a8a06b",
+    "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d"
+  },
+  "anchor_capture_sha256": "b75ba48fe9b6fc8165a476a6ff42ce49f02f5bd807d53fa75b426394ae7ba598",
+  "linked_images": {
+    "1.1": [
+      "ccaa497df128f3a6d173df7982665b030fbaa161becda22201ed6bf2e396ca5e",
+      "12823e8b8cf0f41161fb47e9a3bbad0c1bdf67029f4f01beef46590c3967419b"
+    ],
+    "1.3": [
+      "b76db2e371ad46e2337ba8f622eb1ce7f13863132c35cc109fe33ae3a75d2ccd",
+      "472cec582442ea8b80ac118a5121db3fc3147d699cd0006bc92d67588e720d28"
+    ]
+  },
+  "schema": "palim8087-e8087-f2xm1-revision-summary-v1",
+  "build_result": "<builds>\\palim8087-e8087-11-compatibility-20261118\\build\\context-comparison\\result.json",
+  "result_sha256": "55a0b72b47de5e8ca05eeca4c44c01872f38abee025462632437957abf083654",
+  "exact_arithmetic_controls": 24,
+  "exact_arithmetic_control_runs": 48,
+  "relocated_f2xm1_pairs": 57,
+  "uses_cross_version_interface_for_1_1": true,
+  "initial_cw": {
+    "1.1": [
+      "03BF"
+    ],
+    "1.3": [
+      "03FF"
+    ]
+  }
+}

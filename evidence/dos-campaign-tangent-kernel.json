@@ -1,0 +1,2037 @@
+{
+  "schema": "palim8087-tangent-dos-campaign-v1",
+  "date": "2026-10-29",
+  "base_commit": "018271f",
+  "suite_id": "2C8442E2A28A2EFF",
+  "replaces_suite_id": "C32C3D32ADCBC32D",
+  "original_hardware": false,
+  "numerical_pass": false,
+  "clock_identification": false,
+  "dos_command_com_tested": false,
+  "prototype_answers_embedded": false,
+  "source_sha256": {
+    "diagnostics/suite_runner.asm": "bd85ccd910035e9d77629721ad238e3caecf619e65631b8c9f3a12bc1d5d09f8",
+    "verification/probe_suite_cases.py": "a0041c5b26bae1357556fd8df66246306d3678af5aa0c4792c7b7c58bf3e50d3",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "tools/build_8087_suite.py": "bf1b1bb68ce915389c6464143f7b609e296f1ea7c9dc334fe8af7ae2a0f0f0f6",
+    "tools/analyze_8087_suite.py": "1da517f95067054a571e225e30aea076d40bf089dca6acd49b299942f10af5ed",
+    "tools/build_8087_probe.py": "3f74d46885c39d91588644b68b0d1a6a343585ea3aa8a0dbd0f9f192c55ec0ed",
+    "tools/analyze_8087_probe.py": "c2ed3bf966fbc68c324c7d5a1e976ea343dbfbb231a5e80f91e86c3ce920f268",
+    "diagnostics/probe_bcd.asm": "c6315da8614a6f1c92bfa13335b325b28e5b80177d8789fe70eee6a06006b6c9",
+    "verification/store_reference.py": "a34d588085f04e5f4161695b1448860f92df4c599bc89400da3d193a1ee3c02d",
+    "verification/bcd_store_reference.py": "be5ec28bffdb82b0beceab6019b0590efbb835b0ac81c3ee1cb5f7a9a4c3839e",
+    "verification/arithmetic_reference.py": "5eb299ceb96ddcbb5bb7c6844d898042d2a1f047c4656718bbb776da07395de6",
+    "verification/test_probe_analysis.py": "597e8d204bbaf891a5c2a30566bb67994a10a29a1bd403b9e33435231a090cbc",
+    "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+    "verification/constant_reference.py": "a9f62e6c16361c2295528b0c760b0e6bd14ce1ed281c2930fd992377f259f1e1",
+    "verification/suite_dos_harness.py": "32555f4ee09c1b0bdda9136ec1929ff7083cc58c3aafc0f5b94c9f9c3aef4d45",
+    "verification/suite_batch_harness.py": "b4257d9c70ba43e04e63fe9ceb0c961f670b10e5d96dc333c9a11489f553e01f",
+    "tools/check_8087_suite.py": "885844c0839a978b078f795a5be3c9c1de00241a4e594f5073287835483f84ee",
+    "docs/diagnostic-suite.md": "0491cb367fcafadb85014c4cb2014f69ad529ee216d516203e03e3417c8748f3",
+    "LICENSE": "b2acff68393bed55796164c1e09f6b234c4a0ca775526dfb8057a32ae207a77c"
+  },
+  "nasm_sha256": "52b00344d54c5e79ec8b501351246acd3efe285e73ae712ad6f976ced53f49a6",
+  "ndisasm_sha256": "5789e415cc0a62b2211dd11c2bbd87225ce300ac45afb8e899f6dc8557bdcbbb",
+  "manifest_sha256": "055fdb8da7a16159f19a53bf7f2eec29e7c58e6f30929691698cedc0bf8171bf",
+  "zip_sha256": "60893015c7ae23d59b2d86143e0ae06154dfc4a786f65fe07254eaaf1447cb80",
+  "zip_bytes": 140668,
+  "dos_bytes": 694516,
+  "fits_720k_data_disk": true,
+  "allocated_720k_bytes": 724992,
+  "module_count": 61,
+  "expected_rows": 14283,
+  "all_prior_cases_preserved": true,
+  "new_case_count": 72,
+  "new_cases": [
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus1-neighbor-1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFDED63382B0DDA7B44"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31CC",
+      "crc16": "0BCF",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "8e13510c770a408f60d0b7da148b4a363eab350ae29bf9399c751ab16e5cedfc"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus1-neighbor-1-rc1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFDED63382B0DDA7B44"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31CD",
+      "crc16": "2E9E",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "ce724d5b9fb9e353c6a0f6c37ce75ed675a922944ad814659cfa8ee6c6f859ff"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus1-neighbor-1-rc2",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFDED63382B0DDA7B44"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BFF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31CE",
+      "crc16": "416D",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "2d5eae5ddd7ce7dde867f82984d13f0ee3c2296dbc119db99cb14ca6a4cc3e75"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus1-neighbor-1-rc3",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFDED63382B0DDA7B44"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FFF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31CF",
+      "crc16": "643C",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "eac3632b548187f2a7478ea54f8b306b8506acba03e48ad3da11e1863c6b6a23"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus1-neighbor0-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFDED63382B0DDA7B45"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31D0",
+      "crc16": "2EBA",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "9e3a3f1108d25c049c77879d9d5440af5d38359a75717e5d36bff2de16524b99"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus1-neighbor0-rc1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFDED63382B0DDA7B45"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31D1",
+      "crc16": "0BEB",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "1e863e6c31ef2bd303736254607814f31b971f4860da902f376e58f3b92cd72f"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus1-neighbor0-rc2",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFDED63382B0DDA7B45"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BFF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31D2",
+      "crc16": "6418",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "a8dc13aaae531a8b1464a088ab7db2e41203bf0e6b1e9b9896a411d45fb92757"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus1-neighbor0-rc3",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFDED63382B0DDA7B45"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FFF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31D3",
+      "crc16": "4149",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "3cc2cebd798877f6325e8782b07855eaec6d5614f52f20b4534b876c3ad779d0"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus1-neighbor1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFDED63382B0DDA7B46"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31D4",
+      "crc16": "4C9E",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "ab7261be60f7957d1d9e99aab2d3d7ba2190e172795a5b09c88cecbe9271991c"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus1-neighbor1-rc1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFDED63382B0DDA7B46"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31D5",
+      "crc16": "69CF",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "8666b555b72bdae0f861d2be106a030c85d8ed0dedfbae2640e8622bfb1f8d87"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus1-neighbor1-rc2",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFDED63382B0DDA7B46"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BFF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31D6",
+      "crc16": "063C",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "7f55c50d9e6ef4baccb3b93aabf3604cb9c11ee9001924383ea2089cd0784834"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus1-neighbor1-rc3",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFDED63382B0DDA7B46"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FFF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31D7",
+      "crc16": "236D",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "5377ed6a0b30d00ff065f838d952868a59d783fbaf1e55eed9b18919dddf48f3"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus2-neighbor-1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFCFADBAFC96406EB14"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31D8",
+      "crc16": "928C",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "766f1d02e85007dab490421ea8079673697854f3bbd61a15c4db9c4c9cfc7ac4"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus2-neighbor0-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFCFADBAFC96406EB15"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31D9",
+      "crc16": "440F",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "0edb466c31d8bbc0f399d7a0c3bf268d1c19991ee24ce58ec96e11c8e8b95602"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus2-neighbor1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFCFADBAFC96406EB16"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31DA",
+      "crc16": "2FAB",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "9f024ffa8bc552bd04f2988c6f86b75c412de1ffd9b82f359ff2e9573f4b1e7f"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus3-neighbor-1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFBFEADD4D5617B6E32"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31DB",
+      "crc16": "4AE0",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "1eb3b1fa6af784d247bf63ae17a007c77e6594579268b182e08a073415ae8a2e"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus3-neighbor0-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFBFEADD4D5617B6E33"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31DC",
+      "crc16": "4015",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "a87b0f652c79cc18d158d7763aaa673f8c62fa6cc2a719126796bf0c66f9508f"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus3-neighbor1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFBFEADD4D5617B6E34"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31DD",
+      "crc16": "9DA8",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "f7793cf32e6ed2bc756bdfc0677ddfc83f012fdbc56f3937c2934a96a7ca6fbb"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus4-neighbor-1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFAFFAADDB967EF4E36"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31DE",
+      "crc16": "7B7B",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "d010db531b6fdfb52f379ed823c769c75990eadd97969b68f2b432fec7d8c5dc"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus4-neighbor0-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFAFFAADDB967EF4E37"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31DF",
+      "crc16": "ADF8",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "db397a0f875bf20a20651e387aed9ba03dab1419698f3da62aa75798c5ddeafd"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus4-neighbor1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFAFFAADDB967EF4E38"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31E0",
+      "crc16": "FB9B",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "f6962f28df748033ae1938e2b7b217688923e6f775f2fdcc0dcb607d9439192d"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus5-neighbor-1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF9FFEAADDD4BB12541"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31E1",
+      "crc16": "BC37",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "c0e6c5e6810901d053fe018e92ec177613b5aeb97bfef25cdece6cd1391d4c31"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus5-neighbor0-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF9FFEAADDD4BB12542"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31E2",
+      "crc16": "D793",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "81aafa68dc472b34d1aebfe86bf692f3498db5582562273b0c6fe3ab95489a65"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus5-neighbor1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF9FFEAADDD4BB12543"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31E3",
+      "crc16": "0110",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "ab3671a600d39adbd849d32fcdf69c1cbd2e4ad730189af3daa1ec26b566a651"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus6-neighbor-1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF8FFFAAADDDB94D5BB"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31E4",
+      "crc16": "6D54",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "87b43e4d2e50f688d3f91da5c4aa998c728bdfb591db6acb91e748c8193e0369"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus6-neighbor0-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF8FFFAAADDDB94D5BC"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31E5",
+      "crc16": "B0E9",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "77359a34a209e980919e74b9abb54f57f6fe1b9a46ea6b5326ef3e731b2c4a41"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus6-neighbor1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF8FFFAAADDDB94D5BD"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31E6",
+      "crc16": "DDA7",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "3b8b16c17f5ab57f6963c15eca21a010221f5e2d0d863adf30e6183a1212d755"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus7-neighbor-1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF7FFFEAAADDDD4B967"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31E7",
+      "crc16": "0215",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "42064e4b3af0b47d49631fdcd47a2787c1b07d8d79264a9b178a522f306b9cb8"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus7-neighbor0-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF7FFFEAAADDDD4B968"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31E8",
+      "crc16": "D700",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "435879c471c46eea8e99a1d44792e434290c74b18f3c788e688efa62b61e91a4"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus7-neighbor1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF7FFFEAAADDDD4B969"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31E9",
+      "crc16": "0183",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "95c2a86bf4853c627f58feb0b9cacea47b5d03897dc6fde5e64614281ca77063"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus8-neighbor-1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF6FFFFAAAADDDDB94B"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31EA",
+      "crc16": "D6F0",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "4d0df135fba72eb84e58437f4e0f1e2a6598ed400aa23fbaccf7a28af14775bf"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus8-neighbor0-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF6FFFFAAAADDDDB94C"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31EB",
+      "crc16": "0B4D",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "92688bc633906657ccd1d46fdcccb33419e31a536f41718bdc8a2b4eb3a8eb3f"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus8-neighbor1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF6FFFFAAAADDDDB94D"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31EC",
+      "crc16": "01B8",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "84021b0c9aac0750c1fc6ab128ad1d280cef624079163aa28079d9ee6df29e23"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus9-neighbor-1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF5FFFFEAAAADDDDD4B"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31ED",
+      "crc16": "8D73",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "5bede7dd35537e191e2da26d95185d588515be97bec1a58f03746012c441305d"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus9-neighbor0-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF5FFFFEAAAADDDDD4C"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31EE",
+      "crc16": "EB03",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "ead91d46841adf7711e225efa27be14252c33aa9f8f37f71dae4c56a2c295b81"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus9-neighbor1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF5FFFFEAAAADDDDD4D"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31EF",
+      "crc16": "3D80",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "a14ff5dbf8ac5b4e8da3e6d1dc277e94422349ead00cba0e1e12eb71b06b0d70"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus10-neighbor-1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF4FFFFFAAAAADDDDDB"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31F0",
+      "crc16": "1310",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "702e680f138b38d254a8e2e6f9198cf904311978e5d383e405dd7048ca3ce314"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus10-neighbor0-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF4FFFFFAAAAADDDDDC"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31F1",
+      "crc16": "CEAD",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "578ae723134a77ce24be52ab5c5e7cc319ed3006db4ad8b52e14f093ad08e89d"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus10-neighbor1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF4FFFFFAAAAADDDDDD"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31F2",
+      "crc16": "A3E3",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "7059512bafa00702184e8bf4953edd7d084d18fe932d90ba03ea2df1eabf5801"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus11-neighbor-1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF3FFFFFEAAAAADDDDD"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31F3",
+      "crc16": "397F",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "ce9eb3e3b523fcccfbf15f83526521e7ccee286c0b9bb6978ddabccb807eb871"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus11-neighbor0-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF3FFFFFEAAAAADDDDE"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31F4",
+      "crc16": "3560",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "9a244498039105844468ef295465eb1c82c11f26998bd6ad4a5f580025042629"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus11-neighbor1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF3FFFFFEAAAAADDDDF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31F5",
+      "crc16": "E3E3",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "553104ffa25f9b493dd376da5e100e3a590ded711dac96229ae789393f24fd5f"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus12-neighbor-1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF2FFFFFFAAAAAADDDD"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31F6",
+      "crc16": "591D",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "5b7fb70fca0d376327bbaa6f450cc17808227ce9b5d15d9843aaeedf3b953dd8"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus12-neighbor0-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF2FFFFFFAAAAAADDDE"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31F7",
+      "crc16": "8974",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "19b0e2b90f14a548bd1fe4396947803038d502a607d1fe21714f3c9a527f0355"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus12-neighbor1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF2FFFFFFAAAAAADDDF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31F8",
+      "crc16": "4CF7",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "d04fab4d5a97b6f80f0b8556d00c1d21c5a32564ef8f2bc59168effc8a61933d"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus13-neighbor-1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF1FFFFFFEAAAAAADDD"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31F9",
+      "crc16": "4975",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "d54cc484c856bbcc9fd929114e3102b776a47799e8850e1293dfbe35c7dc7af2"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus13-neighbor0-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF1FFFFFFEAAAAAADDE"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31FA",
+      "crc16": "22D1",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "cd46aa27dba5ad221d33ef62d786a4ddb03a7fd3f7813023450a7893b20ff286"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus13-neighbor1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF1FFFFFFEAAAAAADDF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31FB",
+      "crc16": "F452",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "28582008788dbff013e1aef9b3ac5d9344a1b3dd49a3c119219b1be2c8126c45"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus14-neighbor-1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF0FFFFFFFAAAAAAADD"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31FC",
+      "crc16": "9985",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "0c57b8e41a4186e4b5c01f95d4d7422c971a51e5bba3b66c5bdc9b6e2cfd452f"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus14-neighbor0-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF0FFFFFFFAAAAAAADE"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31FD",
+      "crc16": "49EC",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "016a0975f8423e4835028be41b4563c8b72ddf65ed9b4a4cb81b8e2d57fd3335"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus14-neighbor1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FF0FFFFFFFAAAAAAADF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31FE",
+      "crc16": "24A2",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "1b4a4e5144a923a5a8f866083a84a7499aff3a2a1734ca451d097f1d0ef1f784"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus15-neighbor-1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEFFFFFFFFEAAAAAAAD"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "31FF",
+      "crc16": "B32A",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "3389c5642750a402b81fb626cbda94de64261ad1ea5f2d8cc45f9b45fc60bda8"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus15-neighbor0-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEFFFFFFFFEAAAAAAAE"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "3200",
+      "crc16": "807A",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "4d58141a0cc0f118e5baec8c0b46210db88ea0afd0f5a4068a92b4a4b4d8ab6e"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus15-neighbor1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEFFFFFFFFEAAAAAAAF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "3201",
+      "crc16": "56F9",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "84a3d17b5ca037544804786dbcb36695e60207c86807225172e1a85544eb5bfd"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus16-neighbor-1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEEFFFFFFFFAAAAAAAA"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "3202",
+      "crc16": "0704",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "03b4073edfef24fb8fcb468f83808d0da6a628721fac03ce1a034a8459a4b7dd"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus16-neighbor-1-rc1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEEFFFFFFFFAAAAAAAA"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "3203",
+      "crc16": "2255",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "36cae033f3fc12c7f83176618773f83502a98d89a986b2a8d0e11167bdbbd7d4"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus16-neighbor-1-rc2",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEEFFFFFFFFAAAAAAAA"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BFF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "3204",
+      "crc16": "2A1D",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "0ce5a167b5659f0ab2e897bd2a7ac4952a2c536844e35a2f8596e1c449545c28"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus16-neighbor-1-rc3",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEEFFFFFFFFAAAAAAAA"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FFF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "3205",
+      "crc16": "0F4C",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "0d8f328d0fea8ab719c13d326cd5a999a5aabde03db8459ad0674373f0fe13c4"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus16-neighbor0-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEEFFFFFFFFAAAAAAAB"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "3206",
+      "crc16": "63CA",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "d9c4014627fffc5bb4741c36950a92b34a7e0a081aac4126b8cdabcb4e6b4efe"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus16-neighbor0-rc1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEEFFFFFFFFAAAAAAAB"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "3207",
+      "crc16": "469B",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "68ec3a4896d1a90f8b8bd4477af3a3b96b571af5776486f03571847dd1f9bccf"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus16-neighbor0-rc2",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEEFFFFFFFFAAAAAAAB"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BFF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "3208",
+      "crc16": "81A5",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "60426ff8c0e22ef146ef5d9b9abac215aaba3c4916da0e44963b4ab1cd87e945"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus16-neighbor0-rc3",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEEFFFFFFFFAAAAAAAB"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FFF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "3209",
+      "crc16": "A4F4",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "5df208d3ce09528eb680fd6cc7454b452e855c589b2c990099917f61686752e4"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus16-neighbor1-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEEFFFFFFFFAAAAAAAC"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "320A",
+      "crc16": "C34C",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "23f4a36ae1e4f3acf377442fc64b84dcc0404628397483d27dbc8b584ed8f717"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus16-neighbor1-rc1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEEFFFFFFFFAAAAAAAC"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07FF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "320B",
+      "crc16": "E61D",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "106eb868d6b8a8b8bbd314ae4c3455bd080a6e4d333a997c4a80afc924bb53b8"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus16-neighbor1-rc2",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEEFFFFFFFFAAAAAAAC"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BFF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "320C",
+      "crc16": "EE55",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "782424d433d6d2876056245c61294a4375693b35ae863cf2e3b5e8b5546754f6"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-atan2minus16-neighbor1-rc3",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEEFFFFFFFFAAAAAAAC"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FFF",
+      "timing": false,
+      "note": "mathematical atan transition; raw X/Y and flags; no original-ROM or prototype answer embedded",
+      "id": "320D",
+      "crc16": "CB04",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "c8b878ccb6b813d4d7b35c4aac646a9b9a7a99a5b35208091716051d56452a53"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-pi4-cutoff-neighbor-1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFEC90FDAA22168C233"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "boundary observation, including above original pi/4 domain; no expected numerical answer",
+      "id": "320E",
+      "crc16": "5448",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "2419cc674ea159af6564a8bc42b7f23fb0beeb37c13c2d559536d85f01d71b01"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-pi4-cutoff-neighbor0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFEC90FDAA22168C234"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "boundary observation, including above original pi/4 domain; no expected numerical answer",
+      "id": "320F",
+      "crc16": "89F5",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "14b31896f9d759ba0c2e13081aa3cd3d5c6e3cc02c77d2a2d671822c7ee5b725"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-pi4-cutoff-neighbor1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFEC90FDAA22168C235"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "boundary observation, including above original pi/4 domain; no expected numerical answer",
+      "id": "3210",
+      "crc16": "C2BB",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "e2b8581ab64271a6bfc631104ae680290d9e34ea8ff6fe8bba980a22977fe84c"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-small-argument-neighbor-1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FDF7FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "boundary observation, including above original pi/4 domain; no expected numerical answer",
+      "id": "3211",
+      "crc16": "BC3F",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "4809baa9daae1d4feba70b251867345c4f50a68f898ed6c0fe3a0efaf75efe83"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-small-argument-neighbor0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FDF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "boundary observation, including above original pi/4 domain; no expected numerical answer",
+      "id": "3212",
+      "crc16": "88EA",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "6480ce22a0dd8f22ab811f931ffa101d3d80800478d102a47db24062258369fc"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-small-argument-neighbor1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FDF8000000000000001"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "boundary observation, including above original pi/4 domain; no expected numerical answer",
+      "id": "3213",
+      "crc16": "5E69",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "014e661a882e5256a2f01efeff49d739c7910322eb85d6d4d91cf91205e3fb4d"
+    }
+  ],
+  "runner_check": {
+    "schema": "palim8087-suite-runner-check-v1",
+    "passed": true,
+    "synthetic_only": true,
+    "pointer_markers_checked": 28,
+    "original_hardware": false,
+    "numerical_oracle": false,
+    "all_fpu_instructions_intercepted": true,
+    "guard_delay_accelerated": true,
+    "batch_executed": false,
+    "batch_subset_model_checks": 67,
+    "unicorn_version": "2.1.4",
+    "unicorn_native_sha256": {
+      "lib\\unicorn.dll": "010d85dce84b8f6ffaec3d5420f1b5f7768f859eb831be574c7da23e656ee8f1"
+    },
+    "manifest_sha256": "055fdb8da7a16159f19a53bf7f2eec29e7c58e6f30929691698cedc0bf8171bf",
+    "modules": [
+      {
+        "tag": "CTL00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 2895,
+        "waits_intercepted": 2376,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 39168
+      },
+      {
+        "tag": "REG00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5187,
+        "waits_intercepted": 4464,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "REG01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4163,
+        "waits_intercepted": 3560,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 50736
+      },
+      {
+        "tag": "FMT00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4377,
+        "waits_intercepted": 3654,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 61288
+      },
+      {
+        "tag": "FMT01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 62960
+      },
+      {
+        "tag": "FMT02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 64040
+      },
+      {
+        "tag": "FMT03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 65416
+      },
+      {
+        "tag": "FMT04",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 63912
+      },
+      {
+        "tag": "FMT05",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 65712
+      },
+      {
+        "tag": "FMT06",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 66616
+      },
+      {
+        "tag": "FMT07",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 66616
+      },
+      {
+        "tag": "FMT08",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 345,
+        "waits_intercepted": 288,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 5122
+      },
+      {
+        "tag": "ARI00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4200,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4140,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4176,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4164,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI04",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4152,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI05",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4188,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI06",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4140,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI07",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4200,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI08",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4140,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI09",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4176,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI10",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4164,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI11",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4152,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI12",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5715,
+        "waits_intercepted": 4704,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI13",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 7083,
+        "waits_intercepted": 5520,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI14",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 7083,
+        "waits_intercepted": 5520,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI15",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 7083,
+        "waits_intercepted": 5520,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI16",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 7083,
+        "waits_intercepted": 5520,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI17",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 3795,
+        "waits_intercepted": 3024,
+        "pending_exception_polls": 24,
+        "expected_synthetic_timeouts": [],
+        "bytes": 36568
+      },
+      {
+        "tag": "MEM00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "MEM01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "MEM02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "MEM03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 963,
+        "waits_intercepted": 816,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 12280
+      },
+      {
+        "tag": "CMP00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "CMP01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 2483,
+        "waits_intercepted": 2108,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 31508
+      },
+      {
+        "tag": "SPC00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4542,
+        "waits_intercepted": 3819,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4549,
+        "waits_intercepted": 3826,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4542,
+        "waits_intercepted": 3819,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4549,
+        "waits_intercepted": 3826,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC04",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4549,
+        "waits_intercepted": 3826,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC05",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4801,
+        "waits_intercepted": 4077,
+        "pending_exception_polls": 124,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC06",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 164,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC07",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5021,
+        "waits_intercepted": 4298,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC08",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5043,
+        "waits_intercepted": 4320,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC09",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5043,
+        "waits_intercepted": 4320,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC10",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5043,
+        "waits_intercepted": 4320,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC11",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5043,
+        "waits_intercepted": 4320,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC12",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4897,
+        "waits_intercepted": 4174,
+        "pending_exception_polls": 82,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC13",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4835,
+        "waits_intercepted": 4112,
+        "pending_exception_polls": 108,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC14",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 16895,
+        "waits_intercepted": 16292,
+        "pending_exception_polls": 1,
+        "expected_synthetic_timeouts": [],
+        "bytes": 61768
+      },
+      {
+        "tag": "SPC15",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5283,
+        "waits_intercepted": 4560,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 62776
+      },
+      {
+        "tag": "SPC16",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5283,
+        "waits_intercepted": 4560,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 62776
+      },
+      {
+        "tag": "SPC17",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4732,
+        "waits_intercepted": 4089,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 55990
+      },
+      {
+        "tag": "TRN00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4755,
+        "waits_intercepted": 4032,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "TRN01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4763,
+        "waits_intercepted": 4040,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "TRN02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 3115,
+        "waits_intercepted": 2632,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 40616
+      },
+      {
+        "tag": "EXC00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 1261,
+        "waits_intercepted": 1065,
+        "pending_exception_polls": 42,
+        "expected_synthetic_timeouts": [],
+        "bytes": 16760
+      },
+      {
+        "tag": "ENV00",
+        "exit_code": 2,
+        "fpu_instructions_intercepted": 3969,
+        "waits_intercepted": 2465,
+        "pending_exception_polls": 28,
+        "expected_synthetic_timeouts": [
+          "32A7",
+          "32A8",
+          "32A9",
+          "32AA"
+        ],
+        "bytes": 48495
+      },
+      {
+        "tag": "TIM00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 3411,
+        "waits_intercepted": 3072,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 44664
+      },
+      {
+        "tag": "P87BCD",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 6971,
+        "waits_intercepted": 5896,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 65450
+      }
+    ],
+    "fault_checks": [
+      {
+        "injection": {
+          "absent": true
+        },
+        "exit_code": 1
+      },
+      {
+        "injection": {
+          "write_error": true
+        },
+        "exit_code": 3
+      },
+      {
+        "injection": {
+          "timeout_case": 5
+        },
+        "exit_code": 2
+      },
+      {
+        "rejected": "CRC"
+      },
+      {
+        "rejected": "duplicate"
+      },
+      {
+        "rejected": "missing"
+      },
+      {
+        "rejected": "suite-ID"
+      },
+      {
+        "rejected": "truncated-save"
+      }
+    ],
+    "rows": 14283
+  },
+  "runner_check_sha256": "c8c6d10474dadfcda771c6425966dcd65fc3273414b425e4ce205b159d4244ae",
+  "prior_delivery_sha256": {
+    "P87DOS.zip": "17d4c9e311d5e6951feb9b10878a189372eb0e04841e81f7fed01009062f3577",
+    "manifest.json": "b4336213e30120071b365db4e04e1ed5c34e37dbc3695671cdfebc33c621f9ce",
+    "verificacion-sintetica.json": "9d66ec5f0abfe643887dd8c215fc7ef3119712b143436ad43f83280536041c0a",
+    "INSTRUCCIONES.md": "e902d7fb76244382fc75119e8e715268d59911620bdd6e421d6e694fb09df6f3"
+  },
+  "delivery_sha256": {
+    "P87DOS.zip": "60893015c7ae23d59b2d86143e0ae06154dfc4a786f65fe07254eaaf1447cb80",
+    "manifest.json": "055fdb8da7a16159f19a53bf7f2eec29e7c58e6f30929691698cedc0bf8171bf",
+    "verificacion-sintetica.json": "c8c6d10474dadfcda771c6425966dcd65fc3273414b425e4ce205b159d4244ae",
+    "INSTRUCCIONES.md": "0491cb367fcafadb85014c4cb2014f69ad529ee216d516203e03e3417c8748f3"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source_id": "intel-iapx-august1981-original-consultation",
+  "public_document_page": "https://bitsavers.trailing-edge.com/components/intel/8086/",
+  "acquisition_url": "https://bitsavers.trailing-edge.com/components/intel/8086/1981_iAPX_86_88_Users_Manual.pdf",
+  "original_sha256": "3eea6ca77ad4046ae7ade731410793206eebe8ec9a3f8ae75895685d38f4ffe5",
+  "original_bytes": 57011881,
+  "custody": "Immutable temporary consultation outside Git",
+  "distribution": "restricted",
+  "schema": "palim8087-unnormal-zero-source-review-v1",
+  "date": "2026-11-05",
+  "base_commit": "7c767856d998e52197689aab4fc24770ac2460bb",
+  "derived_renders": {
+    "unnormal-1981-s70.png": {
+      "sha256": "b26d53070ea0301fbe78a78c2913b6f87854a504542da5b9a9aec57dad2507a9",
+      "pdf_page_1_based": 753,
+      "pixel_dimensions": [
+        1514,
+        2000
+      ],
+      "visually_reviewed": true,
+      "recipe": "pdftoppm -f 753 -l 753 -scale-to 2000 -png -singlefile; original input unmodified"
+    },
+    "unnormal-zero-1981-s71.png": {
+      "sha256": "df40fbf0d1c8efb1191098d1b6e0f5b77bc881cf1d356ce680d83c88e1dea6fd",
+      "pdf_page_1_based": 754,
+      "pixel_dimensions": [
+        1585,
+        2100
+      ],
+      "visually_reviewed": true,
+      "recipe": "pdftoppm -f 754 -l 754 -scale-to 2100 -png -singlefile; original input unmodified"
+    }
+  },
+  "documented": [
+    "S-25: normalization of the operand with larger absolute value determines add/sub result normalization",
+    "S-26: true-zero/add/sub and sign behavior"
+  ],
+  "inferred": [
+    "Exact PC64 unnormal/zero preserves original nonnormal exponent/significand; mathematical normal-range restriction avoids inferring tiny normalization/U behavior",
+    "No lost bits or range exit in this exact bounded path, so no newly generated arithmetic flags"
+  ],
+  "limits": "Original reduced-PC, tiny, other unnormal-dominant cases and timing remain unqualified. Later-x87 behavior is not an oracle.",
+  "native_hardware_executed": false,
+  "native_timing_qualified": false,
+  "excluded_source_used": false,
+  "external_code_imported": false,
+  "render_tool_sha256": "c07bec91311a85951f3aa0ee964eb6374184fd3c35701aa0405b39da632ccf30"
+}

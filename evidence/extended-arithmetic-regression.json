@@ -1,0 +1,145 @@
+{
+  "sources_sha256": {
+    "rtl/palim8087_arithmetic.sv": "5ceb5f2a2758ac24a8683f494839f2ad202a80e611f5c16ab20738507d0fb0dd",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "sim/arithmetic_tb.sv": "b51b33ba0651b405a8ddceb3710186bfcbe8657ceb8e3646135f4e70eaffdd54",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_numeric_slice.sv": "3b78b48d7308c021632548ea5a716648553737cda54d254b0d60a9caec02b466",
+    "rtl/palim8087_load_convert.sv": "8ef554f396ed06de5352c11349e905156f73f10b0947e40b3106c5005835a1f5",
+    "rtl/palim8087_load_decode.sv": "2680178beb06bd8995c0c1aa1e0d30315fe445a869b5b617a178bab80c3e65e6",
+    "rtl/palim8087_serial_control_slice.sv": "e1f7af8fb08f502a911dd41d3d34664975aa04d0354b6476012d656b8f718a98",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_state.sv": "ed3cfdf87c224f5b5aeca949a7f0c7c88d9ccf0b3c9c74b36ec7395afaa23db1",
+    "rtl/palim8087_serial_register_file.sv": "6f3971de10947e33b883409c5330cad2405fd0e9e280fefeb006d9bac849863e",
+    "sim/arithmetic_slice_tb.sv": "cd63a3dc054cb25974df75e2eee51bb9f3dd592b20e0507ef1383129194dc45d",
+    "verification/arithmetic-encodings.json": "a5ff4f76a21e09b6b96dc6db09a9824326602dae7636d1a70fcef6ce93aa7437",
+    "rtl/palim8087_store_convert.sv": "81862d0d105d6f33f07ee6d741293fcdf26b4c6c7cbc68e35cc67125e7660b52",
+    "rtl/palim8087_store_decode.sv": "b38f16ab532b4e2b2a8fbeb5bfdcd4d8d142c25ea54819d88714667b1bdc6852",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_transfer_decode.sv": "d73a33f2172d199535bfaecd5a801fb95a7c7fcb4c94c05ed7e354b690a9b338",
+    "sim/store_convert_tb.sv": "5a0294895907f6991959019fb12c2bc08c26c24050fc09077e266a894c8548f6",
+    "verification/store_reference.py": "a7511cf49c9fb5aa622401204a414730f4744897ace3fe79967a9838685c81fe",
+    "sim/store_slice_tb.sv": "ad774a4cfa60abb22d8778f6feb0b62fc2d3dfc06a75451a51cc1f8d969b3f2e",
+    "verification/store-encodings.json": "61635ab2676e0167fdf91fbd916236b9daaa8068daba4d72c1d06511c7c2a80e",
+    "sim/arithmetic_special_tb.sv": "b4e1c9684383669f3edcb35a1fca1d5114384dd2cfb31cfb93dddc4394ff2d99",
+    "verification/special_reference.py": "cfd0d24e74bf3b3b1ba9007948045502a50f2887dbfa77baaf836265de5fc60f",
+    "verification/arithmetic_reference.py": "3542c90ddb8e5e499b593d3188693d53c46154614bb2f23f517ad3442568ff64",
+    "verification/load_reference.py": "84bda4791d5d19ee8125d0bd925f4522946cd4d7baa4d784828b55ec9e35f151",
+    "tools/check_arithmetic.py": "1ce24a8ca3a96ae8777136c7fa74189bb7ab071d46c3074c212de11cbbad5781",
+    "docs/arithmetic-and-stores.md": "4abcc926e54ad9539b65e825053760e777b803046c6c429d6efd425afa6ad0e8",
+    "docs/open-fidelity-questions.md": "e41470018e0bfe2ce0cd79d61f26b54b7a95d346726f33f00c89e25b01a18af1",
+    "docs/sources.json": "8e03bcb71cf471fa41afe11cb37bf2f0825d3e363cd2aa4b18b77987945aa7e6"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "reference_vector_sha256": "ca6a1165a4c19421e17ecbf85d1fd15c1c68f6297961cdc55cd54b8e088ac67f",
+  "vectors": 21285,
+  "decode_vector_sha256": "d1cca8d68ac6e3ff19240b8e7ab8e650b1c8566ad9ee56a1473cff6c28b2357c",
+  "sequence_vector_sha256": "b0a3c8b3e6ddda76b201228663c1bcd646992988f8800d6e60a44ce315f93a2e",
+  "load_vector_sha256": "cb683b9103207d10a3b5bd63b77061b66c0bf19fd5d2a6d34e9ebf4ac2f08c40",
+  "sequences": 1728,
+  "decoded_arithmetic_byte_pairs": 144,
+  "store_vectors": 34443,
+  "store_vector_sha256": "82a0c0d086d278d383187c9da3539c24ada05e6aa2727d14189e356568367f54",
+  "store_sequences": 640,
+  "store_sequence_sha256": "e9a41dcc737912369e1bddac3c6a914c8b49408df025d1119756674ed250c8b2",
+  "store_decode_sha256": "b395777becc703f80317d00166945c7cc3a338ca3595f2154d573efe482ead78",
+  "decoded_store_byte_pairs": 240,
+  "special_vectors": 4096,
+  "special_vector_sha256": "43ffb7a671ed6adcc13a3b74d11db2d6fb4ec258c886f58237da54f9d906b7a1",
+  "steps": [
+    {
+      "name": "version",
+      "exit_code": 0,
+      "log_sha256": "bf20b19345b419d2dcc3c25cbc90486443fc65bd78046ef96c95532d5d98e8a5"
+    },
+    {
+      "name": "compile",
+      "exit_code": 0,
+      "log_sha256": "8362f54389dfe21afd7b556465ec2007e9256c3428d2cb045893d1938038aba0"
+    },
+    {
+      "name": "simulate",
+      "exit_code": 0,
+      "log_sha256": "da3874d2eb167f523b1de81dda74d4f06b2aaa2a66e26b10154e1440f90e1b79",
+      "checks": 1188610,
+      "latency_enabled_edges": {
+        "0": {
+          "min": 0,
+          "max": 73
+        },
+        "1": {
+          "min": 0,
+          "max": 73
+        },
+        "2": {
+          "min": 0,
+          "max": 134
+        },
+        "3": {
+          "min": 0,
+          "max": 71
+        }
+      }
+    },
+    {
+      "name": "slice-compile",
+      "exit_code": 0,
+      "log_sha256": "50f79ef5ebc94771c28daba37a7886a10345fdba00faeab3199c51f257ebe1f8"
+    },
+    {
+      "name": "slice-simulate",
+      "exit_code": 0,
+      "log_sha256": "3646abc2989950f401cdfcc507279e48c05a03b281aa304c22aa6ca205872167",
+      "checks": 263331,
+      "latency_enabled_edges": {}
+    },
+    {
+      "name": "store-compile",
+      "exit_code": 0,
+      "log_sha256": "8362f54389dfe21afd7b556465ec2007e9256c3428d2cb045893d1938038aba0"
+    },
+    {
+      "name": "store-simulate",
+      "exit_code": 0,
+      "log_sha256": "2936dcbe7e3cfade752b2d48caa5098a83fb93d2bfaf5165680d1d4b13c0eaf0",
+      "checks": 1027523,
+      "latency_enabled_edges": {}
+    },
+    {
+      "name": "store-slice-compile",
+      "exit_code": 0,
+      "log_sha256": "3e96361511c51720204c321a23b320ae1d475cd5ab314a0181a943bff9f6caf5"
+    },
+    {
+      "name": "store-slice-simulate",
+      "exit_code": 0,
+      "log_sha256": "070d4516ecae13ce455956f10aca540db2c35335c5e56f90235a2a135e4ffd90",
+      "checks": 77523,
+      "latency_enabled_edges": {}
+    },
+    {
+      "name": "special-compile",
+      "exit_code": 0,
+      "log_sha256": "5ebd1e6133d69701d3a33841dfcdfb7345235cdbd68fa5b0a9f11ca8c9769183"
+    },
+    {
+      "name": "special-simulate",
+      "exit_code": 0,
+      "log_sha256": "aa43fa787e1dd03ca515c3089816ec3161ba51be787c45d061041e4cabae9979",
+      "checks": 12064,
+      "latency_enabled_edges": {}
+    }
+  ],
+  "passed": true,
+  "original_8087_hardware_vectors": false,
+  "original_instruction_timing": false,
+  "board_tested": false,
+  "checks": 2569051,
+  "date": "2026-10-28",
+  "schema": "palim8087-validation-v1",
+  "local_run": "extended-arithmetic-regression"
+}

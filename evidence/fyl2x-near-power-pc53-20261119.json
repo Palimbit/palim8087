@@ -1,0 +1,108 @@
+{
+  "schema": "palim8087-fyl2x-pc53-near-power-verification-v1",
+  "tested_rtl_base": "ecc6ea1",
+  "passed": true,
+  "default_enabled": false,
+  "native_capture": false,
+  "board_tested": false,
+  "results": {
+    "sequencer": {
+      "path": "<builds>\\palim8087-fyl2x-near-20261119\\build\\sequencer\\result.json",
+      "sha256": "4f5c6035802a930cd4137082e6c520e560d4e2322d995878efaf0f9ff0c5a877"
+    },
+    "ordinary-arithmetic": {
+      "path": "<builds>\\palim8087-fyl2x-near-20261119\\build\\ordinary-arithmetic\\result.json",
+      "sha256": "9d60f162112b3fa0a04b5d9a653a717e582faeaedec3425776f26fd5c6294990"
+    },
+    "pins": {
+      "path": "<builds>\\palim8087-fyl2x-near-20261119\\build\\pins\\result.json",
+      "sha256": "87505b48f1d3fcebd3c2c4473c83e9c42f19f350a21b29b1588c8ed4ad21e2a9"
+    },
+    "mister-48": {
+      "path": "<builds>\\palim8087-fyl2x-near-20261119\\build\\mister-48\\result.json",
+      "sha256": "0f5fe832a52a8b807faa20ce10ec1d31aa196735e89a0ac428f3bb1802f82fcf"
+    },
+    "mister-50": {
+      "path": "<builds>\\palim8087-fyl2x-near-20261119\\build\\mister-50\\result.json",
+      "sha256": "94a6724359e4e6fe1f3422ee98958afb81979f3fe48c3970f6742b98ca2b4557"
+    },
+    "atan-consumer-sequencer": {
+      "path": "<builds>\\palim8087-fyl2x-near-20261119\\build\\atan-consumer-sequencer\\result.json",
+      "sha256": "c0ad17603f3b8901abb5dff6eeb0f0c40c6487ef275f835b9cb2263aca5ac740"
+    }
+  },
+  "software": {
+    "path": "<builds>\\palim8087-transcendental-precision-20261119\\build\\fyl2x-near-holdout\\result.json",
+    "sha256": "6fa555d96a84cb32b40f60575f8ef33f775a2e7d0a2de24ce343fbe2ff779c6b",
+    "ambiguous": 498,
+    "disagree": 32,
+    "qualified": 2446,
+    "observations": 2944
+  },
+  "exact_grid_exploratory": {
+    "matching_observations": 504,
+    "capture": {
+      "path": "<builds>\\palim8087-transcendental-precision-20261119\\build\\log-odd-exact-boundaries.json",
+      "sha256": "5d6eb0db473b5145e14cde203dd2bb8b29ae356e917c894a22cdf658f6753028"
+    },
+    "source": {
+      "path": "<builds>\\palim8087-transcendental-precision-20261119\\build\\probe-log-odd-boundaries.py",
+      "sha256": "767cb56e20368b6eb62a462e711c78d748fd986bbb29fe64479f23345ab9b99a"
+    }
+  },
+  "fpatan_consumer_exploratory": {
+    "capture": {
+      "path": "<builds>\\palim8087-transcendental-precision-20261119\\build\\atan-unnormal-consumers.json",
+      "sha256": "7b918991f13bbe10e37445aa8b71bf8289b99d31883cd88eb46528fd74a2509b"
+    },
+    "source": {
+      "path": "<builds>\\palim8087-transcendental-precision-20261119\\build\\probe-atan-consumers.py",
+      "sha256": "7ee7b4e200d04db5d11a2443a2fded7abdbf7c0eae7700699ad31cc95443534f"
+    }
+  },
+  "sequencer": {
+    "profile-0": {
+      "checks": 1848,
+      "vectors": 48
+    },
+    "profile-1": {
+      "checks": 467169,
+      "vectors": 10136
+    }
+  },
+  "pins": {
+    "scenarios": 5952,
+    "physical_cycles": 413664,
+    "T4_plus_one_returns": 5952
+  },
+  "mister": {
+    "48": {
+      "metrics": {
+        "Total registers": 8556,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 15126,
+        "M10K blocks": 2
+      },
+      "slack_ns": {
+        "slow_setup": 1.348,
+        "slow_hold": 0.255,
+        "fast_setup": 12.099,
+        "fast_hold": 0.114
+      }
+    },
+    "50": {
+      "metrics": {
+        "Total registers": 8556,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 15156,
+        "M10K blocks": 2
+      },
+      "slack_ns": {
+        "slow_setup": 0.62,
+        "slow_hold": 0.252,
+        "fast_setup": 11.47,
+        "fast_hold": 0.113
+      }
+    }
+  }
+}

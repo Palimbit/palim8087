@@ -1,0 +1,313 @@
+{
+  "schema": "palim8087-transcendental-pack-mutations-v1",
+  "passed": true,
+  "runner_sha256": "9f82c069af7a2e3c8e248cd5a69fb0aea153b2b804ec9b842077636e8f45dffb",
+  "baseline_sha256": "928367d577512dfe049b6af1e65adcc03d6fefc3c889ff71a9e58b8352bd9eb7",
+  "sources_sha256": {
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "sim/transcendental_pack_tb.sv": "e6f1a2f24a05a00bc2bb31aea8c17681dc52498f0f3835eee4963ac5e4bd8a7c",
+    "verification/transcendental_pack_reference.py": "cb86653c00e1f90439adee0e437993e51924ae6f4c640a10b08aebbb1dedde17",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "tools/check_transcendental_pack.py": "015be4cb0f0429eac6542e28983be94cf0304769ef1d237ff76fd033ba5fc9d2",
+    "docs/transcendental-pack.md": "b62b2369ab6f0043bdb78f321f1d63d3b1df86440a2940f94bb5cc32494c6ef7",
+    "docs/sources.json": "34518f896a03215d4a8ed7f243e3cad3e23612c13f3caab00c7808d4e63e6d6e"
+  },
+  "vector_sha256": "3b2fa42246dcb883939c60025f0c907231a103d5a56408c45683360a6d07032b",
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "mutations": [
+    {
+      "name": "promote-ambiguous-sticky",
+      "replaced": "7'd1 : 7'd2",
+      "with_text": "7'd2 : 7'd2",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "984b09eb2435bb29966526cc7cb48bd6974290614585024562d59bd5e522c1a8",
+      "log_sha256": "99f23253597fef1c82692c7b257cfd55d9e83c9681fd586ec3b40d355d32c300",
+      "failure": "FATAL: <repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv:30: enabled service edges, not original chip clocks vector 29571 state 0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_pack_tb",
+          "-o",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\promote-ambiguous-sticky\\test.vvp",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\promote-ambiguous-sticky\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\promote-ambiguous-sticky\\test.vvp",
+          "+vectors=<repo>\\build\\transcendental-pack-final-20261029\\packing.hex",
+          "+count=60312"
+        ]
+      ]
+    },
+    {
+      "name": "overreject-directed-tail",
+      "replaced": "7'd1 : 7'd2",
+      "with_text": "7'd1 : 7'd1",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "7fa77087535be3cbca9f625e16ed1a1812cc0d930c82866f037280ce1a0db12b",
+      "log_sha256": "2187b6b0c7425e10e2f497a08c9692b28f444ffabffb8a9a3014d3ecbdb5a746",
+      "failure": "FATAL: <repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv:30: enabled service edges, not original chip clocks vector 33267 state 0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_pack_tb",
+          "-o",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\overreject-directed-tail\\test.vvp",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\overreject-directed-tail\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\overreject-directed-tail\\test.vvp",
+          "+vectors=<repo>\\build\\transcendental-pack-final-20261029\\packing.hex",
+          "+count=60312"
+        ]
+      ]
+    },
+    {
+      "name": "lose-shifted-round-bit",
+      "replaced": "(|magnitude[1:0])",
+      "with_text": "magnitude[0]",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "4cec9bcb2f5122cea88734996055b041533d9bab164beaa9ce2c212692d3acc5",
+      "log_sha256": "4d0ed8991224280b0ced103a584294bf9bd0095e61661775935c0fd668b416cc",
+      "failure": "FATAL: <repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv:30: rational interval packing vector 1660 state 0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_pack_tb",
+          "-o",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\lose-shifted-round-bit\\test.vvp",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\lose-shifted-round-bit\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\lose-shifted-round-bit\\test.vvp",
+          "+vectors=<repo>\\build\\transcendental-pack-final-20261029\\packing.hex",
+          "+count=60312"
+        ]
+      ]
+    },
+    {
+      "name": "treat-OR-tail-as-exact",
+      "replaced": "saved_sticky<=request_magnitude[0]",
+      "with_text": "saved_sticky<=0",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "3e2143af3f9b022e3594cd9dccf88ae213526b15ace5d6cdc14340b773f4c122",
+      "log_sha256": "05f037319f110b6f50e767934546e13e1ff33981418aba4b7e307177a7233d8d",
+      "failure": "FATAL: <repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv:30: rational interval packing vector 3 state 0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_pack_tb",
+          "-o",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\treat-OR-tail-as-exact\\test.vvp",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\treat-OR-tail-as-exact\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\treat-OR-tail-as-exact\\test.vvp",
+          "+vectors=<repo>\\build\\transcendental-pack-final-20261029\\packing.hex",
+          "+count=60312"
+        ]
+      ]
+    },
+    {
+      "name": "use-live-rounding",
+      "replaced": "rounding_control(saved_rounding)",
+      "with_text": "rounding_control(request_rounding)",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "b3a2c4990149b55cd106a42cdc7e90f4fe255c7e1229e6094763308b2772441b",
+      "log_sha256": "45b9101c2cb55bbcc32e925242cc62e486367f91e0f0e0f3d96bb1404b4cedcc",
+      "failure": "FATAL: <repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv:30: rational interval packing vector 355 state 0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_pack_tb",
+          "-o",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\use-live-rounding\\test.vvp",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\use-live-rounding\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\use-live-rounding\\test.vvp",
+          "+vectors=<repo>\\build\\transcendental-pack-final-20261029\\packing.hex",
+          "+count=60312"
+        ]
+      ]
+    },
+    {
+      "name": "ignore-PC",
+      "replaced": "precision_control(saved_precision)",
+      "with_text": "precision_control(2'b11)",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "54fca3f8a6fbb21637a34fc13bc0ed628dfc562941ac254ce885fe175b519dd3",
+      "log_sha256": "84fcbd4334290cbb74df4b1b7edcbca3e81b998e3220558aaa409455fd983689",
+      "failure": "FATAL: <repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv:30: rational interval packing vector 353 state 0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_pack_tb",
+          "-o",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\ignore-PC\\test.vvp",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\ignore-PC\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\ignore-PC\\test.vvp",
+          "+vectors=<repo>\\build\\transcendental-pack-final-20261029\\packing.hex",
+          "+count=60312"
+        ]
+      ]
+    },
+    {
+      "name": "wrong-signed-scale",
+      "replaced": "{request_exponent[17],request_exponent}",
+      "with_text": "{1'b0,request_exponent}",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "c94041cd2b198656bc05655615ee55edaeadbda75f1cd70d3789d4b4ac1479ff",
+      "log_sha256": "7f1431b8445fca97e7d84f003edab1fa9793cdff4a3936dbc3bafd05e0d9920d",
+      "failure": "FATAL: <repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv:30: rational interval packing vector 1658 state 0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_pack_tb",
+          "-o",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\wrong-signed-scale\\test.vvp",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\wrong-signed-scale\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\wrong-signed-scale\\test.vvp",
+          "+vectors=<repo>\\build\\transcendental-pack-final-20261029\\packing.hex",
+          "+count=60312"
+        ]
+      ]
+    },
+    {
+      "name": "wrap-rounded-exponent",
+      "replaced": " || final_exponent>32766",
+      "with_text": "",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "c1dde690178c20ebf560d834f65ad400f81d4e6d09d39d40052be79eede6b8c6",
+      "log_sha256": "0b3bfeb256c215edc7d5eaa566593e6e8065fbe0b25b220db5ca650f99d12fa6",
+      "failure": "FATAL: <repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv:30: rational interval packing vector 59928 state 0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_pack_tb",
+          "-o",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\wrap-rounded-exponent\\test.vvp",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\wrap-rounded-exponent\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\wrap-rounded-exponent\\test.vvp",
+          "+vectors=<repo>\\build\\transcendental-pack-final-20261029\\packing.hex",
+          "+count=60312"
+        ]
+      ]
+    },
+    {
+      "name": "ignore-work-pause",
+      "replaced": "else if(step_enable && working)",
+      "with_text": "else if(working)",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "fac83993fe5e45285462a0a70f652f77ab14129f51f2260fc03fa5fb298ac901",
+      "log_sha256": "2340166c4c7e4faf879cb784d5bf80cd0d827109f38b35c9f41d1c9f9a097708",
+      "failure": "FATAL: <repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv:30: paused normalization vector 17 state 1",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_pack_tb",
+          "-o",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\ignore-work-pause\\test.vvp",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\ignore-work-pause\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\ignore-work-pause\\test.vvp",
+          "+vectors=<repo>\\build\\transcendental-pack-final-20261029\\packing.hex",
+          "+count=60312"
+        ]
+      ]
+    },
+    {
+      "name": "accept-held-reply-replay",
+      "replaced": "(!pending || response_ready)",
+      "with_text": "1'b1",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "635bccb210b545b08e05955dff4077c684c8d8a34e7e523db9e679c28bdfc109",
+      "log_sha256": "d595f4ed2d73d35a36206d460b1f485bf76726bc96132bd714dc8446e1fec821",
+      "failure": "FATAL: <repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv:30: held reply owns interface vector 0 state 0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_pack_tb",
+          "-o",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\accept-held-reply-replay\\test.vvp",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\accept-held-reply-replay\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\transcendental-pack-mutations-final-20261029\\accept-held-reply-replay\\test.vvp",
+          "+vectors=<repo>\\build\\transcendental-pack-final-20261029\\packing.hex",
+          "+count=60312"
+        ]
+      ]
+    }
+  ]
+}

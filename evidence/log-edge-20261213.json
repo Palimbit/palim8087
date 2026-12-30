@@ -1,0 +1,648 @@
+{
+  "schema": "palim8087-log-factor-edge-evidence-v1",
+  "date": "2026-12-13",
+  "measurement_date": "2026-12-12",
+  "base": "fc5b3de8b9ffc6f72fdac3195cb19930fb1abb29",
+  "branch": "research/fpatan-pc64-general-20261206",
+  "passed": true,
+  "scope": {
+    "option": "EXPERIMENTAL_LOG_FACTORS",
+    "default_enabled": false,
+    "offset_exponent": -2,
+    "x_p1_last_significand": "95F619980C4336F7",
+    "x_log_below_first": "3FFEB504F333F9DE6485",
+    "x_log_above_last": "3FFFB504F333F9DE6483",
+    "y_normal": true,
+    "precision_bits": [
+      24,
+      53,
+      64
+    ]
+  },
+  "reference": {
+    "name": "E8087 1.3",
+    "counts": {
+      "failures": 0,
+      "fyl2x": 528,
+      "fyl2xp1": 528
+    },
+    "handler_events": 278,
+    "initial_edge_mismatches": 7,
+    "excluded_word": "3FFFB504F333F9DE6484"
+  },
+  "sqrt_scout": {
+    "-1/half": 0,
+    "-1/positive": 24,
+    "-1/reflect": 16,
+    "-16/half": 0,
+    "-16/positive": 24,
+    "-16/reflect": 16,
+    "-2/half": 0,
+    "-2/positive": 24,
+    "-2/reflect": 14,
+    "-3/half": 0,
+    "-3/positive": 24,
+    "-3/reflect": 16,
+    "-4/half": 0,
+    "-4/positive": 24,
+    "-4/reflect": 16,
+    "-64/half": 0,
+    "-64/positive": 24,
+    "-64/reflect": 16,
+    "0/half": 8,
+    "0/positive": 15,
+    "0/reflect": 24,
+    "1/half": 16,
+    "1/positive": 8,
+    "1/reflect": 23,
+    "16/half": 16,
+    "16/positive": 14,
+    "16/reflect": 22,
+    "2/half": 16,
+    "2/positive": 5,
+    "2/reflect": 21,
+    "3/half": 16,
+    "3/positive": 7,
+    "3/reflect": 23,
+    "4/half": 16,
+    "4/positive": 5,
+    "4/reflect": 21,
+    "64/half": 16,
+    "64/positive": 15,
+    "64/reflect": 23
+  },
+  "general_normalization_scout": {
+    "64-chop": 185,
+    "64-nearest": 216,
+    "67-chop": 248,
+    "67-nearest": 259,
+    "68-chop": 266,
+    "68-nearest": 274,
+    "exact-add": 268
+  },
+  "sequencer": {
+    "prior": 6273,
+    "fresh": 1056,
+    "per_c1": 7329,
+    "cancel_cases": 96,
+    "prior_offset_per_c1": 4618,
+    "prior_tiny_per_c1": 8160,
+    "admission_cases": 524376,
+    "lint_profiles": 74
+  },
+  "pins": {
+    "profiles": 16,
+    "scenarios": 2992,
+    "cycles": 207944,
+    "bus_mhz": [
+      8,
+      10
+    ],
+    "service_mhz": [
+      48,
+      50
+    ],
+    "return_T4_plus_1": true
+  },
+  "fit": {
+    "service_mhz": 48,
+    "device": "5CSEBA6U23I7",
+    "metrics": {
+      "Total registers": 10469,
+      "Total block memory bits": 1664,
+      "Logic utilization (in ALMs)": 20508,
+      "M10K blocks": 2
+    },
+    "slack_ns": {
+      "slow_setup": 0.43,
+      "slow_hold": 0.254,
+      "fast_setup": 11.687,
+      "fast_hold": 0.12
+    },
+    "includes_machine_core": false,
+    "virtual_ports": true
+  },
+  "physical_plan": {
+    "new_recipes": 220,
+    "pending_consolidation": 3919,
+    "added_to_dos_package": false,
+    "path": "evidence/log-edge-physical-plan-20261212.json",
+    "sha256": "332f0815795f8c237eda67729b409ecfbb0bd4b12fd1e2926fc816ea91c8572c"
+  },
+  "native_chip_tested": false,
+  "new_board_tested": false,
+  "native_timing": false,
+  "cleanup_bytes": 110470669,
+  "sources_lf_sha256": {
+    "rtl/experimental/palim8087_log_pc53.sv": "0f5499a93e57264b43d18f5e14af5888c1559038217ecf10f3b2c7d22db0a7ba",
+    "sim/log_factor_admission_tb.sv": "6741fa29d38c02b8967c979b9e60b89c4014173143bf401efcef0e23533ca36a",
+    "tools/check_log_factors.py": "ed20841e29e66538541d6ebd20c4ef555eedf5f6775d478605c891a202ce360e",
+    "tools/check_log_tiny_cancel.py": "f1cb4a0cb7a40ab203e412e1149cd361183b6afba5987b64e7716e170ca29a04",
+    "tools/check_round_c1_pins.py": "865f9ba907c80accb6d31af3bb54d980c469306a67ec3bb998140d88ba99b49e",
+    "tools/plan_log_tiny_normal_physical.py": "b3061ad7a0dab352ea2f3de9c8c62c0194fd9100b971d6d4098a12c0842c7502",
+    "tools/probe_log_factor_edge.py": "c2b1c561bfe316c5307f8bb10f74b7533bd100172a93ba128b8e7db594394599",
+    "verification/log_factor_fixed.py": "87aa61248e16b6bf6d51264cace8231ead006de65934cb4fe336cef300ebebeb"
+  },
+  "evidence": {
+    "qualified/result.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\qualified\\result.json",
+      "sha256": "f51e320e7714ae69f26044cc8656de6bdde637f8b5695db7e54aede162088f9f",
+      "size": 358202
+    },
+    "holdout/result.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\holdout\\result.json",
+      "sha256": "6159fbe1f2506b6267d99215d9af917e879477a56f98fa78ec762bfc204c79a7",
+      "size": 99646
+    },
+    "sqrt-scout/result.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\sqrt-scout\\result.json",
+      "sha256": "b361135752edfed384e3abf7ad2831421a0ae77dc2e7e11731e16e45ad53aea3",
+      "size": 124390
+    },
+    "normalization-scout/result.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\normalization-scout\\result.json",
+      "sha256": "2f1ec4df39c0538fb7a4b253329778649e84abda8cea4d15ac7cb6e8b52d29f1",
+      "size": 302481
+    },
+    "lint/result.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\lint\\result.json",
+      "sha256": "7f6ce3fd414ce94b62031d158d8aa5320b16a2001e45070df240d8d0b83ad3de",
+      "size": 87331
+    },
+    "sequencer/result.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\sequencer\\result.json",
+      "sha256": "cc3c6c0a4a09ec4eb9fced3350dc46d392814bbb4971f6ecffff423f2457701c",
+      "size": 10320
+    },
+    "cancel/result.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\cancel\\result.json",
+      "sha256": "a0b840f5affacd2a5df68ae22a5f8ac4b68d2110c4de05fdb8ec47ed8e80fbb0",
+      "size": 7279
+    },
+    "previous-offset/result.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\previous-offset\\result.json",
+      "sha256": "9ee56a8c8bc5273be8abfc4434ad84d091121d2a7ea5f51395c34969164ba124",
+      "size": 9301
+    },
+    "previous-tiny/result.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\previous-tiny\\result.json",
+      "sha256": "861976190ed724ca5932cf3e7666d653a7e9f829c5734b7f3335d088e01a6d22",
+      "size": 9287
+    },
+    "pins-fyl2x/result.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\result.json",
+      "sha256": "06a54350faf66682f629d18c879433841eaa90b845b85db3fd2287847bc7846e",
+      "size": 18705
+    },
+    "pins-fyl2xp1/result.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\result.json",
+      "sha256": "ecad25ad34a4df1434f62808073bdc87c626003787064dfb48a5de23473ef265",
+      "size": 18766
+    },
+    "mister-48/result.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\mister-48\\result.json",
+      "sha256": "ad44c90aaace99d6a73474c17213b78168b58b4ecc06e825fb17f28d7415769a",
+      "size": 22019
+    },
+    "qualified/plan.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\qualified\\plan.json",
+      "sha256": "6e4f015eacaabf3b1c1c1fd46b6cf16cd508cb7cb2ae79d20e0a422b86f470bf",
+      "size": 239123
+    },
+    "holdout/plan.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\holdout\\plan.json",
+      "sha256": "20cac9fd363c4a329c8ba19474aa57ab0403ad089711b4c13a0e482ed3918069",
+      "size": 64913
+    },
+    "sqrt-scout/plan.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\sqrt-scout\\plan.json",
+      "sha256": "5d2797cd50f314e86a0804f9456908d5ef4fa500a9eb7890a96468c4d7775e1a",
+      "size": 77305
+    },
+    "normalization-scout/plan.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\normalization-scout\\plan.json",
+      "sha256": "724302c59a146acd11d0a9d31fe6910664b6283bfcda27c9c408f959b4e259b0",
+      "size": 205657
+    },
+    "sqrt-scout/recipe.py": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\sqrt-scout\\recipe.py",
+      "sha256": "ab503ab6f0834da5886001fd63c448ea3562a5d6fee6959c43fb47ab88940385",
+      "size": 2159
+    },
+    "normalization-scout/recipe.py": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\normalization-scout\\recipe.py",
+      "sha256": "51a55e6db84d8bd6afa84b5fb949f3fe41ff5c079cd1f1a0bb10acc68ae873f2",
+      "size": 3259
+    },
+    "sequencer/rows.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\sequencer\\rows.json",
+      "sha256": "191a56e38efe249943700366849c010a14ec537554732f52be9bc0575ce5be5c",
+      "size": 3344358
+    },
+    "admission/test.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\admission\\test.log",
+      "sha256": "df48f3a6bbdf38ea7c8bbf6062cd5a1b7da3acf95cb408b2ff1ed67357bf1a2f",
+      "size": 104
+    },
+    "admission/compile.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\admission\\compile.log",
+      "sha256": "732282dd808d88c56096999dbb295d0df36129f587e1584b414c92443d9c1d6a",
+      "size": 3009
+    },
+    "cleanup.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\cleanup.json",
+      "sha256": "5a32d4858ff27aeb82437bcc91be2177292e32308051aec220f900253e632efd",
+      "size": 295
+    },
+    "plan-replay.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\plan-replay.json",
+      "sha256": "332f0815795f8c237eda67729b409ecfbb0bd4b12fd1e2926fc816ea91c8572c",
+      "size": 122199
+    },
+    "factor-prior-replay.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\factor-prior-replay.json",
+      "sha256": "b408e50678fbc2ad18ee63849d79f62550bdc09afcb5e9b0f4b61f0a3e28e83b",
+      "size": 137898
+    },
+    "pins-fyl2x/vectors.hex": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\vectors.hex",
+      "sha256": "1aa56a528dda14c3f54491fc3f1528641bfaa175bac1b2fe689f7ab83b98a2db",
+      "size": 40112
+    },
+    "pins-fyl2x/48-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\48-8-mode0\\waves.vcd.gz",
+      "sha256": "cb9c4c0af030ec47e628790558269a46b45193c1ece496d63ac9f7146795cbc7",
+      "size": 2003320
+    },
+    "pins-fyl2x/48-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\48-8-mode0\\decoded.json",
+      "sha256": "1e20007b70f69c6f2fe9f42da8ef44de769d1673a4e97502df37c4ec4fece7da",
+      "size": 2867184
+    },
+    "pins-fyl2x/48-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\48-8-mode0\\sim.log",
+      "sha256": "c179b90c2eb3dea3d7b4e218042b8dce4b34a5969cb9674af3753cce0f17d80b",
+      "size": 231
+    },
+    "pins-fyl2x/48-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\48-8-mode0\\compile.log",
+      "sha256": "a24730ba8e6a71b112cea53f2b4cb557891941db0257a914f4000a98d0343657",
+      "size": 24268
+    },
+    "pins-fyl2x/48-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\48-8-mode1\\waves.vcd.gz",
+      "sha256": "cf7129362bd56493a3ae4a3aae96d336ce40d09f09a6eef3a2c8faaed7b6f908",
+      "size": 3294330
+    },
+    "pins-fyl2x/48-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\48-8-mode1\\decoded.json",
+      "sha256": "f37ba3d2b2a0a5cb6ac5341019e06f65964e7ff006ff59bb1b25bbb483acbe08",
+      "size": 5627230
+    },
+    "pins-fyl2x/48-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\48-8-mode1\\sim.log",
+      "sha256": "83bef1c27b2b25490dfa56c4904bc8ea7723f27649fd27049587ca390a792c7f",
+      "size": 232
+    },
+    "pins-fyl2x/48-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\48-8-mode1\\compile.log",
+      "sha256": "a24730ba8e6a71b112cea53f2b4cb557891941db0257a914f4000a98d0343657",
+      "size": 24268
+    },
+    "pins-fyl2x/48-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\48-10-mode0\\waves.vcd.gz",
+      "sha256": "c320df74944ebc42323f89db8d5ae6dbfdc2192ec6f6ebbc0e8c853043a70244",
+      "size": 1684874
+    },
+    "pins-fyl2x/48-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\48-10-mode0\\decoded.json",
+      "sha256": "7e9b7b0bcdcbdd7bb0633f038b2eec294a12a7f15dd4a4e3cd4c0918b2977e1c",
+      "size": 2867454
+    },
+    "pins-fyl2x/48-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\48-10-mode0\\sim.log",
+      "sha256": "96f9821f35ddcd3430c52269516b48662a85fdc007a7d1dcfcc24d0b611eeaa5",
+      "size": 231
+    },
+    "pins-fyl2x/48-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\48-10-mode0\\compile.log",
+      "sha256": "a24730ba8e6a71b112cea53f2b4cb557891941db0257a914f4000a98d0343657",
+      "size": 24268
+    },
+    "pins-fyl2x/48-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\48-10-mode1\\waves.vcd.gz",
+      "sha256": "d96e272a5eaa875ceb473a29d66818d7b44eb032ace76a211a389d369bb91bf8",
+      "size": 2727790
+    },
+    "pins-fyl2x/48-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\48-10-mode1\\decoded.json",
+      "sha256": "472bb6d4e2e1239cbcbb4cc4e571f7043f3e34125d3431f18fc961a9637d534c",
+      "size": 5627546
+    },
+    "pins-fyl2x/48-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\48-10-mode1\\sim.log",
+      "sha256": "76355c0c848320e338b932f9cdf34543b390904c5e0c6fcda911b9321f53e932",
+      "size": 231
+    },
+    "pins-fyl2x/48-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\48-10-mode1\\compile.log",
+      "sha256": "a24730ba8e6a71b112cea53f2b4cb557891941db0257a914f4000a98d0343657",
+      "size": 24268
+    },
+    "pins-fyl2x/50-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\50-8-mode0\\waves.vcd.gz",
+      "sha256": "01b9014f6d9ac5329aff08ba9ab62d94286b014a44da8f6025a445c261296fe0",
+      "size": 1988944
+    },
+    "pins-fyl2x/50-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\50-8-mode0\\decoded.json",
+      "sha256": "b4ae01c1736992fd34a52749aeef6afa5962c817ce140c10d4141740d2956ecf",
+      "size": 2867079
+    },
+    "pins-fyl2x/50-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\50-8-mode0\\sim.log",
+      "sha256": "0de72b85765d7b226ecea3798cd7e355686cc7d9ce6cfb2fe9f5920f982f2411",
+      "size": 231
+    },
+    "pins-fyl2x/50-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\50-8-mode0\\compile.log",
+      "sha256": "a24730ba8e6a71b112cea53f2b4cb557891941db0257a914f4000a98d0343657",
+      "size": 24268
+    },
+    "pins-fyl2x/50-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\50-8-mode1\\waves.vcd.gz",
+      "sha256": "4b7c4ca53153bd403504ec7ab72ed87f51f22a83e061a58116b18a8c901505dc",
+      "size": 3301657
+    },
+    "pins-fyl2x/50-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\50-8-mode1\\decoded.json",
+      "sha256": "512c883d67edd86587a2bda72834c04adbbec822dd960e70281a39041720de91",
+      "size": 5627167
+    },
+    "pins-fyl2x/50-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\50-8-mode1\\sim.log",
+      "sha256": "d56153a747f0155906ebf5c147a293ddd32094b72af32dfc862e956d42e95e3b",
+      "size": 232
+    },
+    "pins-fyl2x/50-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\50-8-mode1\\compile.log",
+      "sha256": "a24730ba8e6a71b112cea53f2b4cb557891941db0257a914f4000a98d0343657",
+      "size": 24268
+    },
+    "pins-fyl2x/50-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\50-10-mode0\\waves.vcd.gz",
+      "sha256": "01fc768ef6fca06037f34712f4fbf5ca2da6fe7026bf5e7e362646b7bebefd15",
+      "size": 1664801
+    },
+    "pins-fyl2x/50-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\50-10-mode0\\decoded.json",
+      "sha256": "822fcb59a474fd07ad364e0b30fd7af58dbdc9f00b22929dff417803c691b621",
+      "size": 2867351
+    },
+    "pins-fyl2x/50-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\50-10-mode0\\sim.log",
+      "sha256": "915e6e51d5c18ec3a41446d2537eec3cbc7c4fc90fd02fb2ca3dc4c2897754f4",
+      "size": 231
+    },
+    "pins-fyl2x/50-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\50-10-mode0\\compile.log",
+      "sha256": "a24730ba8e6a71b112cea53f2b4cb557891941db0257a914f4000a98d0343657",
+      "size": 24268
+    },
+    "pins-fyl2x/50-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\50-10-mode1\\waves.vcd.gz",
+      "sha256": "733ccc1d9607b9a1b0988187684bbaaf0270f8df6918306adbbb301e504f7af2",
+      "size": 2703921
+    },
+    "pins-fyl2x/50-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\50-10-mode1\\decoded.json",
+      "sha256": "0d591b645ace758d6412cad1a2d138531ee3754eff3ffe90d28da6612a67ca29",
+      "size": 5627437
+    },
+    "pins-fyl2x/50-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\50-10-mode1\\sim.log",
+      "sha256": "e87e0c45e6a0781bc0886e6e73982a2d325497085d1351d916bd9d85d28a4692",
+      "size": 231
+    },
+    "pins-fyl2x/50-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2x\\50-10-mode1\\compile.log",
+      "sha256": "a24730ba8e6a71b112cea53f2b4cb557891941db0257a914f4000a98d0343657",
+      "size": 24268
+    },
+    "pins-fyl2xp1/vectors.hex": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\vectors.hex",
+      "sha256": "f5c4f39a420c8f695f2352e1bcf06eb55368594d413517d5e27f27e121594f7d",
+      "size": 41420
+    },
+    "pins-fyl2xp1/48-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\48-8-mode0\\waves.vcd.gz",
+      "sha256": "d01cb8cced4303d39e458d3d210bc5df18754a5bb270eff52678ae57845f8121",
+      "size": 2064898
+    },
+    "pins-fyl2xp1/48-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\48-8-mode0\\decoded.json",
+      "sha256": "3fc69f1cf13420bb03ab0cab08e4f5fc6bf4db1f38af72e78cbb203b927e9889",
+      "size": 2960916
+    },
+    "pins-fyl2xp1/48-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\48-8-mode0\\sim.log",
+      "sha256": "39cc6c1ad0e69e8a8256cc3f6c597d97e8a9c5d3d52c4882cdc7cfb08ba75995",
+      "size": 233
+    },
+    "pins-fyl2xp1/48-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\48-8-mode0\\compile.log",
+      "sha256": "84b21bd098e5afa9c99a6cd07397d4c1a914eb3c5b0e9a257bc5bb1dabe5a43d",
+      "size": 24470
+    },
+    "pins-fyl2xp1/48-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\48-8-mode1\\waves.vcd.gz",
+      "sha256": "033d5ee3756cbc18c1190d466df7bde41781f6f182135a9f6826b8c6174abe41",
+      "size": 3395822
+    },
+    "pins-fyl2xp1/48-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\48-8-mode1\\decoded.json",
+      "sha256": "431e89d39307cad933df915c824eec7391120aa100d73537a7377fb9970bc8dc",
+      "size": 5811162
+    },
+    "pins-fyl2xp1/48-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\48-8-mode1\\sim.log",
+      "sha256": "f6908a4e3779d40020b6610e1d4585ebba3fdf917d1413721ef2cf6ab760113b",
+      "size": 234
+    },
+    "pins-fyl2xp1/48-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\48-8-mode1\\compile.log",
+      "sha256": "84b21bd098e5afa9c99a6cd07397d4c1a914eb3c5b0e9a257bc5bb1dabe5a43d",
+      "size": 24470
+    },
+    "pins-fyl2xp1/48-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\48-10-mode0\\waves.vcd.gz",
+      "sha256": "c1b1b9d9c044a96af729c16b96df532aa8f5fb1678d188255f1ba7c1a3e93ed7",
+      "size": 1737203
+    },
+    "pins-fyl2xp1/48-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\48-10-mode0\\decoded.json",
+      "sha256": "427b35579acb400cee9c2d05f38f7ed6e963f3ec3871e235147ecd5557178c47",
+      "size": 2961179
+    },
+    "pins-fyl2xp1/48-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\48-10-mode0\\sim.log",
+      "sha256": "d440fd4e0b45da4bbaf9ce32b89bf0f31450e741618106a9bbfa14efacca825e",
+      "size": 233
+    },
+    "pins-fyl2xp1/48-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\48-10-mode0\\compile.log",
+      "sha256": "84b21bd098e5afa9c99a6cd07397d4c1a914eb3c5b0e9a257bc5bb1dabe5a43d",
+      "size": 24470
+    },
+    "pins-fyl2xp1/48-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\48-10-mode1\\waves.vcd.gz",
+      "sha256": "3bf605fe63adadeff5be725e5f65bbee802813d6c46a7de7570bdf001bf1db02",
+      "size": 2813977
+    },
+    "pins-fyl2xp1/48-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\48-10-mode1\\decoded.json",
+      "sha256": "3026e9c7cea2f6a8ddb8b68144cd3a3699ee23e63ca46d6af7d9b01491aa64ee",
+      "size": 5811487
+    },
+    "pins-fyl2xp1/48-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\48-10-mode1\\sim.log",
+      "sha256": "cf1bae026094d40703433cf7a8350f284eb5f1d30adad6d5800a2c169eee4d5d",
+      "size": 233
+    },
+    "pins-fyl2xp1/48-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\48-10-mode1\\compile.log",
+      "sha256": "84b21bd098e5afa9c99a6cd07397d4c1a914eb3c5b0e9a257bc5bb1dabe5a43d",
+      "size": 24470
+    },
+    "pins-fyl2xp1/50-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\50-8-mode0\\waves.vcd.gz",
+      "sha256": "cce4a20675f823b824649a4d81cf78b52ea1fabe06666937578a1acbaec9daa8",
+      "size": 2052827
+    },
+    "pins-fyl2xp1/50-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\50-8-mode0\\decoded.json",
+      "sha256": "fd5c711a8407bff811ea69bf55139d539d4ccff9a13b5ff7ab1cd03d18edfa10",
+      "size": 2960829
+    },
+    "pins-fyl2xp1/50-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\50-8-mode0\\sim.log",
+      "sha256": "72700a67e5a7765a0f0b09a1da8565f5c8bebe20cd5ed44fcd9bb98716771ce3",
+      "size": 233
+    },
+    "pins-fyl2xp1/50-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\50-8-mode0\\compile.log",
+      "sha256": "84b21bd098e5afa9c99a6cd07397d4c1a914eb3c5b0e9a257bc5bb1dabe5a43d",
+      "size": 24470
+    },
+    "pins-fyl2xp1/50-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\50-8-mode1\\waves.vcd.gz",
+      "sha256": "21db89742bf5352e98811597bc8e512fa36ba171cc6c2d58717802e4e67db532",
+      "size": 3407261
+    },
+    "pins-fyl2xp1/50-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\50-8-mode1\\decoded.json",
+      "sha256": "7824aac22ac6e7da01aab45f965d945a6f3a1cc3ebb4ea86e38fd35f7e451e32",
+      "size": 5811079
+    },
+    "pins-fyl2xp1/50-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\50-8-mode1\\sim.log",
+      "sha256": "8f78a2a331bf8f65a52f79d679d17c8aa8c9431f7eeca385aeb2b03e3dd47fc0",
+      "size": 234
+    },
+    "pins-fyl2xp1/50-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\50-8-mode1\\compile.log",
+      "sha256": "84b21bd098e5afa9c99a6cd07397d4c1a914eb3c5b0e9a257bc5bb1dabe5a43d",
+      "size": 24470
+    },
+    "pins-fyl2xp1/50-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\50-10-mode0\\waves.vcd.gz",
+      "sha256": "88774c2951ff0196a83ea07a9db4e9e8a4a77124b939b62f48d01c0fedd7797c",
+      "size": 1717586
+    },
+    "pins-fyl2xp1/50-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\50-10-mode0\\decoded.json",
+      "sha256": "f60bcbaf8a9638a033ed41b9814d05919502141b1ec49dad9988c27f9054499d",
+      "size": 2961100
+    },
+    "pins-fyl2xp1/50-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\50-10-mode0\\sim.log",
+      "sha256": "d7da3792e2575e472fcc20e719fd58b54f78a151db79b60e9d7e65c5e6d26f63",
+      "size": 233
+    },
+    "pins-fyl2xp1/50-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\50-10-mode0\\compile.log",
+      "sha256": "84b21bd098e5afa9c99a6cd07397d4c1a914eb3c5b0e9a257bc5bb1dabe5a43d",
+      "size": 24470
+    },
+    "pins-fyl2xp1/50-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\50-10-mode1\\waves.vcd.gz",
+      "sha256": "c2336f56a743ace70936379a188cdf93730c0bbb43f5211889e1d12361530d30",
+      "size": 2789966
+    },
+    "pins-fyl2xp1/50-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\50-10-mode1\\decoded.json",
+      "sha256": "5cbe706b52af03d39e6ddfeede67ca8a8b8208847393f2615c57537d5055eab4",
+      "size": 5811373
+    },
+    "pins-fyl2xp1/50-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\50-10-mode1\\sim.log",
+      "sha256": "ea607873b3d38ec594b24130bf7d72e761e7d9897bc587ad059d45a700639304",
+      "size": 234
+    },
+    "pins-fyl2xp1/50-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\pins-fyl2xp1\\50-10-mode1\\compile.log",
+      "sha256": "84b21bd098e5afa9c99a6cd07397d4c1a914eb3c5b0e9a257bc5bb1dabe5a43d",
+      "size": 24470
+    },
+    "mister-48/5CSEBA6U23I7/fit.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\mister-48\\5CSEBA6U23I7\\fit.log",
+      "sha256": "dcc8d071097957348dd379f905e566dfb5ff22202247deb19d88d8384e84bb86",
+      "size": 5734
+    },
+    "mister-48/5CSEBA6U23I7/timing.log": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\mister-48\\5CSEBA6U23I7\\timing.log",
+      "sha256": "925814be41b3912e65f2f89a114060776e96add9bc202a4a1174a8d4c2830d73",
+      "size": 4231
+    },
+    "mister-48/5CSEBA6U23I7/slow-setup.rpt": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\mister-48\\5CSEBA6U23I7\\slow-setup.rpt",
+      "sha256": "678edec598c94052b39e3566e85eacf35fa54b54232b9ef640bb97edf87d186b",
+      "size": 98468
+    },
+    "mister-48/5CSEBA6U23I7/slow-hold.rpt": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\mister-48\\5CSEBA6U23I7\\slow-hold.rpt",
+      "sha256": "c02c7b5083782c70e01e94d2fb61571d98f7f11d8c71564e3499bbc378737b48",
+      "size": 56610
+    },
+    "mister-48/5CSEBA6U23I7/fast-setup.rpt": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\mister-48\\5CSEBA6U23I7\\fast-setup.rpt",
+      "sha256": "033d0c4e1bb9e678e0bcd2115ffabb55b87562a24d269d05e25879012ce3de21",
+      "size": 97356
+    },
+    "mister-48/5CSEBA6U23I7/fast-hold.rpt": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\mister-48\\5CSEBA6U23I7\\fast-hold.rpt",
+      "sha256": "e26b36c257d6fef5f7cfa350fa98f8aa11d84d34534969895521e8a33b1e4df7",
+      "size": 56569
+    },
+    "mister-48/5CSEBA6U23I7/probe-input.qsf": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\mister-48\\5CSEBA6U23I7\\probe-input.qsf",
+      "sha256": "371ffbba673c53cda0f3cd7a35f197c612fa1d3ee76577b54ee15609b2833834",
+      "size": 10329
+    },
+    "mister-48/5CSEBA6U23I7/probe.sdc": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\mister-48\\5CSEBA6U23I7\\probe.sdc",
+      "sha256": "77e3093d5d7881c6c296c58cb02a49c0abb5fe7400a366ab9751bf9d20a7be50",
+      "size": 91
+    },
+    "mister-48/5CSEBA6U23I7/reports/probe.fit.rpt": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\mister-48\\5CSEBA6U23I7\\reports\\probe.fit.rpt",
+      "sha256": "dc3f5b1cae17cfd4e230430891398c752676d7435cba7988ca915284db9fd67b",
+      "size": 505708
+    },
+    "mister-48/5CSEBA6U23I7/reports/probe.fit.summary": {
+      "path": "<builds>\\palim8087-log-edge-20261212\\build\\mister-48\\5CSEBA6U23I7\\reports\\probe.fit.summary",
+      "sha256": "e6f3c1d1e1b407b34be29c94396a5b2782ae910d37e6ff3cc72459ddba83903a",
+      "size": 702
+    }
+  }
+}

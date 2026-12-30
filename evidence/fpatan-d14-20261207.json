@@ -1,0 +1,458 @@
+{
+  "schema": "palim8087-fpatan-d14-20261207-v1",
+  "date": "2026-12-07",
+  "base": "9fcc620097a3651a4e1d22838f39616f0ca4e2a8",
+  "branch": "research/fpatan-pc64-general-20261206",
+  "passed": true,
+  "profile": "EXPERIMENTAL_FPATAN_PC64_D14",
+  "default_enabled": false,
+  "domain": {
+    "PC": 64,
+    "raw_gap": 14,
+    "orders": [
+      "B<A",
+      "B>=A"
+    ],
+    "normal_positive_only": true
+  },
+  "reference": {
+    "E8087": "1.3, software only",
+    "scout": 1695,
+    "holdout": 6283,
+    "seeded": 192,
+    "directed_cuts": 330,
+    "distinct_X_ties": {
+      "first-X": 80,
+      "second-X": 6
+    },
+    "overflow": {
+      "numeric": 240,
+      "d14_discriminating": 192,
+      "prior_model_matches": 0,
+      "X_word_observations": 48,
+      "seeded": 128
+    }
+  },
+  "unit_and_sequencer": [
+    {
+      "name": "unit-d14",
+      "cases": 8852,
+      "expected_negative": false,
+      "exit": 0,
+      "checks": 2274612,
+      "log_sha256": "8d839a56b10678cf1044752025ffb63441de10fa46e3e88ec8261599f87488a7"
+    },
+    {
+      "name": "unit-d15",
+      "cases": 5381,
+      "expected_negative": false,
+      "exit": 0,
+      "checks": 1376130,
+      "log_sha256": "359bc10583032db789aeb70583b78bd9b15ef1a314575c942bfbee6a1196a90f"
+    },
+    {
+      "name": "unit-common",
+      "cases": 18350,
+      "expected_negative": false,
+      "exit": 0,
+      "checks": 3249820,
+      "log_sha256": "21cd9e196b405dacdc0e4476457566bcdb7695d2f989b62f2cfffcb1ae203325"
+    },
+    {
+      "name": "sequencer-d14",
+      "cases": 8852,
+      "expected_negative": false,
+      "exit": 0,
+      "checks": 5971484,
+      "log_sha256": "03f813c5fe8236d6aeb02685e39739dca3b3fb62cf087f8f8265ddca2f06d451"
+    },
+    {
+      "name": "sequencer-c1-off",
+      "cases": 8852,
+      "expected_negative": false,
+      "exit": 0,
+      "checks": 5971484,
+      "log_sha256": "03f813c5fe8236d6aeb02685e39739dca3b3fb62cf087f8f8265ddca2f06d451"
+    },
+    {
+      "name": "sequencer-d15",
+      "cases": 5381,
+      "expected_negative": false,
+      "exit": 0,
+      "checks": 3611933,
+      "log_sha256": "45ee10ceff7102e7c417bbe60b3715a32434b59b7a3664a13b8a5bf422ebd93e"
+    },
+    {
+      "name": "sequencer-common",
+      "cases": 9402,
+      "expected_negative": false,
+      "exit": 0,
+      "checks": 6356182,
+      "log_sha256": "fdf28883b405f19b26b2081e6e54361ff55e6c04561baaf7496157371aeaa3d3"
+    },
+    {
+      "name": "disabled-negative",
+      "cases": 1,
+      "expected_negative": true,
+      "exit": 1,
+      "checks": 0,
+      "log_sha256": "f20b4cc6431ec38f39228802dc0b44382d7b4211218fa3ebf5ed87cd216798be"
+    },
+    {
+      "name": "skip-second-negative",
+      "cases": 1,
+      "expected_negative": true,
+      "exit": 1,
+      "checks": 0,
+      "log_sha256": "c23d5ac6318a881241a38809eb16c6e39bb015b868c0d48a194eff16d825b5d1"
+    },
+    {
+      "name": "square-negative",
+      "cases": 1,
+      "expected_negative": true,
+      "exit": 1,
+      "checks": 0,
+      "log_sha256": "6a7584c194cd2bfbf5348611fdcf80ec5cb5dc948c54af63af08652feb5abfe7"
+    },
+    {
+      "name": "product-negative",
+      "cases": 1,
+      "expected_negative": true,
+      "exit": 1,
+      "checks": 0,
+      "log_sha256": "6ff11813aae864126aaee16028594fc8cfbc0320adf731f0517eaa43812ea405"
+    },
+    {
+      "name": "reconstruction-negative",
+      "cases": 1,
+      "expected_negative": true,
+      "exit": 1,
+      "checks": 0,
+      "log_sha256": "1c33f2ae9000c986df4f870109c67147322e111e02fad212bb3a22a3343f523d"
+    },
+    {
+      "name": "first-X-negative",
+      "cases": 1,
+      "expected_negative": true,
+      "exit": 1,
+      "checks": 0,
+      "log_sha256": "bf67b9bb974d232e2335561b787c6f2dab853ac873e59fc39912c152a348b3f5"
+    },
+    {
+      "name": "second-X-negative",
+      "cases": 1,
+      "expected_negative": true,
+      "exit": 1,
+      "checks": 0,
+      "log_sha256": "f157e6f4b3edb9ec489605823780437322a4515e56fc083746640e449b1a902e"
+    },
+    {
+      "name": "overflow-negative",
+      "cases": 1,
+      "expected_negative": true,
+      "exit": 1,
+      "checks": 0,
+      "log_sha256": "be200cf022894bc5c86e3af4a75e6a4c09dea43064cae37c43fc6f2fa91428e3"
+    }
+  ],
+  "path_counts": {
+    "14,15": 2184,
+    "14": 3256,
+    "15": 3412
+  },
+  "latencies": {
+    "15": 221,
+    "14": 223,
+    "14,15": 224
+  },
+  "integrated_cancel": {
+    "states": 16,
+    "hold_edges": 5,
+    "checks": 18183
+  },
+  "pins": {
+    "profiles": 8,
+    "scenarios": 2336,
+    "cycles": 162352,
+    "returns_T4_plus_one": 2336,
+    "four_clock_unstalled": true
+  },
+  "external_MHz": [
+    8,
+    10
+  ],
+  "service_MHz_pins": [
+    48,
+    50
+  ],
+  "historical": {
+    "vectors": 38510,
+    "checks": 1774355
+  },
+  "ordinary": {
+    "vectors": 21285,
+    "checks": 3471099
+  },
+  "lint": {
+    "cases": 72,
+    "active": true
+  },
+  "isolated_fit": {
+    "device": "5CSEBA6U23I7",
+    "service_MHz": 48,
+    "ALM": 19324,
+    "registers": 10507,
+    "M10K": 2,
+    "slack_ns": {
+      "slow_setup": 2.081,
+      "slow_hold": 0.255,
+      "fast_setup": 12.37,
+      "fast_hold": 0.118
+    },
+    "delta_ALM_vs_19110": 214,
+    "full_core_fit": false
+  },
+  "general_vectoring_software": {
+    "rtl_selected": false,
+    "scout_cases": 4042,
+    "interval_model_matches": 3873,
+    "observed_constant_matches": 4018,
+    "corrected_replay_matches": 4042,
+    "constant_observations": 240,
+    "constant_deltas": {
+      "1": 1,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "2": 0,
+      "3": -1,
+      "4": -1,
+      "5": 1,
+      "6": 0,
+      "7": -1,
+      "8": 1,
+      "9": 0
+    },
+    "independent_cases": 2068,
+    "independent_numeric_matches": 2068,
+    "prior_replayed": 17370,
+    "discriminating_first_overflow": 192,
+    "X_trace_unique": 82,
+    "X_trace_final_copy": 2,
+    "initial_address_observer_inconclusive": 84
+  },
+  "physical_plan": {
+    "pending_cases": 256,
+    "prior_pending": 192,
+    "total_pending": 448,
+    "added_to_current_P87ALL": false,
+    "repo_path": "evidence/fpatan-d14-physical-plan-20261207.json",
+    "sha256": "fb50ef96b5400a56443841f79b5710fdd18b6533c942a666d73a3ef96a0863c8"
+  },
+  "native_capture": false,
+  "native_timing_qualified": false,
+  "new_board_tested": false,
+  "new_rbf": false,
+  "R3_preserved": true,
+  "evidence": {
+    "holdout/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\holdout\\result.json",
+      "sha256": "42f13c121fa36b258d9bca2f173188ea8d7b382a0070a0322d9a3bcffbc35134"
+    },
+    "cuts/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\cuts\\result.json",
+      "sha256": "26ad2c3bc15541bd4553c9d5f25b947cfdf48bbc00289939fab9a1b8ef01f428"
+    },
+    "rotation-overflow/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\rotation-overflow\\result.json",
+      "sha256": "366af85f8f8292074168a34b89ae6d82b98a0900ec67819f6f10b1e99d968109"
+    },
+    "rotation-overflow-words/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\rotation-overflow-words\\result.json",
+      "sha256": "2c326e3c4143c024b9d9bc8847cf4f14515db7cbe6f47b5a6ef541d387a80fb0"
+    },
+    "rtl-corrected/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\rtl-corrected\\result.json",
+      "sha256": "2f305d071d6252042df4561f58002049f28dfcc2b591071d4233fa1409c15f77"
+    },
+    "rtl-corrected/pin-input.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\rtl-corrected\\pin-input.json",
+      "sha256": "6638de411aec38d94eb39a9b1a87d18f4a7718140fc93dd760638d843e4a049e"
+    },
+    "cancel-corrected/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\cancel-corrected\\result.json",
+      "sha256": "1e00b72f82385a00a429768886ff8fa65f513cdb1acb876c9b56d7e1b2824054"
+    },
+    "pins-corrected/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\pins-corrected\\result.json",
+      "sha256": "3a6052487a439e21eae007a1ae588c1882ec00b24d350ebd0cef1435b1a9dac0"
+    },
+    "mister-48-corrected/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\mister-48-corrected\\result.json",
+      "sha256": "865be7665e6255ef59fecae8a0a902a50576b9d3b85622870d550be08eb2a8f8"
+    },
+    "mister-48-corrected/5CSEBA6U23I7/probe-input.qsf": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\mister-48-corrected\\5CSEBA6U23I7\\probe-input.qsf",
+      "sha256": "48d458ff5168d94d20339dc71cf49fdec8bf6ab5230967a8ea86a4ffa72c09bb"
+    },
+    "mister-48-corrected/5CSEBA6U23I7/probe.sdc": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\mister-48-corrected\\5CSEBA6U23I7\\probe.sdc",
+      "sha256": "77e3093d5d7881c6c296c58cb02a49c0abb5fe7400a366ab9751bf9d20a7be50"
+    },
+    "mister-48-corrected/5CSEBA6U23I7/internal-slack.txt": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\mister-48-corrected\\5CSEBA6U23I7\\internal-slack.txt",
+      "sha256": "cb3e9cc8adaafc2ba71cf11ae85aeb330d9175771541a4afcf70887f649b518e"
+    },
+    "historical-corrected/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\historical-corrected\\result.json",
+      "sha256": "832a0736792a624285e385568caa1b556410edddec64d0b42065d79d6c4cdfba"
+    },
+    "ordinary-corrected/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\ordinary-corrected\\result.json",
+      "sha256": "59e67aa4e4f29a6f8922b50c78c6cc13c15f02fc9b336fc1422587c64b409906"
+    },
+    "lint-corrected/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\lint-corrected\\result.json",
+      "sha256": "7478971542e6c2e4def29dd9e4da638d95edb28445670ca9e7626be36be2ff8c"
+    },
+    "active-lint-corrected.log": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\active-lint-corrected.log",
+      "sha256": "54be0068d2ef45cbfb0600a5710b8ac0cc179faaa997d4a9d3de71168268421c"
+    },
+    "general-scout/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\general-scout\\result.json",
+      "sha256": "d4eb80632b09904d11ab4732b5c2da8ec6c1849596c74a3369246ce40463dfea"
+    },
+    "vector-constants/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\vector-constants\\result.json",
+      "sha256": "baac2bee82bb445bea044410cb63258a1e13e40aa55fce4613ca98fcf835afc7"
+    },
+    "general-constants/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\general-constants\\result.json",
+      "sha256": "b0e86628cd436f5feb5e0f003599bd842ccb62ba5281d27d249652d922b5711b"
+    },
+    "general-holdout/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\general-holdout\\result.json",
+      "sha256": "8c7c13255a9a939e7305e8bea718d6c70083602030ad3f480ca2e8a487e3a135"
+    },
+    "general-overflow-words/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\general-overflow-words\\result.json",
+      "sha256": "6d417c9826886619f48be01c53cb227c13e23d3228c67a8f18140fd023d0ab7d"
+    },
+    "general-overflow-copies/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\general-overflow-copies\\result.json",
+      "sha256": "90d340acf98945f5589d2e3aa1d687075682cb3065a620c9592c4208ad13ef07"
+    },
+    "rtl/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\rtl\\result.json",
+      "sha256": "904b57bc881145a9c1726d22f582f2eca039c04e2adf1bd2dc196b90240df3ba"
+    },
+    "mister-48/result.json": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\mister-48\\result.json",
+      "sha256": "8ec59ae8a168d5c43cfa81e7afa286a1075176912b6678748f4934283821e8ba"
+    },
+    "rtl-corrected/disabled-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\rtl-corrected\\disabled-negative\\run.log",
+      "sha256": "f20b4cc6431ec38f39228802dc0b44382d7b4211218fa3ebf5ed87cd216798be"
+    },
+    "rtl-corrected/skip-second-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\rtl-corrected\\skip-second-negative\\run.log",
+      "sha256": "c23d5ac6318a881241a38809eb16c6e39bb015b868c0d48a194eff16d825b5d1"
+    },
+    "rtl-corrected/square-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\rtl-corrected\\square-negative\\run.log",
+      "sha256": "6a7584c194cd2bfbf5348611fdcf80ec5cb5dc948c54af63af08652feb5abfe7"
+    },
+    "rtl-corrected/product-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\rtl-corrected\\product-negative\\run.log",
+      "sha256": "6ff11813aae864126aaee16028594fc8cfbc0320adf731f0517eaa43812ea405"
+    },
+    "rtl-corrected/reconstruction-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\rtl-corrected\\reconstruction-negative\\run.log",
+      "sha256": "1c33f2ae9000c986df4f870109c67147322e111e02fad212bb3a22a3343f523d"
+    },
+    "rtl-corrected/first-X-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\rtl-corrected\\first-X-negative\\run.log",
+      "sha256": "bf67b9bb974d232e2335561b787c6f2dab853ac873e59fc39912c152a348b3f5"
+    },
+    "rtl-corrected/second-X-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\rtl-corrected\\second-X-negative\\run.log",
+      "sha256": "f157e6f4b3edb9ec489605823780437322a4515e56fc083746640e449b1a902e"
+    },
+    "rtl-corrected/overflow-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-d14-20261207\\build\\rtl-corrected\\overflow-negative\\run.log",
+      "sha256": "be200cf022894bc5c86e3af4a75e6a4c09dea43064cae37c43fc6f2fa91428e3"
+    }
+  },
+  "source_sha256": {
+    "rtl/palim8087_cpu_tracking_slice.sv": "ffa84a8f5796a01d4bfe895fb63ebdd944718a31a39a5fd1f511b08edc32cc23",
+    "rtl/palim8087_fpatan_pc64_general.sv": "d9db4f83009fad13d220dc6cf675a56c27e6bf214f28f418a5383964cb0ed688",
+    "rtl/palim8087_numeric_memory_slice.sv": "e8d1556e75ddc05968192781e1328ced6a148955796a6c25f1d66b1c9b586d73",
+    "rtl/palim8087_numeric_slice.sv": "0414b081185ae7980dacfe9b7c643c51c651a6b4ce4e62cd6dc20381db64b909",
+    "rtl/palim8087_pin_slice.sv": "12d081ac09ea2807e5585a1fdc20447246231c9132a4f134898538eaa3d2bf1f",
+    "sim/fpatan_pc64_d14_tb.sv": "dc41b7352915431025ee3a187bccea6e49e5debc85c99c98cd737c12525bb049",
+    "sim/fpatan_pc64_first_rotation_tb.sv": "63fa823f51b71d86f4e7c7923b33fb06a1ff69affaab0d9630c861155f76e39a",
+    "sim/fpatan_pc64_general_tb.sv": "82e9eb142b461317a901481b0005b0fbafc31997c3874c21b0c34f59f58e28b4",
+    "sim/fyl2x_numeric_slice_tb.sv": "31136998640cac6ba7fa9ae06b0156621527c80cf7614ae84dc375d1816b9d5a",
+    "sim/round_c1_tb.sv": "a398c08fa79cf37d8d385f6a015883df73d496070bb10be2f1f590c253f09d14",
+    "tools/check_fpatan_pc64_d14.py": "4cb6eb310e6c17a038973bb167a867a4e03a13e05b4b5274a6157d90aac1a3a0",
+    "tools/check_fpatan_pc64_first_rotation_cancel.py": "fba214231e344f6dd047d1d61371e6727af48dbd67c019db1e565d46212590e2",
+    "tools/check_round_c1_pins.py": "03e2a833cede5fde4710def26af8d722083b1421e7c3bab320c563154fd31fbe",
+    "tools/compare_fpatan_pc64_vector_constants.py": "91d37c97e590dae66d9e7011d5021816fbcd7983be72a6e1cfe0566ca69f745e",
+    "tools/measure_current_resources.py": "c592d32c6e68cf782cce8dbeb6cef63dda8d1e2fd66ea6cd1120285fb86eb6b7",
+    "tools/probe_fpatan_pc64_d14_cuts.py": "e143cc171ff3f111857719ae26c196b669d3e5bd8c1559e219f8e3993e79a542",
+    "tools/probe_fpatan_pc64_d14_holdout.py": "09dc6a456f9cb18e0ac3160f3a1fe9e52f43685b3ef7615f6a689bcd7bc9c93f",
+    "tools/probe_fpatan_pc64_fixed_vector.py": "869d11b2765609862cc48996688bc9881d18e92ea02b1a91289dc3f059588bbe",
+    "tools/probe_fpatan_pc64_fixed_vector_holdout.py": "0f14d30e6d7cc38c665aa62ce16e652601625cf38e5f9c50015110c1b7ab09c2",
+    "tools/probe_fpatan_pc64_rotation_overflow.py": "5569fbc357fff6f646c5d4cf6ed35b5bde38974459c79eb1fe3324fb1cb5ee66",
+    "tools/probe_fpatan_pc64_vector_constants.py": "82df49954a7c98ea23a0645fbfcfab9da70c58f0325197b54f3aff988718d2b9",
+    "tools/replay_fpatan_pc64_overflow_copies.py": "a7d656468ffbed917ed3d9707ba01efea0a460da0e92812ec63ad671f677c06b",
+    "tools/replay_fpatan_pc64_overflow_words.py": "1bc2b560664ac1e9b91a6027ea22540a50d8c51a68b30846b6febea1f2bd171d",
+    "tools/replay_fpatan_reduced_profiles.py": "9f2530e1921ae05f8a73364e5f1c2582883ca10384bd0a5c7082b06b6fc44d64",
+    "verification/fpatan_pc64_d14_qualified_reference.py": "79dfda98ffa0b1aac5796df9e45ca233517f961868980a6d06e33cf44bca7060",
+    "verification/fpatan_pc64_fixed_vector_corrected_reference.py": "5b6c44e7e59e218082d53c8ec41f6878e299891099850432ad851a5581f27593",
+    "verification/fpatan_pc64_fixed_vector_reference.py": "be96b82070c7a57719bd9731a33086cd8126c2ce6243b7ac3f6dd856f97df943"
+  },
+  "source_git_lf_sha256": {
+    "rtl/palim8087_cpu_tracking_slice.sv": "ffa84a8f5796a01d4bfe895fb63ebdd944718a31a39a5fd1f511b08edc32cc23",
+    "rtl/palim8087_fpatan_pc64_general.sv": "d9db4f83009fad13d220dc6cf675a56c27e6bf214f28f418a5383964cb0ed688",
+    "rtl/palim8087_numeric_memory_slice.sv": "e8d1556e75ddc05968192781e1328ced6a148955796a6c25f1d66b1c9b586d73",
+    "rtl/palim8087_numeric_slice.sv": "0414b081185ae7980dacfe9b7c643c51c651a6b4ce4e62cd6dc20381db64b909",
+    "rtl/palim8087_pin_slice.sv": "12d081ac09ea2807e5585a1fdc20447246231c9132a4f134898538eaa3d2bf1f",
+    "sim/fpatan_pc64_d14_tb.sv": "dc41b7352915431025ee3a187bccea6e49e5debc85c99c98cd737c12525bb049",
+    "sim/fpatan_pc64_first_rotation_tb.sv": "63fa823f51b71d86f4e7c7923b33fb06a1ff69affaab0d9630c861155f76e39a",
+    "sim/fpatan_pc64_general_tb.sv": "82e9eb142b461317a901481b0005b0fbafc31997c3874c21b0c34f59f58e28b4",
+    "sim/fyl2x_numeric_slice_tb.sv": "31136998640cac6ba7fa9ae06b0156621527c80cf7614ae84dc375d1816b9d5a",
+    "sim/round_c1_tb.sv": "a398c08fa79cf37d8d385f6a015883df73d496070bb10be2f1f590c253f09d14",
+    "tools/check_fpatan_pc64_d14.py": "4cb6eb310e6c17a038973bb167a867a4e03a13e05b4b5274a6157d90aac1a3a0",
+    "tools/check_fpatan_pc64_first_rotation_cancel.py": "fba214231e344f6dd047d1d61371e6727af48dbd67c019db1e565d46212590e2",
+    "tools/check_round_c1_pins.py": "03e2a833cede5fde4710def26af8d722083b1421e7c3bab320c563154fd31fbe",
+    "tools/compare_fpatan_pc64_vector_constants.py": "190789c97f3ef6f603e929dc558ac5677b4d91d4ed9fda1f1b52a8832b777da8",
+    "tools/measure_current_resources.py": "c592d32c6e68cf782cce8dbeb6cef63dda8d1e2fd66ea6cd1120285fb86eb6b7",
+    "tools/probe_fpatan_pc64_d14_cuts.py": "e143cc171ff3f111857719ae26c196b669d3e5bd8c1559e219f8e3993e79a542",
+    "tools/probe_fpatan_pc64_d14_holdout.py": "0d1a9b929e6a7ec89dce795b0cba5467359169e591fcd10c6f4240c543cf994d",
+    "tools/probe_fpatan_pc64_fixed_vector.py": "20a4ff9e10923211b42e43d6e33a4a55fbf36e14cd9e03c4a2204f2051dad12e",
+    "tools/probe_fpatan_pc64_fixed_vector_holdout.py": "568a17e1bcc8567fa3696f2b9e5158cfdd42e08dc5a039b765607dc8dee7bde1",
+    "tools/probe_fpatan_pc64_rotation_overflow.py": "710246662227cc2395f8028615111c0845102e8d69e3789f8f3a7f63c1735e52",
+    "tools/probe_fpatan_pc64_vector_constants.py": "d7430d4584c39c5d7055c85d6c080efe19a3b8dfe9cb365f672a85e01fe744ae",
+    "tools/replay_fpatan_pc64_overflow_copies.py": "d9d0377cc2b8fd270edb742f9cceba41c16f069fd89c894cca3375cd7651f9bc",
+    "tools/replay_fpatan_pc64_overflow_words.py": "022141f62755059ccba5d7f2b476610e39d0a5c131bfef28a1e3401c21395964",
+    "tools/replay_fpatan_reduced_profiles.py": "9f2530e1921ae05f8a73364e5f1c2582883ca10384bd0a5c7082b06b6fc44d64",
+    "verification/fpatan_pc64_d14_qualified_reference.py": "79dfda98ffa0b1aac5796df9e45ca233517f961868980a6d06e33cf44bca7060",
+    "verification/fpatan_pc64_fixed_vector_corrected_reference.py": "e2840379f6ff127018073317a0b0f9694d9aeec4cfa3969f8451899f37adf761",
+    "verification/fpatan_pc64_fixed_vector_reference.py": "1e16ba54634664d3ec66c77b62d903d80fed229be004ce191590cea0e0c3fbb5"
+  },
+  "notes": [
+    "Preliminary fit and RTL pass on first sample but new d14 first-overflow witnesses exposed the wrong normalization order; corrected and fully rerun. Exact-address word observer inconclusive; wider observer resolves 48 d14/d15 and 82 general words, remaining 2 checked by final copy timeline. No code or raw memory images retained."
+  ],
+  "pending": [
+    "RTL common vectoring d0-13",
+    "PC24/53 limits and underflow",
+    "general logarithms",
+    "original 8087 numeric and native timing",
+    "full-core fit and board validation"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schema": "palim8087-fyl2x-power-two-v1",
+  "passed": true,
+  "source_git_lf_sha256": {
+    "rtl/experimental/palim8087_fyl2x_power_two.sv": "b926fc373d4c809266162ec004f06969d68253fb62a8545c026cdaa2bd439ec3",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "sim/fyl2x_power_two_tb.sv": "cb4072272e9a75ff48af7b70bb3e81bdd190241af55403aa3319faa866cda669",
+    "tools/audit_e8087_objects.py": "505fdb85f25db4866b8559118b3aad869f87edbb43f6664e0f7f8b7f68ab2b47",
+    "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e",
+    "tools/check_fyl2x_power_two.py": "bef73f1e66b7fee9e35676e8a2043ea23385d95e4427ab297fa7db13e2ea1ab0",
+    "tools/link_omf16.py": "4b0b6aeabb368fdaa1a734b823a52c5edec6bc6782c038651bba4d2c370a7687",
+    "tools/probe_binary_transcendentals.py": "2ee9f4585890e9770fbbdb13cef1942c9eefa36143bb1f52b37aeba5bf2ed47a",
+    "tools/probe_f2xm1_neighborhood.py": "61c077f9accb46600c33eca2231827c16daef8b0450bf371903ad1cdc6851b5f",
+    "tools/probe_f2xm1_reference.py": "a7e0499d3c069ac983d8097f5e30f2ff129c12c97ac365af16412f2a38f83a95",
+    "tools/probe_fptan_precision.py": "15d728d439a534d3643378e10ec1f37c08fde91112f2305acb331fc54159f317",
+    "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+    "verification/binary_transcendental_reference.py": "b9f406894ebe38a3f53b1de5460394f07f8755771f95897bcd97039eff6cb8d2",
+    "verification/constant_reference.py": "e79aa645f36699096fa103bdae8148265c51cdf89614860dcc7568072c7ea510",
+    "verification/f2xm1_reconstruction_reference.py": "cf6e51617c5b7b9aaa6d33e8b1f4f0f01f5c3b556609394d73261aca8ddcfc9d",
+    "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+    "verification/fyl2x_power_two_reference.py": "e1a8a839f0e809d3db91a32800020bceb0f05fb6b39fe3b53049d144b5bda062",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd"
+  },
+  "prior_sha256": "93c37ffcbf1b3d4b298b05b6eb59ea15c83d3f95b53bf38f6688437e50ca7658",
+  "new_software_observations": 184,
+  "prior_software_observations": 936,
+  "software_vectors": 1120,
+  "RTL_vectors": 1505,
+  "RTL_checks": 55577,
+  "steps": {
+    "lint": {
+      "exit_code": 0,
+      "log_sha256": "61f3aa5eed04aa923dcc0643eb97507c17c5637b2027c49f42ab5d7513f2e4f2",
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_fyl2x_power_two",
+        "<builds>\\palim8087-f2xm1-20261118\\build\\fyl2x-power-two\\source\\rtl\\experimental\\palim8087_fyl2x_power_two.sv",
+        "<builds>\\palim8087-f2xm1-20261118\\build\\fyl2x-power-two\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<builds>\\palim8087-f2xm1-20261118\\build\\fyl2x-power-two\\source\\rtl\\palim8087_round.sv"
+      ]
+    },
+    "compile": {
+      "exit_code": 0,
+      "log_sha256": "0d2aebf60eda117e78edb1dce37f68f1427f909e5056c751cd47914ea2d93888",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-s",
+        "fyl2x_power_two_tb",
+        "-o",
+        "<builds>\\palim8087-f2xm1-20261118\\build\\fyl2x-power-two\\sim.vvp",
+        "<builds>\\palim8087-f2xm1-20261118\\build\\fyl2x-power-two\\source\\rtl\\experimental\\palim8087_fyl2x_power_two.sv",
+        "<builds>\\palim8087-f2xm1-20261118\\build\\fyl2x-power-two\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<builds>\\palim8087-f2xm1-20261118\\build\\fyl2x-power-two\\source\\rtl\\palim8087_round.sv",
+        "<builds>\\palim8087-f2xm1-20261118\\build\\fyl2x-power-two\\source\\sim\\fyl2x_power_two_tb.sv"
+      ]
+    },
+    "sim": {
+      "exit_code": 0,
+      "log_sha256": "154a098ec45863c8e7f08bfb6c3ca96ddd8f6eebf685cde7a465ef6a3061c151",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<builds>\\palim8087-f2xm1-20261118\\build\\fyl2x-power-two\\sim.vvp",
+        "+vectors=<builds>\\palim8087-f2xm1-20261118\\build\\fyl2x-power-two\\vectors.hex",
+        "+count=1505"
+      ]
+    }
+  },
+  "plan_sha256": "e706f5260613670346fbb6802fc9b5020ec68f8673a76cbe5ebb2f5c47286561",
+  "fresh_sha256": "e27da581d72ca7bf2d9114a650cc671e5297713a94fdd1d010bb18ca451a93e5",
+  "fixture_sha256": "f850ed5ad1d5cb93c9029e17cf3f7f5131aacd8e0e65f4f3bf91db9d0f9065cb",
+  "linked_image_sha256": "472cec582442ea8b80ac118a5121db3fc3147d699cd0006bc92d67588e720d28",
+  "native_capture": false,
+  "native_timing": false,
+  "default_enabled": false
+}

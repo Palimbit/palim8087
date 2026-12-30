@@ -1,0 +1,150 @@
+{
+  "schema": "palim8087-log-pc53-aligned-rtl-evidence-v1",
+  "tested_base": "b76bdb1befb0c79c056981ad886a5b8bf7c8c9f9",
+  "passed": true,
+  "native_capture": false,
+  "board_tested": false,
+  "original_instruction_timing": false,
+  "default_enabled": false,
+  "external_target_mhz": [
+    8,
+    10
+  ],
+  "normal_delta_exponent": [
+    -78,
+    -32
+  ],
+  "exception_mask": "precision",
+  "evidence": {
+    "neighbors": {
+      "path": "<builds>\\palim8087-log-quotient-20261119\\build\\neighbors\\result.json",
+      "sha256": "b91dfa34556de11ef18873cb59ee9ebe645246a6b9fd43331970fb6d395f4efc"
+    },
+    "live_temporaries": {
+      "path": "<builds>\\palim8087-log-quotient-20261119\\build\\temporaries-final\\result.json",
+      "sha256": "152ef4da456ef709fcd502f68d35d3df65603e53d1ea3a4af5e65b0bb138e34b"
+    },
+    "negative_alignment": {
+      "path": "<builds>\\palim8087-log-quotient-20261119\\build\\negative-alignment.json",
+      "sha256": "57e2c6f0551bb570dd8e9e9bc67171f1dab0f0ce1e55ca267102c5aec58d6ea9"
+    },
+    "negative_alignment_recipe": {
+      "path": "<builds>\\palim8087-log-quotient-20261119\\build\\negative-alignment.py",
+      "sha256": "ea02a6e1a111776c3bb5f09b14cac6c9a7d9b512f76d0d6990613f067c608701"
+    },
+    "reference": {
+      "path": "<builds>\\palim8087-log-quotient-20261119\\build\\reference\\result.json",
+      "sha256": "e2a13cc68a1c112bf4513bf377bdba63dbd864fa29a3311f0d2b739eaae1f414"
+    },
+    "sequencer": {
+      "path": "<builds>\\palim8087-log-quotient-20261119\\build\\sequencer-cancel\\result.json",
+      "sha256": "0456286934215aa1722d1a1ad8c65e65a9be73c29f9680423b8d8d6779a4ac4b"
+    },
+    "pins": {
+      "path": "<builds>\\palim8087-log-quotient-20261119\\build\\pins-cancel\\result.json",
+      "sha256": "4c3f876551e60b2f59c333f072a603e7782cd8c2339ff567f4a2e6c4ed775a0b"
+    },
+    "ordinary": {
+      "path": "<builds>\\palim8087-log-quotient-20261119\\build\\ordinary\\result.json",
+      "sha256": "c2217af4d1f9e77ba6e0d1c5cf608cdd07035cc627d8cf6a03d65bb4a5a199bc"
+    },
+    "mister48": {
+      "path": "<builds>\\palim8087-log-quotient-20261119\\build\\mister-48\\result.json",
+      "sha256": "aa24c60fe50dfdaab2bbfbcd82b5789a34c028f15886a5d82cbd2aca475e4f60"
+    },
+    "mister50": {
+      "path": "<builds>\\palim8087-log-quotient-20261119\\build\\mister-50\\result.json",
+      "sha256": "fc89235d1f6cffb042e45c4b224783849984ef0ae76d88b351f8f80864777c07"
+    },
+    "legacy_power": {
+      "path": "<builds>\\palim8087-log-quotient-20261119\\build\\legacy\\power-two.log",
+      "sha256": "6bb6119131bff93602bcdeefcafe4d6c1b866bbea8b63f979855f0cc0156ab2f"
+    },
+    "legacy_zero": {
+      "path": "<builds>\\palim8087-log-quotient-20261119\\build\\legacy\\log-zero.log",
+      "sha256": "7f8a1a02fcb95fdc01fb23be2c4a0f0335a0f75b3e5ac060b73e7122332e4605"
+    },
+    "legacy_baseline_power": {
+      "path": "<builds>\\palim8087-log-quotient-20261119\\build\\legacy\\previous-power-two.log",
+      "sha256": "c57c569d4cf64b66eeebec4494dfc21ebd19cefca1d4f28d5addf52b16c57209"
+    },
+    "legacy_baseline_zero": {
+      "path": "<builds>\\palim8087-log-quotient-20261119\\build\\legacy\\previous-log-zero.log",
+      "sha256": "6fbed1489062a9ed63e3ca5ff64eccdf3bbef5f3cd13bf9517281b4177bfaf73"
+    }
+  },
+  "software_reference": {
+    "archive_cases": 5488,
+    "fyl2x": 136,
+    "fyl2xp1": 952
+  },
+  "temporaries": {
+    "arguments": 9,
+    "relinked_runs": 18,
+    "fields": 126
+  },
+  "adjacent_coefficients": 48,
+  "neighbor_products": 816,
+  "negative_alignment_failures": 11,
+  "sequencer": {
+    "0": {
+      "checks": 2464,
+      "vectors": 64
+    },
+    "1": {
+      "checks": 301856,
+      "vectors": 6598
+    }
+  },
+  "pins": {
+    "scenarios": 680,
+    "transfer_cycles": 47256,
+    "returns_t4_plus_1": 680,
+    "four_clock_unstalled": true
+  },
+  "ordinary": {
+    "vectors": 21285,
+    "checks": 3471011
+  },
+  "legacy": {
+    "power": {
+      "vectors": 1144,
+      "old_fixture_first_incompatible_index": 1144
+    },
+    "zero": {
+      "vectors": 2080,
+      "old_fixture_first_incompatible_index": 2080
+    }
+  },
+  "mister": {
+    "48": {
+      "metrics": {
+        "Total registers": 9658,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 17126,
+        "M10K blocks": 2
+      },
+      "internal_slack": {
+        "slow_setup": 1.135,
+        "slow_hold": 0.239,
+        "fast_setup": 11.863,
+        "fast_hold": 0.109
+      }
+    },
+    "50": {
+      "metrics": {
+        "Total registers": 9658,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 17129,
+        "M10K blocks": 2
+      },
+      "internal_slack": {
+        "slow_setup": 1.564,
+        "slow_hold": 0.255,
+        "fast_setup": 11.727,
+        "fast_hold": 0.119
+      }
+    }
+  },
+  "lint": "standalone Verilator -Wall passed"
+}

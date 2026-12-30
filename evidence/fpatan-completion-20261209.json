@@ -1,0 +1,2443 @@
+{
+  "schema": "palim8087-fpatan-completion-20261209-v1",
+  "date": "2026-12-09",
+  "base": "ed77e4181f700a8b1f64171b41c39c11a172d6ee",
+  "branch": "research/fpatan-pc64-general-20261206",
+  "passed": true,
+  "scope": "FPATAN documented positive normal operand domain and empirically qualified extensions; not native timing",
+  "documented_domain": {
+    "source": "Intel 8086 Family User Manual Numerics Supplement July 1980 S-37/S-53",
+    "valid": "normalized positive finite, 0<Y<X",
+    "precision_bits": [
+      24,
+      53,
+      64
+    ],
+    "rounding_modes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "gap_categories_tested": 295398,
+    "admission_exhaustive_categories_not_numeric_exhaustive": true,
+    "reserved_PC_01": false
+  },
+  "experimental_options": {
+    "signed": true,
+    "raw_special": true,
+    "default_enabled": false,
+    "legacy_PC53_fixed": false
+  },
+  "rtl": {
+    "signed_and_C1_rows": 3856,
+    "special_rows": 3504,
+    "sign_tests": [
+      {
+        "name": "seq-signed",
+        "cases": 3856,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1471392,
+        "log_sha256": "6c516bc9b47ca2131ce86cafe0fb791f9777de0918b5b01ba25186e7d509f329"
+      },
+      {
+        "name": "seq-signed-c1-off",
+        "cases": 3856,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1471392,
+        "log_sha256": "6c516bc9b47ca2131ce86cafe0fb791f9777de0918b5b01ba25186e7d509f329"
+      },
+      {
+        "name": "seq-zero",
+        "cases": 3024,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 478144,
+        "log_sha256": "6f6930bd36eb3e7a3e8ae186bb0bf43011880fa7d623fc0e0eac531f5544bd3e"
+      },
+      {
+        "name": "seq-mixed",
+        "cases": 1024,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 273024,
+        "log_sha256": "1022a2d6e071a4e80e36d323a3337ae9a591b040186556598d4008036c8eb3ca"
+      },
+      {
+        "name": "seq-prior-mixed",
+        "cases": 1024,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 265150,
+        "log_sha256": "37085a1ff3cdeaed47e149ba65e14ea1deef53e430f95f9e8f72e7e6611c1c56"
+      },
+      {
+        "name": "disabled-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "d23dffd1571fa63709aed01f7cf31446d7fbc9d8f8ab2adf4161cdf6a93f8780"
+      },
+      {
+        "name": "early-sign-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "6f7c70b2d7b6291d31090dc525a34f05c66a19cc041e12e37120092da30a625b"
+      },
+      {
+        "name": "late-sign-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "6f7c70b2d7b6291d31090dc525a34f05c66a19cc041e12e37120092da30a625b"
+      },
+      {
+        "name": "rc-swap-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "c66e4e018d38a31d8e26ec256ee2ea157ad13902229d893ba9abf66455ce8236"
+      },
+      {
+        "name": "pc64-c1-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "c66e4e018d38a31d8e26ec256ee2ea157ad13902229d893ba9abf66455ce8236"
+      },
+      {
+        "name": "precarry-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "d7514331a28adc4d13442e4aa2761106ca929ad0bcc2ee5c30b3f3d822085437"
+      }
+    ],
+    "combined_tests": [
+      {
+        "name": "seq-special",
+        "cases": 3504,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1038098,
+        "log_sha256": "f1a02d12aa6f436be1f4a0311a6f3e4270290b7612425baff85a13164ccdc4ef"
+      },
+      {
+        "name": "seq-special-c1-off",
+        "cases": 3504,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1038098,
+        "log_sha256": "f1a02d12aa6f436be1f4a0311a6f3e4270290b7612425baff85a13164ccdc4ef"
+      },
+      {
+        "name": "seq-signed",
+        "cases": 3856,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1471392,
+        "log_sha256": "838ed3bec01346353a362d43dfe2e7fab77e9ec02148b70868c963c6705c9abe"
+      },
+      {
+        "name": "seq-signed-c1-off",
+        "cases": 3856,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1471392,
+        "log_sha256": "838ed3bec01346353a362d43dfe2e7fab77e9ec02148b70868c963c6705c9abe"
+      },
+      {
+        "name": "seq-zero",
+        "cases": 3024,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 478144,
+        "log_sha256": "7e22fabda6fcc7ca26402cddc3f622b3ae1583647466d87dc580671e4a73b148"
+      },
+      {
+        "name": "seq-prior-u",
+        "cases": 13808,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 4911178,
+        "log_sha256": "2ac4f80085e50832ac6527d7f4db6bb1aea18f9c28a44b494fbd27a439b98d38"
+      },
+      {
+        "name": "seq-mixed",
+        "cases": 1024,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 350287,
+        "log_sha256": "d3b991d557ab74ec1c23d764e50960d8c2d84a53084c9277072917bf470af6dd"
+      },
+      {
+        "name": "seq-prior-mixed",
+        "cases": 1024,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 265150,
+        "log_sha256": "f41b05a267f1787b2b1d85c7ee89a33d46a40c2adb17d3984be0f42dca8b43d4"
+      },
+      {
+        "name": "disabled-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "61e8cff045354d92adcb62fc03ae8fee6741748441c7901514f2caddcd25c63e"
+      },
+      {
+        "name": "raw-replayed-cancel",
+        "cases": 1,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1679,
+        "log_sha256": "6a71255e4f54e6d13b6203675ed7e7e7008f32155c886ccbca6a42d5d31c2b96"
+      },
+      {
+        "name": "raw-fresh-cancel",
+        "cases": 1,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 883,
+        "log_sha256": "8af1cd2e5fc913ef9e3d753ba86278b00dc36b292f07085317c4a1eb3902af4d"
+      },
+      {
+        "name": "signed-zero-cancel",
+        "cases": 1,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 510,
+        "log_sha256": "24499f506aeca94897d9d43c3da0746836e75c2c4d5cf60afe05d7f1ab8b7742"
+      },
+      {
+        "name": "equal-raw-cancel",
+        "cases": 1,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 397,
+        "log_sha256": "b8a49e82df903299a8089d4faf98ed5944a56a5242548b4d54478278c08375ad"
+      },
+      {
+        "name": "raw-bypass-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "f1b6abaa20349bcb6db939c85300d877359569324d4a5329be3c30660519174a"
+      },
+      {
+        "name": "zero-x-sign-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "e55938a3cc1dcc3bb1e4663b999cc6dac9426e1f57662b694ae9a1b753b2ab3a"
+      },
+      {
+        "name": "raw-equal-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "7d767e9d41a1f79fb56312086d5aaaeff7889d041b9227e1c68425a96c124970"
+      }
+    ],
+    "guard_cancel": [
+      {
+        "name": "guard",
+        "cases": 11,
+        "checks": 374,
+        "phases": 0,
+        "log_sha256": "6a93512a56ea2096bb8fdd3aac2c167a07fdc00af38aa1a7183a16846a6a5205"
+      },
+      {
+        "name": "cancel",
+        "cases": 8,
+        "checks": 11378,
+        "phases": 28,
+        "log_sha256": "22e38ac349e13414763fa197e6f0d0fcc2a8b3acf10db138eebc42e6bbe22da5"
+      }
+    ],
+    "admission": [
+      {
+        "name": "full",
+        "expected_negative": false,
+        "checks": 295398,
+        "log_sha256": "c6384ab18e07d672708efa27bdfd48b6c7a6b84fb84af189a3852fd02b405b9e"
+      },
+      {
+        "name": "vectoring-disabled",
+        "expected_negative": true,
+        "checks": 0,
+        "log_sha256": "1efdbe69e7350eda8e34a0cede6e35c3fcb8b494763e49fe700d38e3b5ffdf2c"
+      }
+    ],
+    "precarry_witness": 46
+  },
+  "software": {
+    "raw_special_scout": 384,
+    "raw_normalized_initial_mismatches": 12,
+    "raw_normalized_replayed": 1824,
+    "raw_normalized_fresh": 288,
+    "signed_zero": 432,
+    "equal_raw": 960,
+    "reversed_previous_scout": 192,
+    "native_capture": false
+  },
+  "regressions": {
+    "historical": 38510,
+    "historical_admissions": 1116,
+    "new_signed_admissions": 16,
+    "historical_checks": 1766685,
+    "ordinary": 21285,
+    "ordinary_checks": 3471099,
+    "lint_steps": 72,
+    "active_lint": true
+  },
+  "pins": {
+    "scenarios": 8288,
+    "physical_cycles": 576016,
+    "checks": 36913282,
+    "all_RQGT_T4_plus_1": true,
+    "unstalled_four_external_clocks": true,
+    "initial_timeout_recovered_profiles": 6,
+    "retried_profiles": 2,
+    "profiles": [
+      {
+        "service_mhz": 48,
+        "external_mhz": 8,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 336,
+        "checks": 1206372,
+        "commands": 1008,
+        "simulated_bus": {
+          "physical_cycles": 15792,
+          "leases": 336,
+          "clock_pairs_checked": 96312,
+          "requested_average_service_edges_per_CPU_clock": "6/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 12145,
+            "5": 2655,
+            "6": 515,
+            "7": 125,
+            "8": 13,
+            "9": 2,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 172
+          },
+          "return_after_T4_end_clocks": {
+            "1": 336
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7591,
+          "terminal_READY_low_after_valid_sample": 3426
+        },
+        "detailed_bus_sha256": "bf8ca8e0ce74b3607cf01ad26bdf996197ca41fee3c6294ff53298d2d54e5138",
+        "compile_log_sha256": "364bc91f7d24ec43f26affdf3ce3aad0d627befae1e0404a6bb65cf426703cba",
+        "sim_log_sha256": "e4eac350faede87a1c644d1d6bfe0fbb2001c94388e0ae138c5044254ff36053",
+        "raw_wave_sha256": "133cda8187b64e2e12fd3fd34afcb86daf400f804fe54a56a733637e2aaf2fdf",
+        "wave_archive_sha256": "dd863dba197f041832a7de53631d546b3fff5390c2d296699a78163396649e29"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 8,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 336,
+        "checks": 2018568,
+        "commands": 1008,
+        "simulated_bus": {
+          "physical_cycles": 30912,
+          "leases": 336,
+          "clock_pairs_checked": 161615,
+          "requested_average_service_edges_per_CPU_clock": "6/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 24048,
+            "5": 5144,
+            "6": 1092,
+            "7": 246,
+            "8": 36,
+            "9": 8,
+            "10": 2
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 349
+          },
+          "return_after_T4_end_clocks": {
+            "1": 336
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 14888,
+          "terminal_READY_low_after_valid_sample": 6664
+        },
+        "detailed_bus_sha256": "fe2faad01d1007124b5629fde5fae8fc8ddaaa892a9f3d9806c1720f16ae5258",
+        "compile_log_sha256": "364bc91f7d24ec43f26affdf3ce3aad0d627befae1e0404a6bb65cf426703cba",
+        "sim_log_sha256": "cb3a6e8480aba0dbe7ba0efe395db5ec010ef44675716f199b9b35447e498da2",
+        "raw_wave_sha256": "cc5bb65230a404e660797fc570eba30a339b1f72ba3d600ba6392dab0323aca0",
+        "wave_archive_sha256": "b152333d184aacdcebb73d6dabc87aa88ac65c1013ed98cb1fdda7eb13fd0d6a"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 10,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 336,
+        "checks": 1004532,
+        "commands": 1008,
+        "simulated_bus": {
+          "physical_cycles": 15792,
+          "leases": 336,
+          "clock_pairs_checked": 99523,
+          "requested_average_service_edges_per_CPU_clock": "24/5",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 12059,
+            "5": 2709,
+            "6": 551,
+            "7": 113,
+            "8": 21,
+            "9": 2,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 372
+          },
+          "return_after_T4_end_clocks": {
+            "1": 336
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7639,
+          "terminal_READY_low_after_valid_sample": 3366
+        },
+        "detailed_bus_sha256": "c81b60b41f22ffc7eb74166ed64c3a2c536d961960b564c72b4712e9421758bb",
+        "compile_log_sha256": "364bc91f7d24ec43f26affdf3ce3aad0d627befae1e0404a6bb65cf426703cba",
+        "sim_log_sha256": "1a249e697601a2e6cd2c076a99b409a7363958a1cbdda66cb29517f8d4b57c6f",
+        "raw_wave_sha256": "2f341521a4a8d23eea389b8566e10ae2f1d4c960dfc410ba3f980b304ce494f6",
+        "wave_archive_sha256": "90ad2b9ca3e74bf77082f1ce9f0e5352a072e087106e3bf8d6852afcdbcd0a2e"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 10,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 336,
+        "checks": 1661168,
+        "commands": 1008,
+        "simulated_bus": {
+          "physical_cycles": 30912,
+          "leases": 336,
+          "clock_pairs_checked": 164945,
+          "requested_average_service_edges_per_CPU_clock": "24/5",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 23880,
+            "5": 5256,
+            "6": 1156,
+            "7": 223,
+            "8": 51,
+            "9": 8,
+            "10": 2
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 798
+          },
+          "return_after_T4_end_clocks": {
+            "1": 336
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 15008,
+          "terminal_READY_low_after_valid_sample": 6613
+        },
+        "detailed_bus_sha256": "938f1386b67ca3ce0cfbc5979267f84a30e281edb93fad14264e9ed543a5baf8",
+        "compile_log_sha256": "e76585a7de78058b490c0cfa17167c7bf1dbb3fc5999ec8b401cc4eb93b367aa",
+        "sim_log_sha256": "e5ec521031a097ebd9699b2348f48ccdf576cc281cbb89b191acc4286c1e94f9",
+        "raw_wave_sha256": "e5b62391f01d4de5d898090a510f2086a3df5b3fc250a488c128c692c13cbbd9",
+        "wave_archive_sha256": "6c27a74619409a5026c979dad6951e37373e1fedc61a5960c9a46ed681e4f3da"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 8,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 336,
+        "checks": 1244599,
+        "commands": 1008,
+        "simulated_bus": {
+          "physical_cycles": 15792,
+          "leases": 336,
+          "clock_pairs_checked": 95514,
+          "requested_average_service_edges_per_CPU_clock": "25/4",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 12161,
+            "5": 2559,
+            "6": 591,
+            "7": 123,
+            "8": 18,
+            "9": 3,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 150
+          },
+          "return_after_T4_end_clocks": {
+            "1": 336
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7523,
+          "terminal_READY_low_after_valid_sample": 3443
+        },
+        "detailed_bus_sha256": "a65cab901bf7d1aa1fe676a60aad54a61da849d5ddcb21de04e919882392229b",
+        "compile_log_sha256": "364bc91f7d24ec43f26affdf3ce3aad0d627befae1e0404a6bb65cf426703cba",
+        "sim_log_sha256": "f3ad92c40934891201c2179e3eac42f12e37dc971a3991c48ffb424257e8628c",
+        "raw_wave_sha256": "006ca89f7f1504621bfe50225a3e47f67642ea9229e2557758257ee84a50e7a2",
+        "wave_archive_sha256": "e8747d5f815b893ba4a856beb4eaaf7577adcd1e5783ca1654332abc2a68e3eb"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 8,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 336,
+        "checks": 2089678,
+        "commands": 1008,
+        "simulated_bus": {
+          "physical_cycles": 30912,
+          "leases": 336,
+          "clock_pairs_checked": 160839,
+          "requested_average_service_edges_per_CPU_clock": "25/4",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 23990,
+            "5": 5127,
+            "6": 1172,
+            "7": 248,
+            "8": 32,
+            "9": 6,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 275
+          },
+          "return_after_T4_end_clocks": {
+            "1": 336
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 14847,
+          "terminal_READY_low_after_valid_sample": 6693
+        },
+        "detailed_bus_sha256": "eb58f85ecc86d7d040b83cdcbf30b7f605fc62edd390b36fddb4ae01b3f63c03",
+        "compile_log_sha256": "364bc91f7d24ec43f26affdf3ce3aad0d627befae1e0404a6bb65cf426703cba",
+        "sim_log_sha256": "dafcba1c7e9c3e8bac7b7a44451262edb06487beab79f56d5af25e44a694e992",
+        "raw_wave_sha256": "25379c9fba1512accb36e572a58ae8781b3d254a12c1dc659b538695b854616f",
+        "wave_archive_sha256": "74c12917ad185a7b4a7b6c244530ad94a5c4110a66bae8e7495f441d1b8a7203"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 10,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 336,
+        "checks": 1037813,
+        "commands": 1008,
+        "simulated_bus": {
+          "physical_cycles": 15792,
+          "leases": 336,
+          "clock_pairs_checked": 98841,
+          "requested_average_service_edges_per_CPU_clock": "5/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 12070,
+            "5": 2673,
+            "6": 581,
+            "7": 113,
+            "8": 14,
+            "9": 4,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 341
+          },
+          "return_after_T4_end_clocks": {
+            "1": 336
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7732,
+          "terminal_READY_low_after_valid_sample": 3346
+        },
+        "detailed_bus_sha256": "4189fef9a213c722d9aa30f8b9c8a8f53427b14378811e20feff9e60d394adc7",
+        "compile_log_sha256": "364bc91f7d24ec43f26affdf3ce3aad0d627befae1e0404a6bb65cf426703cba",
+        "sim_log_sha256": "bcb1eb530104940cfb9c8815e2a93b9c8dd859f631dbf0c33c819c855519207e",
+        "raw_wave_sha256": "5ec46d4aa7c60c1e35f911d91af614473b0e1c5f9f15eb7fb44728515cc733db",
+        "wave_archive_sha256": "8b4466a7f619b80a956296c220b70f061a6e99fb9f927f74bddff43f6875f9c1"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 10,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 336,
+        "checks": 1718623,
+        "commands": 1008,
+        "simulated_bus": {
+          "physical_cycles": 30912,
+          "leases": 336,
+          "clock_pairs_checked": 164066,
+          "requested_average_service_edges_per_CPU_clock": "5/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 23939,
+            "5": 5242,
+            "6": 1143,
+            "7": 209,
+            "8": 34,
+            "9": 7,
+            "10": 2
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 670
+          },
+          "return_after_T4_end_clocks": {
+            "1": 336
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 14989,
+          "terminal_READY_low_after_valid_sample": 6576
+        },
+        "detailed_bus_sha256": "87396430cff050323729bdc02ebe15dff6a727ef5a6dc74a6fc454b5f8c388de",
+        "compile_log_sha256": "e76585a7de78058b490c0cfa17167c7bf1dbb3fc5999ec8b401cc4eb93b367aa",
+        "sim_log_sha256": "d229f0c6ad4bb1faf69a2a2f22fe9b9ca21dfdae55ff9498830ca5808ef9a078",
+        "raw_wave_sha256": "ac0794d71085d0fe889db618dc0dd263ad00aa6cbcf31f84a5f0b1d8fd94d313",
+        "wave_archive_sha256": "fdda964d9f728dd1b8348c37b840a159f2ec7b6a3bb30f80a31c3fa5386e7488"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 8,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 336,
+        "checks": 1206195,
+        "commands": 1008,
+        "simulated_bus": {
+          "physical_cycles": 15792,
+          "leases": 336,
+          "clock_pairs_checked": 96299,
+          "requested_average_service_edges_per_CPU_clock": "6/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 12084,
+            "5": 2645,
+            "6": 575,
+            "7": 133,
+            "8": 16,
+            "9": 2,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 180
+          },
+          "return_after_T4_end_clocks": {
+            "1": 336
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7723,
+          "terminal_READY_low_after_valid_sample": 3386
+        },
+        "detailed_bus_sha256": "2bbaa4f63fbf60a3d7601a2fd5eaf5f86153913ccea8c04379bfb7f3b65e55b4",
+        "compile_log_sha256": "4d0cb29afa9849156443932f1d0535d98e1a4715d0b5c47a3c5afa3248e12683",
+        "sim_log_sha256": "acb8165c6196ebda3213a636d4fbcc7cd3119f50991db549761c74de38a64c0e",
+        "raw_wave_sha256": "1fab7680009f5894e9980f22e512d4e3dbd2637f05a73463e1adcbb12872787d",
+        "wave_archive_sha256": "5415e55f179a232634ea5e8533ca7e2b3933b3cad29a99a92d2544a0c23b35da"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 8,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 336,
+        "checks": 2017227,
+        "commands": 1008,
+        "simulated_bus": {
+          "physical_cycles": 30912,
+          "leases": 336,
+          "clock_pairs_checked": 161505,
+          "requested_average_service_edges_per_CPU_clock": "6/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 24032,
+            "5": 5149,
+            "6": 1097,
+            "7": 252,
+            "8": 36,
+            "9": 8,
+            "10": 2
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 343
+          },
+          "return_after_T4_end_clocks": {
+            "1": 336
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 14861,
+          "terminal_READY_low_after_valid_sample": 6746
+        },
+        "detailed_bus_sha256": "2d22c9d2c75b2c492b029f12243c205bb57a6da3a417807608d8400ec34d6809",
+        "compile_log_sha256": "4d0cb29afa9849156443932f1d0535d98e1a4715d0b5c47a3c5afa3248e12683",
+        "sim_log_sha256": "ebbeed1cd503193e6237eabd9627c3da68c95c0696ee88ea42b308a361621600",
+        "raw_wave_sha256": "5ce3fc6d46e612204d53d5066f352db0cdae8681c0968b45cf48b793710e12a5",
+        "wave_archive_sha256": "f2ba9cc306984136b014084b69ff8463a977558faac66771845321eb18b5dd32"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 10,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 336,
+        "checks": 1003379,
+        "commands": 1008,
+        "simulated_bus": {
+          "physical_cycles": 15792,
+          "leases": 336,
+          "clock_pairs_checked": 99401,
+          "requested_average_service_edges_per_CPU_clock": "24/5",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 12066,
+            "5": 2674,
+            "6": 565,
+            "7": 126,
+            "8": 22,
+            "9": 3
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 386
+          },
+          "return_after_T4_end_clocks": {
+            "1": 336
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7680,
+          "terminal_READY_low_after_valid_sample": 3370
+        },
+        "detailed_bus_sha256": "acc84a89f7c72e27f70cdfddbd1c11c9726d0b6ff6822863edff508838e090f3",
+        "compile_log_sha256": "4d0cb29afa9849156443932f1d0535d98e1a4715d0b5c47a3c5afa3248e12683",
+        "sim_log_sha256": "38a2ab9c5932604cd2f2838bbb9fa3537bc53e001efc30296a8680e2635e013b",
+        "raw_wave_sha256": "6e43065d746fced063ee0d0b6501f31ce4785b75cffd99625c1cfe4b96a0f69f",
+        "wave_archive_sha256": "cf0a368520020ed9ad284ac4d23cc9145f641c6ef15ac2bc0f7cc520c008dafd"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 10,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 336,
+        "checks": 1659727,
+        "commands": 1008,
+        "simulated_bus": {
+          "physical_cycles": 30912,
+          "leases": 336,
+          "clock_pairs_checked": 164795,
+          "requested_average_service_edges_per_CPU_clock": "24/5",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 23828,
+            "5": 5318,
+            "6": 1146,
+            "7": 226,
+            "8": 49,
+            "9": 7,
+            "10": 2
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 783
+          },
+          "return_after_T4_end_clocks": {
+            "1": 336
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 15049,
+          "terminal_READY_low_after_valid_sample": 6671
+        },
+        "detailed_bus_sha256": "51f66fb29f4e88059443e35c7f6da1e875d6890f99b37e017a83e2546426bdde",
+        "compile_log_sha256": "4d0cb29afa9849156443932f1d0535d98e1a4715d0b5c47a3c5afa3248e12683",
+        "sim_log_sha256": "f52a2b3b4dcb61bae0513bd01ce40997edfc75bdab247b73f13e77cd73311a9b",
+        "raw_wave_sha256": "003c90b998f98ddb94a63baf3a5a37b92d5439ffa3ed337720c5471652e089c4",
+        "wave_archive_sha256": "f4dc743b34a326d3ec49aba941b40a8d2b22340220a2bb87f6d4e694ac410606"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 8,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 336,
+        "checks": 1242755,
+        "commands": 1008,
+        "simulated_bus": {
+          "physical_cycles": 15792,
+          "leases": 336,
+          "clock_pairs_checked": 95363,
+          "requested_average_service_edges_per_CPU_clock": "25/4",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 12156,
+            "5": 2582,
+            "6": 565,
+            "7": 133,
+            "8": 15,
+            "9": 4,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 143
+          },
+          "return_after_T4_end_clocks": {
+            "1": 336
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7571,
+          "terminal_READY_low_after_valid_sample": 3449
+        },
+        "detailed_bus_sha256": "151a4bd80643b21f551cb424d0a1f38fd1c5a7c56021e493ae517fdec338facb",
+        "compile_log_sha256": "4d0cb29afa9849156443932f1d0535d98e1a4715d0b5c47a3c5afa3248e12683",
+        "sim_log_sha256": "0402a2fe0401f93eecc0be88160b704f4f79f67098f1a5428a1eb235dc472f87",
+        "raw_wave_sha256": "aec53c9a758fdd6f39fe84403c21c8059c1576d435298b85fb92e0aa0fc88d32",
+        "wave_archive_sha256": "d41b3d07ad174d9d58789030bdf1c7d198c94fcaabe88edac46581bf67f77366"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 8,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 336,
+        "checks": 2087771,
+        "commands": 1008,
+        "simulated_bus": {
+          "physical_cycles": 30912,
+          "leases": 336,
+          "clock_pairs_checked": 160683,
+          "requested_average_service_edges_per_CPU_clock": "25/4",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 24032,
+            "5": 5096,
+            "6": 1155,
+            "7": 256,
+            "8": 30,
+            "9": 6,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 267
+          },
+          "return_after_T4_end_clocks": {
+            "1": 336
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 14816,
+          "terminal_READY_low_after_valid_sample": 6748
+        },
+        "detailed_bus_sha256": "f7585ac78cba5fb0cbe1e2889481ca6429641b64e564c13e37cc8cf127f90fd5",
+        "compile_log_sha256": "4d0cb29afa9849156443932f1d0535d98e1a4715d0b5c47a3c5afa3248e12683",
+        "sim_log_sha256": "b1766f486598f5df630353e0b3fad913eca524280ae832cc6a838c8d3c15c6b8",
+        "raw_wave_sha256": "96ec22789c1a6a59a3d645c1c2f68258239bcd47c55b51c759f4b28c757b2c13",
+        "wave_archive_sha256": "18a3e28701d50c4099172120701f0d2e20efdfc28f79509ad7231c4e3b695963"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 10,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 336,
+        "checks": 1036122,
+        "commands": 1008,
+        "simulated_bus": {
+          "physical_cycles": 15792,
+          "leases": 336,
+          "clock_pairs_checked": 98671,
+          "requested_average_service_edges_per_CPU_clock": "5/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 12096,
+            "5": 2645,
+            "6": 572,
+            "7": 121,
+            "8": 18,
+            "9": 3,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 318
+          },
+          "return_after_T4_end_clocks": {
+            "1": 336
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7662,
+          "terminal_READY_low_after_valid_sample": 3352
+        },
+        "detailed_bus_sha256": "6c36c2e6f9d28bf5fd58b153aadf341f094e57797fbfae2e4fbf9471cde8903a",
+        "compile_log_sha256": "4d0cb29afa9849156443932f1d0535d98e1a4715d0b5c47a3c5afa3248e12683",
+        "sim_log_sha256": "c61ce0721ac6b5cacd28622e4cdf8906d730978291a1f51d1aa7fac6c9adacdd",
+        "raw_wave_sha256": "50cf3c2c0037e739622feabc6e889d13546ae081c7d295674cba8b6a493d2877",
+        "wave_archive_sha256": "b6386ea08ec6fc32d15b6eb1b1aba4a3ac9dc173ee02fe194f5fd54fb0b5dbcb"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 10,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 336,
+        "checks": 1717312,
+        "commands": 1008,
+        "simulated_bus": {
+          "physical_cycles": 30912,
+          "leases": 336,
+          "clock_pairs_checked": 163934,
+          "requested_average_service_edges_per_CPU_clock": "5/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 23936,
+            "5": 5218,
+            "6": 1162,
+            "7": 216,
+            "8": 34,
+            "9": 6,
+            "10": 4
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 680
+          },
+          "return_after_T4_end_clocks": {
+            "1": 336
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 15025,
+          "terminal_READY_low_after_valid_sample": 6598
+        },
+        "detailed_bus_sha256": "9fe06992db8b6a790472b0c52c1dae1434be3b5c5e8276a8ac157d32329ec2db",
+        "compile_log_sha256": "4d0cb29afa9849156443932f1d0535d98e1a4715d0b5c47a3c5afa3248e12683",
+        "sim_log_sha256": "f8cd9673a1d5b5cd5fc7d84212a27ad41a55e4a7f09b0d72de8eb6bdaf2c7805",
+        "raw_wave_sha256": "6a6cee28a1dc160c9ad03575fb10e4f72faa18ffcff1bcac617fe016af0591ae",
+        "wave_archive_sha256": "41475c0577ff6806c0bb8540b43773c7d4670bed2dca950d3c8727c1cfd56958"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 8,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 364,
+        "checks": 1305006,
+        "commands": 1092,
+        "simulated_bus": {
+          "physical_cycles": 17108,
+          "leases": 364,
+          "clock_pairs_checked": 104201,
+          "requested_average_service_edges_per_CPU_clock": "6/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 13129,
+            "5": 2846,
+            "6": 606,
+            "7": 143,
+            "8": 16,
+            "9": 4
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 181
+          },
+          "return_after_T4_end_clocks": {
+            "1": 364
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 8278,
+          "terminal_READY_low_after_valid_sample": 3680
+        },
+        "detailed_bus_sha256": "6b6aabf989f4b073d7128849885e997ca0e7e215c0386beb6d446af6148d1659",
+        "compile_log_sha256": "adfa46f4510fca42eeb4e68c6aeda47d599c0bfd8c4bd687ea6383280bb60621",
+        "sim_log_sha256": "57dada9fabb7cd249f808e0c0804d1b2b9c9dbba88a68c776535468edc9c1022",
+        "raw_wave_sha256": "e66247afe0e43fd2bc970b2dd0d0eccda123c144e9fcfa1d7c22412e555d07bb",
+        "wave_archive_sha256": "6934dbd39dc19364ac135e54149dd1b5f8f46e28592fc3325c7e536c0f5b63d4"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 8,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 364,
+        "checks": 2184118,
+        "commands": 1092,
+        "simulated_bus": {
+          "physical_cycles": 33488,
+          "leases": 364,
+          "clock_pairs_checked": 174882,
+          "requested_average_service_edges_per_CPU_clock": "6/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 26074,
+            "5": 5500,
+            "6": 1230,
+            "7": 271,
+            "8": 38,
+            "9": 9,
+            "10": 2
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 374
+          },
+          "return_after_T4_end_clocks": {
+            "1": 364
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 16155,
+          "terminal_READY_low_after_valid_sample": 7168
+        },
+        "detailed_bus_sha256": "edde285f922f59f7fd0df50852e251af3bb1ba0ad3141155de2870a7ba490d19",
+        "compile_log_sha256": "adfa46f4510fca42eeb4e68c6aeda47d599c0bfd8c4bd687ea6383280bb60621",
+        "sim_log_sha256": "8be5b91137d665552f56bca750f08f3bee83cdc0bca5cb3d8d19f0c99525f5b1",
+        "raw_wave_sha256": "2155641099467fbfdfe83238623050e605a36feb22c09ef889fec6338329a014",
+        "wave_archive_sha256": "0e65d5572aa3f07286f398b76afeed1c7e371e7213fbe836dc8edb29ba10b91e"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 10,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 364,
+        "checks": 1086142,
+        "commands": 1092,
+        "simulated_bus": {
+          "physical_cycles": 17108,
+          "leases": 364,
+          "clock_pairs_checked": 107607,
+          "requested_average_service_edges_per_CPU_clock": "24/5",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 13102,
+            "5": 2855,
+            "6": 636,
+            "7": 129,
+            "8": 19,
+            "9": 2,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 409
+          },
+          "return_after_T4_end_clocks": {
+            "1": 364
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 8359,
+          "terminal_READY_low_after_valid_sample": 3712
+        },
+        "detailed_bus_sha256": "afe97ab6b66448166a76f1305da2cbe46263a220e0d62e502769dee5002035a1",
+        "compile_log_sha256": "adfa46f4510fca42eeb4e68c6aeda47d599c0bfd8c4bd687ea6383280bb60621",
+        "sim_log_sha256": "881ed64ec0bcb8e9130afd3dcb761f9a9d512c1fe03615caaae14d0c271a26cd",
+        "raw_wave_sha256": "ce1a6de60ce239cd830b44f8fb44043d5b3004ba234504b3db25b20ca2170411",
+        "wave_archive_sha256": "5aca3abefc07e2f247e1d8db7ff1e3003d8b6a5eb7883ab79a4825458609d7eb"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 10,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 364,
+        "checks": 1797694,
+        "commands": 1092,
+        "simulated_bus": {
+          "physical_cycles": 33488,
+          "leases": 364,
+          "clock_pairs_checked": 178503,
+          "requested_average_service_edges_per_CPU_clock": "24/5",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 25838,
+            "5": 5725,
+            "6": 1255,
+            "7": 242,
+            "8": 53,
+            "9": 9,
+            "10": 2
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 893
+          },
+          "return_after_T4_end_clocks": {
+            "1": 364
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 16253,
+          "terminal_READY_low_after_valid_sample": 7187
+        },
+        "detailed_bus_sha256": "5393b21ba9fc0fc652e95d579e0e16cbd2594821619d28f2c1768be45cb982b6",
+        "compile_log_sha256": "adfa46f4510fca42eeb4e68c6aeda47d599c0bfd8c4bd687ea6383280bb60621",
+        "sim_log_sha256": "77af80c223bc16297818bbc4799bf66b40932da825e80ccb7d9806e7678ea8b5",
+        "raw_wave_sha256": "25a23e107328e6e8bf0bc1069457c87aaca8de04d047b19f1ad59833d6706d63",
+        "wave_archive_sha256": "e6a4bbc9449f7d32ac0b3559bda13b071c14cf601c5d271b03aa79f22194e374"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 8,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 364,
+        "checks": 1346325,
+        "commands": 1092,
+        "simulated_bus": {
+          "physical_cycles": 17108,
+          "leases": 364,
+          "clock_pairs_checked": 103311,
+          "requested_average_service_edges_per_CPU_clock": "25/4",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 13156,
+            "5": 2828,
+            "6": 601,
+            "7": 139,
+            "8": 16,
+            "9": 3,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 154
+          },
+          "return_after_T4_end_clocks": {
+            "1": 364
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 8170,
+          "terminal_READY_low_after_valid_sample": 3744
+        },
+        "detailed_bus_sha256": "47e6d11c53ae335b71ba3203488e963ff687879f8419c4845946fc18328b6038",
+        "compile_log_sha256": "adfa46f4510fca42eeb4e68c6aeda47d599c0bfd8c4bd687ea6383280bb60621",
+        "sim_log_sha256": "663d15a8853fa74ec699f086b8b2716b0ce8dceb989a0abc29aa222b53e64088",
+        "raw_wave_sha256": "09d7f9073c7cfd8988c1774f23d0853a6ed126dc311a6a766fd50c56dcb8f1a0",
+        "wave_archive_sha256": "da52d91364bca764872379e647558fe1d65da40039cfced2ea5c6476e29ec9f7"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 8,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 364,
+        "checks": 2261174,
+        "commands": 1092,
+        "simulated_bus": {
+          "physical_cycles": 33488,
+          "leases": 364,
+          "clock_pairs_checked": 174027,
+          "requested_average_service_edges_per_CPU_clock": "25/4",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 26052,
+            "5": 5503,
+            "6": 1256,
+            "7": 269,
+            "8": 36,
+            "9": 7,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 305
+          },
+          "return_after_T4_end_clocks": {
+            "1": 364
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 16030,
+          "terminal_READY_low_after_valid_sample": 7235
+        },
+        "detailed_bus_sha256": "ca47b56ff2ea4dd8ce4d7dde5411e77663937e423b3d90780c60a0dd68596c0c",
+        "compile_log_sha256": "adfa46f4510fca42eeb4e68c6aeda47d599c0bfd8c4bd687ea6383280bb60621",
+        "sim_log_sha256": "0c8a06498a1d16ec71f63ec2c2eed47122253acf0efacce6bc030c4445ff88d3",
+        "raw_wave_sha256": "b95613a51986fce6d4e9d078239e53900887af59897bb3a767a7f4d1e7f1842d",
+        "wave_archive_sha256": "11f318c41829e86534bd758c9ac523b072d7c72ca63d5d49b2039afdce6d1a2f"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 10,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 364,
+        "checks": 1120986,
+        "commands": 1092,
+        "simulated_bus": {
+          "physical_cycles": 17108,
+          "leases": 364,
+          "clock_pairs_checked": 106755,
+          "requested_average_service_edges_per_CPU_clock": "5/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 13166,
+            "5": 2846,
+            "6": 583,
+            "7": 123,
+            "8": 21,
+            "9": 5
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 365
+          },
+          "return_after_T4_end_clocks": {
+            "1": 364
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 8224,
+          "terminal_READY_low_after_valid_sample": 3652
+        },
+        "detailed_bus_sha256": "714d7f96d9070ab17293afe6d93753543bbd186aa7d681f891a592a6ed0f6dbf",
+        "compile_log_sha256": "adfa46f4510fca42eeb4e68c6aeda47d599c0bfd8c4bd687ea6383280bb60621",
+        "sim_log_sha256": "ee68fe1677cd517088f839048e8fa7707619259301e68c0d249156f64570970b",
+        "raw_wave_sha256": "76ce8c6e5f1acb8950059529fea2cde6a60091d9eb2c7ec1d0b699d3b2013e3b",
+        "wave_archive_sha256": "eff2ad28fcbefa6889917162c07a6eadb4ff47bcfd41f0d8cae2241c04b56949"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 10,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 364,
+        "checks": 1859996,
+        "commands": 1092,
+        "simulated_bus": {
+          "physical_cycles": 33488,
+          "leases": 364,
+          "clock_pairs_checked": 177562,
+          "requested_average_service_edges_per_CPU_clock": "5/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 25973,
+            "5": 5603,
+            "6": 1261,
+            "7": 235,
+            "8": 41,
+            "9": 7,
+            "10": 4
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 728
+          },
+          "return_after_T4_end_clocks": {
+            "1": 364
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 16214,
+          "terminal_READY_low_after_valid_sample": 7152
+        },
+        "detailed_bus_sha256": "81128303660e7e4c20cc3e42d01fc35a60204ec9fa9d662c8319d31d6385e196",
+        "compile_log_sha256": "adfa46f4510fca42eeb4e68c6aeda47d599c0bfd8c4bd687ea6383280bb60621",
+        "sim_log_sha256": "669a33a0e57b1205952ac6177416a0ea2198ea20bd0b9db8881ce7ce6ef94597",
+        "raw_wave_sha256": "b7930085c30c39ce8db4297968181bcbc2248b0b313fe0958f826c4abb8345ce",
+        "wave_archive_sha256": "661b3ee0ecf1a36440d6317c04809a82d6d25bdb200dd8c91696a4005f5de33e"
+      }
+    ]
+  },
+  "fit": {
+    "device": "5CSEBA6U23I7",
+    "service_mhz": 48,
+    "external_targets_mhz": [
+      8,
+      10
+    ],
+    "metrics": {
+      "Total registers": 10366,
+      "Total block memory bits": 1664,
+      "Logic utilization (in ALMs)": 19783,
+      "M10K blocks": 2
+    },
+    "slack_ns": {
+      "slow_setup": 0.954,
+      "slow_hold": 0.255,
+      "fast_setup": 11.654,
+      "fast_hold": 0.118
+    },
+    "internal_timing_passed": true,
+    "prior_ALM": 19808,
+    "delta_ALM": -25,
+    "delta_registers": 2,
+    "includes_machine_core": false,
+    "includes_CPU": false
+  },
+  "physical_plan": {
+    "path": "<repo>\\evidence\\fpatan-completion-physical-plan-20261209.json",
+    "sha256": "4a2c519f11c080bcf1b90f8640820b8d4a57d18120391d687a55a9295551bd72",
+    "size": 347669,
+    "new": 606,
+    "diagnostic_only": 64,
+    "existing": 0,
+    "pending_accumulated": 2662,
+    "capture_pending": true,
+    "added_to_dos_package": false
+  },
+  "R3_preserved": true,
+  "original_chip_tested": false,
+  "native_timing": false,
+  "new_full_core_fit": false,
+  "new_board_tested": false,
+  "undefined_excluded": [
+    "Y magnitude > X",
+    "X=0 including 0/0",
+    "empty stack tags",
+    "unequal non-normalized raw significands",
+    "contradictory restored tags"
+  ],
+  "cleanup": {
+    "records": 11,
+    "bytes": 144476269,
+    "audit_log": {
+      "path": "<storage>\\temp\\tasks\\palim8087-fpatan-completion-20261209\\cache-cleanup.jsonl",
+      "sha256": "5ea357386c46f96c3455358f629994dda052a6cb0de049e7877af3f66ae903fe",
+      "size": 2630
+    },
+    "other_agents_touched": false
+  },
+  "evidence": {
+    "special-scout/result.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\special-scout\\result.json",
+      "sha256": "0534f8f04a570a151fbdb09a47efdf73513064d7055d232be94c784d663412f0",
+      "size": 128714
+    },
+    "u-c1-holdout/result.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\u-c1-holdout\\result.json",
+      "sha256": "551e0b6680b2029f85056a5117bdaf704f118bba5357eb9f188a010568629edb",
+      "size": 255467
+    },
+    "raw-normalized/result.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\raw-normalized\\result.json",
+      "sha256": "ee413b2f296a0ca1ff7353f367c694e981e6c3c28a593490545827b867018dbc",
+      "size": 779934
+    },
+    "raw-normalized-v2/result.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\raw-normalized-v2\\result.json",
+      "sha256": "a881ca1ba676d67468315a94a3a664ee22228293ce50aaf88095b258e73c6c94",
+      "size": 873663
+    },
+    "special-endpoints/result.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\special-endpoints\\result.json",
+      "sha256": "4ba10eac7701e4824815046f803fa8ee0ab44e0d6d3070c57cd437b3d8f82480",
+      "size": 555159
+    },
+    "signed-corrected/result.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\result.json",
+      "sha256": "5f6d5c743aed17aae46e371732527ba58659d098d15d5e8bb8a67712822eba90",
+      "size": 9684
+    },
+    "final-rtl-verified/result.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\result.json",
+      "sha256": "63ba3cf49d14e5ef44aca376ad6c210d436cabd360b792569a49a71d2accc547",
+      "size": 10707
+    },
+    "guard-cancel/result.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\guard-cancel\\result.json",
+      "sha256": "45c9f8874986e07b877b900de693a8b8283f75a841fc5711fb09fa72435a7455",
+      "size": 6872
+    },
+    "admission-domain/result.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\admission-domain\\result.json",
+      "sha256": "610838e379f5868c8b892c664c7c43cbdb16dad8668040ec3e0c3130e76c5963",
+      "size": 6820
+    },
+    "historical/result.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\historical\\result.json",
+      "sha256": "beb4297a5454b9c39cd91a1cd7866cec0de1f5b88e8cc75d5ac198b167267599",
+      "size": 141085
+    },
+    "ordinary/result.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\ordinary\\result.json",
+      "sha256": "40d021942dc1e1bccd873df3b700a971bc9a87c1a11f3cb17a24ea41aef245d2",
+      "size": 24336
+    },
+    "lint/result.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\lint\\result.json",
+      "sha256": "700722dd0658c6ab383c8dc0ac19cd4d3bd945fb99bdf45e1badb92afa32368c",
+      "size": 71713
+    },
+    "pins-input/result.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-input\\result.json",
+      "sha256": "a19a3c0cd6cb9adda1b133b4862479bafaca8ad9f73713d122dbf5cba00bf646",
+      "size": 402
+    },
+    "pins-pc0-recovered/result.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0-recovered\\result.json",
+      "sha256": "787c040b56d2a9f4b90fe7d08d0c8c401a8638f46fc12971f2d17ca4b13c4386",
+      "size": 20032
+    },
+    "pins-pc2/result.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\result.json",
+      "sha256": "df35ce0451531351518a3220afedccd02ac0bc8af2b3ec4437faec703796c33e",
+      "size": 18904
+    },
+    "pins-pc3/result.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\result.json",
+      "sha256": "814061f6ad8e206c2c85687112ce0a680677ff90f48839e2da61567ed5f66134",
+      "size": 18889
+    },
+    "mister-48/result.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\mister-48\\result.json",
+      "sha256": "894f3d5001aa13a1ae756734f9d80279b267281bd1a6de58f8b6b2a2fa601279",
+      "size": 22173
+    },
+    "special-scout/plan.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\special-scout\\plan.json",
+      "sha256": "a33b67f61cb0fa2f4e1de37bc6fa3ffbc49f926062e1b05a27d966082e7ae72d",
+      "size": 63241
+    },
+    "u-c1-holdout/plan.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\u-c1-holdout\\plan.json",
+      "sha256": "b955f0454f80f68ed7b31b34469884016e04ab606292c9c364d8c08c4d88a583",
+      "size": 200449
+    },
+    "raw-normalized/plan.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\raw-normalized\\plan.json",
+      "sha256": "b38a7262149fb0e4eb3c18e1bf8c6f11bf8a846db6ce91c7f0c2a6c89f6fd8cd",
+      "size": 275041
+    },
+    "raw-normalized-v2/plan.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\raw-normalized-v2\\plan.json",
+      "sha256": "fd90d98f399895898907497aa167f4a18931991066616a29c084c0655c96413f",
+      "size": 41185
+    },
+    "special-endpoints/plan.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\special-endpoints\\plan.json",
+      "sha256": "10265fd3747bc67fcd82a6ebb9776894b49ce606bedbb75527b907128597c5c8",
+      "size": 297361
+    },
+    "active-lint.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\active-lint.log",
+      "sha256": "cf12d20261d8102f5c8d682face97bfafcc813bd8f4713541f52127dd3c134e5",
+      "size": 309
+    },
+    "signed-initial/seq-signed/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-initial\\seq-signed\\run.log",
+      "sha256": "b2750389cb0c73d25ccbbc243d4a623e19db92f49e52a27b163b1fd7d6a698fd",
+      "size": 186
+    },
+    "signed-initial/rows.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-initial\\rows.json",
+      "sha256": "03d19c8934d7471fd97a74102281238a0f958f26d5256d5df36a21541cfa23ed",
+      "size": 1330923
+    },
+    "final-rtl/raw-bypass-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl\\raw-bypass-negative\\run.log",
+      "sha256": "0a20eaeea1a5ad5be52b35999f560977c0ea40ff722e8c33cfbd277484d2cb38",
+      "size": 141
+    },
+    "admission-domain/driver.sv": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\admission-domain\\driver.sv",
+      "sha256": "bd4c7875d9519f4a6f48c90ae0b2203d8b1249d221be16dfb69bb0e4a7efb702",
+      "size": 11771
+    },
+    "guard-cancel/guard.hex": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\guard-cancel\\guard.hex",
+      "sha256": "12e16f7c257193ca3de24ca32165e9db1d2c296a1d2115ead245fc75c860b482",
+      "size": 2398
+    },
+    "guard-cancel/valid.hex": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\guard-cancel\\valid.hex",
+      "sha256": "b5cd2ee296d9961fe1a41a3171532f20657ec51ca79b79602a0dfea7473d504d",
+      "size": 1744
+    },
+    "pins-input/rows.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-input\\rows.json",
+      "sha256": "e810c0a3c0e156f9ee1ed946c1f7befc1fa09655e5d82b8c156e1a035c193e8f",
+      "size": 3448107
+    },
+    "signed-corrected/rows.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\rows.json",
+      "sha256": "c93ff8e8bb02b86cee8fd631f6bf8271f886bcc2324cef7157fe3799d56bc224",
+      "size": 1740047
+    },
+    "signed-corrected/vectors.hex": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\vectors.hex",
+      "sha256": "116e374e635e321ad09b74f56f610177edb09a70efe97a92b52767d0192b8d92",
+      "size": 840608
+    },
+    "signed-corrected/mixed.hex": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\mixed.hex",
+      "sha256": "9c2cad6d00b3dd7c4c929c965d3e7e1fd47dc99f44a81624c039ebdd74389c9f",
+      "size": 223232
+    },
+    "signed-corrected/pin-input.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\pin-input.json",
+      "sha256": "c1e18171262e8f296e2f527d2f14bfaf42c9a7718eff858d2fe5df5432c92ca7",
+      "size": 468
+    },
+    "signed-corrected/disabled-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\disabled-negative\\run.log",
+      "sha256": "d23dffd1571fa63709aed01f7cf31446d7fbc9d8f8ab2adf4161cdf6a93f8780",
+      "size": 180
+    },
+    "signed-corrected/early-sign-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\early-sign-negative\\run.log",
+      "sha256": "6f7c70b2d7b6291d31090dc525a34f05c66a19cc041e12e37120092da30a625b",
+      "size": 184
+    },
+    "signed-corrected/late-sign-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\late-sign-negative\\run.log",
+      "sha256": "6f7c70b2d7b6291d31090dc525a34f05c66a19cc041e12e37120092da30a625b",
+      "size": 184
+    },
+    "signed-corrected/pc64-c1-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\pc64-c1-negative\\run.log",
+      "sha256": "c66e4e018d38a31d8e26ec256ee2ea157ad13902229d893ba9abf66455ce8236",
+      "size": 180
+    },
+    "signed-corrected/precarry-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\precarry-negative\\run.log",
+      "sha256": "d7514331a28adc4d13442e4aa2761106ca929ad0bcc2ee5c30b3f3d822085437",
+      "size": 180
+    },
+    "signed-corrected/rc-swap-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\rc-swap-negative\\run.log",
+      "sha256": "c66e4e018d38a31d8e26ec256ee2ea157ad13902229d893ba9abf66455ce8236",
+      "size": 180
+    },
+    "signed-corrected/seq-mixed/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\seq-mixed\\run.log",
+      "sha256": "1022a2d6e071a4e80e36d323a3337ae9a591b040186556598d4008036c8eb3ca",
+      "size": 152
+    },
+    "signed-corrected/seq-prior-mixed/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\seq-prior-mixed\\run.log",
+      "sha256": "37085a1ff3cdeaed47e149ba65e14ea1deef53e430f95f9e8f72e7e6611c1c56",
+      "size": 152
+    },
+    "signed-corrected/seq-signed/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\seq-signed\\run.log",
+      "sha256": "6c516bc9b47ca2131ce86cafe0fb791f9777de0918b5b01ba25186e7d509f329",
+      "size": 154
+    },
+    "signed-corrected/seq-signed-c1-off/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\seq-signed-c1-off\\run.log",
+      "sha256": "6c516bc9b47ca2131ce86cafe0fb791f9777de0918b5b01ba25186e7d509f329",
+      "size": 154
+    },
+    "signed-corrected/seq-zero/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\seq-zero\\run.log",
+      "sha256": "6f6930bd36eb3e7a3e8ae186bb0bf43011880fa7d623fc0e0eac531f5544bd3e",
+      "size": 152
+    },
+    "signed-corrected/disabled-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\disabled-negative\\compile.log",
+      "sha256": "f6a6050689301c4e00f3ab2a5c3445c9ee4b141cd8506a51c863f029acd9d900",
+      "size": 17541
+    },
+    "signed-corrected/early-sign-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\early-sign-negative\\compile.log",
+      "sha256": "5c1b083722f6781af4db7f247a37046247aed42cdab4a6b1d7c32c0b110d2ff7",
+      "size": 17612
+    },
+    "signed-corrected/late-sign-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\late-sign-negative\\compile.log",
+      "sha256": "5deae8f191e65228bf4b42e8c64f33e6d9f2551a92bb7dab59023908747df037",
+      "size": 17611
+    },
+    "signed-corrected/pc64-c1-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\pc64-c1-negative\\compile.log",
+      "sha256": "cc0226c720e451d096b8031850a82a374e1fc41a54ea0a8e460380cc03580622",
+      "size": 17609
+    },
+    "signed-corrected/precarry-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\precarry-negative\\compile.log",
+      "sha256": "f1ab3e4acb0cc3c0c25bbdd2282ea2b9c11ed8a7aafc16a1024a621f443de029",
+      "size": 17610
+    },
+    "signed-corrected/rc-swap-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\rc-swap-negative\\compile.log",
+      "sha256": "a973166fc368dacaf0394886601c1c815e80748919e09e1819e9392a26bc7ef6",
+      "size": 17609
+    },
+    "signed-corrected/seq-mixed/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\seq-mixed\\compile.log",
+      "sha256": "f6a6050689301c4e00f3ab2a5c3445c9ee4b141cd8506a51c863f029acd9d900",
+      "size": 17541
+    },
+    "signed-corrected/seq-prior-mixed/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\seq-prior-mixed\\compile.log",
+      "sha256": "f6a6050689301c4e00f3ab2a5c3445c9ee4b141cd8506a51c863f029acd9d900",
+      "size": 17541
+    },
+    "signed-corrected/seq-signed/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\seq-signed\\compile.log",
+      "sha256": "f6a6050689301c4e00f3ab2a5c3445c9ee4b141cd8506a51c863f029acd9d900",
+      "size": 17541
+    },
+    "signed-corrected/seq-signed-c1-off/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\seq-signed-c1-off\\compile.log",
+      "sha256": "f6a6050689301c4e00f3ab2a5c3445c9ee4b141cd8506a51c863f029acd9d900",
+      "size": 17541
+    },
+    "signed-corrected/seq-zero/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\signed-corrected\\seq-zero\\compile.log",
+      "sha256": "f6a6050689301c4e00f3ab2a5c3445c9ee4b141cd8506a51c863f029acd9d900",
+      "size": 17541
+    },
+    "final-rtl-verified/rows.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\rows.json",
+      "sha256": "a312aba4822307b143fa0483de8022a92b6b7f9fba946bdfd4bf81b6aeafd4fc",
+      "size": 1708063
+    },
+    "final-rtl-verified/vectors.hex": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\vectors.hex",
+      "sha256": "f77a06ebe0bbc128852b5e102b61c4ad9ee7ae9614660ee7dc426ec442debfc5",
+      "size": 763872
+    },
+    "final-rtl-verified/mixed.hex": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\mixed.hex",
+      "sha256": "2208b61cc029d331498bc524f24a1d348bdbe8e7b42982c0a67bd9a4ed1bdb42",
+      "size": 223232
+    },
+    "final-rtl-verified/pin-input.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\pin-input.json",
+      "sha256": "9015ef16df7bf47258e01fb28f39d32575cb389ca4738427b25ec5f1232ada18",
+      "size": 469
+    },
+    "final-rtl-verified/disabled-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\disabled-negative\\run.log",
+      "sha256": "61e8cff045354d92adcb62fc03ae8fee6741748441c7901514f2caddcd25c63e",
+      "size": 161
+    },
+    "final-rtl-verified/equal-raw-cancel/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\equal-raw-cancel\\run.log",
+      "sha256": "b8a49e82df903299a8089d4faf98ed5944a56a5242548b4d54478278c08375ad",
+      "size": 140
+    },
+    "final-rtl-verified/raw-bypass-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\raw-bypass-negative\\run.log",
+      "sha256": "f1b6abaa20349bcb6db939c85300d877359569324d4a5329be3c30660519174a",
+      "size": 180
+    },
+    "final-rtl-verified/raw-equal-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\raw-equal-negative\\run.log",
+      "sha256": "7d767e9d41a1f79fb56312086d5aaaeff7889d041b9227e1c68425a96c124970",
+      "size": 180
+    },
+    "final-rtl-verified/raw-fresh-cancel/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\raw-fresh-cancel\\run.log",
+      "sha256": "8af1cd2e5fc913ef9e3d753ba86278b00dc36b292f07085317c4a1eb3902af4d",
+      "size": 141
+    },
+    "final-rtl-verified/raw-replayed-cancel/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\raw-replayed-cancel\\run.log",
+      "sha256": "6a71255e4f54e6d13b6203675ed7e7e7008f32155c886ccbca6a42d5d31c2b96",
+      "size": 142
+    },
+    "final-rtl-verified/seq-mixed/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\seq-mixed\\run.log",
+      "sha256": "d3b991d557ab74ec1c23d764e50960d8c2d84a53084c9277072917bf470af6dd",
+      "size": 152
+    },
+    "final-rtl-verified/seq-prior-mixed/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\seq-prior-mixed\\run.log",
+      "sha256": "f41b05a267f1787b2b1d85c7ee89a33d46a40c2adb17d3984be0f42dca8b43d4",
+      "size": 152
+    },
+    "final-rtl-verified/seq-prior-u/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\seq-prior-u\\run.log",
+      "sha256": "2ac4f80085e50832ac6527d7f4db6bb1aea18f9c28a44b494fbd27a439b98d38",
+      "size": 156
+    },
+    "final-rtl-verified/seq-signed/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\seq-signed\\run.log",
+      "sha256": "838ed3bec01346353a362d43dfe2e7fab77e9ec02148b70868c963c6705c9abe",
+      "size": 154
+    },
+    "final-rtl-verified/seq-signed-c1-off/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\seq-signed-c1-off\\run.log",
+      "sha256": "838ed3bec01346353a362d43dfe2e7fab77e9ec02148b70868c963c6705c9abe",
+      "size": 154
+    },
+    "final-rtl-verified/seq-special/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\seq-special\\run.log",
+      "sha256": "f1a02d12aa6f436be1f4a0311a6f3e4270290b7612425baff85a13164ccdc4ef",
+      "size": 154
+    },
+    "final-rtl-verified/seq-special-c1-off/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\seq-special-c1-off\\run.log",
+      "sha256": "f1a02d12aa6f436be1f4a0311a6f3e4270290b7612425baff85a13164ccdc4ef",
+      "size": 154
+    },
+    "final-rtl-verified/seq-zero/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\seq-zero\\run.log",
+      "sha256": "7e22fabda6fcc7ca26402cddc3f622b3ae1583647466d87dc580671e4a73b148",
+      "size": 152
+    },
+    "final-rtl-verified/signed-zero-cancel/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\signed-zero-cancel\\run.log",
+      "sha256": "24499f506aeca94897d9d43c3da0746836e75c2c4d5cf60afe05d7f1ab8b7742",
+      "size": 140
+    },
+    "final-rtl-verified/zero-x-sign-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\zero-x-sign-negative\\run.log",
+      "sha256": "e55938a3cc1dcc3bb1e4663b999cc6dac9426e1f57662b694ae9a1b753b2ab3a",
+      "size": 184
+    },
+    "final-rtl-verified/disabled-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\disabled-negative\\compile.log",
+      "sha256": "8b9759439e9d0555ad95e886803aa525f504a3c7425337190c71eca63677131c",
+      "size": 17541
+    },
+    "final-rtl-verified/equal-raw-cancel/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\equal-raw-cancel\\compile.log",
+      "sha256": "8b9759439e9d0555ad95e886803aa525f504a3c7425337190c71eca63677131c",
+      "size": 17541
+    },
+    "final-rtl-verified/raw-bypass-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\raw-bypass-negative\\compile.log",
+      "sha256": "eaf45d89afebd8eeb2ae17505f43e06d8151acf0d8b208dda35d37c121810285",
+      "size": 17614
+    },
+    "final-rtl-verified/raw-equal-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\raw-equal-negative\\compile.log",
+      "sha256": "3c4b8ebfd3c60d572922a796ab88e7592c9b3798f6aef29b7a54cb0269aa8762",
+      "size": 17613
+    },
+    "final-rtl-verified/raw-fresh-cancel/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\raw-fresh-cancel\\compile.log",
+      "sha256": "8b9759439e9d0555ad95e886803aa525f504a3c7425337190c71eca63677131c",
+      "size": 17541
+    },
+    "final-rtl-verified/raw-replayed-cancel/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\raw-replayed-cancel\\compile.log",
+      "sha256": "8b9759439e9d0555ad95e886803aa525f504a3c7425337190c71eca63677131c",
+      "size": 17541
+    },
+    "final-rtl-verified/seq-mixed/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\seq-mixed\\compile.log",
+      "sha256": "8b9759439e9d0555ad95e886803aa525f504a3c7425337190c71eca63677131c",
+      "size": 17541
+    },
+    "final-rtl-verified/seq-prior-mixed/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\seq-prior-mixed\\compile.log",
+      "sha256": "8b9759439e9d0555ad95e886803aa525f504a3c7425337190c71eca63677131c",
+      "size": 17541
+    },
+    "final-rtl-verified/seq-prior-u/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\seq-prior-u\\compile.log",
+      "sha256": "8b9759439e9d0555ad95e886803aa525f504a3c7425337190c71eca63677131c",
+      "size": 17541
+    },
+    "final-rtl-verified/seq-signed/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\seq-signed\\compile.log",
+      "sha256": "8b9759439e9d0555ad95e886803aa525f504a3c7425337190c71eca63677131c",
+      "size": 17541
+    },
+    "final-rtl-verified/seq-signed-c1-off/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\seq-signed-c1-off\\compile.log",
+      "sha256": "8b9759439e9d0555ad95e886803aa525f504a3c7425337190c71eca63677131c",
+      "size": 17541
+    },
+    "final-rtl-verified/seq-special/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\seq-special\\compile.log",
+      "sha256": "8b9759439e9d0555ad95e886803aa525f504a3c7425337190c71eca63677131c",
+      "size": 17541
+    },
+    "final-rtl-verified/seq-special-c1-off/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\seq-special-c1-off\\compile.log",
+      "sha256": "8b9759439e9d0555ad95e886803aa525f504a3c7425337190c71eca63677131c",
+      "size": 17541
+    },
+    "final-rtl-verified/seq-zero/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\seq-zero\\compile.log",
+      "sha256": "8b9759439e9d0555ad95e886803aa525f504a3c7425337190c71eca63677131c",
+      "size": 17541
+    },
+    "final-rtl-verified/signed-zero-cancel/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\signed-zero-cancel\\compile.log",
+      "sha256": "8b9759439e9d0555ad95e886803aa525f504a3c7425337190c71eca63677131c",
+      "size": 17541
+    },
+    "final-rtl-verified/zero-x-sign-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\final-rtl-verified\\zero-x-sign-negative\\compile.log",
+      "sha256": "6d289b295a2b65f4c358b37995ab42f9007d60e4053c16eefda7b5b7cbad6158",
+      "size": 17615
+    },
+    "guard-cancel/cancel/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\guard-cancel\\cancel\\run.log",
+      "sha256": "22e38ac349e13414763fa197e6f0d0fcc2a8b3acf10db138eebc42e6bbe22da5",
+      "size": 182
+    },
+    "guard-cancel/guard/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\guard-cancel\\guard\\run.log",
+      "sha256": "6a93512a56ea2096bb8fdd3aac2c167a07fdc00af38aa1a7183a16846a6a5205",
+      "size": 167
+    },
+    "guard-cancel/cancel/driver.sv": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\guard-cancel\\cancel\\driver.sv",
+      "sha256": "36b706dcf5e894d9f3f15f81c02a00cf0e8ec622da5c495ea516e78b9273e0ae",
+      "size": 12122
+    },
+    "guard-cancel/guard/driver.sv": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\guard-cancel\\guard\\driver.sv",
+      "sha256": "4c532051c6f7d5285f09ebcf76a7a3ef8f4a988d36680ca904b12bb373dc9dca",
+      "size": 11565
+    },
+    "guard-cancel/cancel/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\guard-cancel\\cancel\\compile.log",
+      "sha256": "8b9759439e9d0555ad95e886803aa525f504a3c7425337190c71eca63677131c",
+      "size": 17541
+    },
+    "guard-cancel/guard/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\guard-cancel\\guard\\compile.log",
+      "sha256": "8b9759439e9d0555ad95e886803aa525f504a3c7425337190c71eca63677131c",
+      "size": 17541
+    },
+    "admission-domain/full/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\admission-domain\\full\\run.log",
+      "sha256": "c6384ab18e07d672708efa27bdfd48b6c7a6b84fb84af189a3852fd02b405b9e",
+      "size": 200
+    },
+    "admission-domain/vectoring-disabled/run.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\admission-domain\\vectoring-disabled\\run.log",
+      "sha256": "1efdbe69e7350eda8e34a0cede6e35c3fcb8b494763e49fe700d38e3b5ffdf2c",
+      "size": 195
+    },
+    "admission-domain/full/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\admission-domain\\full\\compile.log",
+      "sha256": "8b9759439e9d0555ad95e886803aa525f504a3c7425337190c71eca63677131c",
+      "size": 17541
+    },
+    "admission-domain/vectoring-disabled/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\admission-domain\\vectoring-disabled\\compile.log",
+      "sha256": "8b9759439e9d0555ad95e886803aa525f504a3c7425337190c71eca63677131c",
+      "size": 17541
+    },
+    "mister-48/5CSEBA6U23I7/probe-input.qsf": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\mister-48\\5CSEBA6U23I7\\probe-input.qsf",
+      "sha256": "d75ae191211cbbb9b71ad0dbc0ed2052c7262978543e9c4fd3761cfc18b39744",
+      "size": 10231
+    },
+    "mister-48/5CSEBA6U23I7/probe.sdc": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\mister-48\\5CSEBA6U23I7\\probe.sdc",
+      "sha256": "77e3093d5d7881c6c296c58cb02a49c0abb5fe7400a366ab9751bf9d20a7be50",
+      "size": 91
+    },
+    "mister-48/5CSEBA6U23I7/internal-slack.txt": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\mister-48\\5CSEBA6U23I7\\internal-slack.txt",
+      "sha256": "dbf9830f729407cf1195b6a63e701fc7d155b1cc4b70d35f93a85ce9c2aef392",
+      "size": 71
+    },
+    "mister-48/5CSEBA6U23I7/reports/probe.fit.summary": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\mister-48\\5CSEBA6U23I7\\reports\\probe.fit.summary",
+      "sha256": "524dbff87ed5f14757939dac3da38c23fce3c4684f0ad41acf6210166ca411ec",
+      "size": 702
+    },
+    "mister-48/5CSEBA6U23I7/fit.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\mister-48\\5CSEBA6U23I7\\fit.log",
+      "sha256": "74f3c83a34b528d6875e0769000fd8fb284abbb2b047cece4bac2e6925b16a51",
+      "size": 5743
+    },
+    "mister-48/5CSEBA6U23I7/synthesis.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\mister-48\\5CSEBA6U23I7\\synthesis.log",
+      "sha256": "f7f970c9cea8f6971ed93abaf8937d6eb14470e3e5bfc6e141a2d52a3e77ee79",
+      "size": 114576
+    },
+    "pins-pc0/driver.sv": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\driver.sv",
+      "sha256": "49502ce6006ffea6330e734804345d7bf70eb82fbe5a49b5f252ae6658ae3b53",
+      "size": 24880
+    },
+    "pins-pc0/vectors.hex": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\vectors.hex",
+      "sha256": "cdd7a5e6a3982bbc8d66d3fcc9b62875db5b87c36bac4ae5a73155ee006287b8",
+      "size": 73248
+    },
+    "pins-pc0-recovered/driver.sv": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0-recovered\\driver.sv",
+      "sha256": "49502ce6006ffea6330e734804345d7bf70eb82fbe5a49b5f252ae6658ae3b53",
+      "size": 24880
+    },
+    "pins-pc0-recovered/vectors.hex": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0-recovered\\vectors.hex",
+      "sha256": "cdd7a5e6a3982bbc8d66d3fcc9b62875db5b87c36bac4ae5a73155ee006287b8",
+      "size": 73248
+    },
+    "pins-pc2/driver.sv": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\driver.sv",
+      "sha256": "49502ce6006ffea6330e734804345d7bf70eb82fbe5a49b5f252ae6658ae3b53",
+      "size": 24880
+    },
+    "pins-pc2/vectors.hex": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\vectors.hex",
+      "sha256": "27c089a80ec49cbe748a6c9ed9484555ad3e0fb60ffbd81f043ebd9ae776ea4b",
+      "size": 73248
+    },
+    "pins-pc3/driver.sv": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\driver.sv",
+      "sha256": "49502ce6006ffea6330e734804345d7bf70eb82fbe5a49b5f252ae6658ae3b53",
+      "size": 24880
+    },
+    "pins-pc3/vectors.hex": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\vectors.hex",
+      "sha256": "23cd18cde91a718dc803d2458fb8b874556a063ab177517b654d0de7e943a5a5",
+      "size": 79352
+    },
+    "pins-pc0/48-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\48-8-mode0\\decoded.json",
+      "sha256": "bf8ca8e0ce74b3607cf01ad26bdf996197ca41fee3c6294ff53298d2d54e5138",
+      "size": 5242370
+    },
+    "pins-pc0/48-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\48-8-mode0\\waves.vcd.gz",
+      "sha256": "dd863dba197f041832a7de53631d546b3fff5390c2d296699a78163396649e29",
+      "size": 3414209
+    },
+    "pins-pc0/48-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\48-8-mode0\\sim.log",
+      "sha256": "e4eac350faede87a1c644d1d6bfe0fbb2001c94388e0ae138c5044254ff36053",
+      "size": 240
+    },
+    "pins-pc0/48-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\48-8-mode0\\compile.log",
+      "sha256": "364bc91f7d24ec43f26affdf3ce3aad0d627befae1e0404a6bb65cf426703cba",
+      "size": 24975
+    },
+    "pins-pc0/48-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\48-8-mode1\\decoded.json",
+      "sha256": "fe2faad01d1007124b5629fde5fae8fc8ddaaa892a9f3d9806c1720f16ae5258",
+      "size": 10311150
+    },
+    "pins-pc0/48-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\48-8-mode1\\waves.vcd.gz",
+      "sha256": "b152333d184aacdcebb73d6dabc87aa88ac65c1013ed98cb1fdda7eb13fd0d6a",
+      "size": 5763758
+    },
+    "pins-pc0/48-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\48-8-mode1\\sim.log",
+      "sha256": "cb3a6e8480aba0dbe7ba0efe395db5ec010ef44675716f199b9b35447e498da2",
+      "size": 240
+    },
+    "pins-pc0/48-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\48-8-mode1\\compile.log",
+      "sha256": "364bc91f7d24ec43f26affdf3ce3aad0d627befae1e0404a6bb65cf426703cba",
+      "size": 24975
+    },
+    "pins-pc0/48-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\48-10-mode0\\decoded.json",
+      "sha256": "c81b60b41f22ffc7eb74166ed64c3a2c536d961960b564c72b4712e9421758bb",
+      "size": 5242661
+    },
+    "pins-pc0/48-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\48-10-mode0\\waves.vcd.gz",
+      "sha256": "90ad2b9ca3e74bf77082f1ce9f0e5352a072e087106e3bf8d6852afcdbcd0a2e",
+      "size": 2836040
+    },
+    "pins-pc0/48-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\48-10-mode0\\sim.log",
+      "sha256": "1a249e697601a2e6cd2c076a99b409a7363958a1cbdda66cb29517f8d4b57c6f",
+      "size": 240
+    },
+    "pins-pc0/48-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\48-10-mode0\\compile.log",
+      "sha256": "364bc91f7d24ec43f26affdf3ce3aad0d627befae1e0404a6bb65cf426703cba",
+      "size": 24975
+    },
+    "pins-pc0-recovered/48-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0-recovered\\48-10-mode1\\decoded.json",
+      "sha256": "938f1386b67ca3ce0cfbc5979267f84a30e281edb93fad14264e9ed543a5baf8",
+      "size": 10312415
+    },
+    "pins-pc0-recovered/48-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0-recovered\\48-10-mode1\\waves.vcd.gz",
+      "sha256": "6c27a74619409a5026c979dad6951e37373e1fedc61a5960c9a46ed681e4f3da",
+      "size": 4731613
+    },
+    "pins-pc0-recovered/48-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0-recovered\\48-10-mode1\\sim.log",
+      "sha256": "e5ec521031a097ebd9699b2348f48ccdf576cc281cbb89b191acc4286c1e94f9",
+      "size": 250
+    },
+    "pins-pc0-recovered/48-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0-recovered\\48-10-mode1\\compile.log",
+      "sha256": "e76585a7de78058b490c0cfa17167c7bf1dbb3fc5999ec8b401cc4eb93b367aa",
+      "size": 25985
+    },
+    "pins-pc0/50-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\50-8-mode0\\decoded.json",
+      "sha256": "a65cab901bf7d1aa1fe676a60aad54a61da849d5ddcb21de04e919882392229b",
+      "size": 5242308
+    },
+    "pins-pc0/50-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\50-8-mode0\\waves.vcd.gz",
+      "sha256": "e8747d5f815b893ba4a856beb4eaaf7577adcd1e5783ca1654332abc2a68e3eb",
+      "size": 3417118
+    },
+    "pins-pc0/50-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\50-8-mode0\\sim.log",
+      "sha256": "f3ad92c40934891201c2179e3eac42f12e37dc971a3991c48ffb424257e8628c",
+      "size": 240
+    },
+    "pins-pc0/50-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\50-8-mode0\\compile.log",
+      "sha256": "364bc91f7d24ec43f26affdf3ce3aad0d627befae1e0404a6bb65cf426703cba",
+      "size": 24975
+    },
+    "pins-pc0/50-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\50-8-mode1\\decoded.json",
+      "sha256": "eb58f85ecc86d7d040b83cdcbf30b7f605fc62edd390b36fddb4ae01b3f63c03",
+      "size": 10310804
+    },
+    "pins-pc0/50-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\50-8-mode1\\waves.vcd.gz",
+      "sha256": "74c12917ad185a7b4a7b6c244530ad94a5c4110a66bae8e7495f441d1b8a7203",
+      "size": 5805155
+    },
+    "pins-pc0/50-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\50-8-mode1\\sim.log",
+      "sha256": "dafcba1c7e9c3e8bac7b7a44451262edb06487beab79f56d5af25e44a694e992",
+      "size": 241
+    },
+    "pins-pc0/50-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\50-8-mode1\\compile.log",
+      "sha256": "364bc91f7d24ec43f26affdf3ce3aad0d627befae1e0404a6bb65cf426703cba",
+      "size": 24975
+    },
+    "pins-pc0/50-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\50-10-mode0\\decoded.json",
+      "sha256": "4189fef9a213c722d9aa30f8b9c8a8f53427b14378811e20feff9e60d394adc7",
+      "size": 5242595
+    },
+    "pins-pc0/50-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\50-10-mode0\\waves.vcd.gz",
+      "sha256": "8b4466a7f619b80a956296c220b70f061a6e99fb9f927f74bddff43f6875f9c1",
+      "size": 2814724
+    },
+    "pins-pc0/50-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\50-10-mode0\\sim.log",
+      "sha256": "bcb1eb530104940cfb9c8815e2a93b9c8dd859f631dbf0c33c819c855519207e",
+      "size": 240
+    },
+    "pins-pc0/50-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0\\50-10-mode0\\compile.log",
+      "sha256": "364bc91f7d24ec43f26affdf3ce3aad0d627befae1e0404a6bb65cf426703cba",
+      "size": 24975
+    },
+    "pins-pc0-recovered/50-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0-recovered\\50-10-mode1\\decoded.json",
+      "sha256": "87396430cff050323729bdc02ebe15dff6a727ef5a6dc74a6fc454b5f8c388de",
+      "size": 10312105
+    },
+    "pins-pc0-recovered/50-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0-recovered\\50-10-mode1\\waves.vcd.gz",
+      "sha256": "fdda964d9f728dd1b8348c37b840a159f2ec7b6a3bb30f80a31c3fa5386e7488",
+      "size": 4697999
+    },
+    "pins-pc0-recovered/50-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0-recovered\\50-10-mode1\\sim.log",
+      "sha256": "d229f0c6ad4bb1faf69a2a2f22fe9b9ca21dfdae55ff9498830ca5808ef9a078",
+      "size": 250
+    },
+    "pins-pc0-recovered/50-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc0-recovered\\50-10-mode1\\compile.log",
+      "sha256": "e76585a7de78058b490c0cfa17167c7bf1dbb3fc5999ec8b401cc4eb93b367aa",
+      "size": 25985
+    },
+    "pins-pc2/48-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\48-8-mode0\\decoded.json",
+      "sha256": "2bbaa4f63fbf60a3d7601a2fd5eaf5f86153913ccea8c04379bfb7f3b65e55b4",
+      "size": 5242390
+    },
+    "pins-pc2/48-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\48-8-mode0\\waves.vcd.gz",
+      "sha256": "5415e55f179a232634ea5e8533ca7e2b3933b3cad29a99a92d2544a0c23b35da",
+      "size": 3413817
+    },
+    "pins-pc2/48-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\48-8-mode0\\sim.log",
+      "sha256": "acb8165c6196ebda3213a636d4fbcc7cd3119f50991db549761c74de38a64c0e",
+      "size": 240
+    },
+    "pins-pc2/48-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\48-8-mode0\\compile.log",
+      "sha256": "4d0cb29afa9849156443932f1d0535d98e1a4715d0b5c47a3c5afa3248e12683",
+      "size": 24975
+    },
+    "pins-pc2/48-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\48-8-mode1\\decoded.json",
+      "sha256": "2d22c9d2c75b2c492b029f12243c205bb57a6da3a417807608d8400ec34d6809",
+      "size": 10311166
+    },
+    "pins-pc2/48-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\48-8-mode1\\waves.vcd.gz",
+      "sha256": "f2ba9cc306984136b014084b69ff8463a977558faac66771845321eb18b5dd32",
+      "size": 5760100
+    },
+    "pins-pc2/48-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\48-8-mode1\\sim.log",
+      "sha256": "ebbeed1cd503193e6237eabd9627c3da68c95c0696ee88ea42b308a361621600",
+      "size": 240
+    },
+    "pins-pc2/48-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\48-8-mode1\\compile.log",
+      "sha256": "4d0cb29afa9849156443932f1d0535d98e1a4715d0b5c47a3c5afa3248e12683",
+      "size": 24975
+    },
+    "pins-pc2/48-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\48-10-mode0\\decoded.json",
+      "sha256": "acc84a89f7c72e27f70cdfddbd1c11c9726d0b6ff6822863edff508838e090f3",
+      "size": 5242685
+    },
+    "pins-pc2/48-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\48-10-mode0\\waves.vcd.gz",
+      "sha256": "cf0a368520020ed9ad284ac4d23cc9145f641c6ef15ac2bc0f7cc520c008dafd",
+      "size": 2833566
+    },
+    "pins-pc2/48-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\48-10-mode0\\sim.log",
+      "sha256": "38a2ab9c5932604cd2f2838bbb9fa3537bc53e001efc30296a8680e2635e013b",
+      "size": 240
+    },
+    "pins-pc2/48-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\48-10-mode0\\compile.log",
+      "sha256": "4d0cb29afa9849156443932f1d0535d98e1a4715d0b5c47a3c5afa3248e12683",
+      "size": 24975
+    },
+    "pins-pc2/48-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\48-10-mode1\\decoded.json",
+      "sha256": "51f66fb29f4e88059443e35c7f6da1e875d6890f99b37e017a83e2546426bdde",
+      "size": 10312396
+    },
+    "pins-pc2/48-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\48-10-mode1\\waves.vcd.gz",
+      "sha256": "f4dc743b34a326d3ec49aba941b40a8d2b22340220a2bb87f6d4e694ac410606",
+      "size": 4728298
+    },
+    "pins-pc2/48-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\48-10-mode1\\sim.log",
+      "sha256": "f52a2b3b4dcb61bae0513bd01ce40997edfc75bdab247b73f13e77cd73311a9b",
+      "size": 240
+    },
+    "pins-pc2/48-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\48-10-mode1\\compile.log",
+      "sha256": "4d0cb29afa9849156443932f1d0535d98e1a4715d0b5c47a3c5afa3248e12683",
+      "size": 24975
+    },
+    "pins-pc2/50-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\50-8-mode0\\decoded.json",
+      "sha256": "151a4bd80643b21f551cb424d0a1f38fd1c5a7c56021e493ae517fdec338facb",
+      "size": 5242307
+    },
+    "pins-pc2/50-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\50-8-mode0\\waves.vcd.gz",
+      "sha256": "d41b3d07ad174d9d58789030bdf1c7d198c94fcaabe88edac46581bf67f77366",
+      "size": 3412191
+    },
+    "pins-pc2/50-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\50-8-mode0\\sim.log",
+      "sha256": "0402a2fe0401f93eecc0be88160b704f4f79f67098f1a5428a1eb235dc472f87",
+      "size": 240
+    },
+    "pins-pc2/50-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\50-8-mode0\\compile.log",
+      "sha256": "4d0cb29afa9849156443932f1d0535d98e1a4715d0b5c47a3c5afa3248e12683",
+      "size": 24975
+    },
+    "pins-pc2/50-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\50-8-mode1\\decoded.json",
+      "sha256": "f7585ac78cba5fb0cbe1e2889481ca6429641b64e564c13e37cc8cf127f90fd5",
+      "size": 10310803
+    },
+    "pins-pc2/50-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\50-8-mode1\\waves.vcd.gz",
+      "sha256": "18a3e28701d50c4099172120701f0d2e20efdfc28f79509ad7231c4e3b695963",
+      "size": 5798239
+    },
+    "pins-pc2/50-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\50-8-mode1\\sim.log",
+      "sha256": "b1766f486598f5df630353e0b3fad913eca524280ae832cc6a838c8d3c15c6b8",
+      "size": 241
+    },
+    "pins-pc2/50-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\50-8-mode1\\compile.log",
+      "sha256": "4d0cb29afa9849156443932f1d0535d98e1a4715d0b5c47a3c5afa3248e12683",
+      "size": 24975
+    },
+    "pins-pc2/50-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\50-10-mode0\\decoded.json",
+      "sha256": "6c36c2e6f9d28bf5fd58b153aadf341f094e57797fbfae2e4fbf9471cde8903a",
+      "size": 5242580
+    },
+    "pins-pc2/50-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\50-10-mode0\\waves.vcd.gz",
+      "sha256": "b6386ea08ec6fc32d15b6eb1b1aba4a3ac9dc173ee02fe194f5fd54fb0b5dbcb",
+      "size": 2809994
+    },
+    "pins-pc2/50-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\50-10-mode0\\sim.log",
+      "sha256": "c61ce0721ac6b5cacd28622e4cdf8906d730978291a1f51d1aa7fac6c9adacdd",
+      "size": 240
+    },
+    "pins-pc2/50-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\50-10-mode0\\compile.log",
+      "sha256": "4d0cb29afa9849156443932f1d0535d98e1a4715d0b5c47a3c5afa3248e12683",
+      "size": 24975
+    },
+    "pins-pc2/50-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\50-10-mode1\\decoded.json",
+      "sha256": "9fe06992db8b6a790472b0c52c1dae1434be3b5c5e8276a8ac157d32329ec2db",
+      "size": 10312113
+    },
+    "pins-pc2/50-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\50-10-mode1\\waves.vcd.gz",
+      "sha256": "41475c0577ff6806c0bb8540b43773c7d4670bed2dca950d3c8727c1cfd56958",
+      "size": 4693265
+    },
+    "pins-pc2/50-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\50-10-mode1\\sim.log",
+      "sha256": "f8cd9673a1d5b5cd5fc7d84212a27ad41a55e4a7f09b0d72de8eb6bdaf2c7805",
+      "size": 240
+    },
+    "pins-pc2/50-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc2\\50-10-mode1\\compile.log",
+      "sha256": "4d0cb29afa9849156443932f1d0535d98e1a4715d0b5c47a3c5afa3248e12683",
+      "size": 24975
+    },
+    "pins-pc3/48-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\48-8-mode0\\decoded.json",
+      "sha256": "6b6aabf989f4b073d7128849885e997ca0e7e215c0386beb6d446af6148d1659",
+      "size": 5685179
+    },
+    "pins-pc3/48-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\48-8-mode0\\waves.vcd.gz",
+      "sha256": "6934dbd39dc19364ac135e54149dd1b5f8f46e28592fc3325c7e536c0f5b63d4",
+      "size": 3695605
+    },
+    "pins-pc3/48-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\48-8-mode0\\sim.log",
+      "sha256": "57dada9fabb7cd249f808e0c0804d1b2b9c9dbba88a68c776535468edc9c1022",
+      "size": 240
+    },
+    "pins-pc3/48-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\48-8-mode0\\compile.log",
+      "sha256": "adfa46f4510fca42eeb4e68c6aeda47d599c0bfd8c4bd687ea6383280bb60621",
+      "size": 24975
+    },
+    "pins-pc3/48-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\48-8-mode1\\decoded.json",
+      "sha256": "edde285f922f59f7fd0df50852e251af3bb1ba0ad3141155de2870a7ba490d19",
+      "size": 11182371
+    },
+    "pins-pc3/48-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\48-8-mode1\\waves.vcd.gz",
+      "sha256": "0e65d5572aa3f07286f398b76afeed1c7e371e7213fbe836dc8edb29ba10b91e",
+      "size": 6239071
+    },
+    "pins-pc3/48-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\48-8-mode1\\sim.log",
+      "sha256": "8be5b91137d665552f56bca750f08f3bee83cdc0bca5cb3d8d19f0c99525f5b1",
+      "size": 241
+    },
+    "pins-pc3/48-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\48-8-mode1\\compile.log",
+      "sha256": "adfa46f4510fca42eeb4e68c6aeda47d599c0bfd8c4bd687ea6383280bb60621",
+      "size": 24975
+    },
+    "pins-pc3/48-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\48-10-mode0\\decoded.json",
+      "sha256": "afe97ab6b66448166a76f1305da2cbe46263a220e0d62e502769dee5002035a1",
+      "size": 5686558
+    },
+    "pins-pc3/48-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\48-10-mode0\\waves.vcd.gz",
+      "sha256": "5aca3abefc07e2f247e1d8db7ff1e3003d8b6a5eb7883ab79a4825458609d7eb",
+      "size": 3067299
+    },
+    "pins-pc3/48-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\48-10-mode0\\sim.log",
+      "sha256": "881ed64ec0bcb8e9130afd3dcb761f9a9d512c1fe03615caaae14d0c271a26cd",
+      "size": 240
+    },
+    "pins-pc3/48-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\48-10-mode0\\compile.log",
+      "sha256": "adfa46f4510fca42eeb4e68c6aeda47d599c0bfd8c4bd687ea6383280bb60621",
+      "size": 24975
+    },
+    "pins-pc3/48-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\48-10-mode1\\decoded.json",
+      "sha256": "5393b21ba9fc0fc652e95d579e0e16cbd2594821619d28f2c1768be45cb982b6",
+      "size": 11183766
+    },
+    "pins-pc3/48-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\48-10-mode1\\waves.vcd.gz",
+      "sha256": "e6a4bbc9449f7d32ac0b3559bda13b071c14cf601c5d271b03aa79f22194e374",
+      "size": 5121534
+    },
+    "pins-pc3/48-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\48-10-mode1\\sim.log",
+      "sha256": "77af80c223bc16297818bbc4799bf66b40932da825e80ccb7d9806e7678ea8b5",
+      "size": 240
+    },
+    "pins-pc3/48-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\48-10-mode1\\compile.log",
+      "sha256": "adfa46f4510fca42eeb4e68c6aeda47d599c0bfd8c4bd687ea6383280bb60621",
+      "size": 24975
+    },
+    "pins-pc3/50-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\50-8-mode0\\decoded.json",
+      "sha256": "47e6d11c53ae335b71ba3203488e963ff687879f8419c4845946fc18328b6038",
+      "size": 5684845
+    },
+    "pins-pc3/50-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\50-8-mode0\\waves.vcd.gz",
+      "sha256": "da52d91364bca764872379e647558fe1d65da40039cfced2ea5c6476e29ec9f7",
+      "size": 3700429
+    },
+    "pins-pc3/50-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\50-8-mode0\\sim.log",
+      "sha256": "663d15a8853fa74ec699f086b8b2716b0ce8dceb989a0abc29aa222b53e64088",
+      "size": 240
+    },
+    "pins-pc3/50-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\50-8-mode0\\compile.log",
+      "sha256": "adfa46f4510fca42eeb4e68c6aeda47d599c0bfd8c4bd687ea6383280bb60621",
+      "size": 24975
+    },
+    "pins-pc3/50-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\50-8-mode1\\decoded.json",
+      "sha256": "ca47b56ff2ea4dd8ce4d7dde5411e77663937e423b3d90780c60a0dd68596c0c",
+      "size": 11182049
+    },
+    "pins-pc3/50-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\50-8-mode1\\waves.vcd.gz",
+      "sha256": "11f318c41829e86534bd758c9ac523b072d7c72ca63d5d49b2039afdce6d1a2f",
+      "size": 6283580
+    },
+    "pins-pc3/50-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\50-8-mode1\\sim.log",
+      "sha256": "0c8a06498a1d16ec71f63ec2c2eed47122253acf0efacce6bc030c4445ff88d3",
+      "size": 241
+    },
+    "pins-pc3/50-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\50-8-mode1\\compile.log",
+      "sha256": "adfa46f4510fca42eeb4e68c6aeda47d599c0bfd8c4bd687ea6383280bb60621",
+      "size": 24975
+    },
+    "pins-pc3/50-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\50-10-mode0\\decoded.json",
+      "sha256": "714d7f96d9070ab17293afe6d93753543bbd186aa7d681f891a592a6ed0f6dbf",
+      "size": 5686220
+    },
+    "pins-pc3/50-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\50-10-mode0\\waves.vcd.gz",
+      "sha256": "eff2ad28fcbefa6889917162c07a6eadb4ff47bcfd41f0d8cae2241c04b56949",
+      "size": 3040376
+    },
+    "pins-pc3/50-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\50-10-mode0\\sim.log",
+      "sha256": "ee68fe1677cd517088f839048e8fa7707619259301e68c0d249156f64570970b",
+      "size": 240
+    },
+    "pins-pc3/50-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\50-10-mode0\\compile.log",
+      "sha256": "adfa46f4510fca42eeb4e68c6aeda47d599c0bfd8c4bd687ea6383280bb60621",
+      "size": 24975
+    },
+    "pins-pc3/50-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\50-10-mode1\\decoded.json",
+      "sha256": "81128303660e7e4c20cc3e42d01fc35a60204ec9fa9d662c8319d31d6385e196",
+      "size": 11183391
+    },
+    "pins-pc3/50-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\50-10-mode1\\waves.vcd.gz",
+      "sha256": "661b3ee0ecf1a36440d6317c04809a82d6d25bdb200dd8c91696a4005f5de33e",
+      "size": 5084377
+    },
+    "pins-pc3/50-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\50-10-mode1\\sim.log",
+      "sha256": "669a33a0e57b1205952ac6177416a0ea2198ea20bd0b9db8881ce7ce6ef94597",
+      "size": 240
+    },
+    "pins-pc3/50-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-completion-20261209\\build\\pins-pc3\\50-10-mode1\\compile.log",
+      "sha256": "adfa46f4510fca42eeb4e68c6aeda47d599c0bfd8c4bd687ea6383280bb60621",
+      "size": 24975
+    }
+  },
+  "previous_receipt": {
+    "path": "<repo>\\evidence\\fpatan-zero-y-20261208.json",
+    "sha256": "3cc12a4dbf0b22a040b6ace1d87d9b3df35dfde42ae555baa58e7a7202f63ccb",
+    "size": 91703
+  },
+  "source_sha256": {
+    "rtl/palim8087_arithmetic.sv": "21551fcf5bf6a0d6170a52f39f3271bdc315a40000753c2ebe24fd81830007ae",
+    "rtl/palim8087_cpu_tracking_slice.sv": "1b3e0640a63de8bb95a8d8687fd3645d19c82f475718f8e848d15882c5c8b8fd",
+    "rtl/palim8087_numeric_memory_slice.sv": "8aa12c71c4d253c8c6f6640707247a546c0b27e592da9ce186ab31c727d69620",
+    "rtl/palim8087_numeric_slice.sv": "c0bb52950dbd3e5dc6ced098041750dd9ea77db599e3e42c7ef5f82bb95c48e4",
+    "rtl/palim8087_pin_slice.sv": "6b23eb4de3d2e534bd3b0d1b34f99c80dbc3335547b6dd2b222729a35bf13669",
+    "sim/arithmetic_tb.sv": "8cdbf5a29747acd9a4e49d3803d54a8890e96a4ff2a53e3c9ad4d25d79ff3c84",
+    "sim/fyl2x_numeric_slice_tb.sv": "72c6676e634555251477549125e210722990ccfb54b29e58c21ee6d6e85b529a",
+    "sim/round_c1_tb.sv": "26ef9f257e64912449c92ac5c74a19c8fff0d5db2fec225536aacb2cde81eb0e",
+    "tools/check_f2xm1_pins.py": "4bbf436b891eb31b70b81976db5871b1d5c1795479974d3acbfed51f77de645f",
+    "tools/check_fpatan_admission_domain.py": "25c8e217e756d56e687c176d4427b9e49486fa88a26841180d9b68db14b03d87",
+    "tools/check_fpatan_completion_guards.py": "f2722d06bb5935471398f1372027f6745e5f00ca23b005d63cad9428d3c13221",
+    "tools/check_fpatan_signed.py": "eae7afa139196ff9f08381336bd61abfac2b0ccc999f837b6401e737c36278c4",
+    "tools/check_fpatan_special.py": "280a4658ff0a4499f7ca0a5439df73f04357063a564e15d986bd304de70f2a89",
+    "tools/check_round_c1_pins.py": "e4b498d67d117d252b3a01d5f0ba5f10091465568168937cc67c5a4832f2cd56",
+    "tools/measure_current_resources.py": "43a260087baa3d33ddf43e16b1aec3ce96e356a12123cf7dd8213e9dff807cdf",
+    "tools/plan_fpatan_completion_physical.py": "eac74b6eda796c688032700bfdbaa8c62af9a24fcdc3c0fda66e38bae012384e",
+    "tools/probe_fpatan_pc64_u_c1.py": "6d3917f6db8b1411e2f6f067674d06d1788d979702803d28c403b7ac6c584289",
+    "tools/probe_fpatan_raw_normalized.py": "0899dda0b7c0e141dc07085627051b44cd0ea39d2215245b24e20e68f9f04ce2",
+    "tools/probe_fpatan_raw_normalized_v2.py": "8bea66db01a82612887c93924b224a74b737d3b2456d31247c413477acd4affe",
+    "tools/probe_fpatan_special_endpoints.py": "3ea5213ac76f7ff23c81a9b7e06a498d564cdc1ca257b0da3bc094f6df236715",
+    "tools/probe_fpatan_special_scout.py": "df1c198b51794f2e073defbbee21c6d333da8a9c563f175882c169cc43913fd1",
+    "tools/recover_fpatan_pin_profiles.py": "5d3384861c573bdf3545cc67eba67136f8c5d5a353d3acc435b2720ccd0ee28e",
+    "tools/replay_fpatan_reduced_profiles.py": "398b2499734d87013f2c2bdda2ff4a75de465a9e8564af2ad7a4882921de990c",
+    "verification/fpatan_pc64_u_c1_reference.py": "6592f98c37623afbe188c3ef6e99e66f57c369a83997b5be9b51cdb8e320f7b2",
+    "verification/fpatan_special_endpoint_reference.py": "53066e959e86317eb64f42ef620cd4b2093ab338a8522482389b07563c79f153"
+  },
+  "source_git_lf_sha256": {
+    "rtl/palim8087_arithmetic.sv": "21551fcf5bf6a0d6170a52f39f3271bdc315a40000753c2ebe24fd81830007ae",
+    "rtl/palim8087_cpu_tracking_slice.sv": "1b3e0640a63de8bb95a8d8687fd3645d19c82f475718f8e848d15882c5c8b8fd",
+    "rtl/palim8087_numeric_memory_slice.sv": "8aa12c71c4d253c8c6f6640707247a546c0b27e592da9ce186ab31c727d69620",
+    "rtl/palim8087_numeric_slice.sv": "c0bb52950dbd3e5dc6ced098041750dd9ea77db599e3e42c7ef5f82bb95c48e4",
+    "rtl/palim8087_pin_slice.sv": "6b23eb4de3d2e534bd3b0d1b34f99c80dbc3335547b6dd2b222729a35bf13669",
+    "sim/arithmetic_tb.sv": "8cdbf5a29747acd9a4e49d3803d54a8890e96a4ff2a53e3c9ad4d25d79ff3c84",
+    "sim/fyl2x_numeric_slice_tb.sv": "72c6676e634555251477549125e210722990ccfb54b29e58c21ee6d6e85b529a",
+    "sim/round_c1_tb.sv": "26ef9f257e64912449c92ac5c74a19c8fff0d5db2fec225536aacb2cde81eb0e",
+    "tools/check_f2xm1_pins.py": "4bbf436b891eb31b70b81976db5871b1d5c1795479974d3acbfed51f77de645f",
+    "tools/check_fpatan_admission_domain.py": "019938c9ea1d0e3369a0542b022b037d5394a6e1a846b40f71667b6c5eab56b5",
+    "tools/check_fpatan_completion_guards.py": "95c2258f256fc14f267f6b7f927555a4d5d8b718903b018379f53982c6707436",
+    "tools/check_fpatan_signed.py": "eae7afa139196ff9f08381336bd61abfac2b0ccc999f837b6401e737c36278c4",
+    "tools/check_fpatan_special.py": "280a4658ff0a4499f7ca0a5439df73f04357063a564e15d986bd304de70f2a89",
+    "tools/check_round_c1_pins.py": "e4b498d67d117d252b3a01d5f0ba5f10091465568168937cc67c5a4832f2cd56",
+    "tools/measure_current_resources.py": "43a260087baa3d33ddf43e16b1aec3ce96e356a12123cf7dd8213e9dff807cdf",
+    "tools/plan_fpatan_completion_physical.py": "bf1627f307cde8981f70b4cd8e151ad5784fd22e59423d91e667329d5acf98a8",
+    "tools/probe_fpatan_pc64_u_c1.py": "0e5287ea0a7e627b91bda5a30e865d949894e541e44783f122673793315cc75d",
+    "tools/probe_fpatan_raw_normalized.py": "44d3cbb9072300f09a5a86e03146115392af26ecd5e876d7e331e697dd3f6e8c",
+    "tools/probe_fpatan_raw_normalized_v2.py": "46cf39ba38ce333252ba3be566e1a3837c9ef9558583d913adfa4b5984ea8b7e",
+    "tools/probe_fpatan_special_endpoints.py": "01eeed9384cf31c9ba861d2c6ffd1e69b0e9ba5c3475a28e98bf13a1e96b5d22",
+    "tools/probe_fpatan_special_scout.py": "12b8dcaa9fdb2dcd7fdf3715fdc0a2b8d5a8dbb6fd2e89f66fb9e7e883c22e15",
+    "tools/recover_fpatan_pin_profiles.py": "3335c2dd26c1495a5cac498d34bd61d876d6e7e25b1c56c66ca87abcc0890ffa",
+    "tools/replay_fpatan_reduced_profiles.py": "398b2499734d87013f2c2bdda2ff4a75de465a9e8564af2ad7a4882921de990c",
+    "verification/fpatan_pc64_u_c1_reference.py": "a8f39c31a382c3f98d457c7ff4caa52c77cfd19579601a48ef19b92f02bbe6d3",
+    "verification/fpatan_special_endpoint_reference.py": "b6879ccab590a28481bf86e8e2dc78aab2642910f4b8b60d762415946b32c99e"
+  },
+  "notes": [
+    "Initial signed numeric C1-off passed; C1-on distinguished PC64 masked U precursor carry. 928 independent PC64 software cases matched.",
+    "Raw special v1 oracle converted a nonzero integer residue rather than Boolean in 12 extreme PC64 predictions; v2 replayed all and added 288 fresh.",
+    "The first raw bypass negative used a pseudo-denormal on which special_policy was not active; switched to a 7FFF raw exponent that discriminates.",
+    "Two PC24 pin simulator runs reached 180s timeout; retained six passed profiles then decoded each archived wave again and retried only the missing two with 600s and reduced parallelism."
+  ],
+  "pending": [
+    "Native FPATAN word/status/timing campaign and undefined-input observations",
+    "general FYL2X / FYL2XP1",
+    "FPTAN and other instruction edges",
+    "overall final machine fit and physical qualification"
+  ]
+}

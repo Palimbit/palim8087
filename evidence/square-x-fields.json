@@ -1,0 +1,134 @@
+{
+  "schema": "palim8087-square-X-fields-v1",
+  "passed": true,
+  "vectors": 67658,
+  "RTL_checks": 753808,
+  "steps": {
+    "lint": {
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_square_x_fields",
+        "<repo>\\build\\square-x-fields-qualified-20261030\\source\\rtl\\experimental\\palim8087_square_x_fields.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "02e1f260fbf979ad0f57173bb4e77549024f89f001192d50bddcde70cca00778"
+    },
+    "compile": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "square_x_fields_tb",
+        "-o",
+        "<repo>\\build\\square-x-fields-qualified-20261030\\fields.vvp",
+        "<repo>\\build\\square-x-fields-qualified-20261030\\source\\rtl\\experimental\\palim8087_square_x_fields.sv",
+        "<repo>\\build\\square-x-fields-qualified-20261030\\source\\sim\\square_x_fields_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "simulate": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\square-x-fields-qualified-20261030\\fields.vvp",
+        "+vectors=<repo>\\build\\square-x-fields-qualified-20261030\\fields.hex",
+        "+count=67658"
+      ],
+      "exit_code": 0,
+      "log_sha256": "4f07fae5f0ac4568c0500959560557f3153a30c579f0257c296404fadf066e74"
+    }
+  },
+  "detected_faults": {
+    "force-carry-one": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\square-x-fields-qualified-20261030\\force-carry-one.vvp",
+        "+vectors=<repo>\\build\\square-x-fields-qualified-20261030\\fields.hex",
+        "+count=67658"
+      ],
+      "exit_code": 1,
+      "log_sha256": "57942a6282d90b5668d5cdbe844707bd1e6ae09d591e86ce9d18594a6b9fb71e"
+    },
+    "drop-sum-tail": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\square-x-fields-qualified-20261030\\drop-sum-tail.vvp",
+        "+vectors=<repo>\\build\\square-x-fields-qualified-20261030\\fields.hex",
+        "+count=67658"
+      ],
+      "exit_code": 1,
+      "log_sha256": "2f0af8d7d041168d05c24b674473a211de7455175bed8ca75e00b59b115d0401"
+    },
+    "drop-B-tail": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\square-x-fields-qualified-20261030\\drop-B-tail.vvp",
+        "+vectors=<repo>\\build\\square-x-fields-qualified-20261030\\fields.hex",
+        "+count=67658"
+      ],
+      "exit_code": 1,
+      "log_sha256": "dee2ddb9eadfb268173b63858bea140970aa8c0f4ac281177a284a59f9be3da0"
+    },
+    "wrong-fraction-field": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\square-x-fields-qualified-20261030\\wrong-fraction-field.vvp",
+        "+vectors=<repo>\\build\\square-x-fields-qualified-20261030\\fields.hex",
+        "+count=67658"
+      ],
+      "exit_code": 1,
+      "log_sha256": "af1c82c12a34c46ec4d3249bb179de3ea38bc2c00c96e07c06581b6f9a93fc0d"
+    },
+    "omit-second-shift": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\square-x-fields-qualified-20261030\\omit-second-shift.vvp",
+        "+vectors=<repo>\\build\\square-x-fields-qualified-20261030\\fields.hex",
+        "+count=67658"
+      ],
+      "exit_code": 1,
+      "log_sha256": "af1c82c12a34c46ec4d3249bb179de3ea38bc2c00c96e07c06581b6f9a93fc0d"
+    },
+    "wrap-doubled-shift-count": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\square-x-fields-qualified-20261030\\wrap-doubled-shift-count.vvp",
+        "+vectors=<repo>\\build\\square-x-fields-qualified-20261030\\fields.hex",
+        "+count=67658"
+      ],
+      "exit_code": 1,
+      "log_sha256": "a84f75778ee4d4eb5ec929e3fac1b50ae6a2bc19908d58e4f3fb904390452482"
+    }
+  },
+  "strict_lint_passed": true,
+  "source_git_lf_sha256": {
+    "rtl/experimental/palim8087_square_x_fields.sv": "2b881cad25bdaf1661ee889fc6297e529edc89340d8ab462e671abf2e1032356",
+    "sim/square_x_fields_tb.sv": "4300172231437b0cb2df3dc0b7b78a0ae942853764d9189e5c3bae19e12884e0",
+    "verification/square_x_fields_reference.py": "42b1f9d6a1ca42633ea1cd77570b3eb9e7a68cf9673d1ff1ea554e357de43a72",
+    "tools/check_square_x_fields.py": "f92d5ac245c3fe25ef15924dd1521728a7b4e75794da503fff462027c017ee38"
+  },
+  "fixture_sha256": "1a5d1b761c855ad1a5f8a6530f28951c09f635654a3b3ed3ed141118e3062587",
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09",
+    "verilator_bin.exe": "8987e8fbc4c0e884e4df18bc716c4bfced2973f84ff124ba63f1a747e8191c10"
+  },
+  "original_hardware": false,
+  "architectural_numeric_FPTAN_enabled": false,
+  "original_controls_qualified": false,
+  "original_instruction_timing": false,
+  "limitation": "Explicit fraction shifts and literal low-bit subtractor fields, not decoded 8087 controls or arithmetic on independent sticky intervals.",
+  "date": "2026-10-30",
+  "base_commit": "2117e5a8afdc10370a35474554aff0f946317fd4",
+  "DOS_campaign_modified": false,
+  "delivery_unchanged_sha256": {
+    "P87DOS.zip": "839626de5993b040356ec7d7784f4c9a82434b06d514a55e0a6cd83cd2ac5967",
+    "manifest.json": "c3b39d0c6ef6b068d4931130c18a5ffd9b2435683cce80f5011fab728ca1f42c",
+    "verificacion-sintetica.json": "1684d63aaff01fe66f10c0242ccf0246e76e591dc2d64f3fdb896d13a95d641f",
+    "INSTRUCCIONES.md": "b5da4aca7063eae4b2a3429e977a908da29a8484f5ff133ac7f7504103dcd814"
+  }
+}

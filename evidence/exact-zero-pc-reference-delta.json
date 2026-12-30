@@ -1,0 +1,36 @@
+{
+  "schema": "palim8087-unnormal-exact-pc-delta-v1",
+  "passed": true,
+  "base_commit": "b09802dc55104167f78a4028d643493f2a26a825",
+  "prior_arithmetic_git_sha256": "212a9f24213b388bb21acfe874dcd830358eabc50eae74f422abd0c8a4dac18e",
+  "ordinary_inputs_unchanged": 17580,
+  "ordinary_outputs_unchanged": 17580,
+  "primitive_inputs": 85824,
+  "newly_supported_primitive_inputs": 18944,
+  "old_memory_inputs": 12480,
+  "changed_old_memory_indices": [],
+  "focused_memory_inputs": 9408,
+  "newly_supported_focused_memory_inputs": 2400,
+  "only_previous_out_of_coverage_to_exact_PC24_PC53_changed": true,
+  "PC64_and_before_D_policy_preserved": true,
+  "unchanged_references": [
+    "verification/load_reference.py",
+    "verification/compare_reference.py",
+    "verification/special_reference.py",
+    "verification/memory_reference.py",
+    "verification/unnormal_zero_reference.py",
+    "verification/unnormal_special_reference.py"
+  ],
+  "source_git_lf_sha256": {
+    "tools/audit_unnormal_exact_pc_delta.py": "d0b69a923b2be837cf1c224b9e3ebc506ec2ac7054ccf098934218e53748b88d",
+    "verification/unnormal_exact_pc_reference.py": "6ca3c08b75affe20101657af553f0c39d0b1dba42bd6f32060bac9ae8b015150",
+    "verification/arithmetic_reference.py": "234da65c2312f3436c7ee1136e5fe9794c924036bec4e8742f59dcc00a17225f",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/compare_reference.py": "3a778a181e7d75214612d6997fb7fe81d9191ed96b30a8b4ee1b001ad0a08ef5",
+    "verification/special_reference.py": "e17a6e955c1f1d7b232cb779dece8097a94cfb4aaddc381a0e59c7bae2d635bb",
+    "verification/memory_reference.py": "4af373e76bfc4542007e6eb4f8fe802389c521f851c5732584b0734fcb5c7885",
+    "verification/unnormal_zero_reference.py": "9f86e58fb78760f66599c70cd21a9d8262da01d1252348dcecc7bb50d017fd69",
+    "verification/unnormal_special_reference.py": "5448ee201d77b57ecab2aa76abc9bc7cd45a4901b23b7392b85a444603141599"
+  },
+  "hardware_oracle": false
+}

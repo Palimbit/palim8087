@@ -1,0 +1,34 @@
+{
+  "sources_sha256": {
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "07cad278ab29d9bf5acd4e97f9288abc752cb43ab0d217e1f9d9f9953d37c696",
+    "rtl/palim8087_control_state.sv": "ed3cfdf87c224f5b5aeca949a7f0c7c88d9ccf0b3c9c74b36ec7395afaa23db1",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_serial_control_slice.sv": "e1f7af8fb08f502a911dd41d3d34664975aa04d0354b6476012d656b8f718a98",
+    "rtl/palim8087_serial_register_file.sv": "6f3971de10947e33b883409c5330cad2405fd0e9e280fefeb006d9bac849863e"
+  },
+  "runner_sha256": "af8e01d4cd77a369b79811dbbc805c3087222dd2a2ca411f4c9f260413369b06",
+  "tool_sha256": "8987e8fbc4c0e884e4df18bc716c4bfced2973f84ff124ba63f1a747e8191c10",
+  "steps": [
+    {
+      "case": "control_slice",
+      "exit_code": 0,
+      "log_sha256": "def8114e4850879c3259de4e790aff6f2f00c45d354f9b16af66ac8452daf4e5"
+    },
+    {
+      "case": "serial_register_file",
+      "exit_code": 0,
+      "log_sha256": "24d974e1f35886508c2cd7d5cbfb58836e480226be3e5c3305728d99f47dc500"
+    },
+    {
+      "case": "serial_control_slice",
+      "exit_code": 0,
+      "log_sha256": "731cb343ff5581fa64a596985295e3520a53e66e5b6bf131a6a3d30c85f236db"
+    }
+  ],
+  "passed": true,
+  "note": "One local UNUSEDPARAM waiver: RAM_STYLE is consumed by Quartus synthesis attributes.",
+  "date": "2026-10-27",
+  "schema": "palim8087-validation-v1",
+  "local_run": "lint-final"
+}

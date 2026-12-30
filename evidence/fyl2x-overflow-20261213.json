@@ -1,0 +1,394 @@
+{
+  "schema": "palim8087-fyl2x-overflow-evidence-v1",
+  "date": "2026-12-13",
+  "base": "883028d69503a4bf198d63b28442ec347c5b8c8b",
+  "branch": "research/fpatan-pc64-general-20261206",
+  "passed": true,
+  "scope": {
+    "option": "EXPERIMENTAL_LOG_FACTORS",
+    "default_enabled": false,
+    "positive_normal_x": true,
+    "precision_bits": [
+      24,
+      53,
+      64
+    ],
+    "y_biased_exp": [
+      1,
+      32766
+    ]
+  },
+  "reference": {
+    "name": "E8087 1.3",
+    "observations": 1584,
+    "archive_receipt_sha256": "55ce7386a5ce3643258fc1866a901be868e8dfa5c1d24a338c5c9a68b7787ebc"
+  },
+  "special_scout": {
+    "counts": {
+      "events": 18,
+      "exact_preconditions": 696,
+      "fyl2x": 348,
+      "fyl2xp1": 348
+    },
+    "errors": 0,
+    "plan_size": 696,
+    "rtl_tested": false
+  },
+  "sequencer": {
+    "overflow_per_c1": 1584,
+    "normalization_per_c1": 1248,
+    "previous": 7329,
+    "cancel_cases": 48,
+    "admission_vectors": 524408,
+    "lint_profiles": 74
+  },
+  "pins": {
+    "profiles": 8,
+    "scenarios": 1488,
+    "cycles": 103416,
+    "bus_mhz": [
+      8,
+      10
+    ],
+    "service_mhz": [
+      48,
+      50
+    ],
+    "return_T4_plus_1": true
+  },
+  "fit": {
+    "service_mhz": 48,
+    "device": "5CSEBA6U23I7",
+    "metrics": {
+      "Total registers": 10527,
+      "Total block memory bits": 1664,
+      "Logic utilization (in ALMs)": 21120,
+      "M10K blocks": 2
+    },
+    "slack_ns": {
+      "slow_setup": 1.513,
+      "slow_hold": 0.24,
+      "fast_setup": 11.958,
+      "fast_hold": 0.115
+    },
+    "includes_machine_core": false,
+    "virtual_ports": true
+  },
+  "physical_plan": {
+    "new_recipes": 233,
+    "pending_consolidation": 4372,
+    "added_to_dos_package": false,
+    "path": "evidence/fyl2x-overflow-physical-plan-20261213.json",
+    "sha256": "e6d3ae3898157818e3cc3f6fdf7719f1eb93a308a40750773c0d13705043cb76"
+  },
+  "native_chip_tested": false,
+  "new_board_tested": false,
+  "native_timing": false,
+  "cleanup_bytes": 111628969,
+  "sources_lf_sha256": {
+    "rtl/experimental/palim8087_log_pc53.sv": "21d5657032890343de8ddefe84b397fd60a5a876625cc7590c21ce044509c1a9",
+    "rtl/palim8087_numeric_slice.sv": "7c202af35f42b62ba06deebaae5c631f3e5b0a2ad0587b6e921bee8077ff8c87",
+    "sim/log_factor_admission_tb.sv": "cd1dcd44ceeaf9f5c856429d66252daba6fbcf4c57c6d4cf6ae5bd8fef2b0b66",
+    "tools/check_fyl2x_overflow.py": "76b216645b0cb609971b9b2bb020bb83ea15f49ce1c2ef39a21688d3f37a92af",
+    "tools/check_log_tiny_cancel.py": "aa290c3e2845ad61108bfef613dbeeb4b888b58b300c7c392254ba9af6a8f074",
+    "tools/plan_log_tiny_normal_physical.py": "afef4b3dff3cc711cf0ef4a933dc03d9841a72bc13f9f3bf0665ec6558051763",
+    "tools/probe_log_special_matrix.py": "eb028890dc941f22789f423a46177bf47bbe870e87b68e05a0add6a6258d9bd6"
+  },
+  "evidence": {
+    "sequencer/result.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\sequencer\\result.json",
+      "sha256": "b54979d8d8283207603df7ff9379b7a2df70210e7b4a4665293dae9b6d2bff2c",
+      "size": 8185
+    },
+    "previous-normalization/result.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\previous-normalization\\result.json",
+      "sha256": "b698e933780546055ccde94b6bacb4d445edd8ecc8a3ed011629272f8bda0662",
+      "size": 8677
+    },
+    "cancel/result.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\cancel\\result.json",
+      "sha256": "3a7902ea1c77c80522555674b0d8e746d2914621f5da141467f9ddc284fc8297",
+      "size": 7341
+    },
+    "pins/result.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\result.json",
+      "sha256": "e87c787193c0073604fdf2368660f497f170aafa738853de7e4765a8d86e7c97",
+      "size": 18653
+    },
+    "lint/result.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\lint\\result.json",
+      "sha256": "a4d2f7736e272508869331f35d5c68e91e26be99c2bfddbe33e623596168a6f7",
+      "size": 87627
+    },
+    "mister-48/result.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\mister-48\\result.json",
+      "sha256": "3924942387b7af9b5e347dc5276c03526a7909312fdb6b65b7cb4606d7d2f7da",
+      "size": 22116
+    },
+    "special-scout/result.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\special-scout\\result.json",
+      "sha256": "485af79bf5638e5bd5656c484dacb45d14698d3be2c879d315f0db88e753da5d",
+      "size": 203291
+    },
+    "sequencer/rows.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\sequencer\\rows.json",
+      "sha256": "7bc5a934f91010e7cbc515be66b8ec626a40035c2f567513ae09da2fb2748853",
+      "size": 723589
+    },
+    "sequencer/wrong-wrap/run.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\sequencer\\wrong-wrap\\run.log",
+      "sha256": "d4db370da246aab20d53692394f17a1823051f486c45eb11b67a87d65e11c6ae",
+      "size": 184
+    },
+    "cancel/cancel/run.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\cancel\\cancel\\run.log",
+      "sha256": "c2be3beee9d30d1d1e8950b3c738869401bd19b30b815d2e1cd7c2814af88e55",
+      "size": 177
+    },
+    "admission/test.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\admission\\test.log",
+      "sha256": "2741b8420b8f5355fb804446d398614e6ccffb04a42a3930ea9ff7cb1d722e6f",
+      "size": 104
+    },
+    "admission/compile.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\admission\\compile.log",
+      "sha256": "732282dd808d88c56096999dbb295d0df36129f587e1584b414c92443d9c1d6a",
+      "size": 3009
+    },
+    "pins/vectors.hex": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\vectors.hex",
+      "sha256": "0f3217c505daf2d33ac425e6e79427104d7f363b69a6e6c7ff9d042495daafaa",
+      "size": 40548
+    },
+    "cleanup.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\cleanup.json",
+      "sha256": "d098f917f0df67df5391472717d7eac4333278e5f9c2887a2eb90da19e35089d",
+      "size": 303
+    },
+    "plan-replay.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\plan-replay.json",
+      "sha256": "e6d3ae3898157818e3cc3f6fdf7719f1eb93a308a40750773c0d13705043cb76",
+      "size": 130641
+    },
+    "normal-plan-replay.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\normal-plan-replay.json",
+      "sha256": "5d51b50cf1af8797548805f8ec543f5efe4b529d9bf32d9f65c6ad8b1d04a0dd",
+      "size": 121459
+    },
+    "special-scout/plan.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\special-scout\\plan.json",
+      "sha256": "ddfd917097c765f7c9fd7f2b04697bf99f33c3058c6aa9c7197e5bb601585a45",
+      "size": 108889
+    },
+    "pins/48-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\48-8-mode0\\waves.vcd.gz",
+      "sha256": "5f91e6234a7397629b3b5fb97f9d2eae79feafcc73a3361d14c7844e6fb3ca25",
+      "size": 2024094
+    },
+    "pins/48-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\48-8-mode0\\decoded.json",
+      "sha256": "ff6ae801c96677f856da1c211cefb8272ddba040efd2f0bcf74c829cea6f9eb1",
+      "size": 2898471
+    },
+    "pins/48-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\48-8-mode0\\sim.log",
+      "sha256": "2bf707b51d0b7650f26481ead279c501de28e2323a9981201d7c06f9c72dace2",
+      "size": 229
+    },
+    "pins/48-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\48-8-mode0\\compile.log",
+      "sha256": "dc1a0418e409f6236d27390d2d26d3425278288aaf1c24bd41ce61a12aa71fec",
+      "size": 24066
+    },
+    "pins/48-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\48-8-mode1\\waves.vcd.gz",
+      "sha256": "f252c114ae407766e244a850e17fd72ada8297d1a58b3dff8582ae47dab335c0",
+      "size": 3326498
+    },
+    "pins/48-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\48-8-mode1\\decoded.json",
+      "sha256": "4ab99355a6b14a9542ff84ecca5b4f53a2905d96f3064185d45355ae0d460fd6",
+      "size": 5688544
+    },
+    "pins/48-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\48-8-mode1\\sim.log",
+      "sha256": "f14d049b06e516764fe985a7d1b3baa0f1cd1505585769580b7569bee2569dda",
+      "size": 230
+    },
+    "pins/48-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\48-8-mode1\\compile.log",
+      "sha256": "dc1a0418e409f6236d27390d2d26d3425278288aaf1c24bd41ce61a12aa71fec",
+      "size": 24066
+    },
+    "pins/48-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\48-10-mode0\\waves.vcd.gz",
+      "sha256": "8bc409e555d0fb972236edb055a550fb3c63fb3ec11ce9f0e518ec5717b0e0e8",
+      "size": 1704336
+    },
+    "pins/48-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\48-10-mode0\\decoded.json",
+      "sha256": "ca3f1bcb4878895b11f5221c039ee0913b9614975abecfb0c3b5d4ee42754745",
+      "size": 2898674
+    },
+    "pins/48-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\48-10-mode0\\sim.log",
+      "sha256": "3dbce26733f32b15f345a860f609f568a3bf040575bfb5052bd4110675105250",
+      "size": 229
+    },
+    "pins/48-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\48-10-mode0\\compile.log",
+      "sha256": "dc1a0418e409f6236d27390d2d26d3425278288aaf1c24bd41ce61a12aa71fec",
+      "size": 24066
+    },
+    "pins/48-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\48-10-mode1\\waves.vcd.gz",
+      "sha256": "25d212b85d5551a33ef951b308cc63fdb8762cf90952b611e9c6aa33f5771936",
+      "size": 2758942
+    },
+    "pins/48-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\48-10-mode1\\decoded.json",
+      "sha256": "01f20c4ce0028b39ae9c50a2a29aa5a5ac9aa9bf8a4cd4af2e54c5dbc90d8b48",
+      "size": 5688892
+    },
+    "pins/48-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\48-10-mode1\\sim.log",
+      "sha256": "ff9e3caff4f999c72d7f8df2c451eb3930324306bf813287af9cdd5337c0c8fa",
+      "size": 229
+    },
+    "pins/48-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\48-10-mode1\\compile.log",
+      "sha256": "dc1a0418e409f6236d27390d2d26d3425278288aaf1c24bd41ce61a12aa71fec",
+      "size": 24066
+    },
+    "pins/50-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\50-8-mode0\\waves.vcd.gz",
+      "sha256": "41d172d1b38de4e4377adbd31a923b8098b800d802c87d7c30db96265d57a5a2",
+      "size": 2010591
+    },
+    "pins/50-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\50-8-mode0\\decoded.json",
+      "sha256": "d54dfb123ab93ec9a5fe2ef15d2cd71fc1fd089755bef48fc60f660a5cfd7e7c",
+      "size": 2898318
+    },
+    "pins/50-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\50-8-mode0\\sim.log",
+      "sha256": "70ea93a9504aec637baf2ac95551d20106fe3d2f00ecb161ef17d9a0f31ad4df",
+      "size": 229
+    },
+    "pins/50-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\50-8-mode0\\compile.log",
+      "sha256": "dc1a0418e409f6236d27390d2d26d3425278288aaf1c24bd41ce61a12aa71fec",
+      "size": 24066
+    },
+    "pins/50-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\50-8-mode1\\waves.vcd.gz",
+      "sha256": "e35f9ad946c819b4cccc23c827680e9303d717d1a5f23b39f18af2197ca5683e",
+      "size": 3336031
+    },
+    "pins/50-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\50-8-mode1\\decoded.json",
+      "sha256": "ebf71442c6b8f2538d1ef8835ce9a805ff2bcd0c9bde76c09884d3e30104b108",
+      "size": 5688488
+    },
+    "pins/50-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\50-8-mode1\\sim.log",
+      "sha256": "30f926317eefec3a936cb512d9f85f60643e98bc63f7caabe28cb450d18e97cf",
+      "size": 230
+    },
+    "pins/50-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\50-8-mode1\\compile.log",
+      "sha256": "dc1a0418e409f6236d27390d2d26d3425278288aaf1c24bd41ce61a12aa71fec",
+      "size": 24066
+    },
+    "pins/50-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\50-10-mode0\\waves.vcd.gz",
+      "sha256": "5e1eda676fcc7431e8b8c7eaddff57489ea11e4d63d2a2f0cf2836c05c7caee0",
+      "size": 1683626
+    },
+    "pins/50-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\50-10-mode0\\decoded.json",
+      "sha256": "be25ace5dc7d4dda1be40bfba0ff10a419ebf7378c53f984894ca82c9e3e3d9e",
+      "size": 2898619
+    },
+    "pins/50-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\50-10-mode0\\sim.log",
+      "sha256": "fa34dddadcde9903a55609e76ebb9537f0b3881803d513db91249f81d6b01691",
+      "size": 229
+    },
+    "pins/50-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\50-10-mode0\\compile.log",
+      "sha256": "dc1a0418e409f6236d27390d2d26d3425278288aaf1c24bd41ce61a12aa71fec",
+      "size": 24066
+    },
+    "pins/50-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\50-10-mode1\\waves.vcd.gz",
+      "sha256": "b1c7753ea534430362f045a84e0b717348aadd8c97ae1feb5ff9040e47233f27",
+      "size": 2733665
+    },
+    "pins/50-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\50-10-mode1\\decoded.json",
+      "sha256": "bee01361070e814d06bc437890dc66ee983a43e28982434052822164cd5d6fc6",
+      "size": 5688749
+    },
+    "pins/50-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\50-10-mode1\\sim.log",
+      "sha256": "72ca810380c79196f3d1e77433766383653ff8a4a063ec0d032a041e5456cd49",
+      "size": 230
+    },
+    "pins/50-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\pins\\50-10-mode1\\compile.log",
+      "sha256": "dc1a0418e409f6236d27390d2d26d3425278288aaf1c24bd41ce61a12aa71fec",
+      "size": 24066
+    },
+    "mister-48/5CSEBA6U23I7/fit.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\mister-48\\5CSEBA6U23I7\\fit.log",
+      "sha256": "24ff79482747b0950ceca93749e13e0e625eb3cf4da01d1510992dfe903b5153",
+      "size": 5738
+    },
+    "mister-48/5CSEBA6U23I7/timing.log": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\mister-48\\5CSEBA6U23I7\\timing.log",
+      "sha256": "ad1597e55e2888e2f057a87737cef6994b0137fd32ba329d063f0244bdec279a",
+      "size": 4231
+    },
+    "mister-48/5CSEBA6U23I7/slow-setup.rpt": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\mister-48\\5CSEBA6U23I7\\slow-setup.rpt",
+      "sha256": "63a377872f59e7989825e53f784b598aa4ed8555472c462123c452e00d579b9d",
+      "size": 99927
+    },
+    "mister-48/5CSEBA6U23I7/slow-hold.rpt": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\mister-48\\5CSEBA6U23I7\\slow-hold.rpt",
+      "sha256": "6d31f458c0a4d663f139f91797909041c030c9d79b1ce4a6fd98e2085d4bf864",
+      "size": 56472
+    },
+    "mister-48/5CSEBA6U23I7/fast-setup.rpt": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\mister-48\\5CSEBA6U23I7\\fast-setup.rpt",
+      "sha256": "161b0b0e60fe18492abb8752137388ab3b5cefb9d9a7cee935519e188478ac2d",
+      "size": 97878
+    },
+    "mister-48/5CSEBA6U23I7/fast-hold.rpt": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\mister-48\\5CSEBA6U23I7\\fast-hold.rpt",
+      "sha256": "8b2c729a7fe8a51469a2b4e30f205864f68db40021eb480e05f2b909cda64361",
+      "size": 59761
+    },
+    "mister-48/5CSEBA6U23I7/probe-input.qsf": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\mister-48\\5CSEBA6U23I7\\probe-input.qsf",
+      "sha256": "371ffbba673c53cda0f3cd7a35f197c612fa1d3ee76577b54ee15609b2833834",
+      "size": 10329
+    },
+    "mister-48/5CSEBA6U23I7/probe.sdc": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\mister-48\\5CSEBA6U23I7\\probe.sdc",
+      "sha256": "77e3093d5d7881c6c296c58cb02a49c0abb5fe7400a366ab9751bf9d20a7be50",
+      "size": 91
+    },
+    "mister-48/5CSEBA6U23I7/reports/probe.fit.rpt": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\mister-48\\5CSEBA6U23I7\\reports\\probe.fit.rpt",
+      "sha256": "57fa76c9ca29f8043e2caa3f34756957497833f6c5be354a0ea4ba29546a5048",
+      "size": 508843
+    },
+    "mister-48/5CSEBA6U23I7/reports/probe.fit.summary": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\mister-48\\5CSEBA6U23I7\\reports\\probe.fit.summary",
+      "sha256": "cf48e0a61c329e19c9a9eb326cdae913841ac9579ef22e0a2c4008ed8cf68ba6",
+      "size": 702
+    }
+  }
+}

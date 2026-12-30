@@ -1,0 +1,69 @@
+{
+  "schema": "palim8087-pcs86-f2xm1-pc64-narrow-package-v1",
+  "passed": true,
+  "native_execution": false,
+  "suite_id": "18D2CF180F888AD8",
+  "previous_suite_id": "35943819529EFFDD",
+  "preserved_modules": 117,
+  "old_rows": 48301,
+  "total_rows": 48373,
+  "added_modules": {
+    "F2V00": 72
+  },
+  "previous_cases_preserved": true,
+  "previous_COMs_change_only_embedded_suite_id": true,
+  "P87BCD_unchanged": true,
+  "deterministic_zip": true,
+  "archive_crc_passed": true,
+  "manifest_sha256": "06d0c8e73f9bea0c159523f22f0c5bc56c0c3cc98903e52030f6cd05e06cee79",
+  "previous_manifest_sha256": "297d1717d3241c2c0a41d5d8af779fed661d2ade3ca2050861c9fe02c87d9a85",
+  "runner_sha256": "7a0631d25101d89c576f861f441d565d4b83d07bfa0be2254fe70c1efd82e42f",
+  "synthetic_collection_bytes": 12115050,
+  "software_rehearsal": {
+    "cases": 934,
+    "new_cases": 72,
+    "c1_counts": {
+      "0": {
+        "cases": 24,
+        "outgoing_zero": 16
+      },
+      "1": {
+        "cases": 12,
+        "outgoing_zero": 12
+      },
+      "2": {
+        "cases": 24,
+        "outgoing_zero": 10
+      },
+      "3": {
+        "cases": 12,
+        "outgoing_zero": 12
+      }
+    },
+    "bounded_word_agrees": 34,
+    "sha256": "3c301a3e310193346d7efa3c122fb44965cb3e04c9bf61b756629e5c2546dcdb"
+  },
+  "analyzers": {
+    "f2xm1_rows": 2269,
+    "numeric_rows": 6384,
+    "f2xm1_sha256": "9aee1463f04a58d52be7032fc0767bdce0dfb1c0610f9c8019376d64e6200f78",
+    "numeric_sha256": "d7c9b7b6a03ae5355f29f33e09c22e92ddfc8d229ed3e9309794631b1aa8a023"
+  },
+  "archives": {
+    "P87DOS.zip": "52884647a42454a4f9977acb826dcea09ac386b629a8749f8cf42f3055b21d33",
+    "DISCO1.zip": "6c49ff43222fbb65b99a65d55bffb6450ec420c9700ceb58176f65b8c03248e9",
+    "DISCO2.zip": "f710c7666eb0728a1ba9eab4936b5a8d7c0a0d548771e3664de292c42fbb0b2a",
+    "DISCO3.zip": "e7cb69c9961396cdeb21bdb7590ce99afdd4236240ea77526eb287f1af9a7802",
+    "DISCO4.zip": "28013a913d64986cc51da207da749dae9dcd9a2b35fb74a2adc3a7bb5fdf39df",
+    "DISCO5.zip": "7bdf26991d2bdfcaacda560403774c89b68e9b5e099af2ae76710e14844b62c5"
+  },
+  "export": "<builds>\\palim8087-f2xm1-tight-bound-20261118\\build\\PCS86-20261118-18D2CF180F888AD8",
+  "source_git_lf_sha256": {
+    "verification/probe_suite_cases.py": "3fd6e7ee47f557e87ccb4a8c80a2e584fa42d8be108a6f2c584bc0b103757e43",
+    "tools/analyze_f2xm1_campaign.py": "accbfacc2f4bc1bb422c7ac771b5ada9f6680ac261463684efd406874ee73592",
+    "tools/rehearse_f2xm1_dos_controls.py": "a95d5364d410846ca38ba9754f81f512a4fe0adfa280fc3f1688cc1e29964646",
+    "tools/build_8087_suite.py": "9a9381a25fd122d2fb21e957e3a1b98104fa2ec8b31c5cb0636d831fc30c682c",
+    "tools/package_8087_media.py": "7977c7643c4dab79b2c759ac37a3e68111e29d5c7cde13c43c866f38de8cb626",
+    "tools/check_8087_suite.py": "1a9f336ec22084807d44849316eb446a834dd4c0b1a01f1e3e109d518b699f5a"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schema": "palim8087-context-validation-v1",
+  "sources_sha256": {
+    "rtl/palim8087_context_transfer.sv": "a20d2026fcf63e06380944917014c949193c4912ce57eb5fe06b93dafca5efd6",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "sim/context_transfer_tb.sv": "d34837f49b2415d50f79d0d45f24f3bae70ac87eb1d7d0107c6403dbe97d2bf8",
+    "sim/environment_codec_tb.sv": "e1db43380f2441b66c1a7688b8f002ff62b313abf4e4925ce3fbf5792622bfba",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "sim/context_publish_tb.sv": "0f06e3557506d53982806528b707ea51d5bbade521d4d699168cfb3b211f88fe",
+    "rtl/palim8087_context_slice.sv": "9f503ecbe4334a06930f68607462695c52c7c2fd39345ff58533d1cd6691b3d3",
+    "sim/context_slice_tb.sv": "beb6929074a4495b32d6d29b22ad741dcb08c36c9efec1e8e17dddf422b0441b",
+    "verification/context_reference.py": "98ee1784535289fb5585c021bfe615c76729604d993198a045c43f486ee6b8a2",
+    "tools/check_context.py": "b0a067f19fe72f966c0b1fcbee3f425e581e3ed5b89326886efa1e5f9d8ffd84",
+    "docs/context-transfer.md": "440ea3c2b4378c57f1118b743c2a8eded2a37195a83561fe37db75094d26055d",
+    "docs/sources.json": "75795b0f324155202097b8bc36fd96b47648e29dac6e2f71c4390fdbcb54ccc4"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "vectors_sha256": {
+    "context.hex": "cf8c71096421aeff278d71dcf3f3e76f84953dee7487f2cc896b1c6d2edebe0c",
+    "physical.hex": "5c150e382b106a04681b87fd5a082b1b8ea96b8bf9380cac8ec501a5dde875b1",
+    "codec.hex": "8cb33a4075629a1b127a82019f7a4497b5e14b21192bc2c6e117a96568eac2c7"
+  },
+  "context_cases": 256,
+  "codec_cases": 4210,
+  "steps": [
+    {
+      "name": "version",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-V"
+      ],
+      "exit_code": 0,
+      "log_sha256": "bf20b19345b419d2dcc3c25cbc90486443fc65bd78046ef96c95532d5d98e8a5"
+    },
+    {
+      "name": "environment_codec-compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "environment_codec_tb",
+        "-o",
+        "<repo>\\build\\pending-final-20261029-context\\environment_codec.vvp",
+        "<repo>\\rtl\\palim8087_environment_codec.sv",
+        "<repo>\\sim\\environment_codec_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "environment_codec-simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\pending-final-20261029-context\\environment_codec.vvp",
+        "+vectors=<repo>\\build\\pending-final-20261029-context\\codec.hex"
+      ],
+      "exit_code": 0,
+      "log_sha256": "8a9a97361f4dd2e82149fa2a41012bb043fc1bd86f47aff7071c8ae3d2d5d409",
+      "checks": 8420
+    },
+    {
+      "name": "context_transfer-compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "context_transfer_tb",
+        "-o",
+        "<repo>\\build\\pending-final-20261029-context\\context_transfer.vvp",
+        "<repo>\\rtl\\palim8087_context_transfer.sv",
+        "<repo>\\rtl\\palim8087_serial_register_file.sv",
+        "<repo>\\sim\\context_transfer_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "context_transfer-simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\pending-final-20261029-context\\context_transfer.vvp",
+        "+vectors=<repo>\\build\\pending-final-20261029-context\\context.hex",
+        "+physical=<repo>\\build\\pending-final-20261029-context\\physical.hex"
+      ],
+      "exit_code": 0,
+      "log_sha256": "60ffe1dd34db611aac6e6e8740cd26ca8cef57a059cdc46bdc4e67fcaae19dae",
+      "checks": 369853
+    },
+    {
+      "name": "context_publish-compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "context_publish_tb",
+        "-o",
+        "<repo>\\build\\pending-final-20261029-context\\context_publish.vvp",
+        "<repo>\\rtl\\palim8087_serial_control_slice.sv",
+        "<repo>\\rtl\\palim8087_serial_register_file.sv",
+        "<repo>\\rtl\\palim8087_control_state.sv",
+        "<repo>\\rtl\\palim8087_control_decode.sv",
+        "<repo>\\sim\\context_publish_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "context_publish-simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\pending-final-20261029-context\\context_publish.vvp"
+      ],
+      "exit_code": 0,
+      "log_sha256": "4a6d829b3e4b50cbc7191cb00f2b2529cd5ea71c14eac9c2ada2a9e4108ca630",
+      "checks": 3125800
+    },
+    {
+      "name": "context_slice-compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "context_slice_tb",
+        "-o",
+        "<repo>\\build\\pending-final-20261029-context\\context_slice.vvp",
+        "<repo>\\rtl\\palim8087_context_slice.sv",
+        "<repo>\\rtl\\palim8087_context_transfer.sv",
+        "<repo>\\rtl\\palim8087_environment_codec.sv",
+        "<repo>\\rtl\\palim8087_serial_control_slice.sv",
+        "<repo>\\rtl\\palim8087_serial_register_file.sv",
+        "<repo>\\rtl\\palim8087_control_state.sv",
+        "<repo>\\rtl\\palim8087_control_decode.sv",
+        "<repo>\\sim\\context_slice_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "context_slice-simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\pending-final-20261029-context\\context_slice.vvp",
+        "+vectors=<repo>\\build\\pending-final-20261029-context\\context.hex",
+        "+physical=<repo>\\build\\pending-final-20261029-context\\physical.hex"
+      ],
+      "exit_code": 0,
+      "log_sha256": "fc1fc2d90726dac95e1d3a682e3e9b6888c537442c06529844fc5b332f309838",
+      "checks": 165802
+    }
+  ],
+  "passed": true,
+  "original_8087_hardware_vectors": false,
+  "instruction_integration": false,
+  "synthesized": false,
+  "timing_qualified": false,
+  "board_tested": false,
+  "checks": 3669875
+}

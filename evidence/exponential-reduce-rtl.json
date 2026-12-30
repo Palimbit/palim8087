@@ -1,0 +1,144 @@
+{
+  "schema": "palim8087-exponential-reduction-laboratory-v1",
+  "passed": true,
+  "vectors": 2983,
+  "observed_input_coupling_vectors": 167,
+  "observations_sha256": "fb944d2d34d7487e81829c2b39e0e2ee9c49bbd269c1ad2b902471974b266a1a",
+  "RTL_checks": 75436,
+  "maximum_enabled_service_edges": 16,
+  "INIT_points": 17,
+  "detected_faults": {
+    "inclusive-equality": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\exponential-reduce-final-20261031\\inclusive-equality.vvp",
+        "+vectors=<repo>\\build\\exponential-reduce-final-20261031\\vectors.hex",
+        "+count=2983"
+      ],
+      "exit_code": 1,
+      "log_sha256": "b2187e88122e426193d35ce986a883e376d7f0926c87169c4098713d843f3962"
+    },
+    "lost-scale-step": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\exponential-reduce-final-20261031\\lost-scale-step.vvp",
+        "+vectors=<repo>\\build\\exponential-reduce-final-20261031\\vectors.hex",
+        "+count=2983"
+      ],
+      "exit_code": 1,
+      "log_sha256": "430cad233f9c1ee0029227e3f5232ed69e1407417f01c138603b87bee996c76d"
+    },
+    "wrong-decision-index": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\exponential-reduce-final-20261031\\wrong-decision-index.vvp",
+        "+vectors=<repo>\\build\\exponential-reduce-final-20261031\\vectors.hex",
+        "+count=2983"
+      ],
+      "exit_code": 1,
+      "log_sha256": "34d1250814c1e1b25b63f3ab89c017c55b97b81ff26368e43d652423a2c7bced"
+    },
+    "floor-instead-of-ceil": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\exponential-reduce-final-20261031\\floor-instead-of-ceil.vvp",
+        "+vectors=<repo>\\build\\exponential-reduce-final-20261031\\vectors.hex",
+        "+count=2983"
+      ],
+      "exit_code": 1,
+      "log_sha256": "341ea2cd7beb533edf338274efb7ba2f9f6069d9accab88b70189d543c1db7da"
+    },
+    "paused-progress": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\exponential-reduce-final-20261031\\paused-progress.vvp",
+        "+vectors=<repo>\\build\\exponential-reduce-final-20261031\\vectors.hex",
+        "+count=2983"
+      ],
+      "exit_code": 1,
+      "log_sha256": "c972460af66aa85a8bb57b15ac059cd660f92f66ef8d2349f97a6c00707cfdec"
+    },
+    "uncanceled-active": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\exponential-reduce-final-20261031\\uncanceled-active.vvp",
+        "+vectors=<repo>\\build\\exponential-reduce-final-20261031\\vectors.hex",
+        "+count=2983"
+      ],
+      "exit_code": 1,
+      "log_sha256": "2d24015d4728d1177f3ce164b44c6dc71728d7e629ce5966fbcbe2fc1ad07171"
+    },
+    "ignore-first-index": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\exponential-reduce-final-20261031\\ignore-first-index.vvp",
+        "+vectors=<repo>\\build\\exponential-reduce-final-20261031\\vectors.hex",
+        "+count=2983"
+      ],
+      "exit_code": 1,
+      "log_sha256": "dea1201690912441d0bb44ccb89628c94a3551d716dd08c0e3e3ee44fcd54139"
+    }
+  },
+  "steps": {
+    "lint": {
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_exponential_reduce",
+        "<repo>\\build\\exponential-reduce-final-20261031\\source\\rtl\\experimental\\palim8087_exponential_reduce.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b738645acee3f9db01e29f0f52a02148e83fc6cf91264ecef9e02e9dd95beea5"
+    },
+    "compile": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "exponential_reduce_tb",
+        "-o",
+        "<repo>\\build\\exponential-reduce-final-20261031\\test.vvp",
+        "<repo>\\build\\exponential-reduce-final-20261031\\source\\rtl\\experimental\\palim8087_exponential_reduce.sv",
+        "<repo>\\build\\exponential-reduce-final-20261031\\source\\sim\\exponential_reduce_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "simulate": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\exponential-reduce-final-20261031\\test.vvp",
+        "+vectors=<repo>\\build\\exponential-reduce-final-20261031\\vectors.hex",
+        "+count=2983"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ccca6b21265f0c534bec6dccbe9f09daa3a1330cf53d25a3522216848657501b"
+    }
+  },
+  "source_git_lf_sha256": {
+    "rtl/experimental/palim8087_exponential_reduce.sv": "1d0b606652e2a88ec2c2d61924eb7bd8dc4550e5b247d2084b71ef31c6cdebfc",
+    "sim/exponential_reduce_tb.sv": "3c86ff73770ec9fc5f5d0d2ce46984d4fe7d15c879bdf1338d6eb037a4cb57c8",
+    "verification/exponential_reduce_reference.py": "194a55c07345b21f459716de5bf81574ffc3682352e7524f9bd0cf3e77be9942",
+    "verification/f2xm1_reconstruction_reference.py": "cf6e51617c5b7b9aaa6d33e8b1f4f0f01f5c3b556609394d73261aca8ddcfc9d",
+    "verification/f2xm1_tiny_interval_reference.py": "75647bed6d73c75a4436460e45134c397868bb5b4af134057b5c993728996197",
+    "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+    "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "tools/check_exponential_reduce.py": "73b5f161a3aacf9a59e2ef35e3cb2d8fbabdf558468abb05d3b1613ba0fa875d"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09",
+    "verilator_bin.exe": "8987e8fbc4c0e884e4df18bc716c4bfced2973f84ff124ba63f1a747e8191c10"
+  },
+  "fixture_sha256": "4086d7445a96d37e9f594327b1dac71ff000be648e48524f7b5247808dce2b43",
+  "native_capture": false,
+  "instruction_F2XM1_enabled": false,
+  "original_constants_or_controls_qualified": false,
+  "original_instruction_timing": false,
+  "qualification": "Exact own normalized-word reducer with rational oracle and mathematically generated ceil67 log factors. It does not qualify a numerical F2XM1 seed, reconstruction, native comparison policy or physical ROM."
+}

@@ -1,0 +1,1813 @@
+{
+  "schema": "palim8087-fpatan-reduced-underflow-20261208-v1",
+  "date": "2026-12-08",
+  "base": "864a7ba4c45e03fa9a55f88173c882374d8e8e60",
+  "branch": "research/fpatan-pc64-general-20261206",
+  "passed": true,
+  "profile": "EXPERIMENTAL_FPATAN_REDUCED_UNDERFLOW",
+  "default_enabled": false,
+  "domain": {
+    "precision_bits": [
+      24,
+      53
+    ],
+    "normal_positive_operands": true,
+    "raw_gap": "d>16382 or d=16382 B<A",
+    "masked": true,
+    "unmasked": true
+  },
+  "rtl": {
+    "rows": 13808,
+    "counts": {
+      "scout": 6176,
+      "holdout": 7424,
+      "seeded": 208
+    },
+    "unit_checks": 1588957,
+    "tests": [
+      {
+        "name": "unit-u",
+        "cases": 13808,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1588957,
+        "log_sha256": "6c915888438af27063d60683111c590ae1fdd0b56cdae3bf4eb841ee0faafc2c"
+      },
+      {
+        "name": "seq-u",
+        "cases": 13808,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 4911178,
+        "log_sha256": "b78b5ce0f9830efc86dc7c3e6843d8e91d5f64d66660d8fd97dc894842f8e38a"
+      },
+      {
+        "name": "seq-u-c1-off",
+        "cases": 13808,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 4911178,
+        "log_sha256": "b78b5ce0f9830efc86dc7c3e6843d8e91d5f64d66660d8fd97dc894842f8e38a"
+      },
+      {
+        "name": "seq-normal-boundary",
+        "cases": 448,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 135464,
+        "log_sha256": "570b9cbd0411ad610df44b15eed57dfe2e407faafca33ac0934c924c2c9e463d"
+      },
+      {
+        "name": "seq-prior-primary",
+        "cases": 4726,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1868336,
+        "log_sha256": "7264c000240a0971cdf93ddd00345c9d0d5bd403df8a325e236fff07fd41366e"
+      },
+      {
+        "name": "seq-prior-compat",
+        "cases": 13985,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 7661763,
+        "log_sha256": "b5eb864aff3a6226bc1c62feb5acfa0c0569007d874635addffc28d505f16831"
+      },
+      {
+        "name": "seq-prior-rot-reduced",
+        "cases": 6800,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 4009536,
+        "log_sha256": "e104c5163da8a6f8e0ae9c4992734b46bf938713e85e2271596065efa7130bf7"
+      },
+      {
+        "name": "seq-prior-rot-pc64",
+        "cases": 9074,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 7910106,
+        "log_sha256": "9c6b796d8cf97969d6d9dde2cbe2d0179625bcf1be6c356b22460a81f55655f2"
+      },
+      {
+        "name": "seq-prior-common",
+        "cases": 9402,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 6356182,
+        "log_sha256": "68a9bc58209753e99a3d1c7405dd9fd84d9641de3fdd6967b42cb0c32065a07e"
+      },
+      {
+        "name": "unit-prior-direct",
+        "cases": 18711,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 3429155,
+        "log_sha256": "81b8a9e91850af745034fc7d61a4c13930ce621e6fadec494bd41f800c259d33"
+      },
+      {
+        "name": "unit-prior-vectoring",
+        "cases": 30107,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 8815028,
+        "log_sha256": "0792d5f55256b396771523db9d47509d051ad6ae56b115d2f09c9ca2a4955d91"
+      },
+      {
+        "name": "seq-mixed",
+        "cases": 2048,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1194796,
+        "log_sha256": "5bc2dfca813c6b2397c6005ad59c209080641393be743003941343d96430fbb8"
+      },
+      {
+        "name": "seq-fast-mixed",
+        "cases": 256,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 142104,
+        "log_sha256": "5929ab7f7e334aa79c1f3116092b5bf02b0379677c2b44e8c0f1724c503de679"
+      },
+      {
+        "name": "grid-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "aae295d42f869874286d8406d3d3155d9d105100d7dd10c7508c7515b21932de"
+      },
+      {
+        "name": "saturate-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "7ce5008e93cf5b651baeee9dfe98c87e0259dcfbf0e7b6e12ad18f9284e2d0c7"
+      },
+      {
+        "name": "sticky-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "7181c7847cdcfe66f479a255e1ea86ed08f9b32c4d386e7b55d1875b6604558d"
+      },
+      {
+        "name": "tie-even-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "dba1b2e63172597e1450c926e46e0f404723253c0b90ac51ef5e4918cb1139a4"
+      },
+      {
+        "name": "wrap-exp-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "f50bd5385df8e710c0a881c495446204886614327e8a20680bdeda683c42df13"
+      },
+      {
+        "name": "wrap-tail-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "aa06c49e0c5c618db286bdcbb54d9eb20d8ce0d317cd602fffeaa46fbc4b7279"
+      },
+      {
+        "name": "c1-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "804037950787a14dd6e00d64b7816e67f0d6611a3ac863088b6da800f64a7394"
+      },
+      {
+        "name": "disabled-pc24-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "6035e35e87f0f237ecf9ff15e1dd0a734ae8737fa62262ef9333059db196ecf8"
+      },
+      {
+        "name": "disabled-pc53-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "38be7625fae896527330f4afe5fe6956777795ccacc97868875687931cc4ac42"
+      },
+      {
+        "name": "pseudo-tag-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "c8ac3d3c1922f2fdb824571e3ee30210162fa653390ff4d2b50d0648e3731f1f"
+      },
+      {
+        "name": "zero-flags-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "014af2aa20c6122e3ea8932c318daa96c8d358ba169429217c278ac100418d0d"
+      }
+    ],
+    "normal_boundary": 448,
+    "unit_cancel": 7,
+    "sequencer_cancel": [
+      4,
+      3
+    ],
+    "latency": {
+      "pc0/um1/111": 64,
+      "pc0/um0/68": 3428,
+      "pc2/um0/68": 3436,
+      "pc2/um1/82": 72,
+      "pc0/um1/112": 232,
+      "pc2/um1/83": 240,
+      "pc0/um1/113": 260,
+      "pc2/um1/84": 240,
+      "pc0/um1/114": 248,
+      "pc2/um1/85": 240,
+      "pc0/um1/118": 72,
+      "pc2/um1/89": 72,
+      "pc0/um1/119": 228,
+      "pc2/um1/90": 232,
+      "pc0/um1/120": 72,
+      "pc2/um1/91": 72,
+      "pc0/um1/121": 72,
+      "pc2/um1/92": 72,
+      "pc0/um1/130": 72,
+      "pc2/um1/101": 72,
+      "pc0/um1/136": 1412,
+      "pc2/um1/118": 72,
+      "pc2/um1/119": 72,
+      "pc2/um1/120": 72,
+      "pc2/um1/121": 72,
+      "pc2/um1/129": 72,
+      "pc2/um1/136": 1060,
+      "pc0/um1/126": 152,
+      "pc0/um1/131": 140,
+      "pc0/um1/132": 124,
+      "pc0/um1/133": 116,
+      "pc0/um1/134": 112,
+      "pc0/um1/135": 92,
+      "pc2/um1/126": 156,
+      "pc2/um1/131": 140,
+      "pc2/um1/132": 128,
+      "pc2/um1/133": 116,
+      "pc2/um1/134": 104,
+      "pc2/um1/135": 100
+    },
+    "stale_d14_mutation": {
+      "passed": true,
+      "expected_failure": true,
+      "mutation": "allow stale fast-d14 path to add one fractional quotient bit to direct U",
+      "source_sha256": "2233ec7f06a47495e03cda04a6093824a04f8b47e01d3739d0e2493ae7859825",
+      "fixture_sha256": "c29348d29ac2f7d4d1aa6ef9e96ddc8df44197837b56109724cbac96148165b3",
+      "log_sha256": "c81f7ad1fcd998c9ff5a66bfae7eed646959d2c18644598497279987ab5547d2"
+    }
+  },
+  "regressions": {
+    "historical": 38510,
+    "new_admissions": 1100,
+    "new_since_prior": 136,
+    "historical_checks": 1766573,
+    "ordinary": 21285,
+    "ordinary_checks": 3471099,
+    "lint_steps": 72,
+    "active_lint": true
+  },
+  "pin": {
+    "scenarios": 2656,
+    "physical_bus_cycles": 184592,
+    "checks": 11929821,
+    "profiles": [
+      {
+        "service_mhz": 48,
+        "external_mhz": 8,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 166,
+        "checks": 603173,
+        "commands": 498,
+        "simulated_bus": {
+          "physical_cycles": 7802,
+          "leases": 166,
+          "clock_pairs_checked": 48214,
+          "requested_average_service_edges_per_CPU_clock": "6/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 5982,
+            "5": 1309,
+            "6": 267,
+            "7": 69,
+            "8": 6,
+            "9": 3
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 104
+          },
+          "return_after_T4_end_clocks": {
+            "1": 166
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 3799,
+          "terminal_READY_low_after_valid_sample": 1660
+        },
+        "detailed_bus_sha256": "d5b13dfe8903b6404a8e63034e10203c89463e8140bbd4d84b59ae862a695cce",
+        "compile_log_sha256": "24c18fcd5bbf52364c3319c7e19a2313003851985cb4601ece1576771b760b68",
+        "sim_log_sha256": "9bf0fe548a453d0157b075a9cd9bb606057e93b8ecf535747e0c98bb83ce1ee8",
+        "raw_wave_sha256": "6a3d132922eb0d4a55ae1961776d7ee434195311690c6be84793ef1d68521b17",
+        "wave_archive_sha256": "796d0a5d4e47d2e94b4fb701e3d711ffbfbe4f1b5442cf744ff79eb4fc66f6f8"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 8,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 166,
+        "checks": 1004379,
+        "commands": 498,
+        "simulated_bus": {
+          "physical_cycles": 15272,
+          "leases": 166,
+          "clock_pairs_checked": 80472,
+          "requested_average_service_edges_per_CPU_clock": "6/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 11821,
+            "5": 2593,
+            "6": 545,
+            "7": 126,
+            "8": 14,
+            "9": 5,
+            "10": 2
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 182
+          },
+          "return_after_T4_end_clocks": {
+            "1": 166
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7448,
+          "terminal_READY_low_after_valid_sample": 3275
+        },
+        "detailed_bus_sha256": "496365733d6f1ba7c7ee75132e13bf1e4724620929f7d7c3f41556b3a3414dec",
+        "compile_log_sha256": "24c18fcd5bbf52364c3319c7e19a2313003851985cb4601ece1576771b760b68",
+        "sim_log_sha256": "59448ae57b5e4b7b8fa3989fb68e8036df03e8ec9b5ccbd519a63e4ec619cdbe",
+        "raw_wave_sha256": "eae0827548902ba66bfbd6d17d6127fd2470166e9f71f25facb7004f7e33b232",
+        "wave_archive_sha256": "1fe46a051d24535dd39261febfe28b54ee139a5baf27e988c14512247d6a96fa"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 10,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 166,
+        "checks": 502839,
+        "commands": 498,
+        "simulated_bus": {
+          "physical_cycles": 7802,
+          "leases": 166,
+          "clock_pairs_checked": 49875,
+          "requested_average_service_edges_per_CPU_clock": "24/5",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 6006,
+            "5": 1276,
+            "6": 282,
+            "7": 60,
+            "8": 8,
+            "9": 3,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 207
+          },
+          "return_after_T4_end_clocks": {
+            "1": 166
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 3774,
+          "terminal_READY_low_after_valid_sample": 1660
+        },
+        "detailed_bus_sha256": "5448b0878b07531046158810a829bf76ff52c094f5386bccd8cdff996941e1bd",
+        "compile_log_sha256": "24c18fcd5bbf52364c3319c7e19a2313003851985cb4601ece1576771b760b68",
+        "sim_log_sha256": "42fd36c27b86477aaf86658c8cfe5a7bdd60e335ad328450a0111f9d4d88e6c0",
+        "raw_wave_sha256": "d0907d4a37c2d5971175572022b936a009a0ca5afb282940de477d9c2d1f52f3",
+        "wave_archive_sha256": "61ec4ed61317e22ec35fa1822ad67ae462060b5472caf36d2cddce42c1cfc312"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 10,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 166,
+        "checks": 827449,
+        "commands": 498,
+        "simulated_bus": {
+          "physical_cycles": 15272,
+          "leases": 166,
+          "clock_pairs_checked": 82220,
+          "requested_average_service_edges_per_CPU_clock": "24/5",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 11803,
+            "5": 2590,
+            "6": 567,
+            "7": 117,
+            "8": 24,
+            "9": 4,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 381
+          },
+          "return_after_T4_end_clocks": {
+            "1": 166
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7428,
+          "terminal_READY_low_after_valid_sample": 3248
+        },
+        "detailed_bus_sha256": "4c06d4e3686971cb052e7f298fb411fcaae31a15658dcadba8100da4bd8747f9",
+        "compile_log_sha256": "24c18fcd5bbf52364c3319c7e19a2313003851985cb4601ece1576771b760b68",
+        "sim_log_sha256": "5bad22a9258b70240e6332c7568beb28ceab2ed81b16fed38e6a0287f311469c",
+        "raw_wave_sha256": "a02547a9074418373f7811e66bca0cfcd0426b3c239819c3fd7cfa24e6847068",
+        "wave_archive_sha256": "cd4ddcfb8bd2570065e0a217eaf0584b0ebee99af4abda452ebea6d16850bbdc"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 8,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 166,
+        "checks": 622224,
+        "commands": 498,
+        "simulated_bus": {
+          "physical_cycles": 7802,
+          "leases": 166,
+          "clock_pairs_checked": 47799,
+          "requested_average_service_edges_per_CPU_clock": "25/4",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 5997,
+            "5": 1290,
+            "6": 277,
+            "7": 62,
+            "8": 9,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 68
+          },
+          "return_after_T4_end_clocks": {
+            "1": 166
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 3758,
+          "terminal_READY_low_after_valid_sample": 1655
+        },
+        "detailed_bus_sha256": "85bc0e8e2ffadb7481c108fc34c2fe6a6568821b8ffa6a00ca073284ba04b804",
+        "compile_log_sha256": "24c18fcd5bbf52364c3319c7e19a2313003851985cb4601ece1576771b760b68",
+        "sim_log_sha256": "8677becb8f0d397e37de5d90b1564af060d070166f4c5243addec3a882c66d2c",
+        "raw_wave_sha256": "039dd46b22ca9942911414006c96b9867c87db04a95008946f64f89ad2ef9a35",
+        "wave_archive_sha256": "501807d633ad901d1b227ccef983ba063d3a1a3029bebc9e00efe65465b4dab9"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 8,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 166,
+        "checks": 1037466,
+        "commands": 498,
+        "simulated_bus": {
+          "physical_cycles": 15272,
+          "leases": 166,
+          "clock_pairs_checked": 79891,
+          "requested_average_service_edges_per_CPU_clock": "25/4",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 11967,
+            "5": 2457,
+            "6": 556,
+            "7": 110,
+            "8": 13,
+            "9": 3
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 129
+          },
+          "return_after_T4_end_clocks": {
+            "1": 166
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7180,
+          "terminal_READY_low_after_valid_sample": 3324
+        },
+        "detailed_bus_sha256": "7883f7e33cdfb6719fb18f36885f41df17205de8716b0856257bd4b5edfcbaea",
+        "compile_log_sha256": "24c18fcd5bbf52364c3319c7e19a2313003851985cb4601ece1576771b760b68",
+        "sim_log_sha256": "9dc07cb9e64c5a5efebadb7b1586d2c4f4175a036e95fe5bfc5bbab7a544feb6",
+        "raw_wave_sha256": "2aa72ddd8321364e13a37a2b18bb17e50a7a6c0e7818a790646f39408402f5db",
+        "wave_archive_sha256": "55a13fb683c3705d60c5415bba747c8d68f44de8b8ec75630221cea35a6bc77f"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 10,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 166,
+        "checks": 518604,
+        "commands": 498,
+        "simulated_bus": {
+          "physical_cycles": 7802,
+          "leases": 166,
+          "clock_pairs_checked": 49456,
+          "requested_average_service_edges_per_CPU_clock": "5/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 5985,
+            "5": 1316,
+            "6": 276,
+            "7": 52,
+            "8": 5,
+            "9": 2
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 172
+          },
+          "return_after_T4_end_clocks": {
+            "1": 166
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 3725,
+          "terminal_READY_low_after_valid_sample": 1605
+        },
+        "detailed_bus_sha256": "2662367c2226c8c29251fedefcfca485f452c44b2d949bfe28a2792a3ef1b9dd",
+        "compile_log_sha256": "24c18fcd5bbf52364c3319c7e19a2313003851985cb4601ece1576771b760b68",
+        "sim_log_sha256": "04e05b019d9bceb91e9d9cfac5d30bf4f8cfcaf540c259ce6be53695b56bf9c0",
+        "raw_wave_sha256": "ef524a369f17e892009a5a13f3e19c67c3fa5ec1979e6ca1f71e011122dd568d",
+        "wave_archive_sha256": "00d160eabf13669e174296706a0c89d444583c2f64b4accad0ba5435af6a332c"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 10,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 166,
+        "checks": 855934,
+        "commands": 498,
+        "simulated_bus": {
+          "physical_cycles": 15272,
+          "leases": 166,
+          "clock_pairs_checked": 81778,
+          "requested_average_service_edges_per_CPU_clock": "5/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 11813,
+            "5": 2603,
+            "6": 565,
+            "7": 101,
+            "8": 19,
+            "9": 4,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 323
+          },
+          "return_after_T4_end_clocks": {
+            "1": 166
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7392,
+          "terminal_READY_low_after_valid_sample": 3258
+        },
+        "detailed_bus_sha256": "68e97434ac82e75f09ab57dd66212f7b359fa618dfd55e86192270ec8203eded",
+        "compile_log_sha256": "24c18fcd5bbf52364c3319c7e19a2313003851985cb4601ece1576771b760b68",
+        "sim_log_sha256": "c68db1c2b9ca45a479ca5cbc344f5e10f845fd66370b782daba387fe3dbb9cad",
+        "raw_wave_sha256": "840893fcab08eb22780dda44be9864d086b5d466e85e6f8bb0b70f498e056af8",
+        "wave_archive_sha256": "a92e8f7dd848452830799438dee529003e03ca12d5e9361bb2c1da696adff64e"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 8,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 166,
+        "checks": 601623,
+        "commands": 498,
+        "simulated_bus": {
+          "physical_cycles": 7802,
+          "leases": 166,
+          "clock_pairs_checked": 48080,
+          "requested_average_service_edges_per_CPU_clock": "6/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 5942,
+            "5": 1354,
+            "6": 260,
+            "7": 68,
+            "8": 9,
+            "9": 2,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 100
+          },
+          "return_after_T4_end_clocks": {
+            "1": 166
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 3785,
+          "terminal_READY_low_after_valid_sample": 1666
+        },
+        "detailed_bus_sha256": "6e24b4942497d10f7bce002e800e719879ff25b0ce9b12c0a486bb01a393660f",
+        "compile_log_sha256": "7e846fcbc29f1f494d3bfcc96dc2026e3adcad9fc2e70664158f608c84160b6a",
+        "sim_log_sha256": "9a35f00b4122c283e7bb939cd539aaafb2e8af1d9efe8570326f1d0b3b85bbcd",
+        "raw_wave_sha256": "f98d584210a717fb5662b3284b2e77ca7b3f1934debf49599a244c8e07bec215",
+        "wave_archive_sha256": "5d50311e518f29613af2df43863f503dd7e0122772f037beafb35f63ab9f3a7d"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 8,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 166,
+        "checks": 1003201,
+        "commands": 498,
+        "simulated_bus": {
+          "physical_cycles": 15272,
+          "leases": 166,
+          "clock_pairs_checked": 80369,
+          "requested_average_service_edges_per_CPU_clock": "6/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 11802,
+            "5": 2598,
+            "6": 556,
+            "7": 129,
+            "8": 14,
+            "9": 5,
+            "10": 2
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 175
+          },
+          "return_after_T4_end_clocks": {
+            "1": 166
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7491,
+          "terminal_READY_low_after_valid_sample": 3229
+        },
+        "detailed_bus_sha256": "3196c6052967ec665b8f4bc17a9893ade1fe8b0905f0cb984690641fd4eacf33",
+        "compile_log_sha256": "7e846fcbc29f1f494d3bfcc96dc2026e3adcad9fc2e70664158f608c84160b6a",
+        "sim_log_sha256": "baddd43b7d1cc9b43d0e8f2d4017bb4ac5044dc3aeb295e98ffbc1a6ab318c2f",
+        "raw_wave_sha256": "df22a04bbfb57faa7203162ece7e39cc4c8f2de20dfdd9cba62ab30161bff840",
+        "wave_archive_sha256": "5da38b5478da6e910ccd57b5a8668dcdb56a412b8be456922688f80b9d9d27bf"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 10,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 166,
+        "checks": 501151,
+        "commands": 498,
+        "simulated_bus": {
+          "physical_cycles": 7802,
+          "leases": 166,
+          "clock_pairs_checked": 49697,
+          "requested_average_service_edges_per_CPU_clock": "24/5",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 5996,
+            "5": 1253,
+            "6": 309,
+            "7": 62,
+            "8": 12,
+            "9": 3,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 193
+          },
+          "return_after_T4_end_clocks": {
+            "1": 166
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 3805,
+          "terminal_READY_low_after_valid_sample": 1683
+        },
+        "detailed_bus_sha256": "d5f3386dafdc32272ce3634ea46e2271fb89495d8adf788cb510e5d0a5a19369",
+        "compile_log_sha256": "7e846fcbc29f1f494d3bfcc96dc2026e3adcad9fc2e70664158f608c84160b6a",
+        "sim_log_sha256": "950d444ccf5e698ecb419ef611ea8f850eb86ea3d84214369bdc774c1b218d9d",
+        "raw_wave_sha256": "cbefa27fa5ec350cfc2a284239aabe7aee0491b8d5187792fad5cc051f0c77b9",
+        "wave_archive_sha256": "e940e919178f54c2bddfc8c3df4f3257b03418424f9266fbd57548982079961c"
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 10,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 166,
+        "checks": 825149,
+        "commands": 498,
+        "simulated_bus": {
+          "physical_cycles": 15272,
+          "leases": 166,
+          "clock_pairs_checked": 81975,
+          "requested_average_service_edges_per_CPU_clock": "24/5",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 11820,
+            "5": 2588,
+            "6": 553,
+            "7": 119,
+            "8": 21,
+            "9": 3,
+            "10": 2
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 379
+          },
+          "return_after_T4_end_clocks": {
+            "1": 166
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7401,
+          "terminal_READY_low_after_valid_sample": 3238
+        },
+        "detailed_bus_sha256": "28f9355243a3c5e9b7b1e857c64f31f98ba3b87ca1cbefb0c10c015062469a71",
+        "compile_log_sha256": "7e846fcbc29f1f494d3bfcc96dc2026e3adcad9fc2e70664158f608c84160b6a",
+        "sim_log_sha256": "4cb7e4474ecce50b86622f18a4849992fb0b3d30268723540f49d98edc8eff09",
+        "raw_wave_sha256": "2a9802027fe7fcb040870751a1b7b7c5e4ea6faea843627b44012bbed0f7767d",
+        "wave_archive_sha256": "8ce303cc832d6126aba71e6973d4c5f561495489a56b1190ee6f507212c449cf"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 8,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 166,
+        "checks": 619754,
+        "commands": 498,
+        "simulated_bus": {
+          "physical_cycles": 7802,
+          "leases": 166,
+          "clock_pairs_checked": 47602,
+          "requested_average_service_edges_per_CPU_clock": "25/4",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 6040,
+            "5": 1235,
+            "6": 281,
+            "7": 69,
+            "8": 8,
+            "9": 2,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 62
+          },
+          "return_after_T4_end_clocks": {
+            "1": 166
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 3784,
+          "terminal_READY_low_after_valid_sample": 1680
+        },
+        "detailed_bus_sha256": "961c308e5facd8149dd297c1b5af309c5c849e17e0d81ebd403cc50c48898c95",
+        "compile_log_sha256": "7e846fcbc29f1f494d3bfcc96dc2026e3adcad9fc2e70664158f608c84160b6a",
+        "sim_log_sha256": "bb006a3a3283ee9fcd3743368f2edf1f301b4f3dfa94719cbacd59d437d17993",
+        "raw_wave_sha256": "f03d7426c868e2911cfa7298fdc7fceb54d445f66c7b22acbf8d03cb15a38ee6",
+        "wave_archive_sha256": "43636928518f381ae49233e1736fe518f4d6c448cb4808574a993c02539345ae"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 8,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 166,
+        "checks": 1036237,
+        "commands": 498,
+        "simulated_bus": {
+          "physical_cycles": 15272,
+          "leases": 166,
+          "clock_pairs_checked": 79791,
+          "requested_average_service_edges_per_CPU_clock": "25/4",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 11915,
+            "5": 2488,
+            "6": 568,
+            "7": 119,
+            "8": 13,
+            "9": 3
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 129
+          },
+          "return_after_T4_end_clocks": {
+            "1": 166
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7247,
+          "terminal_READY_low_after_valid_sample": 3265
+        },
+        "detailed_bus_sha256": "1878fd4658f267bbf75878722439ef26b49edf04b217b8b36c092b6217fec4cd",
+        "compile_log_sha256": "7e846fcbc29f1f494d3bfcc96dc2026e3adcad9fc2e70664158f608c84160b6a",
+        "sim_log_sha256": "969648e1357a72ebba1faf7334ca55d168491d4ed65b61e1bf800e7b232892fc",
+        "raw_wave_sha256": "8d05b2720b65ce087fe5b6d9e22aa6817923274937ce569005e9111417b53c2a",
+        "wave_archive_sha256": "0089be2cbac21d4b4016c2119964e215da1f06f823dbe4f25b34e7ae4f045d68"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 10,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 166,
+        "checks": 517069,
+        "commands": 498,
+        "simulated_bus": {
+          "physical_cycles": 7802,
+          "leases": 166,
+          "clock_pairs_checked": 49300,
+          "requested_average_service_edges_per_CPU_clock": "5/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 5975,
+            "5": 1300,
+            "6": 299,
+            "7": 49,
+            "8": 12,
+            "9": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 165
+          },
+          "return_after_T4_end_clocks": {
+            "1": 166
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 3756,
+          "terminal_READY_low_after_valid_sample": 1666
+        },
+        "detailed_bus_sha256": "961e884683491731f7f20378bc8b1361b5214c199ee90e029ea0bd8d71428011",
+        "compile_log_sha256": "7e846fcbc29f1f494d3bfcc96dc2026e3adcad9fc2e70664158f608c84160b6a",
+        "sim_log_sha256": "ad168659a6c94c495df24a634469cf9db936c2ff3f057dc9e766ebc8df83580c",
+        "raw_wave_sha256": "cae30571bdfb9125916d7761fb15ed266a9fc0385d5d96b9035fd5d19ac93ed1",
+        "wave_archive_sha256": "e4dfcf016d0783f640eeb1f72ef51526b21722886af74b505d5b51435e5eb425"
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 10,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 166,
+        "checks": 853569,
+        "commands": 498,
+        "simulated_bus": {
+          "physical_cycles": 15272,
+          "leases": 166,
+          "clock_pairs_checked": 81539,
+          "requested_average_service_edges_per_CPU_clock": "5/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 11798,
+            "5": 2628,
+            "6": 563,
+            "7": 96,
+            "8": 17,
+            "9": 3,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 325
+          },
+          "return_after_T4_end_clocks": {
+            "1": 166
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 7353,
+          "terminal_READY_low_after_valid_sample": 3257
+        },
+        "detailed_bus_sha256": "918812890b2fac946ffa9706f1b807434240b18e94b505f80f3cc3f0c128f77f",
+        "compile_log_sha256": "7e846fcbc29f1f494d3bfcc96dc2026e3adcad9fc2e70664158f608c84160b6a",
+        "sim_log_sha256": "15944c9230698b279fb2c50adef9c5547fd45c7501accf7db7f6ecc1a6533be8",
+        "raw_wave_sha256": "f0677dc22e99e433c24fbde428317ce3c48c9956fe16ad3861756239e1cf4ded",
+        "wave_archive_sha256": "1f36a008d6aa8d56554ef6cbe72d13dda60abc590d7aafb978f93dcfe6532002"
+      }
+    ]
+  },
+  "fit": {
+    "device": "5CSEBA6U23I7",
+    "service_mhz": 48,
+    "external_targets_mhz": [
+      8,
+      10
+    ],
+    "metrics": {
+      "Total registers": 10364,
+      "Total block memory bits": 1664,
+      "Logic utilization (in ALMs)": 19847,
+      "M10K blocks": 2
+    },
+    "slack_ns": {
+      "slow_setup": 1.74,
+      "slow_hold": 0.254,
+      "fast_setup": 12.159,
+      "fast_hold": 0.119
+    },
+    "internal_timing_passed": true,
+    "prior_ALM": 19431,
+    "delta_ALM": 416,
+    "delta_registers": 16,
+    "includes_machine_core": false,
+    "includes_CPU": false,
+    "legacy_PC53_fixed": false
+  },
+  "zero_next_phase": {
+    "initial_failed": 432,
+    "initial_scout": 384,
+    "initial_holdout": 1824,
+    "revised_counts": {
+      "fresh": 432,
+      "fresh-match": 432,
+      "holdout": 1824,
+      "holdout-match": 1824,
+      "scout": 384,
+      "scout-match": 384
+    },
+    "rtl_enabled": false,
+    "native_capture": false
+  },
+  "physical_plan": {
+    "path": "<repo>\\evidence\\fpatan-reduced-underflow-physical-plan-20261208.json",
+    "sha256": "4f59b57c6a1791a4b6c4847af70d7a73982546ab14074dfe1060249cd7893848",
+    "size": 167338,
+    "new": 256,
+    "existing": 168,
+    "pending_accumulated": 1720,
+    "capture_pending": true,
+    "added_to_dos_package": false
+  },
+  "original_chip_tested": false,
+  "native_timing": false,
+  "new_full_core_fit": false,
+  "new_board_tested": false,
+  "R3_preserved": true,
+  "cleanup": {
+    "cache_dirs": 36,
+    "files": 3389,
+    "bytes": 1812648795,
+    "audit_log": {
+      "path": "<storage>\\temp\\tasks\\palim8087-cleanup-20261208\\palim8087-cache-cleanup.jsonl",
+      "sha256": "d42100d681744b966f5cd199e5fdffb5823b12bb41b14d43af62e1462330b525",
+      "size": 10874
+    },
+    "ordinary_regenerable_executables": 5,
+    "ordinary_bytes": 2366235,
+    "other_agents_touched": false
+  },
+  "evidence": {
+    "rtl/result.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\result.json",
+      "sha256": "24b4d2df9f02baa464270ae3fdbf494be414361821c6d415b0f070964cdf593e",
+      "size": 18450
+    },
+    "cancel-masked/result.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\cancel-masked\\result.json",
+      "sha256": "b40ca051c8c9570e71a7a7e7d29dfa0970dc1525eed8a030558e85aec996dad5",
+      "size": 6723
+    },
+    "cancel-unmasked/result.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\cancel-unmasked\\result.json",
+      "sha256": "e26966abfeced48cab619c26359570d0eb80786776730b97d6977008728c7493",
+      "size": 6725
+    },
+    "stale-d14-negative/result.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\stale-d14-negative\\result.json",
+      "sha256": "45fff9fb705ef1119d17986967f7e98fbbf7fbff2a6687844c6311743b9c23cd",
+      "size": 406
+    },
+    "historical/result.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\historical\\result.json",
+      "sha256": "a450a7e80d5e40a1f4cede872c5f01a0bd2153f597ce18b39148ef2788bf7e12",
+      "size": 139010
+    },
+    "ordinary/result.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\ordinary\\result.json",
+      "sha256": "8751d9954f2aa568875f65486cf97a7e50233e1505ea72de598b92f115f4feaf",
+      "size": 24226
+    },
+    "lint/result.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\lint\\result.json",
+      "sha256": "209141c1ecf1b5ed463063f6707400e40013d8dc421a8ce3bb8719ff15ee9fbe",
+      "size": 71713
+    },
+    "pins-pc0/result.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\result.json",
+      "sha256": "d968bdbaa0697053e76fa15911520cf54faecaea3461a8eba6c265f167b53695",
+      "size": 18682
+    },
+    "pins-pc2/result.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\result.json",
+      "sha256": "af2bd778500520c6e234a3acd05ac68267f92531a1febfa8320df63e8593e95b",
+      "size": 18720
+    },
+    "zero-scout/result.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\zero-scout\\result.json",
+      "sha256": "78b9f3eb82b680136ff3e9b97631c1a53ef9dac6ea1656ac351adb41abeecfd3",
+      "size": 78227
+    },
+    "zero-holdout/result.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\zero-holdout\\result.json",
+      "sha256": "4ede64c30ffd534ff2bf63db1774312652c88f9eac475f490ebc04758487c6c2",
+      "size": 618526
+    },
+    "zero-v2-holdout/result.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\zero-v2-holdout\\result.json",
+      "sha256": "596d5a45387e632e37c502fdd1f7d65feb94ceb9d2e013636a50b906336ac23b",
+      "size": 117638
+    },
+    "active-lint.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\active-lint.log",
+      "sha256": "8c2a3038f389b659a0a2b822fb6685036a0a3c4af9b30f2160347396e6662198",
+      "size": 309
+    },
+    "mister-48/result.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\mister-48\\result.json",
+      "sha256": "d61f50887492efcbfeb4dffa4f290b95cf6bf133980ecc95dc60c6ae75a4d511",
+      "size": 22044
+    },
+    "rtl/rows.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\rows.json",
+      "sha256": "481761e3f7aeb1fd4c776d131aaec5b58e201aada70a9723251ac86af85428ba",
+      "size": 6136342
+    },
+    "rtl/unit.hex": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\unit.hex",
+      "sha256": "0deb3376385ae8fd900160f6d6ac9834c8a1ac57513dd2f1dd59aa51ed370bd9",
+      "size": 842288
+    },
+    "rtl/vectors.hex": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\vectors.hex",
+      "sha256": "c3ea645803b2e0d0a751db722ddb19b829083c8d65f64bfa68be80af6dede7da",
+      "size": 3010144
+    },
+    "rtl/normal.hex": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\normal.hex",
+      "sha256": "8b8bd026727d372b96fba3aa6c496cc9b22e20aab0d93a73198486081870de14",
+      "size": 97664
+    },
+    "rtl/mixed.hex": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\mixed.hex",
+      "sha256": "7b6fe9bd071a880e6ee4fe474e4b6de194da3f0318745b1908eb4cd197132290",
+      "size": 446464
+    },
+    "rtl/fast-mixed.hex": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\fast-mixed.hex",
+      "sha256": "0119b081c0c1e373c336775a57d15443ae114a619a3aebfc1ca5277453eab545",
+      "size": 55808
+    },
+    "rtl/pin-input.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\pin-input.json",
+      "sha256": "d59d8e06b801962c2a1d05f78273449fce6bc069eaaa06ea2179ed9cbec0aa76",
+      "size": 465
+    },
+    "rtl/cancel-masked.hex": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\cancel-masked.hex",
+      "sha256": "76d4478abacfdf45b3cb37b44d6734a300409ba72eba2522860bf3c8afba80f4",
+      "size": 218
+    },
+    "rtl/cancel-unmasked.hex": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\cancel-unmasked.hex",
+      "sha256": "2e63769358c20b3c61e730ef62c50cb8b797c8593746e4562ded626d6c10a826",
+      "size": 218
+    },
+    "rtl/c1-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\c1-negative\\run.log",
+      "sha256": "804037950787a14dd6e00d64b7816e67f0d6611a3ac863088b6da800f64a7394",
+      "size": 180
+    },
+    "rtl/disabled-pc24-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\disabled-pc24-negative\\run.log",
+      "sha256": "6035e35e87f0f237ecf9ff15e1dd0a734ae8737fa62262ef9333059db196ecf8",
+      "size": 161
+    },
+    "rtl/disabled-pc53-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\disabled-pc53-negative\\run.log",
+      "sha256": "38be7625fae896527330f4afe5fe6956777795ccacc97868875687931cc4ac42",
+      "size": 161
+    },
+    "rtl/grid-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\grid-negative\\run.log",
+      "sha256": "aae295d42f869874286d8406d3d3155d9d105100d7dd10c7508c7515b21932de",
+      "size": 272
+    },
+    "rtl/pseudo-tag-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\pseudo-tag-negative\\run.log",
+      "sha256": "c8ac3d3c1922f2fdb824571e3ee30210162fa653390ff4d2b50d0648e3731f1f",
+      "size": 176
+    },
+    "rtl/saturate-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\saturate-negative\\run.log",
+      "sha256": "7ce5008e93cf5b651baeee9dfe98c87e0259dcfbf0e7b6e12ad18f9284e2d0c7",
+      "size": 272
+    },
+    "rtl/seq-fast-mixed/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-fast-mixed\\run.log",
+      "sha256": "5929ab7f7e334aa79c1f3116092b5bf02b0379677c2b44e8c0f1724c503de679",
+      "size": 150
+    },
+    "rtl/seq-mixed/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-mixed\\run.log",
+      "sha256": "5bc2dfca813c6b2397c6005ad59c209080641393be743003941343d96430fbb8",
+      "size": 153
+    },
+    "rtl/seq-normal-boundary/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-normal-boundary\\run.log",
+      "sha256": "570b9cbd0411ad610df44b15eed57dfe2e407faafca33ac0934c924c2c9e463d",
+      "size": 150
+    },
+    "rtl/seq-prior-common/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-prior-common\\run.log",
+      "sha256": "68a9bc58209753e99a3d1c7405dd9fd84d9641de3fdd6967b42cb0c32065a07e",
+      "size": 154
+    },
+    "rtl/seq-prior-compat/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-prior-compat\\run.log",
+      "sha256": "b5eb864aff3a6226bc1c62feb5acfa0c0569007d874635addffc28d505f16831",
+      "size": 156
+    },
+    "rtl/seq-prior-primary/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-prior-primary\\run.log",
+      "sha256": "7264c000240a0971cdf93ddd00345c9d0d5bd403df8a325e236fff07fd41366e",
+      "size": 154
+    },
+    "rtl/seq-prior-rot-pc64/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-prior-rot-pc64\\run.log",
+      "sha256": "9c6b796d8cf97969d6d9dde2cbe2d0179625bcf1be6c356b22460a81f55655f2",
+      "size": 154
+    },
+    "rtl/seq-prior-rot-reduced/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-prior-rot-reduced\\run.log",
+      "sha256": "e104c5163da8a6f8e0ae9c4992734b46bf938713e85e2271596065efa7130bf7",
+      "size": 154
+    },
+    "rtl/seq-u/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-u\\run.log",
+      "sha256": "b78b5ce0f9830efc86dc7c3e6843d8e91d5f64d66660d8fd97dc894842f8e38a",
+      "size": 156
+    },
+    "rtl/seq-u-c1-off/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-u-c1-off\\run.log",
+      "sha256": "b78b5ce0f9830efc86dc7c3e6843d8e91d5f64d66660d8fd97dc894842f8e38a",
+      "size": 156
+    },
+    "rtl/sticky-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\sticky-negative\\run.log",
+      "sha256": "7181c7847cdcfe66f479a255e1ea86ed08f9b32c4d386e7b55d1875b6604558d",
+      "size": 272
+    },
+    "rtl/tie-even-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\tie-even-negative\\run.log",
+      "sha256": "dba1b2e63172597e1450c926e46e0f404723253c0b90ac51ef5e4918cb1139a4",
+      "size": 272
+    },
+    "rtl/unit-prior-direct/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\unit-prior-direct\\run.log",
+      "sha256": "81b8a9e91850af745034fc7d61a4c13930ce621e6fadec494bd41f800c259d33",
+      "size": 169
+    },
+    "rtl/unit-prior-vectoring/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\unit-prior-vectoring\\run.log",
+      "sha256": "0792d5f55256b396771523db9d47509d051ad6ae56b115d2f09c9ca2a4955d91",
+      "size": 181
+    },
+    "rtl/unit-u/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\unit-u\\run.log",
+      "sha256": "6c915888438af27063d60683111c590ae1fdd0b56cdae3bf4eb841ee0faafc2c",
+      "size": 180
+    },
+    "rtl/wrap-exp-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\wrap-exp-negative\\run.log",
+      "sha256": "f50bd5385df8e710c0a881c495446204886614327e8a20680bdeda683c42df13",
+      "size": 271
+    },
+    "rtl/wrap-tail-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\wrap-tail-negative\\run.log",
+      "sha256": "aa06c49e0c5c618db286bdcbb54d9eb20d8ce0d317cd602fffeaa46fbc4b7279",
+      "size": 271
+    },
+    "rtl/zero-flags-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\zero-flags-negative\\run.log",
+      "sha256": "014af2aa20c6122e3ea8932c318daa96c8d358ba169429217c278ac100418d0d",
+      "size": 161
+    },
+    "rtl/c1-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\c1-negative\\compile.log",
+      "sha256": "33218aeefa7d6be9685a477258fec66e20bb6f354217f975f59789f9840da144",
+      "size": 17590
+    },
+    "rtl/disabled-pc24-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\disabled-pc24-negative\\compile.log",
+      "sha256": "ec019a83bd8a654b7c1264c3de9b07e719ee7a8557fb823c5c1badd4d6a31c4f",
+      "size": 17541
+    },
+    "rtl/disabled-pc53-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\disabled-pc53-negative\\compile.log",
+      "sha256": "ec019a83bd8a654b7c1264c3de9b07e719ee7a8557fb823c5c1badd4d6a31c4f",
+      "size": 17541
+    },
+    "rtl/grid-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\grid-negative\\compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "rtl/pseudo-tag-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\pseudo-tag-negative\\compile.log",
+      "sha256": "56f310f794b4770970a77bdc5ddcf990857b57d4e8c90d292eac89f7beff1134",
+      "size": 17598
+    },
+    "rtl/saturate-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\saturate-negative\\compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "rtl/seq-fast-mixed/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-fast-mixed\\compile.log",
+      "sha256": "ec019a83bd8a654b7c1264c3de9b07e719ee7a8557fb823c5c1badd4d6a31c4f",
+      "size": 17541
+    },
+    "rtl/seq-mixed/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-mixed\\compile.log",
+      "sha256": "ec019a83bd8a654b7c1264c3de9b07e719ee7a8557fb823c5c1badd4d6a31c4f",
+      "size": 17541
+    },
+    "rtl/seq-normal-boundary/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-normal-boundary\\compile.log",
+      "sha256": "ec019a83bd8a654b7c1264c3de9b07e719ee7a8557fb823c5c1badd4d6a31c4f",
+      "size": 17541
+    },
+    "rtl/seq-prior-common/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-prior-common\\compile.log",
+      "sha256": "ec019a83bd8a654b7c1264c3de9b07e719ee7a8557fb823c5c1badd4d6a31c4f",
+      "size": 17541
+    },
+    "rtl/seq-prior-compat/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-prior-compat\\compile.log",
+      "sha256": "ec019a83bd8a654b7c1264c3de9b07e719ee7a8557fb823c5c1badd4d6a31c4f",
+      "size": 17541
+    },
+    "rtl/seq-prior-primary/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-prior-primary\\compile.log",
+      "sha256": "ec019a83bd8a654b7c1264c3de9b07e719ee7a8557fb823c5c1badd4d6a31c4f",
+      "size": 17541
+    },
+    "rtl/seq-prior-rot-pc64/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-prior-rot-pc64\\compile.log",
+      "sha256": "ec019a83bd8a654b7c1264c3de9b07e719ee7a8557fb823c5c1badd4d6a31c4f",
+      "size": 17541
+    },
+    "rtl/seq-prior-rot-reduced/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-prior-rot-reduced\\compile.log",
+      "sha256": "ec019a83bd8a654b7c1264c3de9b07e719ee7a8557fb823c5c1badd4d6a31c4f",
+      "size": 17541
+    },
+    "rtl/seq-u/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-u\\compile.log",
+      "sha256": "ec019a83bd8a654b7c1264c3de9b07e719ee7a8557fb823c5c1badd4d6a31c4f",
+      "size": 17541
+    },
+    "rtl/seq-u-c1-off/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\seq-u-c1-off\\compile.log",
+      "sha256": "ec019a83bd8a654b7c1264c3de9b07e719ee7a8557fb823c5c1badd4d6a31c4f",
+      "size": 17541
+    },
+    "rtl/sticky-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\sticky-negative\\compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "rtl/tie-even-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\tie-even-negative\\compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "rtl/unit-prior-direct/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\unit-prior-direct\\compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "rtl/unit-prior-vectoring/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\unit-prior-vectoring\\compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "rtl/unit-u/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\unit-u\\compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "rtl/wrap-exp-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\wrap-exp-negative\\compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "rtl/wrap-tail-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\wrap-tail-negative\\compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "rtl/zero-flags-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\rtl\\zero-flags-negative\\compile.log",
+      "sha256": "a1e46764232097c06efa67b3f7ced46c6b2aa94e9bf9b14741e4f43dc0a19a83",
+      "size": 17598
+    },
+    "mister-48/5CSEBA6U23I7/probe-input.qsf": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\mister-48\\5CSEBA6U23I7\\probe-input.qsf",
+      "sha256": "f86f23fac7febef5d5847a567f26b63bfc36fdfb906cc74a039aecc17d9f8b4a",
+      "size": 10076
+    },
+    "mister-48/5CSEBA6U23I7/probe.sdc": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\mister-48\\5CSEBA6U23I7\\probe.sdc",
+      "sha256": "77e3093d5d7881c6c296c58cb02a49c0abb5fe7400a366ab9751bf9d20a7be50",
+      "size": 91
+    },
+    "mister-48/5CSEBA6U23I7/internal-slack.txt": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\mister-48\\5CSEBA6U23I7\\internal-slack.txt",
+      "sha256": "841ab42fd274d695d2a0278c934b8f6e16eae6fcf435e5f1b657b5ffee6037ea",
+      "size": 71
+    },
+    "mister-48/5CSEBA6U23I7/reports/probe.fit.summary": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\mister-48\\5CSEBA6U23I7\\reports\\probe.fit.summary",
+      "sha256": "aa36c98718f1d690acf4f093fa4dde235064404c7309d546384e6f3885d64294",
+      "size": 702
+    },
+    "mister-48/5CSEBA6U23I7/synthesis.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\mister-48\\5CSEBA6U23I7\\synthesis.log",
+      "sha256": "7a4ee17c2681701676a3c119a4638e9d53746bdda230b67dae55dc4b5401e8cd",
+      "size": 114105
+    },
+    "mister-48/5CSEBA6U23I7/fit.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\mister-48\\5CSEBA6U23I7\\fit.log",
+      "sha256": "45afabd64e4f98279d3e92e01535804c14e64449e4a7832468f33f403a5f4715",
+      "size": 5742
+    },
+    "stale-d14-negative/case.hex": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\stale-d14-negative\\case.hex",
+      "sha256": "c29348d29ac2f7d4d1aa6ef9e96ddc8df44197837b56109724cbac96148165b3",
+      "size": 438
+    },
+    "stale-d14-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\stale-d14-negative\\run.log",
+      "sha256": "c81f7ad1fcd998c9ff5a66bfae7eed646959d2c18644598497279987ab5547d2",
+      "size": 159
+    },
+    "stale-d14-negative/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\stale-d14-negative\\compile.log",
+      "sha256": "80dd21b753729e5a52c964043fbf27b41ec2083e27d0b7c59a1f3ceb35630e05",
+      "size": 15266
+    },
+    "stale-d14-negative/palim8087_fpatan_pc64_general.sv": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\stale-d14-negative\\palim8087_fpatan_pc64_general.sv",
+      "sha256": "049b236818e312c9ca476491c1e12f4781b1ace3f430709838aa03d7090227db",
+      "size": 26586
+    },
+    "zero-scout/plan.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\zero-scout\\plan.json",
+      "sha256": "de7ce02ddfc4b12c6aa2956598bb6f7570a070804e53cad55b92d1cd596aa2c7",
+      "size": 52705
+    },
+    "zero-holdout/plan.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\zero-holdout\\plan.json",
+      "sha256": "2addce9b93a33d646ce0c6ed30749122fee72ac90dba3088534eb292fe3b8425",
+      "size": 383833
+    },
+    "zero-v2-holdout/plan.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\zero-v2-holdout\\plan.json",
+      "sha256": "1474ff45764eb3b6a424fc0dddf35f7066af724919277f48a8f9324fade94b17",
+      "size": 90553
+    },
+    "pins-pc0/vectors.hex": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\vectors.hex",
+      "sha256": "be073e0146fe0ca2c56050ee227c5242c5d010e97680ec87e33daab7ff840cbc",
+      "size": 36188
+    },
+    "pins-pc0/driver.sv": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\driver.sv",
+      "sha256": "bcf54a7b030e437d8896234eee0131c7aad5c6a82af756b8962044022111dcb0",
+      "size": 24773
+    },
+    "pins-pc0/48-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\48-10-mode0\\decoded.json",
+      "sha256": "5448b0878b07531046158810a829bf76ff52c094f5386bccd8cdff996941e1bd",
+      "size": 2585937
+    },
+    "pins-pc0/48-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\48-10-mode1\\decoded.json",
+      "sha256": "4c06d4e3686971cb052e7f298fb411fcaae31a15658dcadba8100da4bd8747f9",
+      "size": 5075604
+    },
+    "pins-pc0/48-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\48-8-mode0\\decoded.json",
+      "sha256": "d5b13dfe8903b6404a8e63034e10203c89463e8140bbd4d84b59ae862a695cce",
+      "size": 2585713
+    },
+    "pins-pc0/48-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\48-8-mode1\\decoded.json",
+      "sha256": "496365733d6f1ba7c7ee75132e13bf1e4724620929f7d7c3f41556b3a3414dec",
+      "size": 5075338
+    },
+    "pins-pc0/50-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\50-10-mode0\\decoded.json",
+      "sha256": "2662367c2226c8c29251fedefcfca485f452c44b2d949bfe28a2792a3ef1b9dd",
+      "size": 2585833
+    },
+    "pins-pc0/50-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\50-10-mode1\\decoded.json",
+      "sha256": "68e97434ac82e75f09ab57dd66212f7b359fa618dfd55e86192270ec8203eded",
+      "size": 5075516
+    },
+    "pins-pc0/50-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\50-8-mode0\\decoded.json",
+      "sha256": "85bc0e8e2ffadb7481c108fc34c2fe6a6568821b8ffa6a00ca073284ba04b804",
+      "size": 2585630
+    },
+    "pins-pc0/50-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\50-8-mode1\\decoded.json",
+      "sha256": "7883f7e33cdfb6719fb18f36885f41df17205de8716b0856257bd4b5edfcbaea",
+      "size": 5075193
+    },
+    "pins-pc0/48-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\48-10-mode0\\waves.vcd.gz",
+      "sha256": "61ec4ed61317e22ec35fa1822ad67ae462060b5472caf36d2cddce42c1cfc312",
+      "size": 1419558
+    },
+    "pins-pc0/48-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\48-10-mode1\\waves.vcd.gz",
+      "sha256": "cd4ddcfb8bd2570065e0a217eaf0584b0ebee99af4abda452ebea6d16850bbdc",
+      "size": 2358478
+    },
+    "pins-pc0/48-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\48-8-mode0\\waves.vcd.gz",
+      "sha256": "796d0a5d4e47d2e94b4fb701e3d711ffbfbe4f1b5442cf744ff79eb4fc66f6f8",
+      "size": 1700727
+    },
+    "pins-pc0/48-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\48-8-mode1\\waves.vcd.gz",
+      "sha256": "1fe46a051d24535dd39261febfe28b54ee139a5baf27e988c14512247d6a96fa",
+      "size": 2864107
+    },
+    "pins-pc0/50-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\50-10-mode0\\waves.vcd.gz",
+      "sha256": "00d160eabf13669e174296706a0c89d444583c2f64b4accad0ba5435af6a332c",
+      "size": 1404783
+    },
+    "pins-pc0/50-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\50-10-mode1\\waves.vcd.gz",
+      "sha256": "a92e8f7dd848452830799438dee529003e03ca12d5e9361bb2c1da696adff64e",
+      "size": 2340379
+    },
+    "pins-pc0/50-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\50-8-mode0\\waves.vcd.gz",
+      "sha256": "501807d633ad901d1b227ccef983ba063d3a1a3029bebc9e00efe65465b4dab9",
+      "size": 1695307
+    },
+    "pins-pc0/50-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\50-8-mode1\\waves.vcd.gz",
+      "sha256": "55a13fb683c3705d60c5415bba747c8d68f44de8b8ec75630221cea35a6bc77f",
+      "size": 2869913
+    },
+    "pins-pc0/48-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\48-10-mode0\\sim.log",
+      "sha256": "42fd36c27b86477aaf86658c8cfe5a7bdd60e335ad328450a0111f9d4d88e6c0",
+      "size": 237
+    },
+    "pins-pc0/48-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\48-10-mode1\\sim.log",
+      "sha256": "5bad22a9258b70240e6332c7568beb28ceab2ed81b16fed38e6a0287f311469c",
+      "size": 237
+    },
+    "pins-pc0/48-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\48-8-mode0\\sim.log",
+      "sha256": "9bf0fe548a453d0157b075a9cd9bb606057e93b8ecf535747e0c98bb83ce1ee8",
+      "size": 237
+    },
+    "pins-pc0/48-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\48-8-mode1\\sim.log",
+      "sha256": "59448ae57b5e4b7b8fa3989fb68e8036df03e8ec9b5ccbd519a63e4ec619cdbe",
+      "size": 238
+    },
+    "pins-pc0/50-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\50-10-mode0\\sim.log",
+      "sha256": "04e05b019d9bceb91e9d9cfac5d30bf4f8cfcaf540c259ce6be53695b56bf9c0",
+      "size": 237
+    },
+    "pins-pc0/50-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\50-10-mode1\\sim.log",
+      "sha256": "c68db1c2b9ca45a479ca5cbc344f5e10f845fd66370b782daba387fe3dbb9cad",
+      "size": 237
+    },
+    "pins-pc0/50-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\50-8-mode0\\sim.log",
+      "sha256": "8677becb8f0d397e37de5d90b1564af060d070166f4c5243addec3a882c66d2c",
+      "size": 237
+    },
+    "pins-pc0/50-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\50-8-mode1\\sim.log",
+      "sha256": "9dc07cb9e64c5a5efebadb7b1586d2c4f4175a036e95fe5bfc5bbab7a544feb6",
+      "size": 238
+    },
+    "pins-pc0/48-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\48-10-mode0\\compile.log",
+      "sha256": "24c18fcd5bbf52364c3319c7e19a2313003851985cb4601ece1576771b760b68",
+      "size": 24874
+    },
+    "pins-pc0/48-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\48-10-mode1\\compile.log",
+      "sha256": "24c18fcd5bbf52364c3319c7e19a2313003851985cb4601ece1576771b760b68",
+      "size": 24874
+    },
+    "pins-pc0/48-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\48-8-mode0\\compile.log",
+      "sha256": "24c18fcd5bbf52364c3319c7e19a2313003851985cb4601ece1576771b760b68",
+      "size": 24874
+    },
+    "pins-pc0/48-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\48-8-mode1\\compile.log",
+      "sha256": "24c18fcd5bbf52364c3319c7e19a2313003851985cb4601ece1576771b760b68",
+      "size": 24874
+    },
+    "pins-pc0/50-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\50-10-mode0\\compile.log",
+      "sha256": "24c18fcd5bbf52364c3319c7e19a2313003851985cb4601ece1576771b760b68",
+      "size": 24874
+    },
+    "pins-pc0/50-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\50-10-mode1\\compile.log",
+      "sha256": "24c18fcd5bbf52364c3319c7e19a2313003851985cb4601ece1576771b760b68",
+      "size": 24874
+    },
+    "pins-pc0/50-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\50-8-mode0\\compile.log",
+      "sha256": "24c18fcd5bbf52364c3319c7e19a2313003851985cb4601ece1576771b760b68",
+      "size": 24874
+    },
+    "pins-pc0/50-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc0\\50-8-mode1\\compile.log",
+      "sha256": "24c18fcd5bbf52364c3319c7e19a2313003851985cb4601ece1576771b760b68",
+      "size": 24874
+    },
+    "pins-pc2/vectors.hex": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\vectors.hex",
+      "sha256": "583e055dca4bf7235b901346d1cfb745a53fcff4741f453d4f2b00baf4c57856",
+      "size": 36188
+    },
+    "pins-pc2/driver.sv": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\driver.sv",
+      "sha256": "bcf54a7b030e437d8896234eee0131c7aad5c6a82af756b8962044022111dcb0",
+      "size": 24773
+    },
+    "pins-pc2/48-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\48-10-mode0\\decoded.json",
+      "sha256": "d5f3386dafdc32272ce3634ea46e2271fb89495d8adf788cb510e5d0a5a19369",
+      "size": 2585916
+    },
+    "pins-pc2/48-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\48-10-mode1\\decoded.json",
+      "sha256": "28f9355243a3c5e9b7b1e857c64f31f98ba3b87ca1cbefb0c10c015062469a71",
+      "size": 5075597
+    },
+    "pins-pc2/48-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\48-8-mode0\\decoded.json",
+      "sha256": "6e24b4942497d10f7bce002e800e719879ff25b0ce9b12c0a486bb01a393660f",
+      "size": 2585715
+    },
+    "pins-pc2/48-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\48-8-mode1\\decoded.json",
+      "sha256": "3196c6052967ec665b8f4bc17a9893ade1fe8b0905f0cb984690641fd4eacf33",
+      "size": 5075329
+    },
+    "pins-pc2/50-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\50-10-mode0\\decoded.json",
+      "sha256": "961e884683491731f7f20378bc8b1361b5214c199ee90e029ea0bd8d71428011",
+      "size": 2585823
+    },
+    "pins-pc2/50-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\50-10-mode1\\decoded.json",
+      "sha256": "918812890b2fac946ffa9706f1b807434240b18e94b505f80f3cc3f0c128f77f",
+      "size": 5075511
+    },
+    "pins-pc2/50-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\50-8-mode0\\decoded.json",
+      "sha256": "961c308e5facd8149dd297c1b5af309c5c849e17e0d81ebd403cc50c48898c95",
+      "size": 2585634
+    },
+    "pins-pc2/50-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\50-8-mode1\\decoded.json",
+      "sha256": "1878fd4658f267bbf75878722439ef26b49edf04b217b8b36c092b6217fec4cd",
+      "size": 5075191
+    },
+    "pins-pc2/48-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\48-10-mode0\\waves.vcd.gz",
+      "sha256": "e940e919178f54c2bddfc8c3df4f3257b03418424f9266fbd57548982079961c",
+      "size": 1415109
+    },
+    "pins-pc2/48-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\48-10-mode1\\waves.vcd.gz",
+      "sha256": "8ce303cc832d6126aba71e6973d4c5f561495489a56b1190ee6f507212c449cf",
+      "size": 2351578
+    },
+    "pins-pc2/48-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\48-8-mode0\\waves.vcd.gz",
+      "sha256": "5d50311e518f29613af2df43863f503dd7e0122772f037beafb35f63ab9f3a7d",
+      "size": 1696681
+    },
+    "pins-pc2/48-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\48-8-mode1\\waves.vcd.gz",
+      "sha256": "5da38b5478da6e910ccd57b5a8668dcdb56a412b8be456922688f80b9d9d27bf",
+      "size": 2861097
+    },
+    "pins-pc2/50-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\50-10-mode0\\waves.vcd.gz",
+      "sha256": "e4dfcf016d0783f640eeb1f72ef51526b21722886af74b505d5b51435e5eb425",
+      "size": 1401077
+    },
+    "pins-pc2/50-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\50-10-mode1\\waves.vcd.gz",
+      "sha256": "1f36a008d6aa8d56554ef6cbe72d13dda60abc590d7aafb978f93dcfe6532002",
+      "size": 2333895
+    },
+    "pins-pc2/50-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\50-8-mode0\\waves.vcd.gz",
+      "sha256": "43636928518f381ae49233e1736fe518f4d6c448cb4808574a993c02539345ae",
+      "size": 1688842
+    },
+    "pins-pc2/50-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\50-8-mode1\\waves.vcd.gz",
+      "sha256": "0089be2cbac21d4b4016c2119964e215da1f06f823dbe4f25b34e7ae4f045d68",
+      "size": 2865812
+    },
+    "pins-pc2/48-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\48-10-mode0\\sim.log",
+      "sha256": "950d444ccf5e698ecb419ef611ea8f850eb86ea3d84214369bdc774c1b218d9d",
+      "size": 237
+    },
+    "pins-pc2/48-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\48-10-mode1\\sim.log",
+      "sha256": "4cb7e4474ecce50b86622f18a4849992fb0b3d30268723540f49d98edc8eff09",
+      "size": 237
+    },
+    "pins-pc2/48-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\48-8-mode0\\sim.log",
+      "sha256": "9a35f00b4122c283e7bb939cd539aaafb2e8af1d9efe8570326f1d0b3b85bbcd",
+      "size": 237
+    },
+    "pins-pc2/48-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\48-8-mode1\\sim.log",
+      "sha256": "baddd43b7d1cc9b43d0e8f2d4017bb4ac5044dc3aeb295e98ffbc1a6ab318c2f",
+      "size": 238
+    },
+    "pins-pc2/50-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\50-10-mode0\\sim.log",
+      "sha256": "ad168659a6c94c495df24a634469cf9db936c2ff3f057dc9e766ebc8df83580c",
+      "size": 237
+    },
+    "pins-pc2/50-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\50-10-mode1\\sim.log",
+      "sha256": "15944c9230698b279fb2c50adef9c5547fd45c7501accf7db7f6ecc1a6533be8",
+      "size": 237
+    },
+    "pins-pc2/50-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\50-8-mode0\\sim.log",
+      "sha256": "bb006a3a3283ee9fcd3743368f2edf1f301b4f3dfa94719cbacd59d437d17993",
+      "size": 237
+    },
+    "pins-pc2/50-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\50-8-mode1\\sim.log",
+      "sha256": "969648e1357a72ebba1faf7334ca55d168491d4ed65b61e1bf800e7b232892fc",
+      "size": 238
+    },
+    "pins-pc2/48-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\48-10-mode0\\compile.log",
+      "sha256": "7e846fcbc29f1f494d3bfcc96dc2026e3adcad9fc2e70664158f608c84160b6a",
+      "size": 24874
+    },
+    "pins-pc2/48-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\48-10-mode1\\compile.log",
+      "sha256": "7e846fcbc29f1f494d3bfcc96dc2026e3adcad9fc2e70664158f608c84160b6a",
+      "size": 24874
+    },
+    "pins-pc2/48-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\48-8-mode0\\compile.log",
+      "sha256": "7e846fcbc29f1f494d3bfcc96dc2026e3adcad9fc2e70664158f608c84160b6a",
+      "size": 24874
+    },
+    "pins-pc2/48-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\48-8-mode1\\compile.log",
+      "sha256": "7e846fcbc29f1f494d3bfcc96dc2026e3adcad9fc2e70664158f608c84160b6a",
+      "size": 24874
+    },
+    "pins-pc2/50-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\50-10-mode0\\compile.log",
+      "sha256": "7e846fcbc29f1f494d3bfcc96dc2026e3adcad9fc2e70664158f608c84160b6a",
+      "size": 24874
+    },
+    "pins-pc2/50-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\50-10-mode1\\compile.log",
+      "sha256": "7e846fcbc29f1f494d3bfcc96dc2026e3adcad9fc2e70664158f608c84160b6a",
+      "size": 24874
+    },
+    "pins-pc2/50-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\50-8-mode0\\compile.log",
+      "sha256": "7e846fcbc29f1f494d3bfcc96dc2026e3adcad9fc2e70664158f608c84160b6a",
+      "size": 24874
+    },
+    "pins-pc2/50-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-reduced-u-20261208\\build\\pins-pc2\\50-8-mode1\\compile.log",
+      "sha256": "7e846fcbc29f1f494d3bfcc96dc2026e3adcad9fc2e70664158f608c84160b6a",
+      "size": 24874
+    }
+  },
+  "previous_receipt": {
+    "path": "<repo>\\evidence\\fpatan-no-rotation-20261208.json",
+    "sha256": "046c5c92e6da7299f26d844c3c42c6315862575bac76c4ffe34db62497a77eba",
+    "size": 191727
+  },
+  "source_sha256": {
+    "rtl/palim8087_cpu_tracking_slice.sv": "5e3eaf17fdbbf3730be4c29dec19aa10be3ac5a5fceb58db663221953720ccd5",
+    "rtl/palim8087_fpatan_pc64_general.sv": "2233ec7f06a47495e03cda04a6093824a04f8b47e01d3739d0e2493ae7859825",
+    "rtl/palim8087_numeric_memory_slice.sv": "30c302a0ec46ea60d42e565b15f4d91b6a9c249ae1a6366c2221a50196463493",
+    "rtl/palim8087_numeric_slice.sv": "8038435b567699c507026abf534422aaeebacf62bb199653729849972cd96f16",
+    "rtl/palim8087_pin_slice.sv": "dca29723889820802c02a2097c2ce439e72bc04cf92e9c376664a0f43e828a74",
+    "sim/fpatan_no_rotation_tb.sv": "fdb3e190b5b1e41c13dbcea5b598b43b7448b41fd287d157bb936a095474c025",
+    "sim/fpatan_pc64_d14_tb.sv": "e434de919b859a56c609406f0ac09714a342844e5ea3024944071055e1a07cca",
+    "sim/fpatan_pc64_first_rotation_tb.sv": "c3ae67de37f42b3510aeb9d225f3ccafe7320a8711329ba43c01182865cd06ba",
+    "sim/fpatan_pc64_general_tb.sv": "a2e98fec6400bb03d69857f0c9c03f426597f4ae658c0c24308d00e9f4ffc815",
+    "sim/fpatan_pc64_vectoring_tb.sv": "c3b5e9db29a04152a1c6d938f81da36337b163d3becc5c44d5d4dcd0bd95564a",
+    "sim/fpatan_reduced_underflow_tb.sv": "cad75fcc3f020e41b76f4b58bb8ac5a9df9029c5a39a7a03c769c906ed640865",
+    "sim/fpatan_reduced_vectoring_tb.sv": "d3d30dfe83c1b5187a3cb6b7b979d737022f219ac463c13c2ff97ed91bec767c",
+    "sim/fyl2x_numeric_slice_tb.sv": "e55cf389bf76d5053d32d2fd254317603cb7a2b97ef00188d5e3588932289130",
+    "sim/round_c1_tb.sv": "12d99f314eab00911e64bcb8facc00a7a298b3c9e05a66ba2e860812a272f897",
+    "tools/check_fpatan_pc64_first_rotation_cancel.py": "0ca23de152c69041dd195f6d19ecf6a1be5f1814b9c369271294b9931601f285",
+    "tools/check_fpatan_reduced_underflow.py": "8c6de3719004bbed5fb01a735ea00568035c91fe35db991639be8e4dac325fab",
+    "tools/check_round_c1_pins.py": "deb8f205a23526efb9f35f0f67d3586bc46b6277c94e8f514b914a6d1222a931",
+    "tools/measure_current_resources.py": "7a38daa86c6d8e854d7b00af5753192620ff0f67e6eeee89f77561b247d00db6",
+    "tools/probe_fpatan_zero.py": "db6d38e169b5a6bf057d5a994d640c4c8feaf6238af3c68c870d15dcf93fe695",
+    "tools/probe_fpatan_zero_holdout.py": "8a0f056d3d107d9316bc7f9edfcb05ecc3e55f5765e7f13ee82b2587f2c956e4",
+    "tools/probe_fpatan_zero_v2_holdout.py": "3f4d25e4598634fe3bb4d8c455b53d687d1249c3307f016fb2238cfb0aee93f1",
+    "tools/replay_fpatan_reduced_profiles.py": "dd66083a1dbfdce1c0133e914851a26320f0ca2994077d766277d8e48dd39491",
+    "verification/fpatan_zero_reference.py": "000a54910e874c23f1960ffe3938bd9d8edcd2e9693ef21548fb7ede6feeff73",
+    "verification/fpatan_zero_v2_reference.py": "ed924bb009da5de3fe0e007efd246a8bb832c7886363b00b1415f07a58ebd291"
+  },
+  "source_git_lf_sha256": {
+    "rtl/palim8087_cpu_tracking_slice.sv": "5e3eaf17fdbbf3730be4c29dec19aa10be3ac5a5fceb58db663221953720ccd5",
+    "rtl/palim8087_fpatan_pc64_general.sv": "2233ec7f06a47495e03cda04a6093824a04f8b47e01d3739d0e2493ae7859825",
+    "rtl/palim8087_numeric_memory_slice.sv": "30c302a0ec46ea60d42e565b15f4d91b6a9c249ae1a6366c2221a50196463493",
+    "rtl/palim8087_numeric_slice.sv": "8038435b567699c507026abf534422aaeebacf62bb199653729849972cd96f16",
+    "rtl/palim8087_pin_slice.sv": "dca29723889820802c02a2097c2ce439e72bc04cf92e9c376664a0f43e828a74",
+    "sim/fpatan_no_rotation_tb.sv": "fdb3e190b5b1e41c13dbcea5b598b43b7448b41fd287d157bb936a095474c025",
+    "sim/fpatan_pc64_d14_tb.sv": "e434de919b859a56c609406f0ac09714a342844e5ea3024944071055e1a07cca",
+    "sim/fpatan_pc64_first_rotation_tb.sv": "c3ae67de37f42b3510aeb9d225f3ccafe7320a8711329ba43c01182865cd06ba",
+    "sim/fpatan_pc64_general_tb.sv": "a2e98fec6400bb03d69857f0c9c03f426597f4ae658c0c24308d00e9f4ffc815",
+    "sim/fpatan_pc64_vectoring_tb.sv": "c3b5e9db29a04152a1c6d938f81da36337b163d3becc5c44d5d4dcd0bd95564a",
+    "sim/fpatan_reduced_underflow_tb.sv": "cad75fcc3f020e41b76f4b58bb8ac5a9df9029c5a39a7a03c769c906ed640865",
+    "sim/fpatan_reduced_vectoring_tb.sv": "d3d30dfe83c1b5187a3cb6b7b979d737022f219ac463c13c2ff97ed91bec767c",
+    "sim/fyl2x_numeric_slice_tb.sv": "e55cf389bf76d5053d32d2fd254317603cb7a2b97ef00188d5e3588932289130",
+    "sim/round_c1_tb.sv": "12d99f314eab00911e64bcb8facc00a7a298b3c9e05a66ba2e860812a272f897",
+    "tools/check_fpatan_pc64_first_rotation_cancel.py": "0ca23de152c69041dd195f6d19ecf6a1be5f1814b9c369271294b9931601f285",
+    "tools/check_fpatan_reduced_underflow.py": "acfe400344343727a0ad87bd2df41f5fa825c28b24d2001d5d5bf730dbe77a8d",
+    "tools/check_round_c1_pins.py": "deb8f205a23526efb9f35f0f67d3586bc46b6277c94e8f514b914a6d1222a931",
+    "tools/measure_current_resources.py": "7a38daa86c6d8e854d7b00af5753192620ff0f67e6eeee89f77561b247d00db6",
+    "tools/probe_fpatan_zero.py": "36e2cba5068b57bc42448d9f98288ee7cde2c7788fa43e71fd866730c21b8580",
+    "tools/probe_fpatan_zero_holdout.py": "26d339c842b615c648e7d3626cc49d5578160ff6eaf62a305d689fe27ac31838",
+    "tools/probe_fpatan_zero_v2_holdout.py": "1b1b6e08820d62c8909078f5825fd6922b362d46925dd93c692863b731e97510",
+    "tools/replay_fpatan_reduced_profiles.py": "dd66083a1dbfdce1c0133e914851a26320f0ca2994077d766277d8e48dd39491",
+    "verification/fpatan_zero_reference.py": "311674fbaf479a9fbb26599e43822c788ee142b8b41c1e7ddf62a856cee77a7b",
+    "verification/fpatan_zero_v2_reference.py": "97a8dd1d6300875e17ab133fd10df8319bbd73f7d596306f7abc9642d3974176"
+  },
+  "notes": [
+    "Direct U after fast d14 must not inherit an extra quotient iteration; enable and rotation must both be true. Independent mutation reproduces the wrong precise result.",
+    "The initial zero-Y hypothesis was rejected on 432 cases; revised hypothesis replays those captures and matches 432 new cases. It remains software-only.",
+    "Raw and LF-normalized source hashes are verified as appropriate to each runner."
+  ],
+  "pending": [
+    "FPATAN signed zero and other special/sign formats",
+    "general FYL2X/FYL2XP1",
+    "FBSTP and F2XM1/FSCALE/FPREM unresolved edges",
+    "original chip numeric/status/instruction clocks",
+    "final machine refit and board qualification"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "palim8087-grs-transfer-summary-v1",
+  "date": "2026-10-30",
+  "base_commit": "0b2d35a85de3117e9cbabe2bc2200ceb5909138a",
+  "passed": true,
+  "fresh_checks": 9390152,
+  "shift_vectors": 75776,
+  "composed_vectors": 102080,
+  "mutants_killed": 11,
+  "mathematical_certificate": {
+    "vectors": 75776,
+    "rational_witnesses": 153880,
+    "supported": 40492,
+    "ambiguous_left": 19399,
+    "overflowed": 15885,
+    "original_chip_profile": false,
+    "original_instruction_timing": false,
+    "policy": "68-bit magnitude with open OR tail (prefix,prefix+2)",
+    "limitation": "No inverse-rotation addition/subtraction or original transfer-control selection"
+  },
+  "composition_certificate": {
+    "vectors": 102080,
+    "accepted_transfers": 22044,
+    "unsupported_shift": 27616,
+    "unsupported_pack": 52420,
+    "exact_rational_quantization_witnesses": 52876,
+    "source_value_preserved_by_anchor_compensation": true,
+    "original_chip_profile": false,
+    "original_instruction_timing": false,
+    "architectural_FPTAN": false
+  },
+  "strict_lint_passed": true,
+  "architectural_RTL_unchanged": true,
+  "ISA_regression_rerun": false,
+  "original_chip_profile": false,
+  "numeric_FPTAN_enabled": false,
+  "original_instruction_timing": false,
+  "synthesis_measured": false,
+  "board_tested": false,
+  "DOS_campaign_unchanged": true,
+  "suite_id": "8F0D8258CF1CD9F6",
+  "delivery_sha256": {
+    "P87DOS.zip": "839626de5993b040356ec7d7784f4c9a82434b06d514a55e0a6cd83cd2ac5967",
+    "manifest.json": "c3b39d0c6ef6b068d4931130c18a5ffd9b2435683cce80f5011fab728ca1f42c",
+    "verificacion-sintetica.json": "1684d63aaff01fe66f10c0242ccf0246e76e591dc2d64f3fdb896d13a95d641f",
+    "INSTRUCCIONES.md": "b5da4aca7063eae4b2a3429e977a908da29a8484f5ff133ac7f7504103dcd814"
+  },
+  "evidence_sha256": {
+    "grs-transfer.json": "53dbc1fb2069d4a358bee29bf21950c4c2130009e266f5fec4d5c0e9761a254c",
+    "grs-transfer-lint.json": "613f04da74f0968a1006d7f6ce59d4adb2608bdbd4473994d202075c506bb27d",
+    "grs-shift-certificate.json": "a4d035d1ea20f469bc9f909980d74a223f89e815852e8b370b6d2d0f495db190",
+    "grs-transfer-certificate.json": "be81e412de9deb48023e22fd382e9b8528df91c41679ebd28c2d75ce598e99ab"
+  }
+}

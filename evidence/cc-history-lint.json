@@ -1,0 +1,102 @@
+{
+  "sources_sha256": {
+    "rtl/palim8087_arithmetic.sv": "5ceb5f2a2758ac24a8683f494839f2ad202a80e611f5c16ab20738507d0fb0dd",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "8d91ac56965c560809f8d8c1681db90d69fa0b63ae2a864b519b87f4bb369d8d",
+    "rtl/palim8087_control_state.sv": "a9c57e6e132b7365c43281b006b826c416693fe8708d457c4c1029739df92161",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_numeric_slice.sv": "647ec81e9c12483953c599670c10291ef9ef59bbcc1420f68318689c0d4e7cbb",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "bccf4c4a5bdd2558fc641a370343092caec7d3fd4b93a70f3e16109945fe5117",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_round_integer.sv": "b1b0c5834559f2141828b4f9e0085131d4c618e497e0dec2fac877daf6b5fc28",
+    "rtl/palim8087_scale.sv": "adc72112fade88c0c52425b595da8499be2d8de01991e1ed6c1572fa7a1b10e8",
+    "rtl/palim8087_serial_control_slice.sv": "b8f049b85a8c6f04f6b2047de06eee70a4d29e603d0ddaa3d8994ce66c129e55",
+    "rtl/palim8087_serial_register_file.sv": "6f3971de10947e33b883409c5330cad2405fd0e9e280fefeb006d9bac849863e",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "81862d0d105d6f33f07ee6d741293fcdf26b4c6c7cbc68e35cc67125e7660b52",
+    "rtl/palim8087_store_decode.sv": "b38f16ab532b4e2b2a8fbeb5bfdcd4d8d142c25ea54819d88714667b1bdc6852",
+    "rtl/palim8087_transfer_decode.sv": "b01f26a4b4b6e0e91c6e2356368bba8664128a0a8c75b7b55232f9f36bc9cda5"
+  },
+  "runner_sha256": "8fb06b3b660b0b69034f1f18712b852dfe0d8c9bdc3237c205a4882f26616ed2",
+  "tool_sha256": "8987e8fbc4c0e884e4df18bc716c4bfced2973f84ff124ba63f1a747e8191c10",
+  "steps": [
+    {
+      "case": "control_slice",
+      "exit_code": 0,
+      "log_sha256": "5a24f667cab194cfc4746e49e476210d91031d79b2f40d421e55d72ea7ae493e"
+    },
+    {
+      "case": "serial_register_file",
+      "exit_code": 0,
+      "log_sha256": "0e4177e7733e04db9317ded63ea6e1a47e8b74feeb5b473149cab1676451aa50"
+    },
+    {
+      "case": "serial_control_slice",
+      "exit_code": 0,
+      "log_sha256": "82cb072ff2e5f939552d5ec613061600ba498897ebec27f5c252661f1a8401a4"
+    },
+    {
+      "case": "load_convert",
+      "exit_code": 0,
+      "log_sha256": "917f460a16305698b3c835d512c932336e7d989f20086c0f52e80552bf338021"
+    },
+    {
+      "case": "arithmetic",
+      "exit_code": 0,
+      "log_sha256": "df5a87cc84a4fb2c79448bd51596869e592b1f4f6a335904af5766885183afe0"
+    },
+    {
+      "case": "store_convert",
+      "exit_code": 0,
+      "log_sha256": "41d839e2b3473d81ca0858fe810f72048f412e101dc809a6266706191cdb6f90"
+    },
+    {
+      "case": "sqrt",
+      "exit_code": 0,
+      "log_sha256": "46fceacd2839aae9c13f702fc43e40b001c9ab167371e0e3a49c07591cab9eda"
+    },
+    {
+      "case": "round_integer",
+      "exit_code": 0,
+      "log_sha256": "f5f5d7820fd19bbda77f6f0859ddccaf8f740b43dc45b0f41e8694311eabc100"
+    },
+    {
+      "case": "remainder",
+      "exit_code": 0,
+      "log_sha256": "b41ac0cbdef1d3f0d335b61e468d232850ec5dd71babefebad5df3ed8b159242"
+    },
+    {
+      "case": "scale",
+      "exit_code": 0,
+      "log_sha256": "c83984cb41149459a13e690001622e3b1aa441b96404d1fd82197062946603fa"
+    },
+    {
+      "case": "extract",
+      "exit_code": 0,
+      "log_sha256": "f9559b8ef4e89fa69239a85e2972e9d129f96c983a16b05158e2a29e2b7b7aef"
+    },
+    {
+      "case": "compare",
+      "exit_code": 0,
+      "log_sha256": "8c1d044590f4e0d8d1b124dab427ddeeac21837145660b08d840822093582378"
+    },
+    {
+      "case": "numeric_slice",
+      "exit_code": 0,
+      "log_sha256": "bd3976ecfc3fb69c88346772c9993d75e5ce1fbc71d4ba71f4879c46e872fdf7"
+    }
+  ],
+  "passed": true,
+  "note": "One local UNUSEDPARAM waiver: RAM_STYLE is consumed by Quartus synthesis attributes.",
+  "schema": "palim8087-portable-verification-v1",
+  "date": "2026-10-28",
+  "local_run": "cc-history-final-lint"
+}

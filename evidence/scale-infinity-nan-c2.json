@@ -1,0 +1,221 @@
+{
+  "schema": "palim8087-nan-c2-v1",
+  "passed": true,
+  "base_commit": "9b09979bbec805f9cb97e0d8da57b32f1780c833",
+  "steps": [
+    {
+      "name": "current-C2",
+      "domain": "C2",
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "375a0927b0d455b825de88e36cf63d4ec6ebdc05e497807dd7e86cb246538951",
+      "compile_log_sha256": "767e89c461f48bbe805970ca1dd6271cb85b21a917b70478049b64fd534c7e6b",
+      "derived_source_sha256": [],
+      "checks": 3332851,
+      "cases": 18432
+    },
+    {
+      "name": "current-NaN",
+      "domain": "NaN",
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "a5072952c7882058a7a5c396e526168598e045f1944d47fde2fc74416dc4f73f",
+      "compile_log_sha256": "767e89c461f48bbe805970ca1dd6271cb85b21a917b70478049b64fd534c7e6b",
+      "derived_source_sha256": [],
+      "checks": 1457958,
+      "cases": 8064
+    },
+    {
+      "name": "prior-C2",
+      "domain": "C2",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "e7e6655d374d6365622dfc049f61b294bd72e898786d8fe74996c2c4fe6c4cf4",
+      "compile_log_sha256": "767e89c461f48bbe805970ca1dd6271cb85b21a917b70478049b64fd534c7e6b",
+      "derived_source_sha256": [
+        "8f9d07328d9d6ed3cf102296c511f03dcdb0fed67878c96b78b27569462df977",
+        "0a38325ff5a8649d627809605f1446d0a54076d367777057341315a93e14f050"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-infinity-nan-c2\\source\\sim\\special_pair_tb.sv:67: defined C2 and other raw CC follow the original response vector 0 state 0"
+    },
+    {
+      "name": "prior-NaN",
+      "domain": "NaN",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "703545b0080b25b117d9cfec97f6ba206b77f4ff135bd170d47b6c4f0d787764",
+      "compile_log_sha256": "767e89c461f48bbe805970ca1dd6271cb85b21a917b70478049b64fd534c7e6b",
+      "derived_source_sha256": [
+        "8f9d07328d9d6ed3cf102296c511f03dcdb0fed67878c96b78b27569462df977",
+        "0a38325ff5a8649d627809605f1446d0a54076d367777057341315a93e14f050"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-infinity-nan-c2\\source\\sim\\special_pair_tb.sv:67: documented special pair policy vector 0 state 0"
+    },
+    {
+      "name": "lose-complete-C2",
+      "domain": "C2",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "e7e6655d374d6365622dfc049f61b294bd72e898786d8fe74996c2c4fe6c4cf4",
+      "compile_log_sha256": "767e89c461f48bbe805970ca1dd6271cb85b21a917b70478049b64fd534c7e6b",
+      "derived_source_sha256": [
+        "e676a9092cb8925afc4f1f780caafec9e5dbb829a2c3dfc69b0697eb8b44ee78"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-infinity-nan-c2\\source\\sim\\special_pair_tb.sv:67: defined C2 and other raw CC follow the original response vector 0 state 0"
+    },
+    {
+      "name": "invent-zero-divisor-C2",
+      "domain": "C2",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "5a52fe1f7b441450c7b401f30d0c0730d6eeab93513be248fdcacad68fa06e3a",
+      "compile_log_sha256": "767e89c461f48bbe805970ca1dd6271cb85b21a917b70478049b64fd534c7e6b",
+      "derived_source_sha256": [
+        "4f3ff68b8304fdc7bb6f76e123445ef502b1096cee9592d790be259d5a0489d3"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-infinity-nan-c2\\source\\sim\\special_pair_tb.sv:67: defined C2 and other raw CC follow the original response vector 4 state 0"
+    },
+    {
+      "name": "clear-before-exception-C2",
+      "domain": "C2",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "7d26cccb289e9dd151c2c9a16870685b5021ce083c5450ad34fc17114fee48ad",
+      "compile_log_sha256": "767e89c461f48bbe805970ca1dd6271cb85b21a917b70478049b64fd534c7e6b",
+      "derived_source_sha256": [
+        "01c96dd159c327481f599cb034e5b5c39203952e89f642d390614152daefff7b"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-infinity-nan-c2\\source\\sim\\special_pair_tb.sv:67: defined C2 and other raw CC follow the original response vector 144 state 0"
+    },
+    {
+      "name": "overwrite-undefined-CC",
+      "domain": "C2",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "cafd3813099bcd52172af76dbb6833de33c0d8ea90e1c5f2349903adf3ab89f9",
+      "compile_log_sha256": "767e89c461f48bbe805970ca1dd6271cb85b21a917b70478049b64fd534c7e6b",
+      "derived_source_sha256": [
+        "06ffb90fb9d7511bbd65b6c9a4895ac4df665d8c7e07bbd82a9f1e5634b6ac89"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-infinity-nan-c2\\source\\sim\\special_pair_tb.sv:67: raw SW got0801 expected0901 vector 9 state 0"
+    },
+    {
+      "name": "lose-NaN-I",
+      "domain": "NaN",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "703545b0080b25b117d9cfec97f6ba206b77f4ff135bd170d47b6c4f0d787764",
+      "compile_log_sha256": "767e89c461f48bbe805970ca1dd6271cb85b21a917b70478049b64fd534c7e6b",
+      "derived_source_sha256": [
+        "072ebcc78ea2465440cfe42bc6c1b56845e63c5cb028a1de9be68beec9b4978e"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-infinity-nan-c2\\source\\sim\\special_pair_tb.sv:67: documented special pair policy vector 0 state 0"
+    },
+    {
+      "name": "write-unmasked-NaN",
+      "domain": "NaN",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "d30ad96964502cc40d636452e98b083bbac785b9b6091fa365133fbc21e3c220",
+      "compile_log_sha256": "767e89c461f48bbe805970ca1dd6271cb85b21a917b70478049b64fd534c7e6b",
+      "derived_source_sha256": [
+        "8e1563ed3607d025906c9620e9846415f0715dfb92865ab5b15b54a40147011b"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-infinity-nan-c2\\source\\sim\\special_pair_tb.sv:67: no payload write for before-exception or excluded/zero path vector 0 state 2"
+    },
+    {
+      "name": "choose-smaller-NaN",
+      "domain": "NaN",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "915efe436e1e14525656e8d91ce2a9ead29c52b89c81430a31abc69756408383",
+      "compile_log_sha256": "767e89c461f48bbe805970ca1dd6271cb85b21a917b70478049b64fd534c7e6b",
+      "derived_source_sha256": [
+        "c11e0f0b219f353d6526317cbe50a34608d262a44d57676df7a0a9d0f9cf8b44"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-infinity-nan-c2\\source\\sim\\special_pair_tb.sv:67: all eight payloads exact vector 134 state 0"
+    },
+    {
+      "name": "admit-NaN-tie",
+      "domain": "NaN",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "477b9c44cee4e6587d3f5584ac4de221745cae22f39b15241f83abaab82964a1",
+      "compile_log_sha256": "767e89c461f48bbe805970ca1dd6271cb85b21a917b70478049b64fd534c7e6b",
+      "derived_source_sha256": [
+        "619e0f758274289c1313491a8330b3985f318dfde631cb6919befece2f757a27"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-infinity-nan-c2\\source\\sim\\special_pair_tb.sv:67: documented special pair policy vector 37 state 0"
+    }
+  ],
+  "mutations_rejected": 8,
+  "prior_RTL_rejected_for_both_domains": true,
+  "source_git_lf_sha256": {
+    "rtl/palim8087_arithmetic.sv": "359600a30b1a4c9010e2f9125f24253a1ea442782cfedb8d44b1f9547599a36a",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "718eba92b0d8de8d874dbdc5aabebf2c801e112b66a3bd03cab5329b2f8a9956",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_context_header_check.sv": "3614a28f067cfd6638cee1f2ac95812001bc49b09fac3f88c1d87182631005ed",
+    "rtl/palim8087_context_memory_transfer.sv": "0f3c3f9f58d38663023c01b8e85416dba7986905adbbaedbdee8388483486aa8",
+    "rtl/palim8087_context_slice.sv": "89020175c34110d15f5c1f2413a90d223dec452cbb937383c2efca2957a7ba2d",
+    "rtl/palim8087_context_transfer.sv": "da02711aaad7399492eb2c9b27dffc359df8d832eb8c51e6a871455a6ace1550",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_cpu_bus_capture.sv": "d55fa01d8684d2c9a559143e0e7c5a047e1c7b79bbb92e8d8cd87ec475375959",
+    "rtl/palim8087_cpu_first_word.sv": "9b95b73733dd0c0dff71797db4f404a69264c0d6c32189cbdb55cd3699ecbc4f",
+    "rtl/palim8087_cpu_pin_sampler.sv": "7c0540db4ccdedbfddc45c8dcd206e0ae33e64591e1a1fec88d24a6c21cc3aab",
+    "rtl/palim8087_cpu_tracker.sv": "4480aac2ccec4b68eb8fa104fe571a8942029bd454a69162ab49a6d16d5f4092",
+    "rtl/palim8087_cpu_tracking_slice.sv": "b5bd449feefb35201dd2c9740fe9e1cbb6263a97ec109fe55920e290d5f8e7eb",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_grs_add.sv": "90aefa1e6056d9f89ae06dfc7622dd2c44bbdf319323555fdd97f4a599e3d2be",
+    "rtl/palim8087_grs_shift.sv": "8ea0a56c0587868a1603415cca7f0b030ceeab51dd16633df3fa8513878f695e",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_arbiter.sv": "9bfae3102081f35141372d11c73c4407758a4f9101beeeba381656b6e4d51b13",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_memory_word_port.sv": "65c07038e30dea3e1d8625b335f78155d12bde8e08618787d043f45107876f56",
+    "rtl/palim8087_numeric_context_memory_slice.sv": "e9a33afd0bd62e13339e6d8c02c9ef296f589a1e8bfe83a59d814c67bbbf4a2e",
+    "rtl/palim8087_numeric_memory_slice.sv": "ceccfcf3d9d07d85ee317265ee5fcedd6bd433be6fe0ffb54dd65aff41eee1ad",
+    "rtl/palim8087_numeric_slice.sv": "d249f08c9a5976372df26964fc8fcdd824a1eaa6fa0e76e4bc47e1468637acec",
+    "rtl/palim8087_operand_memory_transfer.sv": "2dbf41673e1e6b2126393cf813068f12f8402e905c865bebe68fcf2d67d3e4fa",
+    "rtl/palim8087_pin_burst_bridge.sv": "0a778dd6ac6c4e999e50d7402682817191935eb2f3b8c395a1e71d8fba2a7b03",
+    "rtl/palim8087_pin_odd_bridge.sv": "6abdffd50b35075b65de279a1eb7944cc56f95659c574532a422d563f580aa35",
+    "rtl/palim8087_pin_slice.sv": "93d3cc991def90ab1e75c4d8092b369be4d8664369134ae471b3a2d8ea65f7c8",
+    "rtl/palim8087_pin_word_bridge.sv": "7d901ae0fecc5f63b4aef6cc5e4d6af4d3f31819cc5c50d13432d45519b7ab5c",
+    "rtl/palim8087_pin_word_master.sv": "67e18b52230796c264d4580ee842c0ca04defc92f94a29f24811ed2d81db9085",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "b0cacfb64ab6e381e9d41a010bb8dbaf15885fb07bca819272b1c60a126e73f3",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_round_integer.sv": "44f71d5106a5608e9de66544fda62d052e07c00e7a1f73f3e02d2ee973295176",
+    "rtl/palim8087_rqgt.sv": "d7ff0cee6a27e4e48396a37225b2cea2769347d82e4bfad50bee7c29e0659336",
+    "rtl/palim8087_scale.sv": "5bf7a5fcaecb4aed46ed5b8190ad88cf7c78e505a07e859d6384474e012e4fea",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "889a72667f69a0cace482823f2c11bd38caf76670577a991fa12fd1631ef8e78",
+    "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+    "rtl/palim8087_temporary64.sv": "3d3e2dd1fe1417bb86a2a56fb1656f83e702b2dea308e34d2e4d005a763d695b",
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "rtl/palim8087_transfer_decode.sv": "acd6313f47eb213f6ac025b26e6c9393abbeeadbf430e1757150151799c8deef",
+    "sim/special_pair_tb.sv": "77b9cede31772cefbb455a831bf2014f1960ad36e62798e625760ef36c921332",
+    "verification/scale_nan_remainder_c2_reference.py": "17afbf1b5108e2d636dd858797ac36969689408ef78af33990041eedc47bf20c",
+    "verification/context_reference.py": "98ee1784535289fb5585c021bfe615c76729604d993198a045c43f486ee6b8a2",
+    "tools/check_nan_c2.py": "3228382d262a976335f1da5d466a6e69ea26d1a4b2593d239ad5b20d15787668"
+  },
+  "fixtures_sha256": {
+    "C2.hex": "9c5d790e72a59bda03265d298849e0284eaafbe5dbc65c1e8323baba2fdd26f1",
+    "NaN.hex": "35d5198d1319bdddea149f14024cb8fcdd38b66fc381a13cc2ec06865cb4c088"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "hardware_executed": false,
+  "qualification": "Own literal S-79 oracle/context bench. Complete masked C2 only for infinite dividend or unnormal/denormal divisor after existing priority checks. Canonical NaNs with normal finite pair or two NaNs, valid finite scale factor when ST0 is NaN. ZERO/EMPTY and excluded D/tie controls retained. All8 payloads, RAW CC/masks, IEM, five replies before metadata, no early ack or native timing claim."
+}

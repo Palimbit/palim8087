@@ -1,0 +1,122 @@
+{
+  "schema": "palim8087-fyl2xp1-masked-near-zero-verification-v1",
+  "base": "f7f6e5e",
+  "passed": true,
+  "default_enabled": false,
+  "native_capture": false,
+  "board_tested": false,
+  "reports": {
+    "fyl2xp1-sequencer": {
+      "path": "<builds>\\palim8087-fyl2xp1-final-20261119\\build\\fyl2xp1-sequencer\\result.json",
+      "sha256": "f708446669f0467fab0b50daa2e34feaf433808178fd8a9720f0c4c6c981029c"
+    },
+    "fpatan-sequencer": {
+      "path": "<builds>\\palim8087-fyl2xp1-final-20261119\\build\\fpatan-sequencer\\result.json",
+      "sha256": "c6fe0fd662b3fd65dfc0f4959fb856b7cf8c4e3c769656a0c3bdb6daf12b5356"
+    },
+    "ordinary-arithmetic": {
+      "path": "<builds>\\palim8087-fyl2xp1-final-20261119\\build\\ordinary-arithmetic\\result.json",
+      "sha256": "bb4e1c0f48055ba57ef8652f223e6a802ac6c38a83638402f963cef6b8507de2"
+    },
+    "pins": {
+      "path": "<builds>\\palim8087-fyl2xp1-final-20261119\\build\\pins\\result.json",
+      "sha256": "bb3a48fee729b13e37675d1a2aaf404440398e0d247f29c7100388bc5730783d"
+    },
+    "f2xm1-pins": {
+      "path": "<builds>\\palim8087-fyl2xp1-final-20261119\\build\\f2xm1-pins\\result.json",
+      "sha256": "9231fdcaa32dfe9f415b2e1a4e7f982e9fbad706c512167766a6513b1225f7d0"
+    },
+    "mister-48": {
+      "path": "<builds>\\palim8087-fyl2xp1-final-20261119\\build\\mister-48\\result.json",
+      "sha256": "bdc8193e7e44a29b21eb5af8af516b893a5e75b9e40e0e1ba57d11708eb80d0c"
+    },
+    "mister-50": {
+      "path": "<builds>\\palim8087-fyl2xp1-final-20261119\\build\\mister-50\\result.json",
+      "sha256": "a2c2b1f47fb0f77e81dcb269cde58e6b0a1779ceca7c261e15cd24919eb02792"
+    }
+  },
+  "software": {
+    "path": "<builds>\\palim8087-fyl2xp1-range-20261119\\build\\near-zero-holdout\\result.json",
+    "sha256": "37f5ea0eadf4c298e041a6cf975f110360ec22a14d336663f8ca5f00c8afdfc8",
+    "cases": 2736,
+    "by_exponent_sum": {
+      "-32764": 144,
+      "-32000": 432,
+      "-20000": 432,
+      "-16512": 432,
+      "-16451": 432,
+      "-16450": 432,
+      "-16449": 432
+    }
+  },
+  "pins": {
+    "scenarios": 4688,
+    "checks": 21497584,
+    "physical_cycles": 325816,
+    "bus_returns_T4_plus_one": 4688
+  },
+  "F2XM1_pins": {
+    "scenarios": 1472,
+    "checks": 7107782,
+    "physical_cycles": 102304,
+    "bus_returns_T4_plus_one": 1472
+  },
+  "fyl2xp1_sequencer": {
+    "profile-0": {
+      "checks": 1827,
+      "vectors": 48
+    },
+    "profile-1": {
+      "checks": 332461,
+      "vectors": 7400
+    }
+  },
+  "fpat_sequencer": {
+    "profile-0": {
+      "checks": 1824,
+      "vectors": 48
+    },
+    "profile-1": {
+      "checks": 1103298,
+      "vectors": 24155
+    }
+  },
+  "fit": {
+    "48": {
+      "metrics": {
+        "Total registers": 8555,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 14934,
+        "M10K blocks": 2
+      },
+      "slack_ns": {
+        "slow_setup": 1.208,
+        "slow_hold": 0.253,
+        "fast_setup": 11.846,
+        "fast_hold": 0.12
+      }
+    },
+    "50": {
+      "metrics": {
+        "Total registers": 8555,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 14973,
+        "M10K blocks": 2
+      },
+      "slack_ns": {
+        "slow_setup": 0.521,
+        "slow_hold": 0.25,
+        "fast_setup": 11.157,
+        "fast_hold": 0.118
+      }
+    }
+  },
+  "prior_failed_witness": {
+    "path": "<builds>\\palim8087-fyl2xp1-final-20261119\\build\\prior-control\\prior.log",
+    "sha256": "5e59f7c9bbef3c8f7ff48e2841b20833cf7c8a22ccfa6d1bdbd52965dba459af"
+  },
+  "candidate_passed_witness": {
+    "path": "<builds>\\palim8087-fyl2xp1-final-20261119\\build\\prior-control\\candidate.log",
+    "sha256": "dc70cfd0b887fbcba67c56bc3af55dc76d83f2de6c401dbfa6663eff30126559"
+  }
+}

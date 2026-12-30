@@ -1,0 +1,399 @@
+{
+  "schema": "palim8087-fptan-exit-observation-plan-v1",
+  "suite_id": "8F0D8258CF1CD9F6",
+  "manifest_sha256": "c3b39d0c6ef6b068d4931130c18a5ffd9b2435683cce80f5011fab728ca1f42c",
+  "labels": [
+    "uniform-store-xrc0",
+    "uniform-store-xrc1",
+    "uniform-store-xrc2",
+    "uniform-store-xrc3",
+    "literal-exit-xrc0",
+    "literal-exit-xrc1",
+    "literal-exit-xrc2",
+    "literal-exit-xrc3",
+    "double-scale-negative-control-xrc0",
+    "double-scale-negative-control-xrc1",
+    "double-scale-negative-control-xrc2",
+    "double-scale-negative-control-xrc3"
+  ],
+  "eligible_cases": 110,
+  "eligible_angles": 52,
+  "selected_angles": 1,
+  "distinguishable_pairs": 59,
+  "indistinguishable_pairs": [
+    [
+      "uniform-store-xrc1",
+      "uniform-store-xrc3"
+    ],
+    [
+      "uniform-store-xrc1",
+      "literal-exit-xrc1"
+    ],
+    [
+      "uniform-store-xrc1",
+      "literal-exit-xrc3"
+    ],
+    [
+      "uniform-store-xrc3",
+      "literal-exit-xrc1"
+    ],
+    [
+      "uniform-store-xrc3",
+      "literal-exit-xrc3"
+    ],
+    [
+      "literal-exit-xrc1",
+      "literal-exit-xrc3"
+    ],
+    [
+      "double-scale-negative-control-xrc1",
+      "double-scale-negative-control-xrc3"
+    ]
+  ],
+  "questions": [
+    {
+      "angle80": "3ff6ffffaaaaddddb94b",
+      "prepared_cases": [
+        {
+          "module": "TRN02",
+          "id": "31EA",
+          "crc16": "D6F0",
+          "name": "FPTAN-atan2minus8-neighbor-1-rc0",
+          "cw": "03FF"
+        }
+      ],
+      "newly_distinguished_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "predictions": [
+        {
+          "label": "uniform-store-xrc0",
+          "x80": "3fffbfffc0003752b854",
+          "y80": "3ff7bfffc0003752b854",
+          "negative_control": false
+        },
+        {
+          "label": "uniform-store-xrc1",
+          "x80": "3fffbfffc0003752b850",
+          "y80": "3ff7bfffc0003752b850",
+          "negative_control": false
+        },
+        {
+          "label": "uniform-store-xrc2",
+          "x80": "3fffbfffc0003752b858",
+          "y80": "3ff7bfffc0003752b857",
+          "negative_control": false
+        },
+        {
+          "label": "uniform-store-xrc3",
+          "x80": "3fffbfffc0003752b850",
+          "y80": "3ff7bfffc0003752b850",
+          "negative_control": false
+        },
+        {
+          "label": "literal-exit-xrc0",
+          "x80": "3fffbfffc0003752b854",
+          "y80": "3ff7bfffc0003752b853",
+          "negative_control": false
+        },
+        {
+          "label": "literal-exit-xrc1",
+          "x80": "3fffbfffc0003752b850",
+          "y80": "3ff7bfffc0003752b850",
+          "negative_control": false
+        },
+        {
+          "label": "literal-exit-xrc2",
+          "x80": "3fffbfffc0003752b858",
+          "y80": "3ff7bfffc0003752b856",
+          "negative_control": false
+        },
+        {
+          "label": "literal-exit-xrc3",
+          "x80": "3fffbfffc0003752b850",
+          "y80": "3ff7bfffc0003752b850",
+          "negative_control": false
+        },
+        {
+          "label": "double-scale-negative-control-xrc0",
+          "x80": "4000bfffc0003752b854",
+          "y80": "3ff8bfffc0003752b853",
+          "negative_control": true
+        },
+        {
+          "label": "double-scale-negative-control-xrc1",
+          "x80": "4000bfffc0003752b850",
+          "y80": "3ff8bfffc0003752b850",
+          "negative_control": true
+        },
+        {
+          "label": "double-scale-negative-control-xrc2",
+          "x80": "4000bfffc0003752b858",
+          "y80": "3ff8bfffc0003752b856",
+          "negative_control": true
+        },
+        {
+          "label": "double-scale-negative-control-xrc3",
+          "x80": "4000bfffc0003752b850",
+          "y80": "3ff8bfffc0003752b850",
+          "negative_control": true
+        }
+      ]
+    }
+  ],
+  "hardware_observations": false,
+  "original_chip_expected_values": false,
+  "DOS_campaign_modified": false,
+  "limitation": "Explicit producer hypotheses; literal copies do not establish earlier round controls. Factor-two predictions are negative controls; matching a case is not qualification.",
+  "source_git_lf_sha256": {
+    "tools/plan_fptan_exit_observations.py": "68c003aad1eca36bcbf6f785c3882512a00e672a33e3203c47a4313182807c4a",
+    "verification/fptan_scale_reference.py": "caed4d0c4402f891acfc46e71a8c5d7da22eedaf64560d89bea24238acd3ab8d",
+    "verification/tangent64_reference.py": "45183f7ad1a2b7d12377d6b4447549cf9784ea615eab79d04b04403480e61d15",
+    "verification/temporary64_reference.py": "74f3167e5ff4efd598b392f2372e93bbb282833f6504322f8b767dc98604db6f",
+    "verification/grs_shift_reference.py": "d35121781d6209754a8e18570590e1a3274a0e2dcf9cff214a16c112918b1844",
+    "verification/grs_add_reference.py": "b8fce81c8a8ad4afe2551c5edd032a97106e37bca7e9bbeda950ba5ba9b578d0",
+    "verification/tangent_frontend_reference.py": "7176b408a0f56986b66a76730434335290a43688bfc67e8683f54bb5a01d6bd9",
+    "verification/cordic_reduce_reference.py": "dfbff03db525b21aa4ff0155d2ea658434acfb8c4df2e56c5065da153f5c03fd",
+    "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd",
+    "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+    "verification/constant_reference.py": "e79aa645f36699096fa103bdae8148265c51cdf89614860dcc7568072c7ea510",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "verification/transcendental_pack_reference.py": "cb86653c00e1f90439adee0e437993e51924ae6f4c640a10b08aebbb1dedde17"
+  }
+}

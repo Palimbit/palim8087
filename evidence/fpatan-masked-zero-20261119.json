@@ -1,0 +1,80 @@
+{
+  "schema": "palim8087-fpatan-masked-zero-verification-v1",
+  "base": "95f22ed",
+  "passed": true,
+  "native_capture": false,
+  "board_tested": false,
+  "default_enabled": false,
+  "reports": {
+    "software-holdout": {
+      "path": "<builds>\\palim8087-fpatan-masked-zero-20261119\\build\\software-holdout\\result.json",
+      "sha256": "84e5bc79e23d5c285b50596cdd6b39880e7e334b733e48c557785fec8c94b77f"
+    },
+    "sequencer": {
+      "path": "<builds>\\palim8087-fpatan-masked-zero-20261119\\build\\sequencer\\result.json",
+      "sha256": "3c2b01a8522bfd106a0596b7d286eab7ba6780bd94dab258a253d1e6f5e22d3c"
+    },
+    "pins": {
+      "path": "<builds>\\palim8087-fpatan-masked-zero-20261119\\build\\pins\\result.json",
+      "sha256": "182e3cebbec0e716e2dd49c079cf940546f0fff5302c41f8258004fe62704d5d"
+    },
+    "mister-48": {
+      "path": "<builds>\\palim8087-fpatan-masked-zero-20261119\\build\\mister-48\\result.json",
+      "sha256": "ebf1a6759c45b3744df32033a9603692272c449c7e7cd91844947b696a42e720"
+    },
+    "mister-50": {
+      "path": "<builds>\\palim8087-fpatan-masked-zero-20261119\\build\\mister-50\\result.json",
+      "sha256": "a475332e73e20a395cb6ffc923f7eb0505e80c4b936c5b612b8bc0acfb3d63d3"
+    }
+  },
+  "software": {
+    "half-agree": 14,
+    "zero-agree": 2135
+  },
+  "sequencer": {
+    "profile-0": {
+      "checks": 1824,
+      "vectors": 48
+    },
+    "profile-1": {
+      "checks": 802501,
+      "vectors": 17663
+    }
+  },
+  "pins": {
+    "scenarios": 4080,
+    "checks": 18702127,
+    "physical_cycles": 283560,
+    "bus_returns_T4_plus_one": 4080
+  },
+  "fit": {
+    "48": {
+      "metrics": {
+        "Total registers": 8554,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 14971,
+        "M10K blocks": 2
+      },
+      "slack_ns": {
+        "slow_setup": 2.106,
+        "slow_hold": 0.255,
+        "fast_setup": 12.129,
+        "fast_hold": 0.118
+      }
+    },
+    "50": {
+      "metrics": {
+        "Total registers": 8554,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 14937,
+        "M10K blocks": 2
+      },
+      "slack_ns": {
+        "slow_setup": 1.407,
+        "slow_hold": 0.256,
+        "fast_setup": 11.659,
+        "fast_hold": 0.12
+      }
+    }
+  }
+}

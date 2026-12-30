@@ -1,0 +1,515 @@
+{
+ "schema": "palim8087-scale-round-evidence-v1",
+ "date": "2026-12-17",
+ "base": "2c25efa",
+ "kind": "unit and sequencer simulation, chip capture, isolated fit; no pin scenarios, no board",
+ "chip": {
+  "reference": "Intel D8087-2 capture, evidence/pcs86-capture-20261216",
+  "rows": 8255,
+  "passed": 8255,
+  "before": {
+   "fscale_frstor": [
+    3549,
+    7374
+   ],
+   "frndint": [
+    355,
+    388
+   ]
+  },
+  "groups": {
+   "rndint/denormal/pc0": [
+    9,
+    9
+   ],
+   "rndint/denormal/pc1": [
+    9,
+    9
+   ],
+   "rndint/denormal/pc2": [
+    9,
+    9
+   ],
+   "rndint/denormal/pc3": [
+    9,
+    9
+   ],
+   "rndint/infinity/pc0": [
+    6,
+    6
+   ],
+   "rndint/infinity/pc1": [
+    6,
+    6
+   ],
+   "rndint/infinity/pc2": [
+    6,
+    6
+   ],
+   "rndint/infinity/pc3": [
+    6,
+    6
+   ],
+   "rndint/nan/pc0": [
+    12,
+    12
+   ],
+   "rndint/nan/pc1": [
+    12,
+    12
+   ],
+   "rndint/nan/pc2": [
+    12,
+    12
+   ],
+   "rndint/nan/pc3": [
+    12,
+    12
+   ],
+   "rndint/normal/pc0": [
+    70,
+    70
+   ],
+   "rndint/normal/pc1": [
+    54,
+    54
+   ],
+   "rndint/normal/pc2": [
+    54,
+    54
+   ],
+   "rndint/normal/pc3": [
+    54,
+    54
+   ],
+   "rndint/unnormal/pc0": [
+    6,
+    6
+   ],
+   "rndint/unnormal/pc1": [
+    6,
+    6
+   ],
+   "rndint/unnormal/pc2": [
+    6,
+    6
+   ],
+   "rndint/unnormal/pc3": [
+    6,
+    6
+   ],
+   "rndint/zero/pc0": [
+    6,
+    6
+   ],
+   "rndint/zero/pc1": [
+    6,
+    6
+   ],
+   "rndint/zero/pc2": [
+    6,
+    6
+   ],
+   "rndint/zero/pc3": [
+    6,
+    6
+   ],
+   "scale/denormal/empty/pc0": [
+    64,
+    64
+   ],
+   "scale/denormal/infinity/pc0": [
+    32,
+    32
+   ],
+   "scale/denormal/infinity/pc2": [
+    32,
+    32
+   ],
+   "scale/denormal/infinity/pc3": [
+    32,
+    32
+   ],
+   "scale/denormal/nan/pc0": [
+    16,
+    16
+   ],
+   "scale/denormal/nan/pc2": [
+    16,
+    16
+   ],
+   "scale/denormal/nan/pc3": [
+    16,
+    16
+   ],
+   "scale/denormal/normal/pc0": [
+    123,
+    123
+   ],
+   "scale/denormal/normal/pc2": [
+    121,
+    121
+   ],
+   "scale/denormal/normal/pc3": [
+    172,
+    172
+   ],
+   "scale/empty/denormal/pc0": [
+    64,
+    64
+   ],
+   "scale/empty/empty/pc0": [
+    64,
+    64
+   ],
+   "scale/empty/empty/pc2": [
+    64,
+    64
+   ],
+   "scale/empty/empty/pc3": [
+    64,
+    64
+   ],
+   "scale/empty/infinity/pc3": [
+    64,
+    64
+   ],
+   "scale/empty/nan/pc2": [
+    64,
+    64
+   ],
+   "scale/empty/normal/pc0": [
+    136,
+    136
+   ],
+   "scale/empty/normal/pc2": [
+    136,
+    136
+   ],
+   "scale/empty/normal/pc3": [
+    137,
+    137
+   ],
+   "scale/infinity/denormal/pc0": [
+    32,
+    32
+   ],
+   "scale/infinity/denormal/pc2": [
+    32,
+    32
+   ],
+   "scale/infinity/denormal/pc3": [
+    32,
+    32
+   ],
+   "scale/infinity/empty/pc0": [
+    32,
+    32
+   ],
+   "scale/infinity/empty/pc2": [
+    32,
+    32
+   ],
+   "scale/infinity/empty/pc3": [
+    96,
+    96
+   ],
+   "scale/infinity/infinity/pc0": [
+    128,
+    128
+   ],
+   "scale/infinity/infinity/pc2": [
+    128,
+    128
+   ],
+   "scale/infinity/infinity/pc3": [
+    128,
+    128
+   ],
+   "scale/infinity/nan/pc0": [
+    64,
+    64
+   ],
+   "scale/infinity/nan/pc2": [
+    64,
+    64
+   ],
+   "scale/infinity/nan/pc3": [
+    64,
+    64
+   ],
+   "scale/infinity/normal/pc0": [
+    160,
+    160
+   ],
+   "scale/infinity/normal/pc2": [
+    160,
+    160
+   ],
+   "scale/infinity/normal/pc3": [
+    170,
+    170
+   ],
+   "scale/infinity/unnormal/pc0": [
+    32,
+    32
+   ],
+   "scale/infinity/unnormal/pc2": [
+    32,
+    32
+   ],
+   "scale/infinity/unnormal/pc3": [
+    32,
+    32
+   ],
+   "scale/infinity/zero/pc0": [
+    32,
+    32
+   ],
+   "scale/infinity/zero/pc2": [
+    32,
+    32
+   ],
+   "scale/infinity/zero/pc3": [
+    33,
+    33
+   ],
+   "scale/nan/denormal/pc0": [
+    16,
+    16
+   ],
+   "scale/nan/denormal/pc2": [
+    16,
+    16
+   ],
+   "scale/nan/denormal/pc3": [
+    16,
+    16
+   ],
+   "scale/nan/empty/pc2": [
+    64,
+    64
+   ],
+   "scale/nan/infinity/pc0": [
+    96,
+    96
+   ],
+   "scale/nan/infinity/pc2": [
+    96,
+    96
+   ],
+   "scale/nan/infinity/pc3": [
+    96,
+    96
+   ],
+   "scale/nan/nan/pc0": [
+    288,
+    288
+   ],
+   "scale/nan/nan/pc2": [
+    288,
+    288
+   ],
+   "scale/nan/nan/pc3": [
+    288,
+    288
+   ],
+   "scale/nan/normal/pc0": [
+    424,
+    424
+   ],
+   "scale/nan/normal/pc2": [
+    424,
+    424
+   ],
+   "scale/nan/normal/pc3": [
+    445,
+    445
+   ],
+   "scale/nan/zero/pc0": [
+    8,
+    8
+   ],
+   "scale/nan/zero/pc2": [
+    8,
+    8
+   ],
+   "scale/nan/zero/pc3": [
+    10,
+    10
+   ],
+   "scale/normal/denormal/pc3": [
+    36,
+    36
+   ],
+   "scale/normal/empty/pc0": [
+    128,
+    128
+   ],
+   "scale/normal/empty/pc2": [
+    128,
+    128
+   ],
+   "scale/normal/empty/pc3": [
+    130,
+    130
+   ],
+   "scale/normal/infinity/pc0": [
+    64,
+    64
+   ],
+   "scale/normal/infinity/pc2": [
+    64,
+    64
+   ],
+   "scale/normal/infinity/pc3": [
+    64,
+    64
+   ],
+   "scale/normal/nan/pc0": [
+    288,
+    288
+   ],
+   "scale/normal/nan/pc2": [
+    288,
+    288
+   ],
+   "scale/normal/nan/pc3": [
+    289,
+    289
+   ],
+   "scale/normal/normal/pc0": [
+    178,
+    178
+   ],
+   "scale/normal/normal/pc2": [
+    179,
+    179
+   ],
+   "scale/normal/normal/pc3": [
+    251,
+    251
+   ],
+   "scale/normal/zero/pc3": [
+    3,
+    3
+   ],
+   "scale/unnormal/infinity/pc0": [
+    32,
+    32
+   ],
+   "scale/unnormal/infinity/pc2": [
+    32,
+    32
+   ],
+   "scale/unnormal/infinity/pc3": [
+    32,
+    32
+   ],
+   "scale/unnormal/normal/pc3": [
+    10,
+    10
+   ],
+   "scale/zero/empty/pc3": [
+    2,
+    2
+   ],
+   "scale/zero/infinity/pc0": [
+    32,
+    32
+   ],
+   "scale/zero/infinity/pc2": [
+    32,
+    32
+   ],
+   "scale/zero/infinity/pc3": [
+    33,
+    33
+   ],
+   "scale/zero/nan/pc0": [
+    8,
+    8
+   ],
+   "scale/zero/nan/pc2": [
+    8,
+    8
+   ],
+   "scale/zero/nan/pc3": [
+    9,
+    9
+   ],
+   "scale/zero/normal/pc3": [
+    30,
+    30
+   ],
+   "scale/zero/zero/pc3": [
+    2,
+    2
+   ]
+  }
+ },
+ "unit": {
+  "vectors": 160000,
+  "checks": 765098,
+  "reached": {
+   "fscale": 106732,
+   "refused": 15846,
+   "c1": 7913,
+   "no-write": 57836,
+   "fscale-I": 24240,
+   "fscale-D": 11114,
+   "fscale-O": 4619,
+   "fscale-U": 7091,
+   "fscale-P": 15560,
+   "frndint": 53268,
+   "frndint-I": 6222,
+   "frndint-D": 3930,
+   "frndint-P": 21255
+  },
+  "longest_enabled_steps": 143
+ },
+ "sequencer": {
+  "check_extended_checks": 2526988,
+  "check_arithmetic_checks": 3471099,
+  "fprem_chip": [
+   9577,
+   9577
+  ],
+  "f2xm1_chip": [
+   9913,
+   9913
+  ],
+  "fbstp_chip": [
+   119,
+   126
+  ]
+ },
+ "fit": {
+  "device": "5CSEBA6U23I7",
+  "alms": 10875,
+  "registers": 5966,
+  "slack": {
+   "slow_setup": 1.784,
+   "slow_hold": 0.25,
+   "fast_setup": 11.889,
+   "fast_hold": 0.119
+  },
+  "before_alms": 11832,
+  "scale_round_alms": 464.1,
+  "rounder_alms": 123.8,
+  "removed": {
+   "round_integer": 640.3,
+   "scale_prepare": 162.6,
+   "scale_gradual": 189.5,
+   "scale_result": 161.0
+  }
+ },
+ "sources": {
+  "rtl/palim8087_scale_round.sv": "933c642dbaa948dc8d6930d9b9d2ab520a785f33643278b2bcae3fd28d81a5c2",
+  "rtl/palim8087_numeric_slice.sv": "25d2029ae104137cf1382b543df005c82ed073c974e02cccc73d8f8e088eeee2",
+  "verification/scale_round_reference.py": "3245ded17a298c4413776a2d5a677cf81f6ce7179b0213591484a7be07670738",
+  "tools/check_scale_pcs86.py": "7b3d7f9b961fc84809c4d673e2262a1f40bb1a0babd8db89df370c9dd7ce110b",
+  "tools/check_scale_round.py": "b2af6d7022b5f53ac6bfd4ada0ddc1bc01a8a7bc99d4cf401296e10c157107af",
+  "sim/scale_round_tb.sv": "87e542597b921bf04f7487189f9839c1c9dd35cfbc9ffd7ed54b0ee4d6dbb93b"
+ }
+}

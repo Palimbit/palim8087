@@ -1,0 +1,155 @@
+{
+  "schema": "palim8087-rounding-tangent-v1",
+  "passed": true,
+  "original_hardware": false,
+  "numeric_FPTAN": false,
+  "stack_FPTAN": true,
+  "original_instruction_timing": false,
+  "board_tested": false,
+  "vectors": 107008,
+  "exact_rational_witnesses": 200640,
+  "vector_sha256": "511fe9a8516c8d2eb79bf3a7cf0e950fd4e117b627b9b5baad15464dd538079b",
+  "double_rounding_counterexamples": [
+    {
+      "pc": 0,
+      "grs_hex": "40000040000000001",
+      "direct_hex": "8000010000000000",
+      "erroneous_double_round_hex": "8000000000000000"
+    },
+    {
+      "pc": 2,
+      "grs_hex": "40000000000002001",
+      "direct_hex": "8000000000000800",
+      "erroneous_double_round_hex": "8000000000000000"
+    }
+  ],
+  "sources_sha256": {
+    "rtl/palim8087_arithmetic.sv": "6de6820a276125e241c25583a3f53d81b2904ee5d5a6803ef87d1a62a2c2f009",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_context_slice.sv": "9f503ecbe4334a06930f68607462695c52c7c2fd39345ff58533d1cd6691b3d3",
+    "rtl/palim8087_context_transfer.sv": "a20d2026fcf63e06380944917014c949193c4912ce57eb5fe06b93dafca5efd6",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_numeric_slice.sv": "f885c2e14eeea6362bce4865f9ff1b895a001b640363ae4cb0fea6fc704142c0",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "7d1a3e72ffcea8d291333829b5deeaeaa3ea11a9737e3e92285c0196c98bc390",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_round_integer.sv": "44f71d5106a5608e9de66544fda62d052e07c00e7a1f73f3e02d2ee973295176",
+    "rtl/palim8087_scale.sv": "a9e28e84e99d1759d170a7a626760775c342bd67582c5c3a75ab274cfd75ce56",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "889a72667f69a0cace482823f2c11bd38caf76670577a991fa12fd1631ef8e78",
+    "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_transfer_decode.sv": "8ceefe944587bfd2bb734d751a4af5a44df20cbd453ebaad63f2051b47f5d5f0",
+    "sim/rounding_grs_tb.sv": "73d5cc50b342f299483bff411e4d4d1b19c06d15fca8fa6948ac0e1be0347797",
+    "sim/tangent_stack_tb.sv": "1bc8f30eb52afeffe294987a432728d15a1ef913a95500b5433145bc1dcc96eb",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "tools/check_rounding_tangent.py": "6637908fda1168b452be9d81851ae327e47c608f5f03e295355823e23a7ed827",
+    "tools/check_rounding_tangent_mutations.py": "73ab4a334f4d9e5eecd0cecae5b553dc40b0f009efa73ab5610a97d5002f5bf5",
+    "docs/rounding-tangent.md": "fc2546ad3a59109d25bd7d52f9385e29b7f341a2a74f35f52730cf377ef19e85",
+    "docs/sources.json": "5cf2ae549912a6523d04b580c47c72fb20c8a7f612995415c7cfb5a085a24452"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "steps": [
+    {
+      "name": "rounding-compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "rounding_grs_tb",
+        "-o",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\rounding.vvp",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\sim\\rounding_grs_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "536435ffbee91f714673fceec58d48d555a98e71604b8ec7f61ae784b41afd20"
+    },
+    {
+      "name": "rounding-simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\rounding.vvp",
+        "+vectors=<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\rounding.hex",
+        "+count=107008"
+      ],
+      "exit_code": 0,
+      "log_sha256": "14296e1578bae0f0c9ac0eb00be8f70adf556f45959a7a4efa972c734d1d50af",
+      "checks": 187264
+    },
+    {
+      "name": "stack-compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "tangent_stack_tb",
+        "-o",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\stack.vvp",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_arithmetic.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_arithmetic_decode.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_arithmetic_special.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_compare.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_compare_decode.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_context_decode.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_context_slice.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_context_transfer.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_control_decode.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_control_slice.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_control_state.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_environment_codec.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_extract.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_load_convert.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_load_decode.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_memory_decode.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_numeric_slice.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_pointer_state.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_register_file.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_remainder.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_round_integer.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_scale.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_serial_control_slice.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_serial_register_file.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_sqrt.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_store_convert.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_store_decode.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\rtl\\palim8087_transfer_decode.sv",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\source\\sim\\tangent_stack_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "cf2bd8dbe56281b3530e9bf21bb0f77e855a278026d2d28b964c7df5f32e90b1"
+    },
+    {
+      "name": "stack-simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\compact-qualified-rounding-frozen2-20261029\\stack.vvp"
+      ],
+      "exit_code": 0,
+      "log_sha256": "f26ba889e5ff08368708c7969f620fb0fb28a051974699c38eaaec558cedf888",
+      "checks": 1419640
+    }
+  ],
+  "checks": 1606904
+}

@@ -1,0 +1,880 @@
+{
+  "schema": "palim8087-log-factor-evidence-v1",
+  "date": "2026-12-12",
+  "base": "8c7252efd3b95ebc81bf3fbbe441b172712ea052",
+  "branch": "research/fpatan-pc64-general-20261206",
+  "passed": true,
+  "scope": {
+    "option": "EXPERIMENTAL_LOG_FACTORS",
+    "default_enabled": false,
+    "requires": "EXPERIMENTAL_LOG_TINY_FULL",
+    "offset_exponents": [
+      -15,
+      -3
+    ],
+    "normal_y_exponents": [
+      -16382,
+      16383
+    ],
+    "precision_bits": [
+      24,
+      53,
+      64
+    ],
+    "round_controls": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "masks": [
+      "UM",
+      "PM",
+      "IEM"
+    ]
+  },
+  "reference": {
+    "name": "E8087 1.3",
+    "counts": {
+      "failures": 0,
+      "fyl2x": 417,
+      "fyl2xp1": 1560
+    },
+    "linked_image_sha256": "85c3c2ff6dc5c9db71a566812334c0abba40b0a4cb9a2feaaf614db7085bbbac",
+    "previous_receipt_sha256": "3d782cb8d39fffdf7d330409db589950f086da999cf92daa17472885503e5041",
+    "handler_events": 505,
+    "grid_observations": 1699,
+    "carry_observations": 2149,
+    "original_observations": 240,
+    "outside_normalized_grid67": 2,
+    "sensitive_words": {
+      "carry": 211,
+      "first": 14
+    }
+  },
+  "sequencer": {
+    "prior": 4296,
+    "fresh": 1977,
+    "tests": [
+      {
+        "label": "disabled-fyl2x--15",
+        "enabled": true,
+        "c1": false,
+        "cases": 1,
+        "exit": 1,
+        "expected_failure": "final response",
+        "checks": 0,
+        "final_commits": 0,
+        "fixture_sha256": "a8dd9fa7ad75943cfb85cb1210300a7e94bc5da479a374500db774536174934e",
+        "log_sha256": "2908a2037becd02cbbb368feed84721b75506226d06e1c8d94b151831f5de36c"
+      },
+      {
+        "label": "disabled-fyl2x--3",
+        "enabled": true,
+        "c1": false,
+        "cases": 1,
+        "exit": 1,
+        "expected_failure": "final response",
+        "checks": 0,
+        "final_commits": 0,
+        "fixture_sha256": "c0dbc9d11b8c28c42b1b2659815015a20cf3ea2bebaabd80f940a2de2c18ade0",
+        "log_sha256": "2908a2037becd02cbbb368feed84721b75506226d06e1c8d94b151831f5de36c"
+      },
+      {
+        "label": "disabled-fyl2xp1--15",
+        "enabled": true,
+        "c1": false,
+        "cases": 1,
+        "exit": 1,
+        "expected_failure": "final response",
+        "checks": 0,
+        "final_commits": 0,
+        "fixture_sha256": "aeeda2ad1684e77a6cc8e115af272c98ad3fb76a1b2811e2c176d9897c7bf726",
+        "log_sha256": "03fa34bcbe384f0f739ea6b072067ec696860b27037cabdae76efcc569e34737"
+      },
+      {
+        "label": "disabled-fyl2xp1--3",
+        "enabled": true,
+        "c1": false,
+        "cases": 1,
+        "exit": 1,
+        "expected_failure": "final response",
+        "checks": 0,
+        "final_commits": 0,
+        "fixture_sha256": "0658812ed091af52290e6627b7d75846de418d865b57e115178397f94e1e855a",
+        "log_sha256": "03fa34bcbe384f0f739ea6b072067ec696860b27037cabdae76efcc569e34737"
+      },
+      {
+        "label": "enabled",
+        "enabled": true,
+        "c1": true,
+        "cases": 6273,
+        "exit": 0,
+        "expected_failure": null,
+        "checks": 4005099,
+        "final_commits": 6274,
+        "fixture_sha256": "8698e3d16361071f190585fed65605c1fe97d63e66b94cb02ad993a26308913c",
+        "log_sha256": "234d4255a026e40459eee2fb806bedb4fb9858ea364a16885af110648e29075f"
+      },
+      {
+        "label": "c1-disabled",
+        "enabled": true,
+        "c1": false,
+        "cases": 6273,
+        "exit": 0,
+        "expected_failure": null,
+        "checks": 4005099,
+        "final_commits": 6274,
+        "fixture_sha256": "8698e3d16361071f190585fed65605c1fe97d63e66b94cb02ad993a26308913c",
+        "log_sha256": "234d4255a026e40459eee2fb806bedb4fb9858ea364a16885af110648e29075f"
+      }
+    ],
+    "grid": [
+      {
+        "label": "carry",
+        "enabled": true,
+        "c1": false,
+        "cases": 1,
+        "exit": 1,
+        "expected_failure": "exact destination",
+        "checks": 0,
+        "final_commits": 0,
+        "fixture_sha256": "3e9e25fc1294ccf88324711202db075e06e4b95541a34fd8f8b6a09d29e9eaaa",
+        "log_sha256": "b39069ca31f212e0a7f0d8f772e1d25515e9dbae6529f78c3d2f1988532b5251"
+      },
+      {
+        "label": "first",
+        "enabled": true,
+        "c1": false,
+        "cases": 1,
+        "exit": 1,
+        "expected_failure": "exact destination",
+        "checks": 0,
+        "final_commits": 0,
+        "fixture_sha256": "9d685958e222623a991a1d1f6e97f68cb03547036a976ed3a47acb7a72af9d42",
+        "log_sha256": "f565a19100cf8f9c1a9f7158b1784685474aae79dc5204ff1d10fbb6656c6fb4"
+      },
+      {
+        "label": "grid",
+        "enabled": true,
+        "c1": true,
+        "cases": 4088,
+        "exit": 0,
+        "expected_failure": null,
+        "checks": 2515766,
+        "final_commits": 4089,
+        "fixture_sha256": "c5f245a1b79293bad563ff11f23544b1f661960c6b46ab35f8e42eb7b4b42888",
+        "log_sha256": "ca90618e42256d95b60debc7b1ede7763f4a7189bbe1f9b690bf9c760e3d149c"
+      },
+      {
+        "label": "previous",
+        "enabled": true,
+        "c1": true,
+        "cases": 4618,
+        "exit": 0,
+        "expected_failure": null,
+        "checks": 2835390,
+        "final_commits": 4619,
+        "fixture_sha256": "bd6d3ab40c079a7d2f62fe166b6c9649dfaa863f337e5b3fd2c359af57b59355",
+        "log_sha256": "351e79fe031f56c681c45e4d418ab40381ba72bd3fd4bd33e480639ca10065f6"
+      }
+    ],
+    "cancel": {
+      "label": "cancel",
+      "enabled": true,
+      "c1": true,
+      "cases": 12,
+      "exit": 0,
+      "expected_failure": null,
+      "checks": 122336,
+      "final_commits": 96,
+      "fixture_sha256": "d557ee75842228857b70ea1872370e32f9e7cc88e4ca3ff85c8ec1adfb3f36b1",
+      "log_sha256": "34e31ff4160be6d2fd21466353abacb9d88c4d50c5afd85812e7e64444777301"
+    },
+    "legacy_full": {
+      "0": {
+        "checks": 2464,
+        "vectors": 64
+      },
+      "1": {
+        "checks": 1346440,
+        "vectors": 29346
+      }
+    },
+    "previous_tiny": [
+      {
+        "label": "guard",
+        "enabled": true,
+        "c1": false,
+        "cases": 1,
+        "exit": 1,
+        "expected_failure": "final response",
+        "checks": 0,
+        "final_commits": 0,
+        "fixture_sha256": "05800be8c711ea9157346972db0cc29688d62b21ae00e7492aff8cdbe3f1ab68",
+        "log_sha256": "8c27440f4f8c659f9ab1756e8ff7684bbf33314a2a7f7cfd4d2a0015c1e64c7c"
+      },
+      {
+        "label": "directed",
+        "enabled": true,
+        "c1": false,
+        "cases": 1,
+        "exit": 1,
+        "expected_failure": "final response",
+        "checks": 0,
+        "final_commits": 0,
+        "fixture_sha256": "0669a8d70733883aa57a37317b74f500efdebb445cf3bbb928a26ea55255318a",
+        "log_sha256": "7505562b229128b05f09ba902c538fd051ce09f0865944c74cf2eca6b10b9796"
+      },
+      {
+        "label": "wrap",
+        "enabled": true,
+        "c1": false,
+        "cases": 1,
+        "exit": 1,
+        "expected_failure": "exact destination",
+        "checks": 0,
+        "final_commits": 0,
+        "fixture_sha256": "32e7aab5bb3f078d7f4b15d2fbffdcdf5453a12c1103b8a283762cc1da9cf424",
+        "log_sha256": "f6120b7830cd237572f56b73a8cc5754a191fdc2b1b2a0310e5aa56d31bb24db"
+      },
+      {
+        "label": "precarry",
+        "enabled": true,
+        "c1": true,
+        "cases": 1,
+        "exit": 1,
+        "expected_failure": "C1 changes only on final metadata",
+        "checks": 0,
+        "final_commits": 0,
+        "fixture_sha256": "5afa8b42bf99e91c1d92fdc342946fbb943695d077be471fe248bccc02268ab8",
+        "log_sha256": "5bc5bc871fa4ea8a56afa77cbf036766986d82fe0e91ce5428592384246f0ae9"
+      },
+      {
+        "label": "enabled",
+        "enabled": true,
+        "c1": true,
+        "cases": 8160,
+        "exit": 0,
+        "expected_failure": null,
+        "checks": 5092856,
+        "final_commits": 8161,
+        "fixture_sha256": "bb4cfe0f3c778a6036fcc16a2bf2353ac07b398d1cf9767ecd14a63788d37afb",
+        "log_sha256": "bdc4f77b329895639f9cc32517c2d73c8e96b5dd2d26b4207755dd859ab47768"
+      },
+      {
+        "label": "c1-disabled",
+        "enabled": true,
+        "c1": false,
+        "cases": 8160,
+        "exit": 0,
+        "expected_failure": null,
+        "checks": 5092856,
+        "final_commits": 8161,
+        "fixture_sha256": "bb4cfe0f3c778a6036fcc16a2bf2353ac07b398d1cf9767ecd14a63788d37afb",
+        "log_sha256": "bdc4f77b329895639f9cc32517c2d73c8e96b5dd2d26b4207755dd859ab47768"
+      }
+    ],
+    "admission_checks": 524340,
+    "lint_profiles": 74
+  },
+  "pins": {
+    "profiles": 16,
+    "scenarios": 3648,
+    "physical_cycles_simulated": 253536,
+    "all_returns_T4_plus_1": true,
+    "external_mhz": [
+      8,
+      10
+    ],
+    "service_mhz": [
+      48,
+      50
+    ]
+  },
+  "fit": {
+    "device": "5CSEBA6U23I7",
+    "service_mhz": 48,
+    "metrics": {
+      "Total registers": 10469,
+      "Total block memory bits": 1664,
+      "Logic utilization (in ALMs)": 20412,
+      "M10K blocks": 2
+    },
+    "slack_ns": {
+      "slow_setup": 0.523,
+      "slow_hold": 0.255,
+      "fast_setup": 11.511,
+      "fast_hold": 0.118
+    },
+    "delta_alm": 547,
+    "virtual_ports": true,
+    "includes_cpu": false
+  },
+  "physical_plan": {
+    "path": "evidence/log-factor-physical-plan-20261212.json",
+    "sha256": "b408e50678fbc2ad18ee63849d79f62550bdc09afcb5e9b0f4b61f0a3e28e83b",
+    "new_recipes": 247,
+    "pending_consolidation": 3699,
+    "added_to_dos_package": false
+  },
+  "separate_scout": {
+    "exponent": -2,
+    "counts": {
+      "fyl2x": 324,
+      "fyl2x-matches": 324,
+      "fyl2xp1": 384,
+      "fyl2xp1-matches": 384
+    },
+    "rtl_tested": false,
+    "included_in_fit": false
+  },
+  "native_chip_tested": false,
+  "new_board_tested": false,
+  "native_timing": false,
+  "full_core_fit": false,
+  "cleanup_bytes": 109661857,
+  "sources_lf_sha256": {
+    "sim/log_factor_admission_tb.sv": "7901ac3b6dbb0e1c93af2fa2eea591bb9ea53c1591592c2457242b883881676d",
+    "tools/check_log_factor_grid.py": "a06851b13e565db115c4b007381247730e4ae7708beec5893943eab541d590cb",
+    "tools/check_log_factors.py": "faf9237ec2a0682f286fbe93556aafb4718ec81d5434d8df59657978bd30d455",
+    "tools/probe_log_factor_grid.py": "00593e4a30b31eacb6b811fb1bc25141e7e313c8241966921a6d314120aa5e08",
+    "tools/probe_log_factor_holdout.py": "6d644c3197fa00e1323e1ac0fb4e0eb25fb603f1e7932dea79598f33c93ea345",
+    "verification/log_factor_fixed.py": "e7f4ec80f5c46d9c7eca26cfeede93e6e4c15eaf6eab950ac6d59a2058ae8b3e",
+    "rtl/experimental/palim8087_log_pc53.sv": "0da09a81421a5cbb6297158b76804877e2bf9fda963692f54d68008e0d48a77e",
+    "rtl/palim8087_cpu_tracking_slice.sv": "cbbc1db950e3198e8ab2d338e531e6d33928a46b92afc81c46b5935acfa2137e",
+    "rtl/palim8087_numeric_memory_slice.sv": "102e7551cd1cbbbb23565a1ba73a8c95fb7aa6d7a413962d9229d93c097e6d4f",
+    "rtl/palim8087_numeric_slice.sv": "ddb2ce97b88c4944202951edaa08daefe117fef7ef8e0a08a8b0ed35a7b3829a",
+    "rtl/palim8087_pin_slice.sv": "900e6c70287b9e9a9a8064f316802f60700ccd13f7059351fce066debf6ee725",
+    "sim/round_c1_tb.sv": "e0f53e3c93776032e6efb00d5d164132dc85587649b7e601ece3edde55e279fd",
+    "tools/check_lint.py": "e3ddf1b37ad1b4bfbf6a42797c517f023d678dc6d867cf197bafeaa5c642f7a8",
+    "tools/check_log_tiny_boundary.py": "e37b611da7df0eb907a756e3ee71a07f38bc9bb92212c17f9f71700fc7ca1b0d",
+    "tools/check_log_tiny_cancel.py": "56c182ac12ceb5bbce416dbe25faf66b4388871f660888f55ce6490c2a5a4e8b",
+    "tools/check_log_tiny_normal.py": "ff5938fd3045f99ff8c67db19c3e4a6fbed14919b92cbc85d3221440f2cb493c",
+    "tools/check_round_c1_pins.py": "678ffbb482301cc93965c585aa30808a0d64143312184b280b348e5fb83507bb",
+    "tools/measure_current_resources.py": "702172831b6a0c874a1551ee0949ef110950c50886bdbde4b3e1a4f4a678bc47",
+    "tools/plan_log_tiny_normal_physical.py": "590d72eb51d26960cbac084a5916e2a10e5918a2b3a6671ba6002ce007f61bb2"
+  },
+  "evidence": {
+    "holdout/result.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\holdout\\result.json",
+      "sha256": "d37065a714e3a865a8fe72385ff3a9123e00300ec57cfd4db88e5223f10ee911",
+      "size": 667991
+    },
+    "sequencer/result.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\sequencer\\result.json",
+      "sha256": "b97be49f5ebe54f0fa146df3f0222ac945c477cbf10687b4ec31a99c8d885574",
+      "size": 9407
+    },
+    "legacy-full/result.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\legacy-full\\result.json",
+      "sha256": "3b6acbed791a5325ff152a89a9d792ec3e8a78ce984fcc4c6decb6c0b5f4a42e",
+      "size": 7677
+    },
+    "lint/result.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\lint\\result.json",
+      "sha256": "5e4f4928781366365617acc77ab732ab2e922833cd678dd5b28ab95ff52a9c7d",
+      "size": 87479
+    },
+    "tiny-prior/result.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\tiny-prior\\result.json",
+      "sha256": "524def637fa8bb564bcdc521b638647ecced30c0b37cb14a6d25e6f411f58902",
+      "size": 9287
+    },
+    "cancel/result.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\cancel\\result.json",
+      "sha256": "244440a6f1ad6747c28a97c3e00191e7f961d1f7c581b654743dd2c61a810d3e",
+      "size": 7279
+    },
+    "grid-rtl/result.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\grid-rtl\\result.json",
+      "sha256": "27194aba7eb087b00e0990701d8089a0cb5c4a98afa332e36b375cea90b947ba",
+      "size": 8898
+    },
+    "mister-48/result.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\mister-48\\result.json",
+      "sha256": "7cb5e6cb169f9b1e0c1ab287ff210153a93c2db91cdac2e6773a2233c1cecdfc",
+      "size": 22069
+    },
+    "pins-fyl2x/result.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\result.json",
+      "sha256": "7a4aebf7196c18b853a8f830c9bd65ed328f670154a8c883cc5222e91202da4e",
+      "size": 18637
+    },
+    "pins-fyl2xp1/result.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\result.json",
+      "sha256": "c5b1a5d78e6e29fd28f6085c6f0c99b1987f3764b585182fafb4edfb5b23611e",
+      "size": 18726
+    },
+    "grid-repeat/result.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\grid-repeat\\result.json",
+      "sha256": "8c73c4f1040fe4419b95f447415381110263c1d0e4cda7c3893a90e33ca8d4ad",
+      "size": 290518
+    },
+    "carry/result.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\carry\\result.json",
+      "sha256": "811a47b911711f5382e70b63d20722d2c0ee4c55f2cc77e60b504e65938bcc5a",
+      "size": 377740
+    },
+    "grid/result.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\grid\\result.json",
+      "sha256": "930f8df039d85cec50cbeaf611d915612becedad756e32599d9ce5b6200633fa",
+      "size": 290504
+    },
+    "edge-scout/result.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\edge-scout\\result.json",
+      "sha256": "915260ab23b54adedbc34e2cd3076cc1cd3109a3cd6e0260a735ace511094764",
+      "size": 205899
+    },
+    "holdout/plan.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\holdout\\plan.json",
+      "sha256": "bfc16f2cd5c29d0c8bf27900961bc3704bed6b27c54802728a30fa03c963442d",
+      "size": 447861
+    },
+    "cancel/driver.sv": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\cancel\\driver.sv",
+      "sha256": "4f639a8f0d1e4a2dd8b685977e1158590ba6ed074e6460c5289e21aedbc11672",
+      "size": 13572
+    },
+    "cleanup.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\cleanup.json",
+      "sha256": "c05a13fabf012f21435e156389e6689468f1f32d4bf68283947ca1806b4ecb0f",
+      "size": 299
+    },
+    "sequencer/rows.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\sequencer\\rows.json",
+      "sha256": "3b6ea08c749fdcabcae05e435a4f97ef5fdd5736f186d529ef2b114ca9d6f5e1",
+      "size": 2863290
+    },
+    "grid-repeat/plan.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\grid-repeat\\plan.json",
+      "sha256": "891323f4ef7583f7837d940719e0be155a49b81a65d8978301523cd2c541b5ba",
+      "size": 5105
+    },
+    "plan-replay.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\plan-replay.json",
+      "sha256": "b408e50678fbc2ad18ee63849d79f62550bdc09afcb5e9b0f4b61f0a3e28e83b",
+      "size": 137898
+    },
+    "offset-replay.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\offset-replay.json",
+      "sha256": "5b60f4e1334e2b6c2031307fa3f86010b821a6c05c1f4bd8e56e7ac79ba969d0",
+      "size": 206730
+    },
+    "carry/plan.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\carry\\plan.json",
+      "sha256": "a7c25fc0eae0b180a97751d0433c73cff681c2dadbc288840275296723de7b2e",
+      "size": 8237
+    },
+    "edge-scout/plan.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\edge-scout\\plan.json",
+      "sha256": "1f62750451f6ca7eba842915fa9ab3d3f835dfb4a4d785b7b9ce2c4fc96458a6",
+      "size": 129625
+    },
+    "edge-scout/recipe.py": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\edge-scout\\recipe.py",
+      "sha256": "145d001f80104bfd1bae9db99c2642bda54051297eb0bbdb0e6a24c34ca5cd42",
+      "size": 2623
+    },
+    "admission/test.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\admission\\test.log",
+      "sha256": "b67a0da50d340a5109990beb257b9bceee20a96122338504fc29b8778fb2007c",
+      "size": 104
+    },
+    "admission/compile.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\admission\\compile.log",
+      "sha256": "732282dd808d88c56096999dbb295d0df36129f587e1584b414c92443d9c1d6a",
+      "size": 3009
+    },
+    "grid-rtl/first/run.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\grid-rtl\\first\\run.log",
+      "sha256": "f565a19100cf8f9c1a9f7158b1784685474aae79dc5204ff1d10fbb6656c6fb4",
+      "size": 184
+    },
+    "grid-rtl/carry/run.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\grid-rtl\\carry\\run.log",
+      "sha256": "b39069ca31f212e0a7f0d8f772e1d25515e9dbae6529f78c3d2f1988532b5251",
+      "size": 184
+    },
+    "mister-48/5CSEBA6U23I7/probe-input.qsf": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\mister-48\\5CSEBA6U23I7\\probe-input.qsf",
+      "sha256": "371ffbba673c53cda0f3cd7a35f197c612fa1d3ee76577b54ee15609b2833834",
+      "size": 10329
+    },
+    "mister-48/5CSEBA6U23I7/reports/probe.fit.rpt": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\mister-48\\5CSEBA6U23I7\\reports\\probe.fit.rpt",
+      "sha256": "4d931949e837918da9b58d6ba23686ca04967ce70d8b12563d10f99cbf2019dd",
+      "size": 512816
+    },
+    "mister-48/5CSEBA6U23I7/internal-slack.txt": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\mister-48\\5CSEBA6U23I7\\internal-slack.txt",
+      "sha256": "ddc87e77ba10303809a491298fc35b7821632324a954c3db06daa3c4717f7054",
+      "size": 71
+    },
+    "mister-48/5CSEBA6U23I7/fit.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\mister-48\\5CSEBA6U23I7\\fit.log",
+      "sha256": "1aad44d865b5e82c9ab374dbb4f682822d8dc36822cf83fc47dd421a5f5a2471",
+      "size": 5736
+    },
+    "mister-48/5CSEBA6U23I7/timing.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\mister-48\\5CSEBA6U23I7\\timing.log",
+      "sha256": "688524be69f0fbb75caa61386f56b53812c50ca0d98d33f406861ed8f750efc9",
+      "size": 4231
+    },
+    "mister-48/5CSEBA6U23I7/slow-setup.rpt": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\mister-48\\5CSEBA6U23I7\\slow-setup.rpt",
+      "sha256": "5aa940a55dbf1071a263d2359015fb042da031ab086bf449afc97e41a1f854c4",
+      "size": 78820
+    },
+    "mister-48/5CSEBA6U23I7/slow-hold.rpt": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\mister-48\\5CSEBA6U23I7\\slow-hold.rpt",
+      "sha256": "fa3b63c9c08292c8288b98fe0662a97fb4bf88cf50300e7ec161130dc5ace27a",
+      "size": 56159
+    },
+    "mister-48/5CSEBA6U23I7/fast-setup.rpt": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\mister-48\\5CSEBA6U23I7\\fast-setup.rpt",
+      "sha256": "4a81d1286edcc8c8d77dd59c5ed72742bf527de78c858ed5de2f4112cd2ced6f",
+      "size": 80820
+    },
+    "mister-48/5CSEBA6U23I7/fast-hold.rpt": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\mister-48\\5CSEBA6U23I7\\fast-hold.rpt",
+      "sha256": "1e0a2a7e85b69debb650713d7969ffec27678c5fc3ae75e4f80b5f1e2fe9e120",
+      "size": 61993
+    },
+    "mister-48/5CSEBA6U23I7/reports/probe.fit.summary": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\mister-48\\5CSEBA6U23I7\\reports\\probe.fit.summary",
+      "sha256": "31d006be57a7b0ba68e5f8a210a34fd570a49e627b1216be238ddfc619eb1b02",
+      "size": 702
+    },
+    "pins-fyl2x/vectors.hex": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\vectors.hex",
+      "sha256": "7becebf65875afdfeca29a2765240702a2d3e1129ff5b382cfdae6afb8fcbf59",
+      "size": 36188
+    },
+    "pins-fyl2x/48-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\48-8-mode0\\waves.vcd.gz",
+      "sha256": "fdbc2a39ea924df81ec1c4f660e917080034c2aab884f1c10294b1ee9d5d422f",
+      "size": 1787532
+    },
+    "pins-fyl2x/48-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\48-8-mode0\\decoded.json",
+      "sha256": "cf473a2acdfba91ced8d53600e954fda3962e1875f76781c4d1a4afb628035ee",
+      "size": 2585887
+    },
+    "pins-fyl2x/48-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\48-8-mode0\\sim.log",
+      "sha256": "01dd9382b130802d4b5153ae26eeb386049e1f30f5ea9c88872acfcba6699cd3",
+      "size": 233
+    },
+    "pins-fyl2x/48-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\48-8-mode0\\compile.log",
+      "sha256": "74b24d56c4c7b44895d8c40ed55d7901961bb3dae2f2a6e8b2e98525156ebb7a",
+      "size": 24470
+    },
+    "pins-fyl2x/48-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\48-8-mode1\\waves.vcd.gz",
+      "sha256": "6d261e6e5c61e7574eb048fb2ae7975161c31cab8b9a2625dbfb5859be5447dc",
+      "size": 2951717
+    },
+    "pins-fyl2x/48-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\48-8-mode1\\decoded.json",
+      "sha256": "b77519c50111cdd3ab56a554cee6a3f981c81e46a21b27723766fd57981cd091",
+      "size": 5075438
+    },
+    "pins-fyl2x/48-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\48-8-mode1\\sim.log",
+      "sha256": "971069ef4a25ee3bf121500e5597609542511bb51ccb0673dc00c91a5cb5d6b9",
+      "size": 234
+    },
+    "pins-fyl2x/48-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\48-8-mode1\\compile.log",
+      "sha256": "74b24d56c4c7b44895d8c40ed55d7901961bb3dae2f2a6e8b2e98525156ebb7a",
+      "size": 24470
+    },
+    "pins-fyl2x/48-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\48-10-mode0\\waves.vcd.gz",
+      "sha256": "f154ebbb6038cf06645cbd2672a2ff01ea29ad03a13f7374dbee32e77a85ad5b",
+      "size": 1506961
+    },
+    "pins-fyl2x/48-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\48-10-mode0\\decoded.json",
+      "sha256": "81d52d1a9af3b72c929860bf83e398f766c29e0e9db19afb0a35457436d7ee6a",
+      "size": 2586106
+    },
+    "pins-fyl2x/48-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\48-10-mode0\\sim.log",
+      "sha256": "0944799eec85ed01c1d7f32259d80730a9713a006c0abf6bd50dce0aeb061ec0",
+      "size": 233
+    },
+    "pins-fyl2x/48-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\48-10-mode0\\compile.log",
+      "sha256": "74b24d56c4c7b44895d8c40ed55d7901961bb3dae2f2a6e8b2e98525156ebb7a",
+      "size": 24470
+    },
+    "pins-fyl2x/48-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\48-10-mode1\\waves.vcd.gz",
+      "sha256": "17d7e2108551252cfd261497f10842974aae20a8cc489f4b15f879200588b1fd",
+      "size": 2444623
+    },
+    "pins-fyl2x/48-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\48-10-mode1\\decoded.json",
+      "sha256": "719e63dcdeb1ef452703acb85178c70470e715ce93ec3c2cddf6542117fa3b52",
+      "size": 5075690
+    },
+    "pins-fyl2x/48-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\48-10-mode1\\sim.log",
+      "sha256": "879fcd758361791161a53d8dc374c69e38e97c5430b306e42fe0452e1de0c554",
+      "size": 233
+    },
+    "pins-fyl2x/48-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\48-10-mode1\\compile.log",
+      "sha256": "74b24d56c4c7b44895d8c40ed55d7901961bb3dae2f2a6e8b2e98525156ebb7a",
+      "size": 24470
+    },
+    "pins-fyl2x/50-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\50-8-mode0\\waves.vcd.gz",
+      "sha256": "0d887f098ad3cc7273162f6afb092f0ffd88ff88957c536728337d8783635d82",
+      "size": 1776071
+    },
+    "pins-fyl2x/50-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\50-8-mode0\\decoded.json",
+      "sha256": "f1705aa2768b0a05373a7c523fcb541709967832ed897dc1c2ebdf48899ab16f",
+      "size": 2585793
+    },
+    "pins-fyl2x/50-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\50-8-mode0\\sim.log",
+      "sha256": "38a041e97a886e7442784ad1160d96122912eb41ee151accd3897b86aeb83623",
+      "size": 233
+    },
+    "pins-fyl2x/50-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\50-8-mode0\\compile.log",
+      "sha256": "74b24d56c4c7b44895d8c40ed55d7901961bb3dae2f2a6e8b2e98525156ebb7a",
+      "size": 24470
+    },
+    "pins-fyl2x/50-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\50-8-mode1\\waves.vcd.gz",
+      "sha256": "2f71ed7d0dd8217e08419ab833b6cffcef4c9e421562b333f0bfcbc5e7801a57",
+      "size": 2959043
+    },
+    "pins-fyl2x/50-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\50-8-mode1\\decoded.json",
+      "sha256": "f657e1c70d8432f6789dacd8d533dfce9740a172abc44207657088a65ba70207",
+      "size": 5075332
+    },
+    "pins-fyl2x/50-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\50-8-mode1\\sim.log",
+      "sha256": "fb5786aa31709fdc9c4c504c953cb0974a3bbcdc679c132569220d87d280038e",
+      "size": 234
+    },
+    "pins-fyl2x/50-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\50-8-mode1\\compile.log",
+      "sha256": "74b24d56c4c7b44895d8c40ed55d7901961bb3dae2f2a6e8b2e98525156ebb7a",
+      "size": 24470
+    },
+    "pins-fyl2x/50-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\50-10-mode0\\waves.vcd.gz",
+      "sha256": "b25fce980162bb92f41d71eb06d906eee9c8bb2c3ec68593d96b74f370a08f58",
+      "size": 1489013
+    },
+    "pins-fyl2x/50-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\50-10-mode0\\decoded.json",
+      "sha256": "968832de4dc7ecc7b5f8283d5d521ac66f8b05a6f04cd6c598738e675b7fdf3c",
+      "size": 2586013
+    },
+    "pins-fyl2x/50-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\50-10-mode0\\sim.log",
+      "sha256": "6320c4761525dccc6c1231df75a87631206318430d1ba6dd77c313ba82d27df1",
+      "size": 233
+    },
+    "pins-fyl2x/50-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\50-10-mode0\\compile.log",
+      "sha256": "74b24d56c4c7b44895d8c40ed55d7901961bb3dae2f2a6e8b2e98525156ebb7a",
+      "size": 24470
+    },
+    "pins-fyl2x/50-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\50-10-mode1\\waves.vcd.gz",
+      "sha256": "ed278ba02e690f3b504c056fba257595445c7f767f3b3b027a001f48bfbe9bac",
+      "size": 2422262
+    },
+    "pins-fyl2x/50-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\50-10-mode1\\decoded.json",
+      "sha256": "1aba02e190550480cb2d7ce6ef7008bb4519b9b566ae83113deedbbe9e328e57",
+      "size": 5075609
+    },
+    "pins-fyl2x/50-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\50-10-mode1\\sim.log",
+      "sha256": "cdc8d05ba80d561c786835d4693d593211d763f779ac816f348ad59a7eebac2c",
+      "size": 233
+    },
+    "pins-fyl2x/50-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2x\\50-10-mode1\\compile.log",
+      "sha256": "74b24d56c4c7b44895d8c40ed55d7901961bb3dae2f2a6e8b2e98525156ebb7a",
+      "size": 24470
+    },
+    "pins-fyl2xp1/vectors.hex": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\vectors.hex",
+      "sha256": "b5a72202beebd62313c1977bde43499f77048854c4252c5ea428233194854150",
+      "size": 63220
+    },
+    "pins-fyl2xp1/48-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\48-8-mode0\\waves.vcd.gz",
+      "sha256": "005a84e34f56f0e0582e522bca2fb7cf0d9cf5becd2e295dafbfb5a9f0aa0bb6",
+      "size": 3135019
+    },
+    "pins-fyl2xp1/48-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\48-8-mode0\\decoded.json",
+      "sha256": "4443ce18324526effd6027f7d750aa4fd7de53818879012b05894a93aed7347f",
+      "size": 4523377
+    },
+    "pins-fyl2xp1/48-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\48-8-mode0\\sim.log",
+      "sha256": "77cd442d3a0b7f874c5fd215844c3c0441931351cde6e48c35c05db61b6c0598",
+      "size": 236
+    },
+    "pins-fyl2xp1/48-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\48-8-mode0\\compile.log",
+      "sha256": "d096dabc42f9823ffebb6e5c06884cc9562ff8726d425ac7ed033e883a68ecaf",
+      "size": 24672
+    },
+    "pins-fyl2xp1/48-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\48-8-mode1\\waves.vcd.gz",
+      "sha256": "89be4770775efd533ea4d5374df2f4cc34a5ee839d878ce6d60b801364eb0414",
+      "size": 5167498
+    },
+    "pins-fyl2xp1/48-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\48-8-mode1\\decoded.json",
+      "sha256": "ea693e9abe4f41453f0b58008d74b4ae46725544af50b054d43d021025c64cbb",
+      "size": 8893326
+    },
+    "pins-fyl2xp1/48-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\48-8-mode1\\sim.log",
+      "sha256": "cae2fb2fbad3f1fec05756c216a2a850dc9b4f215a94e27a19dd10eb6e4cec7c",
+      "size": 236
+    },
+    "pins-fyl2xp1/48-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\48-8-mode1\\compile.log",
+      "sha256": "d096dabc42f9823ffebb6e5c06884cc9562ff8726d425ac7ed033e883a68ecaf",
+      "size": 24672
+    },
+    "pins-fyl2xp1/48-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\48-10-mode0\\waves.vcd.gz",
+      "sha256": "80c152c81f6384b26237f712f769024de191479eeacd34a85c749e5bb9a69000",
+      "size": 2634342
+    },
+    "pins-fyl2xp1/48-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\48-10-mode0\\decoded.json",
+      "sha256": "fe5e30e0cd6646ef8bf85d007fe0b6f5de6d294463e245b60ecc80caed006cd3",
+      "size": 4523678
+    },
+    "pins-fyl2xp1/48-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\48-10-mode0\\sim.log",
+      "sha256": "0fea04799a4559942d7d53ed51afb66b32052e6245ac655b1b9cf9ad7e85c6be",
+      "size": 235
+    },
+    "pins-fyl2xp1/48-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\48-10-mode0\\compile.log",
+      "sha256": "d096dabc42f9823ffebb6e5c06884cc9562ff8726d425ac7ed033e883a68ecaf",
+      "size": 24672
+    },
+    "pins-fyl2xp1/48-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\48-10-mode1\\waves.vcd.gz",
+      "sha256": "9f6fb1fe8b3811bc5428a927721ee6a3717ad46a9d625c4978b8f1fe44d922a3",
+      "size": 4274458
+    },
+    "pins-fyl2xp1/48-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\48-10-mode1\\decoded.json",
+      "sha256": "be55e652101b525a5ba6c96409da516cd012eed20b8f06fec0c71e6dd642bce0",
+      "size": 8894792
+    },
+    "pins-fyl2xp1/48-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\48-10-mode1\\sim.log",
+      "sha256": "4b9a28aceac5f56d2458b1db0f57d6e1b483aaca493fec50324b7467e0faf04a",
+      "size": 236
+    },
+    "pins-fyl2xp1/48-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\48-10-mode1\\compile.log",
+      "sha256": "d096dabc42f9823ffebb6e5c06884cc9562ff8726d425ac7ed033e883a68ecaf",
+      "size": 24672
+    },
+    "pins-fyl2xp1/50-8-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\50-8-mode0\\waves.vcd.gz",
+      "sha256": "55806e67f2fe2d918c04aec49a1ca6e2671d070cf20c049dee23ae05a8b85f0f",
+      "size": 3126363
+    },
+    "pins-fyl2xp1/50-8-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\50-8-mode0\\decoded.json",
+      "sha256": "7089a68b340d8a2230e3ea59e43c4499a3a78aaa21d250fc234220d4b7481ca8",
+      "size": 4523285
+    },
+    "pins-fyl2xp1/50-8-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\50-8-mode0\\sim.log",
+      "sha256": "d0b97ab802c60a878c0575e0a068f89aa104e60c22666d2ea9abf4816ebf4233",
+      "size": 236
+    },
+    "pins-fyl2xp1/50-8-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\50-8-mode0\\compile.log",
+      "sha256": "d096dabc42f9823ffebb6e5c06884cc9562ff8726d425ac7ed033e883a68ecaf",
+      "size": 24672
+    },
+    "pins-fyl2xp1/50-8-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\50-8-mode1\\waves.vcd.gz",
+      "sha256": "1bc775caffc33381324f8b901d3411e2e0683a35a2c1ef4cd4b8f61453afeb68",
+      "size": 5189528
+    },
+    "pins-fyl2xp1/50-8-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\50-8-mode1\\decoded.json",
+      "sha256": "62f3b1b231f50e35cac51365a0d3c22afe04b5dcbba09e4d8c45438eb23e1a90",
+      "size": 8892962
+    },
+    "pins-fyl2xp1/50-8-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\50-8-mode1\\sim.log",
+      "sha256": "2bc9d06086e8d6e029744843ccf90dea7b602609b59fc81f5fafab4cd96fea95",
+      "size": 236
+    },
+    "pins-fyl2xp1/50-8-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\50-8-mode1\\compile.log",
+      "sha256": "d096dabc42f9823ffebb6e5c06884cc9562ff8726d425ac7ed033e883a68ecaf",
+      "size": 24672
+    },
+    "pins-fyl2xp1/50-10-mode0/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\50-10-mode0\\waves.vcd.gz",
+      "sha256": "919b21925974f51a025e25cc05c4cc86a31f957d732671e8ce007a5d41da65fa",
+      "size": 2601819
+    },
+    "pins-fyl2xp1/50-10-mode0/decoded.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\50-10-mode0\\decoded.json",
+      "sha256": "96429ce4a557992ddbb6a676523b059d904555c42e6a582804bfaf6bbcca138b",
+      "size": 4523593
+    },
+    "pins-fyl2xp1/50-10-mode0/sim.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\50-10-mode0\\sim.log",
+      "sha256": "ea08e777f1994ea06c192d5b221d4ec482609a59e8c0d38deaf5ff7c937f26c6",
+      "size": 235
+    },
+    "pins-fyl2xp1/50-10-mode0/compile.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\50-10-mode0\\compile.log",
+      "sha256": "d096dabc42f9823ffebb6e5c06884cc9562ff8726d425ac7ed033e883a68ecaf",
+      "size": 24672
+    },
+    "pins-fyl2xp1/50-10-mode1/waves.vcd.gz": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\50-10-mode1\\waves.vcd.gz",
+      "sha256": "6b79c01f9dda11fdf47a8db922816fda58f825e00566bcad8f69881910403f06",
+      "size": 4231876
+    },
+    "pins-fyl2xp1/50-10-mode1/decoded.json": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\50-10-mode1\\decoded.json",
+      "sha256": "61b8e241d8d68b0c83fd2f79f22224ee94b09152b9e46dd69b6a31c08519fc59",
+      "size": 8894401
+    },
+    "pins-fyl2xp1/50-10-mode1/sim.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\50-10-mode1\\sim.log",
+      "sha256": "d8cc3179af33c570a73f677a19e2566b7ca485bcd99b2a838abddecce76ca7ef",
+      "size": 236
+    },
+    "pins-fyl2xp1/50-10-mode1/compile.log": {
+      "path": "<builds>\\palim8087-log-factor-20261212\\build\\pins-fyl2xp1\\50-10-mode1\\compile.log",
+      "sha256": "d096dabc42f9823ffebb6e5c06884cc9562ff8726d425ac7ed033e883a68ecaf",
+      "size": 24672
+    }
+  }
+}

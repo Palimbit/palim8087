@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "suite_id": "2EA1ADBEBDDA5C77",
+  "rows": 57524,
+  "modules": 464,
+  "initial_disks": 4,
+  "continuation_supported": true,
+  "totals": {
+    "raw": 14478202,
+    "zip": 843703
+  },
+  "negative_controls": [
+    "missing",
+    "duplicate",
+    "truncated-zip"
+  ],
+  "space_checks": 6,
+  "every_restored_byte_equal": true,
+  "dos_zip_execution": "DOSBox-X normal core, cputype=8086, XMS/EMS disabled",
+  "collector_execution": "Unicorn, every FPU operation intercepted",
+  "numerical_oracle": false,
+  "original_hardware_tested": false,
+  "manifest_sha256": "8dfdaea2e131abd20ecedfb92df04ff8ad32ea67ec1526827bb4f427e5f0c03e",
+  "batch_full_refuses_before_module": true,
+  "batch_completed_resume_skips_modules": true,
+  "package": "<builds>\\palim8087-floppy-compress-20261216\\build\\compact-final",
+  "delivery": "<builds>\\palim8087-floppy-compress-20261216\\build\\PCS86-8087-4DISCOS.zip",
+  "sha256": "d7b7cdb441c1e1177b5669275f1593aba204da7c0166fc5fafba4e23a9cf30c3",
+  "sources_sha256": {
+    "diagnostics/floppy_space.asm": "72eb0e5073c09805c7a4b2c43bcfbffbde0ba9a47b7eb8c9a55bd85b179a69e1",
+    "tools/build_pcs86_floppy.py": "c2a655ec39868e6476edefa445fe3b2568b9d9ba20f60940e3c232871090f7cb",
+    "tools/build_pcs86_compact.py": "23e89f937bbda368657795e88a88dff1d03d8f8f16745c53b23bc273e1a2bede",
+    "tools/check_pcs86_compact.py": "47d20b7bbd05bf85bce6866a50b075e57c449bfa53bc1d80963631e28dd817c3",
+    "tools/unpack_pcs86_zip.py": "5734a392e0df060c630fde8d7a50aa553e35c5f01bc7ed91313a5e54f671a2f9"
+  },
+  "tools_sha256": {
+    "Zip.exe": "8e2485e1b1767c13360c902d4873ce5779e11b4ae7e4f192af0fff82a150101a",
+    "UnZip.exe": "458c895b4e2f147e1846ff66151b665241b472dd5ce5069d5681707b7a8eb81c",
+    "LICENSE.TXT": "7469b81d5d29ac4fd670f7c86ba0cb9fa34f137a2d4d5198437d92ddf918984b",
+    "README.TXT": "5de5c3ffffc630c854cd9e01d1405f4c387b309f7e74033a4c175ec3b8ab664e"
+  },
+  "defender_scan": "Start-MpScan CustomScan tool-intake returned success, antivirus enabled, signatures 2026-12-16",
+  "reference_links": [
+    "https://github.com/kevin1024/infozip-dos16-builds/releases/tag/zip3.0-unzip6.0-r1",
+    "https://github.com/joncampbell123/dosbox-x/releases/tag/dosbox-x-v2026.12.01"
+  ],
+  "collector_receipt": "<builds>\\palim8087-floppy-compress-20261216\\build\\ready\\runner-check.json",
+  "IEM_normalized_to_one_for_raw_probes": true
+}

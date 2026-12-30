@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "files": [
+    {
+      "path": "<downloads>/palim8087-controlrefs-20261104/intel-iapx-1981.pdf",
+      "bytes": 57011881,
+      "sha256": "3eea6ca77ad4046ae7ade731410793206eebe8ec9a3f8ae75895685d38f4ffe5"
+    },
+    {
+      "path": "<storage>/tmp/palim8087-fprem-partial-20261106/205835-007.pdf",
+      "bytes": 1444607,
+      "sha256": "cf13deaea2acbfe1dccf6dcca6edf8eace03370c1e7b3770e5eb74cd2592429c"
+    },
+    {
+      "path": "<repo>/build/fprem-partial-source-review/datasheet-p10.png",
+      "bytes": 105234,
+      "sha256": "17eab59e421f5c781025205d6ecd702923e1ed24e24cd211e201443985d5efd2"
+    },
+    {
+      "path": "<repo>/build/fprem-partial-source-review/datasheet-p8.png",
+      "bytes": 214516,
+      "sha256": "cc553a3d0929d41b3b22bc212f8754034cc2d66f708010c0827e67a96e706165"
+    },
+    {
+      "path": "<repo>/build/fprem-partial-source-review/datasheet-p9.png",
+      "bytes": 107619,
+      "sha256": "771806671b9b3a4e703814e66776d9d2aa73d1989cc1db2dc9d61886583545b1"
+    },
+    {
+      "path": "<repo>/build/fprem-partial-source-review/intel1981-s34.png",
+      "bytes": 432825,
+      "sha256": "d4c0294204521406ec9bc66aec2725de8ed6ee46031d1680ff71eddd952735bd"
+    },
+    {
+      "path": "<repo>/build/fprem-partial-source-review/intel1981-s81.png",
+      "bytes": 244272,
+      "sha256": "8bf19ae1887888dc29cc18503c4b49573e7edf7e073e8d8be46b34bd49d00755"
+    },
+    {
+      "path": "<repo>/build/fprem-partial-source-review/intel1981-s98.png",
+      "bytes": 185313,
+      "sha256": "439368aa8bfa1dc4efa0f973a202c8fc3c1defe7235d34cdbe230717605a6ce4"
+    }
+  ],
+  "visually_reviewed": [
+    "Intel1981 S34/S81/S98",
+    "205835-007 3-97..99 tables4a/4b"
+  ],
+  "recipe": "pdftoppm -f PAGE -l PAGE -scale-to2000 -png -singlefile",
+  "documented": "Exact FPREM/software loop,64-bit arithmetic underflow response; late table C2-only qualification, old table partial quotient bits; small quotient history",
+  "inferred": "Fixed partial63 coefficient/raw quotient/C2-on-zero boundary corroborated by E8087 software, not original hardware",
+  "RAM_listing_source": "granite-8087mc-disassembly-exposure",
+  "RAM_listing_revision": "58a1c5a0edba10a63124359a85ad2cb77eee7b35",
+  "RAM_listing_bytes": 101452,
+  "RAM_listing_sha256": "74fc33b8d01e1fc00fdc2f37256fd3383337e5f18dacce34ae86af6deeb0c088",
+  "RAM_window": "1586..1647 plus incidental1584/1585",
+  "displayed_microcode_exposure": true,
+  "no_external_code_or_microcode_copied_or_translated": true,
+  "no_external_decoder_or_microprogram_executed": true,
+  "original_ROM_rights_unknown": true,
+  "repository_license": "GPL-3.0, no code imported",
+  "new_canonical_acquisition": false,
+  "hardware_executed": false,
+  "limits": "Condition/control decoder incomplete; tiny and small-quotient E8087 differences retained; no native timing or chip qualification."
+}

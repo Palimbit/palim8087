@@ -1,0 +1,76 @@
+{
+  "sources_sha256": {
+    "rtl/palim8087_arithmetic.sv": "5ceb5f2a2758ac24a8683f494839f2ad202a80e611f5c16ab20738507d0fb0dd",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "07cad278ab29d9bf5acd4e97f9288abc752cb43ab0d217e1f9d9f9953d37c696",
+    "rtl/palim8087_control_state.sv": "ed3cfdf87c224f5b5aeca949a7f0c7c88d9ccf0b3c9c74b36ec7395afaa23db1",
+    "rtl/palim8087_load_convert.sv": "8ef554f396ed06de5352c11349e905156f73f10b0947e40b3106c5005835a1f5",
+    "rtl/palim8087_load_decode.sv": "2680178beb06bd8995c0c1aa1e0d30315fe445a869b5b617a178bab80c3e65e6",
+    "rtl/palim8087_numeric_slice.sv": "31b7f26d818308db27394266d7d1d8699a0e309dbf8fb592257aae594b20d392",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_round_integer.sv": "b1b0c5834559f2141828b4f9e0085131d4c618e497e0dec2fac877daf6b5fc28",
+    "rtl/palim8087_serial_control_slice.sv": "e1f7af8fb08f502a911dd41d3d34664975aa04d0354b6476012d656b8f718a98",
+    "rtl/palim8087_serial_register_file.sv": "6f3971de10947e33b883409c5330cad2405fd0e9e280fefeb006d9bac849863e",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "81862d0d105d6f33f07ee6d741293fcdf26b4c6c7cbc68e35cc67125e7660b52",
+    "rtl/palim8087_store_decode.sv": "b38f16ab532b4e2b2a8fbeb5bfdcd4d8d142c25ea54819d88714667b1bdc6852",
+    "rtl/palim8087_transfer_decode.sv": "d73a33f2172d199535bfaecd5a801fb95a7c7fcb4c94c05ed7e354b690a9b338"
+  },
+  "runner_sha256": "f4612407af0aef5000c932daa4d1c6de1111b4cb5d8d9d8ded830c5a07d1fd93",
+  "tool_sha256": "8987e8fbc4c0e884e4df18bc716c4bfced2973f84ff124ba63f1a747e8191c10",
+  "steps": [
+    {
+      "case": "control_slice",
+      "exit_code": 0,
+      "log_sha256": "ffacb0dfd36a1fecd3d94c5f74114c179e8fac9db007d716762513d39fc9409f"
+    },
+    {
+      "case": "serial_register_file",
+      "exit_code": 0,
+      "log_sha256": "8ef00c1fbc7e27498b3851ff4ab02c7418a93f9af69652b3951ba05d03578dc7"
+    },
+    {
+      "case": "serial_control_slice",
+      "exit_code": 0,
+      "log_sha256": "0aa0a6b6ffd2c5070c5eff6494be0785af63810ba18c5df0c74d949198f8d349"
+    },
+    {
+      "case": "load_convert",
+      "exit_code": 0,
+      "log_sha256": "2740f74cab03f0ebc3f3dec110d4b0103ac1519e8fe7a52bd6b3a4c336c991d8"
+    },
+    {
+      "case": "arithmetic",
+      "exit_code": 0,
+      "log_sha256": "54f6eb202dee897d574a3d570dc025b3e0f93df00efc64286f0f0f9caea843f2"
+    },
+    {
+      "case": "store_convert",
+      "exit_code": 0,
+      "log_sha256": "21a86e64b2eed052c4f57d795db3528e56b5a721a006a4ea55f9773e086bd151"
+    },
+    {
+      "case": "sqrt",
+      "exit_code": 0,
+      "log_sha256": "a242cb7c7a0576b78a7d296dd0b08e1827d0583a6c3dc3df740905a3f28bd9fa"
+    },
+    {
+      "case": "round_integer",
+      "exit_code": 0,
+      "log_sha256": "2b59c719e7c42cc0316bf3ac01e63de0d1398e3fb752e59146b76823e3820a20"
+    },
+    {
+      "case": "numeric_slice",
+      "exit_code": 0,
+      "log_sha256": "ee0bcfb973a4ffe6cc6cd2d565be864bcf55835e80b7fe11f30d2a4886cc338c"
+    }
+  ],
+  "passed": true,
+  "note": "One local UNUSEDPARAM waiver: RAM_STYLE is consumed by Quartus synthesis attributes.",
+  "date": "2026-10-28",
+  "schema": "palim8087-validation-v1",
+  "local_run": "round-integer-lint-checkpoint"
+}

@@ -1,0 +1,70 @@
+{
+  "kind": "isolated-synthesis-only",
+  "top": "palim8087_control_slice",
+  "sources_sha256": {
+    "rtl/palim8087_control_slice.sv": "07cad278ab29d9bf5acd4e97f9288abc752cb43ab0d217e1f9d9f9953d37c696",
+    "rtl/palim8087_control_state.sv": "ed3cfdf87c224f5b5aeca949a7f0c7c88d9ccf0b3c9c74b36ec7395afaa23db1",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf"
+  },
+  "runner_sha256": "637395be4e57557e0769a20730ab6645c8b013b1e8883d93ef28eb9c49bb2e84",
+  "tool_sha256": "c675f7d5c08c16c55daafd9dc468316ae0d14710a78acbe2c6c92d60743cafa8",
+  "tool_version": "Quartus Prime Analysis & Synthesis\r\nVersion 21.1.0 Build 842 10/21/2021 SJ Lite Edition\r\nCopyright (C) 2021  Intel Corporation. All rights reserved.",
+  "constraint_service_mhz": 48,
+  "cases": [
+    {
+      "device": "EP4CE22F17C8",
+      "exit_code": 0,
+      "metrics": {
+        "Total logic elements": 1676,
+        "Total combinational functions": 1024,
+        "Total registers": 691,
+        "Total memory bits": 0,
+        "Inferred M9K instances": 0
+      },
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": 13024,
+          "message": "Output pins are stuck at VCC or GND"
+        }
+      ],
+      "synthesis_log_sha256": "03bbbc60c543a29aed709a83618f6f14808ca41aa8d8e6e3450677d736b031fc",
+      "report_sha256": "7eed3e21dc3e42a0508bb8b96a2202ffbed8b53e8b4debee8b90b23098fcb59e",
+      "qsf_sha256": "d3a2f801f6776487b54d5977c973abe2303c5e703d64d1e3c845a15e5e9be48c",
+      "sdc_sha256": "483ebd2e8a916ffa42fdf6a5787e69e1991b66dc92bc2742b003c38c58b86409"
+    },
+    {
+      "device": "EP4CE55F23C8",
+      "exit_code": 0,
+      "metrics": {
+        "Total logic elements": 1676,
+        "Total combinational functions": 1024,
+        "Total registers": 691,
+        "Total memory bits": 0,
+        "Inferred M9K instances": 0
+      },
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": 13024,
+          "message": "Output pins are stuck at VCC or GND"
+        }
+      ],
+      "synthesis_log_sha256": "befaaedd3518a3a4d07a5a5fb6dccd8b53c9ee721048edb6d5aa8577b2adc5a9",
+      "report_sha256": "73b7b0d9144c23781558d0c50ba4163bd0e1e9a87ae33df174eba7d5982ababb",
+      "qsf_sha256": "1121da51fd0d239cc8ace408653501c00761bcd1534cab281eab693d9c0d813e",
+      "sdc_sha256": "483ebd2e8a916ffa42fdf6a5787e69e1991b66dc92bc2742b003c38c58b86409"
+    }
+  ],
+  "passed": true,
+  "fitter": false,
+  "timing_qualified": false,
+  "board_tested": false,
+  "includes_arithmetic": false,
+  "includes_machine_core": false,
+  "note": "Virtual data ports; E55 is a resource comparison, not a supported board.",
+  "date": "2026-10-27",
+  "schema": "palim8087-validation-v1",
+  "local_run": "parallel-control-final"
+}

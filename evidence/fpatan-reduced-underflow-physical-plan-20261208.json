@@ -1,0 +1,6387 @@
+{
+  "schema": "palim8087-fpatan-reduced-underflow-physical-plan-v1",
+  "capture_pending": true,
+  "added_to_dos_package": false,
+  "existing_campaign_id": "7C727934DB7EA379",
+  "existing_manifest_sha256": "ceaffa8db4140eb97fc07348808d7986b8fb00c4b6e4eb777dd397bb79a982b0",
+  "existing_recipes": [
+    {
+      "module": "TBI00",
+      "case_id": "A7FE",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "00FF",
+      "expected_software80": "00005555550000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "TBI00",
+      "case_id": "A7FF",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "04FF",
+      "expected_software80": "00005555550000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "TBI00",
+      "case_id": "A800",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "08FF",
+      "expected_software80": "00005555560000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "TBI00",
+      "case_id": "A801",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "0CFF",
+      "expected_software80": "00005555550000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "TBI00",
+      "case_id": "A802",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "02FF",
+      "expected_software80": "00005555555555555800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "TBI00",
+      "case_id": "A803",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "06FF",
+      "expected_software80": "00005555555555555000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "TBI00",
+      "case_id": "A804",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "0AFF",
+      "expected_software80": "00005555555555555800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "TBI00",
+      "case_id": "A805",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "0EFF",
+      "expected_software80": "00005555555555555000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADE3",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "00FF",
+      "expected_software80": "00008000000000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADE4",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "00EF",
+      "expected_software80": "6000FFFFFFC000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADE5",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "00DF",
+      "expected_software80": "00008000000000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADE6",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "00CF",
+      "expected_software80": "6000FFFFFFC000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADE7",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "04FF",
+      "expected_software80": "00007FFFFF0000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADE8",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "04EF",
+      "expected_software80": "6000FFFFFFC000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADE9",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "04DF",
+      "expected_software80": "00007FFFFF0000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADEA",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "04CF",
+      "expected_software80": "6000FFFFFFC000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADEB",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "08FF",
+      "expected_software80": "00008000000000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADEC",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "08EF",
+      "expected_software80": "6000FFFFFFC000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADED",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "08DF",
+      "expected_software80": "00008000000000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADEE",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "08CF",
+      "expected_software80": "6000FFFFFFC000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADEF",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "0CFF",
+      "expected_software80": "00007FFFFF0000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADF0",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "0CEF",
+      "expected_software80": "6000FFFFFFC000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADF1",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "0CDF",
+      "expected_software80": "00007FFFFF0000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADF2",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "0CCF",
+      "expected_software80": "6000FFFFFFC000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADF3",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "02FF",
+      "expected_software80": "00008000000000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADF4",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "02EF",
+      "expected_software80": "6000FFFFFFFFFFFFFE00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADF5",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "02DF",
+      "expected_software80": "00008000000000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADF6",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "02CF",
+      "expected_software80": "6000FFFFFFFFFFFFFE00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADF7",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "06FF",
+      "expected_software80": "00007FFFFFFFFFFFF800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADF8",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "06EF",
+      "expected_software80": "6000FFFFFFFFFFFFFE00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADF9",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "06DF",
+      "expected_software80": "00007FFFFFFFFFFFF800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADFA",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "06CF",
+      "expected_software80": "6000FFFFFFFFFFFFFE00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADFB",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "0AFF",
+      "expected_software80": "00008000000000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADFC",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "0AEF",
+      "expected_software80": "6000FFFFFFFFFFFFFE01",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADFD",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "0ADF",
+      "expected_software80": "00008000000000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADFE",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "0ACF",
+      "expected_software80": "6000FFFFFFFFFFFFFE01",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "ADFF",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "0EFF",
+      "expected_software80": "00007FFFFFFFFFFFF800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE00",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "0EEF",
+      "expected_software80": "6000FFFFFFFFFFFFFE00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE01",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "0EDF",
+      "expected_software80": "00007FFFFFFFFFFFF800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE02",
+      "stack80": [
+        "3FFF8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "0ECF",
+      "expected_software80": "6000FFFFFFFFFFFFFE00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE13",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "00FF",
+      "expected_software80": "00004000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE14",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "00EF",
+      "expected_software80": "60008000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE15",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "00DF",
+      "expected_software80": "00004000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE16",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "00CF",
+      "expected_software80": "60008000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE17",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "04FF",
+      "expected_software80": "00004000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE18",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "04EF",
+      "expected_software80": "60008000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE19",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "04DF",
+      "expected_software80": "00004000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE1A",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "04CF",
+      "expected_software80": "60008000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE1B",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "08FF",
+      "expected_software80": "00004000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE1C",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "08EF",
+      "expected_software80": "60008000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE1D",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "08DF",
+      "expected_software80": "00004000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE1E",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "08CF",
+      "expected_software80": "60008000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE1F",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0CFF",
+      "expected_software80": "00004000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE20",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0CEF",
+      "expected_software80": "60008000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE21",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0CDF",
+      "expected_software80": "00004000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE22",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0CCF",
+      "expected_software80": "60008000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE23",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "02FF",
+      "expected_software80": "00004000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE24",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "02EF",
+      "expected_software80": "60008000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE25",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "02DF",
+      "expected_software80": "00004000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE26",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "02CF",
+      "expected_software80": "60008000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE27",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "06FF",
+      "expected_software80": "00004000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE28",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "06EF",
+      "expected_software80": "60008000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE29",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "06DF",
+      "expected_software80": "00004000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE2A",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "06CF",
+      "expected_software80": "60008000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE2B",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0AFF",
+      "expected_software80": "00004000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE2C",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0AEF",
+      "expected_software80": "60008000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE2D",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0ADF",
+      "expected_software80": "00004000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE2E",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0ACF",
+      "expected_software80": "60008000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE2F",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0EFF",
+      "expected_software80": "00004000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE30",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0EEF",
+      "expected_software80": "60008000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE31",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0EDF",
+      "expected_software80": "00004000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE32",
+      "stack80": [
+        "40008000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0ECF",
+      "expected_software80": "60008000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE43",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "00FF",
+      "expected_software80": "00005555550000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE44",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "00EF",
+      "expected_software80": "6000AAAAAA8000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE45",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "00DF",
+      "expected_software80": "00005555550000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE46",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "00CF",
+      "expected_software80": "6000AAAAAA8000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE47",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "04FF",
+      "expected_software80": "00005555550000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE48",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "04EF",
+      "expected_software80": "6000AAAAAA8000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE49",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "04DF",
+      "expected_software80": "00005555550000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE4A",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "04CF",
+      "expected_software80": "6000AAAAAA8000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE4B",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "08FF",
+      "expected_software80": "00005555560000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE4C",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "08EF",
+      "expected_software80": "6000AAAAAA8000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE4D",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "08DF",
+      "expected_software80": "00005555560000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE4E",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "08CF",
+      "expected_software80": "6000AAAAAA8000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE4F",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "0CFF",
+      "expected_software80": "00005555550000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE50",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "0CEF",
+      "expected_software80": "6000AAAAAA8000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE51",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "0CDF",
+      "expected_software80": "00005555550000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE52",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "0CCF",
+      "expected_software80": "6000AAAAAA8000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE53",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "02FF",
+      "expected_software80": "00005555555555555800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE54",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "02EF",
+      "expected_software80": "6000AAAAAAAAAAAAAA00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE55",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "02DF",
+      "expected_software80": "00005555555555555800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE56",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "02CF",
+      "expected_software80": "6000AAAAAAAAAAAAAA00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE57",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "06FF",
+      "expected_software80": "00005555555555555000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE58",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "06EF",
+      "expected_software80": "6000AAAAAAAAAAAAAA00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE59",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "06DF",
+      "expected_software80": "00005555555555555000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE5A",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "06CF",
+      "expected_software80": "6000AAAAAAAAAAAAAA00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE5B",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "0AFF",
+      "expected_software80": "00005555555555555800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE5C",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "0AEF",
+      "expected_software80": "6000AAAAAAAAAAAAAA01",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE5D",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "0ADF",
+      "expected_software80": "00005555555555555800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE5E",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "0ACF",
+      "expected_software80": "6000AAAAAAAAAAAAAA01",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE5F",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "0EFF",
+      "expected_software80": "00005555555555555000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE60",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "0EEF",
+      "expected_software80": "6000AAAAAAAAAAAAAA00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE61",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "0EDF",
+      "expected_software80": "00005555555555555000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE62",
+      "stack80": [
+        "3FFFC000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "0ECF",
+      "expected_software80": "6000AAAAAAAAAAAAAA00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE73",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "00FF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE74",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "00EF",
+      "expected_software80": "5FC08000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE75",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "00DF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE76",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "00CF",
+      "expected_software80": "5FC08000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE77",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "04FF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE78",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "04EF",
+      "expected_software80": "5FC08000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE79",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "04DF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE7A",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "04CF",
+      "expected_software80": "5FC08000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE7B",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "08FF",
+      "expected_software80": "00000000010000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE7C",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "08EF",
+      "expected_software80": "5FC08000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE7D",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "08DF",
+      "expected_software80": "00000000010000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE7E",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "08CF",
+      "expected_software80": "5FC08000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE7F",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0CFF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE80",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0CEF",
+      "expected_software80": "5FC08000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE81",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0CDF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE82",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0CCF",
+      "expected_software80": "5FC08000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE83",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "02FF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE84",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "02EF",
+      "expected_software80": "5FC08000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE85",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "02DF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE86",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "02CF",
+      "expected_software80": "5FC08000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE87",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "06FF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE88",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "06EF",
+      "expected_software80": "5FC08000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE89",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "06DF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE8A",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "06CF",
+      "expected_software80": "5FC08000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE8B",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0AFF",
+      "expected_software80": "00000000000000000800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE8C",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0AEF",
+      "expected_software80": "5FC08000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE8D",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0ADF",
+      "expected_software80": "00000000000000000800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE8E",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0ACF",
+      "expected_software80": "5FC08000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE8F",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0EFF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE90",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0EEF",
+      "expected_software80": "5FC08000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE91",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0EDF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AE92",
+      "stack80": [
+        "40408000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0ECF",
+      "expected_software80": "5FC08000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEA3",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "00FF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEA4",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "00EF",
+      "expected_software80": "20018000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEA5",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "00DF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEA6",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "00CF",
+      "expected_software80": "20018000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEA7",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "04FF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEA8",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "04EF",
+      "expected_software80": "20018000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEA9",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "04DF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEAA",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "04CF",
+      "expected_software80": "20018000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEAB",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "08FF",
+      "expected_software80": "00000000010000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEAC",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "08EF",
+      "expected_software80": "20018000000000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEAD",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "08DF",
+      "expected_software80": "00000000010000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEAE",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "08CF",
+      "expected_software80": "20018000000000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEAF",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "0CFF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEB0",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "0CEF",
+      "expected_software80": "20018000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEB1",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "0CDF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEB2",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "0CCF",
+      "expected_software80": "20018000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEB3",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "02FF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEB4",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "02EF",
+      "expected_software80": "20018000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEB5",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "02DF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEB6",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "02CF",
+      "expected_software80": "20018000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEB7",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "06FF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEB8",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "06EF",
+      "expected_software80": "20018000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEB9",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "06DF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEBA",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "06CF",
+      "expected_software80": "20018000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEBB",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "0AFF",
+      "expected_software80": "00000000000000000800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEBC",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "0AEF",
+      "expected_software80": "20018000000000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEBD",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "0ADF",
+      "expected_software80": "00000000000000000800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEBE",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "0ACF",
+      "expected_software80": "20018000000000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEBF",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "0EFF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEC0",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "0EEF",
+      "expected_software80": "20018000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEC1",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "0EDF",
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF"
+    },
+    {
+      "module": "ATU00",
+      "case_id": "AEC2",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "0ECF",
+      "expected_software80": "20018000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF"
+    }
+  ],
+  "status_mask_hex": "3A3F",
+  "software_reference": "E8087 1.3",
+  "inputs_sha256": {
+    "scout": "114a487e91a6833932c9fd7aa7d2c622281df3e588cea4d6925bb85b89987ea1",
+    "holdout": "849ab07306274e985416145b3f8e44371f6ccf7bb7c235977ab091a4b42debd6"
+  },
+  "rows": [
+    {
+      "id": "FUR-001",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFC000000000000000",
+        "0001BFFFFFFFFFFFFFFF"
+      ],
+      "cw": "00EF",
+      "prior_c1": null,
+      "expected_software80": "6000FFFFFFC000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-002",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFDC2B54371555B133",
+        "0001BDC67886ED478DC2"
+      ],
+      "cw": "00EF",
+      "prior_c1": null,
+      "expected_software80": "6000DCA8DEC000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-003",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "40008000000000000000"
+      ],
+      "cw": "00EF",
+      "prior_c1": null,
+      "expected_software80": "60008000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-004",
+      "family": "exact-tie",
+      "precision": 24,
+      "raw_gap": 16390,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEC000000000000000",
+        "3FF8C002400000000000"
+      ],
+      "cw": "00EF",
+      "prior_c1": null,
+      "expected_software80": "5FF98001800000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-005",
+      "family": "exact-tie",
+      "precision": 24,
+      "raw_gap": 16390,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "3FF8846F800000000000"
+      ],
+      "cw": "00EF",
+      "prior_c1": null,
+      "expected_software80": "5FF9846F800000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-006",
+      "family": "exact-tie",
+      "precision": 24,
+      "raw_gap": 16402,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4013A000000000000000",
+        "0001AA00000000000000"
+      ],
+      "cw": "00EF",
+      "prior_c1": null,
+      "expected_software80": "5FED8800000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-007",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16405,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "705C8000000000000001",
+        "30478000000000000000"
+      ],
+      "cw": "00EF",
+      "prior_c1": null,
+      "expected_software80": "5FE9FFFFFFC000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-008",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16404,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEC000000000000000",
+        "3FEAFFFFFFFFFFFFFFFF"
+      ],
+      "cw": "00EF",
+      "prior_c1": null,
+      "expected_software80": "5FEBAAAAAAA000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-009",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16407,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "3FE7FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "00EF",
+      "prior_c1": null,
+      "expected_software80": "5FE8FFFFFFE000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-010",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 20000,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "542C9CA06A1EF08FD7AD",
+        "060CC306FD8F8F14CFA2"
+      ],
+      "cw": "00EF",
+      "prior_c1": null,
+      "expected_software80": "51DF9F61D7E000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-011",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16442,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6F55919FDC7CB9B8A0E9",
+        "2F1BE73008C53013E1A7"
+      ],
+      "cw": "00EF",
+      "prior_c1": null,
+      "expected_software80": "5FC5CB352E6000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-012",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16419,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4024E619D6797FFF037C",
+        "0001D2C7A6EA80E166E2"
+      ],
+      "cw": "00EF",
+      "prior_c1": null,
+      "expected_software80": "5FDBEA81184000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-013",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7C33D35F99EA72F7C25A",
+        "3C35825515DAC3FA5869"
+      ],
+      "cw": "00FF",
+      "prior_c1": null,
+      "expected_software80": "00004EECAC0000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-014",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "545E8000000000000001",
+        "14608000000000000000"
+      ],
+      "cw": "00FF",
+      "prior_c1": null,
+      "expected_software80": "00008000000000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-015",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFEB267989AC2CCBC",
+        "4000A9770061DFFA7B7E"
+      ],
+      "cw": "00FF",
+      "prior_c1": null,
+      "expected_software80": "0000552A7B0000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-016",
+      "family": "exact-tie",
+      "precision": 24,
+      "raw_gap": 16383,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "51948000000000000000",
+        "11958000010000000000"
+      ],
+      "cw": "00FF",
+      "prior_c1": null,
+      "expected_software80": "00004000010000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-017",
+      "family": "exact-tie",
+      "precision": 24,
+      "raw_gap": 16383,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEA000000000000000",
+        "3FFFE00C7D4000000000"
+      ],
+      "cw": "00FF",
+      "prior_c1": null,
+      "expected_software80": "0000599E990000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-018",
+      "family": "exact-tie",
+      "precision": 24,
+      "raw_gap": 16385,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4002C000000000000000",
+        "0001D59A9E0000000000"
+      ],
+      "cw": "00FF",
+      "prior_c1": null,
+      "expected_software80": "000011CCE30000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-019",
+      "family": "exact-tie",
+      "precision": 24,
+      "raw_gap": 16404,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4015A000000000000000",
+        "0001C800000000000000"
+      ],
+      "cw": "00FF",
+      "prior_c1": null,
+      "expected_software80": "00000000030000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-020",
+      "family": "exact-tie",
+      "precision": 24,
+      "raw_gap": 16406,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4DE4A000000000000000",
+        "0DCEA000000000000000"
+      ],
+      "cw": "00FF",
+      "prior_c1": null,
+      "expected_software80": "00000000010000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-021",
+      "family": "exact-tie",
+      "precision": 24,
+      "raw_gap": 16406,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "3FE88000000000000000"
+      ],
+      "cw": "00FF",
+      "prior_c1": null,
+      "expected_software80": "00000000010000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-022",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 20000,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "64568000000000000000",
+        "16368000000000000000"
+      ],
+      "cw": "00FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-023",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 32765,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000001"
+      ],
+      "cw": "00FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-024",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16447,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "492D9B9BEBF95793706C",
+        "08EEE73C64D349E542A1"
+      ],
+      "cw": "00FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-025",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFB3744D861FD610B1",
+        "00019780408F4FD06647"
+      ],
+      "cw": "04EF",
+      "prior_c1": null,
+      "expected_software80": "6000D81F8E8000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-026",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "545E8000000000000001",
+        "14608000000000000000"
+      ],
+      "cw": "04EF",
+      "prior_c1": null,
+      "expected_software80": "6000FFFFFFC000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-027",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFA000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "04EF",
+      "prior_c1": null,
+      "expected_software80": "6000CCCCCCC000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-028",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16402,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4013A000000000000000",
+        "0001A000000000000000"
+      ],
+      "cw": "04EF",
+      "prior_c1": null,
+      "expected_software80": "5FED8000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-029",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16389,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "68F9EBD41D9D44D8B30F",
+        "28F4B9834803A7105441"
+      ],
+      "cw": "04EF",
+      "prior_c1": null,
+      "expected_software80": "5FF9C961698000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-030",
+      "family": "exact-tie",
+      "precision": 24,
+      "raw_gap": 16385,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "642AA000000000000000",
+        "2429E77D9F0000000000"
+      ],
+      "cw": "04EF",
+      "prior_c1": null,
+      "expected_software80": "5FFEB9314C0000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-031",
+      "family": "tie-neighbor",
+      "precision": 24,
+      "raw_gap": 16406,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6A3EA000000000000000",
+        "2A28A000000000000001"
+      ],
+      "cw": "04EF",
+      "prior_c1": null,
+      "expected_software80": "5FE98000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-032",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16405,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "53F8A000000000000000",
+        "13E3A000000000000001"
+      ],
+      "cw": "04EF",
+      "prior_c1": null,
+      "expected_software80": "5FEA8000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-033",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16407,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "3FE7FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "04EF",
+      "prior_c1": null,
+      "expected_software80": "5FE8FFFFFFE000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-034",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16429,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "5C99E1F246F6E6544CAC",
+        "1C6CCA600176D8809C05"
+      ],
+      "cw": "04EF",
+      "prior_c1": null,
+      "expected_software80": "5FD1E54B18C000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-035",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 20000,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4E218E51CFE0FA87DC41",
+        "0001F957494D2BE1CC77"
+      ],
+      "cw": "04EF",
+      "prior_c1": null,
+      "expected_software80": "51DFE040DBE000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-036",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16421,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4026EF1501E7E52C16F9",
+        "0001DC4FF670B8D68AE5"
+      ],
+      "cw": "04EF",
+      "prior_c1": null,
+      "expected_software80": "5FD9EBE6F08000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-037",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFC000000000000000",
+        "0001BFFFFFFFFFFFFFFF"
+      ],
+      "cw": "04FF",
+      "prior_c1": null,
+      "expected_software80": "00007FFFFF0000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-038",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFC1270AC71B948860",
+        "0001AE6676F30B0B989C"
+      ],
+      "cw": "04FF",
+      "prior_c1": null,
+      "expected_software80": "00007392B60000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-039",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7549A1513BB6E2DDE1E2",
+        "354B8EFDBA66F32AB483"
+      ],
+      "cw": "04FF",
+      "prior_c1": null,
+      "expected_software80": "00007175710000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-040",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16385,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "63B5B5DC9BC5EBD22DB1",
+        "23B4DAE267F86052DBBA"
+      ],
+      "cw": "04FF",
+      "prior_c1": null,
+      "expected_software80": "00001341D80000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-041",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16397,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "400EC000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "04FF",
+      "prior_c1": null,
+      "expected_software80": "00000000AA0000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-042",
+      "family": "exact-tie",
+      "precision": 24,
+      "raw_gap": 16385,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7C0EA000000000000000",
+        "3C0DB200D90000000000"
+      ],
+      "cw": "04FF",
+      "prior_c1": null,
+      "expected_software80": "000011CCE20000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-043",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16405,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7A388000000000000001",
+        "3A238000000000000001"
+      ],
+      "cw": "04FF",
+      "prior_c1": null,
+      "expected_software80": "00000000010000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-044",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16407,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "3FE7FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "04FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-045",
+      "family": "exact-tie",
+      "precision": 24,
+      "raw_gap": 16406,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEC000000000000000",
+        "3FE8C000000000000000"
+      ],
+      "cw": "04FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-046",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 32765,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEC000000000000000",
+        "0001FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "04FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-047",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16419,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4024E619D6797FFF037C",
+        "0001D2C7A6EA80E166E2"
+      ],
+      "cw": "04FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-048",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16443,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFAA26179FC0CAB00",
+        "3FC3A83BBE54398023DC"
+      ],
+      "cw": "04FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-049",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFC1270AC71B948860",
+        "0001AE6676F30B0B989C"
+      ],
+      "cw": "08EF",
+      "prior_c1": null,
+      "expected_software80": "6000E7256C0000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-050",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFEB267989AC2CCBC",
+        "4000A9770061DFFA7B7E"
+      ],
+      "cw": "08EF",
+      "prior_c1": null,
+      "expected_software80": "6000AA54F64000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-051",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFA000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "08EF",
+      "prior_c1": null,
+      "expected_software80": "6000CCCCCCC000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-052",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16392,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4009B391E23089B4FBB9",
+        "00018B3D19036B3F3926"
+      ],
+      "cw": "08EF",
+      "prior_c1": null,
+      "expected_software80": "5FF6C680AF8000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-053",
+      "family": "exact-tie",
+      "precision": 24,
+      "raw_gap": 16403,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "3FEBB000000000000000"
+      ],
+      "cw": "08EF",
+      "prior_c1": null,
+      "expected_software80": "5FECB000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-054",
+      "family": "tie-neighbor",
+      "precision": 24,
+      "raw_gap": 16397,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "67D28000000000000000",
+        "27C5E5C0000000000001"
+      ],
+      "cw": "08EF",
+      "prior_c1": null,
+      "expected_software80": "5FF2E5C0000000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-055",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16405,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4016A000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "08EF",
+      "prior_c1": null,
+      "expected_software80": "5FE9CCCCCCC000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-056",
+      "family": "tie-neighbor",
+      "precision": 24,
+      "raw_gap": 16406,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "3FE88000000000000001"
+      ],
+      "cw": "08EF",
+      "prior_c1": null,
+      "expected_software80": "5FE98000000000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-057",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16405,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "494CC000000000000000",
+        "0937C000000000000001"
+      ],
+      "cw": "08EF",
+      "prior_c1": null,
+      "expected_software80": "5FEA8000000000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-058",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16443,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFAA26179FC0CAB00",
+        "3FC3A83BBE54398023DC"
+      ],
+      "cw": "08EF",
+      "prior_c1": null,
+      "expected_software80": "5FC3ABD5C20000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-059",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 20000,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4E218000000000000000",
+        "0001FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "08EF",
+      "prior_c1": null,
+      "expected_software80": "51DFFFFFFFE000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-060",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16447,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "492D9B9BEBF95793706C",
+        "08EEE73C64D349E542A1"
+      ],
+      "cw": "08EF",
+      "prior_c1": null,
+      "expected_software80": "5FC0BE356C8000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-061",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "40008000000000000000"
+      ],
+      "cw": "08FF",
+      "prior_c1": null,
+      "expected_software80": "00004000010000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-062",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFEB267989AC2CCBC",
+        "4000A9770061DFFA7B7E"
+      ],
+      "cw": "08FF",
+      "prior_c1": null,
+      "expected_software80": "0000552A7C0000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-063",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFA000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "08FF",
+      "prior_c1": null,
+      "expected_software80": "00006666670000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-064",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16390,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8E8C10114FD35BDC",
+        "3FF8D48FE36E6FEA26CA"
+      ],
+      "cw": "08FF",
+      "prior_c1": null,
+      "expected_software80": "000000BEDF0000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-065",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16391,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "40089A1CFA1AC790407A",
+        "0001A12F4FA48F2D4E46"
+      ],
+      "cw": "08FF",
+      "prior_c1": null,
+      "expected_software80": "00000042F00000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-066",
+      "family": "exact-tie",
+      "precision": 24,
+      "raw_gap": 16397,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "3FF18040000000000000"
+      ],
+      "cw": "08FF",
+      "prior_c1": null,
+      "expected_software80": "00000001010000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-067",
+      "family": "exact-tie",
+      "precision": 24,
+      "raw_gap": 16404,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "40158000000000000000",
+        "0001A000000000000000"
+      ],
+      "cw": "08FF",
+      "prior_c1": null,
+      "expected_software80": "00000000030000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-068",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16405,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "3FE98000000000000001"
+      ],
+      "cw": "08FF",
+      "prior_c1": null,
+      "expected_software80": "00000000020000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-069",
+      "family": "tie-neighbor",
+      "precision": 24,
+      "raw_gap": 16406,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4017C000000000000000",
+        "0001BFFFFFFFFFFFFFFF"
+      ],
+      "cw": "08FF",
+      "prior_c1": null,
+      "expected_software80": "00000000010000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-070",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16447,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4042E2C7095085F116E2",
+        "0003A515DEFDA9FAEA55"
+      ],
+      "cw": "08FF",
+      "prior_c1": null,
+      "expected_software80": "00000000010000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-071",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16408,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "40198000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "08FF",
+      "prior_c1": null,
+      "expected_software80": "00000000010000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-072",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 20000,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "5E86B363C1EF82AEE80D",
+        "1066E312AC7FADC6367B"
+      ],
+      "cw": "08FF",
+      "prior_c1": null,
+      "expected_software80": "00000000010000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-073",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFA000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "0CEF",
+      "prior_c1": null,
+      "expected_software80": "6000CCCCCCC000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-074",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFEB267989AC2CCBC",
+        "4000A9770061DFFA7B7E"
+      ],
+      "cw": "0CEF",
+      "prior_c1": null,
+      "expected_software80": "6000AA54F64000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-075",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFDC2B54371555B133",
+        "0001BDC67886ED478DC2"
+      ],
+      "cw": "0CEF",
+      "prior_c1": null,
+      "expected_software80": "6000DCA8DEC000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-076",
+      "family": "tie-neighbor",
+      "precision": 24,
+      "raw_gap": 16397,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEC000000000000000",
+        "3FF1C060000000000001"
+      ],
+      "cw": "0CEF",
+      "prior_c1": null,
+      "expected_software80": "5FF28040000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-077",
+      "family": "exact-tie",
+      "precision": 24,
+      "raw_gap": 16390,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEA000000000000000",
+        "3FF8E164A00000000000"
+      ],
+      "cw": "0CEF",
+      "prior_c1": null,
+      "expected_software80": "5FF9B450800000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-078",
+      "family": "tie-neighbor",
+      "precision": 24,
+      "raw_gap": 16384,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEC000000000000000",
+        "3FFEE3C7E10000000001"
+      ],
+      "cw": "0CEF",
+      "prior_c1": null,
+      "expected_software80": "5FFF97DA960000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-079",
+      "family": "tie-neighbor",
+      "precision": 24,
+      "raw_gap": 16404,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7BA7C000000000000000",
+        "3B93F000000000000001"
+      ],
+      "cw": "0CEF",
+      "prior_c1": null,
+      "expected_software80": "5FEBA000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-080",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16404,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEC000000000000000",
+        "3FEABFFFFFFFFFFFFFFF"
+      ],
+      "cw": "0CEF",
+      "prior_c1": null,
+      "expected_software80": "5FEAFFFFFFC000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-081",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16405,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "638DFFFFFFFFFFFFFFFF",
+        "23788000000000000001"
+      ],
+      "cw": "0CEF",
+      "prior_c1": null,
+      "expected_software80": "5FE98000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-082",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16421,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4026F448573129383931",
+        "0001B615B0DC040952C8"
+      ],
+      "cw": "0CEF",
+      "prior_c1": null,
+      "expected_software80": "5FD9BED1980000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-083",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16421,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4026831CFC18C30605F0",
+        "0001B5B0AE2E1544FD21"
+      ],
+      "cw": "0CEF",
+      "prior_c1": null,
+      "expected_software80": "5FDAB160422000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-084",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 32765,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE9770F16F80A4A63B",
+        "0001BBE7D55C2A10463E"
+      ],
+      "cw": "0CEF",
+      "prior_c1": null,
+      "expected_software80": "20029ED1F78000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-085",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFA000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "0CFF",
+      "prior_c1": null,
+      "expected_software80": "00006666660000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-086",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFB3744D861FD610B1",
+        "00019780408F4FD06647"
+      ],
+      "cw": "0CFF",
+      "prior_c1": null,
+      "expected_software80": "00006C0FC70000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-087",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7549A1513BB6E2DDE1E2",
+        "354B8EFDBA66F32AB483"
+      ],
+      "cw": "0CFF",
+      "prior_c1": null,
+      "expected_software80": "00007175710000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-088",
+      "family": "exact-tie",
+      "precision": 24,
+      "raw_gap": 16397,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEC000000000000000",
+        "3FF1C120000000000000"
+      ],
+      "cw": "0CFF",
+      "prior_c1": null,
+      "expected_software80": "00000001010000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-089",
+      "family": "exact-tie",
+      "precision": 24,
+      "raw_gap": 16385,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4002C000000000000000",
+        "0001C000120000000000"
+      ],
+      "cw": "0CFF",
+      "prior_c1": null,
+      "expected_software80": "00001000010000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-090",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16392,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "40098000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "0CFF",
+      "prior_c1": null,
+      "expected_software80": "0000001FFF0000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-091",
+      "family": "tie-neighbor",
+      "precision": 24,
+      "raw_gap": 16406,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4017C000000000000000",
+        "0001BFFFFFFFFFFFFFFF"
+      ],
+      "cw": "0CFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-092",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16404,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "3FEAFFFFFFFFFFFFFFFF"
+      ],
+      "cw": "0CFF",
+      "prior_c1": null,
+      "expected_software80": "00000000020000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-093",
+      "family": "boundary",
+      "precision": 24,
+      "raw_gap": 16406,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "77EA8000000000000001",
+        "37D48000000000000000"
+      ],
+      "cw": "0CFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-094",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 20000,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "542C9CA06A1EF08FD7AD",
+        "060CC306FD8F8F14CFA2"
+      ],
+      "cw": "0CFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-095",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16420,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6AFEFFFFFFFFFFFFFFFF",
+        "2ADA8000000000000000"
+      ],
+      "cw": "0CFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-096",
+      "family": "scout",
+      "precision": 24,
+      "raw_gap": 16443,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4551FFFFFFFFFFFFFFFF",
+        "05168000000000000000"
+      ],
+      "cw": "0CFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-097",
+      "family": "seed-UM0/PM0/IEM0",
+      "precision": 24,
+      "raw_gap": 16407,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4018A000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "004F",
+      "prior_c1": 0,
+      "expected_software80": "5FE7CCCCCCC000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-098",
+      "family": "seed-UM0/PM0/IEM1",
+      "precision": 24,
+      "raw_gap": 16407,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4018A000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "00CF",
+      "prior_c1": 1,
+      "expected_software80": "5FE7CCCCCCC000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-099",
+      "family": "seed-UM0/PM1/IEM0",
+      "precision": 24,
+      "raw_gap": 16407,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4018A000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "006F",
+      "prior_c1": 1,
+      "expected_software80": "5FE7CCCCCCC000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-100",
+      "family": "seed-UM0/PM1/IEM1",
+      "precision": 24,
+      "raw_gap": 16407,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4018A000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "00EF",
+      "prior_c1": 0,
+      "expected_software80": "5FE7CCCCCCC000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-101",
+      "family": "seed-UM1/PM0/IEM0",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "5C6FFFFFFFFFFFFFFFFF",
+        "1C71FFFFFFFFFFFFFFFE"
+      ],
+      "cw": "005F",
+      "prior_c1": 1,
+      "expected_software80": "00008000000000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-102",
+      "family": "seed-UM1/PM0/IEM1",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "5C6FFFFFFFFFFFFFFFFF",
+        "1C71FFFFFFFFFFFFFFFE"
+      ],
+      "cw": "00DF",
+      "prior_c1": 0,
+      "expected_software80": "00008000000000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-103",
+      "family": "seed-UM1/PM1/IEM0",
+      "precision": 24,
+      "raw_gap": 16384,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "3FFE905C7E0000000001"
+      ],
+      "cw": "007F",
+      "prior_c1": 0,
+      "expected_software80": "00002417200000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-104",
+      "family": "seed-UM1/PM1/IEM1",
+      "precision": 24,
+      "raw_gap": 16408,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "40198000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "00FF",
+      "prior_c1": 1,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-105",
+      "family": "seed-UM0/PM0/IEM0",
+      "precision": 24,
+      "raw_gap": 16390,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "40078000000000000000",
+        "00018001800000000000"
+      ],
+      "cw": "044F",
+      "prior_c1": 1,
+      "expected_software80": "5FF98001800000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-106",
+      "family": "seed-UM0/PM0/IEM1",
+      "precision": 24,
+      "raw_gap": 16390,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "40078000000000000000",
+        "00018001800000000000"
+      ],
+      "cw": "04CF",
+      "prior_c1": 0,
+      "expected_software80": "5FF98001800000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-107",
+      "family": "seed-UM0/PM1/IEM0",
+      "precision": 24,
+      "raw_gap": 16390,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "40078000000000000000",
+        "00018001800000000000"
+      ],
+      "cw": "046F",
+      "prior_c1": 0,
+      "expected_software80": "5FF98001800000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-108",
+      "family": "seed-UM0/PM1/IEM1",
+      "precision": 24,
+      "raw_gap": 16390,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "40078000000000000000",
+        "00018001800000000000"
+      ],
+      "cw": "04EF",
+      "prior_c1": 1,
+      "expected_software80": "5FF98001800000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-109",
+      "family": "seed-UM1/PM0/IEM0",
+      "precision": 24,
+      "raw_gap": 16402,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "49758000000000000000",
+        "09639800000000000000"
+      ],
+      "cw": "045F",
+      "prior_c1": 0,
+      "expected_software80": "00000000090000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-110",
+      "family": "seed-UM1/PM0/IEM1",
+      "precision": 24,
+      "raw_gap": 16405,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "72B7C000000000000000",
+        "32A2BFFFFFFFFFFFFFFF"
+      ],
+      "cw": "04DF",
+      "prior_c1": 1,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-111",
+      "family": "seed-UM1/PM1/IEM0",
+      "precision": 24,
+      "raw_gap": 16405,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "72B7C000000000000000",
+        "32A2BFFFFFFFFFFFFFFF"
+      ],
+      "cw": "047F",
+      "prior_c1": 1,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-112",
+      "family": "seed-UM1/PM1/IEM1",
+      "precision": 24,
+      "raw_gap": 16402,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "49758000000000000000",
+        "09639800000000000000"
+      ],
+      "cw": "04FF",
+      "prior_c1": 0,
+      "expected_software80": "00000000090000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-113",
+      "family": "seed-UM0/PM0/IEM0",
+      "precision": 24,
+      "raw_gap": 32765,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "0001FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "084F",
+      "prior_c1": 0,
+      "expected_software80": "2002FFFFFFE000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-114",
+      "family": "seed-UM0/PM0/IEM1",
+      "precision": 24,
+      "raw_gap": 32765,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "0001FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "08CF",
+      "prior_c1": 1,
+      "expected_software80": "2002FFFFFFE000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-115",
+      "family": "seed-UM0/PM1/IEM0",
+      "precision": 24,
+      "raw_gap": 32765,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "0001FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "086F",
+      "prior_c1": 1,
+      "expected_software80": "2002FFFFFFE000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-116",
+      "family": "seed-UM0/PM1/IEM1",
+      "precision": 24,
+      "raw_gap": 32765,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "0001FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "08EF",
+      "prior_c1": 0,
+      "expected_software80": "2002FFFFFFE000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-117",
+      "family": "seed-UM1/PM0/IEM0",
+      "precision": 24,
+      "raw_gap": 16403,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4014A000000000000000",
+        "0001B400000000000000"
+      ],
+      "cw": "085F",
+      "prior_c1": 1,
+      "expected_software80": "00000000050000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-118",
+      "family": "seed-UM1/PM0/IEM1",
+      "precision": 24,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFC000000000000000",
+        "0001BFFFFFFFFFFFFFFF"
+      ],
+      "cw": "08DF",
+      "prior_c1": 0,
+      "expected_software80": "00008000000000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-119",
+      "family": "seed-UM1/PM1/IEM0",
+      "precision": 24,
+      "raw_gap": 16403,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4014A000000000000000",
+        "0001B400000000000000"
+      ],
+      "cw": "087F",
+      "prior_c1": 0,
+      "expected_software80": "00000000050000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-120",
+      "family": "seed-UM1/PM1/IEM1",
+      "precision": 24,
+      "raw_gap": 16403,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4014A000000000000000",
+        "0001B400000000000000"
+      ],
+      "cw": "08FF",
+      "prior_c1": 1,
+      "expected_software80": "00000000050000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-121",
+      "family": "seed-UM0/PM0/IEM0",
+      "precision": 24,
+      "raw_gap": 16402,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4013C000000000000000",
+        "0001E3FFFFFFFFFFFFFF"
+      ],
+      "cw": "0C4F",
+      "prior_c1": 1,
+      "expected_software80": "5FED97FFFFE000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-122",
+      "family": "seed-UM0/PM0/IEM1",
+      "precision": 24,
+      "raw_gap": 16402,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4013C000000000000000",
+        "0001E3FFFFFFFFFFFFFF"
+      ],
+      "cw": "0CCF",
+      "prior_c1": 0,
+      "expected_software80": "5FED97FFFFE000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-123",
+      "family": "seed-UM0/PM1/IEM0",
+      "precision": 24,
+      "raw_gap": 16402,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4013C000000000000000",
+        "0001E3FFFFFFFFFFFFFF"
+      ],
+      "cw": "0C6F",
+      "prior_c1": 0,
+      "expected_software80": "5FED97FFFFE000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-124",
+      "family": "seed-UM0/PM1/IEM1",
+      "precision": 24,
+      "raw_gap": 16402,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4013C000000000000000",
+        "0001E3FFFFFFFFFFFFFF"
+      ],
+      "cw": "0CEF",
+      "prior_c1": 1,
+      "expected_software80": "5FED97FFFFE000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-125",
+      "family": "seed-UM1/PM0/IEM0",
+      "precision": 24,
+      "raw_gap": 16384,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEA000000000000000",
+        "3FFE87C2E48000000000"
+      ],
+      "cw": "0C5F",
+      "prior_c1": 0,
+      "expected_software80": "00001B26FA0000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-126",
+      "family": "seed-UM1/PM0/IEM1",
+      "precision": 24,
+      "raw_gap": 16384,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEA000000000000000",
+        "3FFE87C2E48000000000"
+      ],
+      "cw": "0CDF",
+      "prior_c1": 1,
+      "expected_software80": "00001B26FA0000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-127",
+      "family": "seed-UM1/PM1/IEM0",
+      "precision": 24,
+      "raw_gap": 16407,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "3FE78000000000000001"
+      ],
+      "cw": "0C7F",
+      "prior_c1": 1,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-128",
+      "family": "seed-UM1/PM1/IEM1",
+      "precision": 24,
+      "raw_gap": 16407,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "3FE78000000000000001"
+      ],
+      "cw": "0CFF",
+      "prior_c1": 0,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-129",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6821A000000000000000",
+        "28238000000000000000"
+      ],
+      "cw": "02EF",
+      "prior_c1": null,
+      "expected_software80": "6000CCCCCCCCCCCCCC00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-130",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7C33D35F99EA72F7C25A",
+        "3C35825515DAC3FA5869"
+      ],
+      "cw": "02EF",
+      "prior_c1": null,
+      "expected_software80": "60009DD957B6E9193A00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-131",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFA000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "02EF",
+      "prior_c1": null,
+      "expected_software80": "6000CCCCCCCCCCCCCC00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-132",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16421,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "40268000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "02EF",
+      "prior_c1": null,
+      "expected_software80": "5FDA8000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-133",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16420,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6AFEFFFFFFFFFFFFFFFF",
+        "2ADA8000000000000000"
+      ],
+      "cw": "02EF",
+      "prior_c1": null,
+      "expected_software80": "5FDA8000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-134",
+      "family": "exact-tie",
+      "precision": 53,
+      "raw_gap": 16383,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEA000000000000000",
+        "3FFF967866196252EE00"
+      ],
+      "cw": "02EF",
+      "prior_c1": null,
+      "expected_software80": "5FFFF0C0A35BD084B000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-135",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16433,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "61C98000000000000000",
+        "2198FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "02EF",
+      "prior_c1": null,
+      "expected_software80": "5FCEFFFFFFFFFFFFFF00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-136",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16435,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6E1C8000000000000001",
+        "2DE9FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "02EF",
+      "prior_c1": null,
+      "expected_software80": "5FCCFFFFFFFFFFFFFF00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-137",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16435,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4034A000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "02EF",
+      "prior_c1": null,
+      "expected_software80": "5FCBCCCCCCCCCCCCCC00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-138",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16446,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEDB6D2A1B540DF2E7",
+        "3FC0CBE9206135391B75"
+      ],
+      "cw": "02EF",
+      "prior_c1": null,
+      "expected_software80": "5FC0EDE5E90A5DC4F800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-139",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16443,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4563CA181295D1081B36",
+        "05288AAC6BD26545D861"
+      ],
+      "cw": "02EF",
+      "prior_c1": null,
+      "expected_software80": "5FC3AFA9B2E53F5D3800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-140",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16445,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4DF5FFFFFFFFFFFFFFFF",
+        "0DB88000000000000000"
+      ],
+      "cw": "02EF",
+      "prior_c1": null,
+      "expected_software80": "5FC18000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-141",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6821A000000000000000",
+        "28238000000000000000"
+      ],
+      "cw": "02FF",
+      "prior_c1": null,
+      "expected_software80": "00006666666666666800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-142",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7549A1513BB6E2DDE1E2",
+        "354B8EFDBA66F32AB483"
+      ],
+      "cw": "02FF",
+      "prior_c1": null,
+      "expected_software80": "0000717571CF40C57000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-143",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFB3744D861FD610B1",
+        "00019780408F4FD06647"
+      ],
+      "cw": "02FF",
+      "prior_c1": null,
+      "expected_software80": "00006C0FC75FC0DCC800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-144",
+      "family": "exact-tie",
+      "precision": 53,
+      "raw_gap": 16384,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "40018000000000000000",
+        "0001A2D9D5978357D000"
+      ],
+      "cw": "02FF",
+      "prior_c1": null,
+      "expected_software80": "000028B67565E0D5F800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-145",
+      "family": "exact-tie",
+      "precision": 53,
+      "raw_gap": 16385,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "3FFD8DB21209C16EA000"
+      ],
+      "cw": "02FF",
+      "prior_c1": null,
+      "expected_software80": "000011B64241382DD800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-146",
+      "family": "exact-tie",
+      "precision": 53,
+      "raw_gap": 16384,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "624DA000000000000000",
+        "224DE7DFBFE91502A400"
+      ],
+      "cw": "02FF",
+      "prior_c1": null,
+      "expected_software80": "00002E5FF32E9DCD5800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-147",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16435,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4034FFFFFFFFFFFFFFFF",
+        "0001FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "02FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-148",
+      "family": "exact-tie",
+      "precision": 53,
+      "raw_gap": 16435,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4034A000000000000000",
+        "0001A000000000000000"
+      ],
+      "cw": "02FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-149",
+      "family": "exact-tie",
+      "precision": 53,
+      "raw_gap": 16435,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "40348000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "02FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-150",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 32765,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFAFFED49F7FFC473",
+        "0001FA24879F2C7ECCE6"
+      ],
+      "cw": "02FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-151",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16444,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEDE094F1D10EBCDD1",
+        "3FC2E87C28224FF79CF9"
+      ],
+      "cw": "02FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-152",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16444,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "403DFB29CFBD6012D40D",
+        "000190599E00A18AEAC2"
+      ],
+      "cw": "02FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-153",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFC1270AC71B948860",
+        "0001AE6676F30B0B989C"
+      ],
+      "cw": "06EF",
+      "prior_c1": null,
+      "expected_software80": "6000E7256C20462F2000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-154",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7549A1513BB6E2DDE1E2",
+        "354B8EFDBA66F32AB483"
+      ],
+      "cw": "06EF",
+      "prior_c1": null,
+      "expected_software80": "6000E2EAE39E818AD800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-155",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFA000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "06EF",
+      "prior_c1": null,
+      "expected_software80": "6000CCCCCCCCCCCCCC00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-156",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16389,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6F8D8000000000000000",
+        "2F888000000000000001"
+      ],
+      "cw": "06EF",
+      "prior_c1": null,
+      "expected_software80": "5FFA8000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-157",
+      "family": "tie-neighbor",
+      "precision": 53,
+      "raw_gap": 16426,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "3FD48040000000000001"
+      ],
+      "cw": "06EF",
+      "prior_c1": null,
+      "expected_software80": "5FD58040000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-158",
+      "family": "exact-tie",
+      "precision": 53,
+      "raw_gap": 16390,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEC000000000000000",
+        "3FF8CE04564FC1920000"
+      ],
+      "cw": "06EF",
+      "prior_c1": null,
+      "expected_software80": "5FF98958398A810C0000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-159",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16434,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEA000000000000000",
+        "3FCC9FFFFFFFFFFFFFFF"
+      ],
+      "cw": "06EF",
+      "prior_c1": null,
+      "expected_software80": "5FCCFFFFFFFFFFFFFE00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-160",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16433,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "3FCD8000000000000001"
+      ],
+      "cw": "06EF",
+      "prior_c1": null,
+      "expected_software80": "5FCE8000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-161",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16434,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEC000000000000000",
+        "3FCCBFFFFFFFFFFFFFFF"
+      ],
+      "cw": "06EF",
+      "prior_c1": null,
+      "expected_software80": "5FCCFFFFFFFFFFFFFE00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-162",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 32765,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000001",
+        "00018000000000000000"
+      ],
+      "cw": "06EF",
+      "prior_c1": null,
+      "expected_software80": "2001FFFFFFFFFFFFFE00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-163",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16443,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "403CEE62BAE6A0DC7F9F",
+        "0001A2777EF89AF3EEB8"
+      ],
+      "cw": "06EF",
+      "prior_c1": null,
+      "expected_software80": "5FC3AE78B1E5C9DB9A00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-164",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 20000,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "64568000000000000000",
+        "16368000000000000000"
+      ],
+      "cw": "06EF",
+      "prior_c1": null,
+      "expected_software80": "51DF8000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-165",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFB3744D861FD610B1",
+        "00019780408F4FD06647"
+      ],
+      "cw": "06FF",
+      "prior_c1": null,
+      "expected_software80": "00006C0FC75FC0DCC800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-166",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFFFFFFFFFFFFFFFFF",
+        "0001FFFFFFFFFFFFFFFE"
+      ],
+      "cw": "06FF",
+      "prior_c1": null,
+      "expected_software80": "00007FFFFFFFFFFFF800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-167",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFDC2B54371555B133",
+        "0001BDC67886ED478DC2"
+      ],
+      "cw": "06FF",
+      "prior_c1": null,
+      "expected_software80": "00006E546F75DF570000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-168",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16385,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEF33A8C265D8C3FC5",
+        "3FFDCCF60D1076662340"
+      ],
+      "cw": "06FF",
+      "prior_c1": null,
+      "expected_software80": "00000D7B91D8603C6000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-169",
+      "family": "tie-neighbor",
+      "precision": 53,
+      "raw_gap": 16383,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "58C3A000000000000000",
+        "18C4AD8973E12EE55A01"
+      ],
+      "cw": "06FF",
+      "prior_c1": null,
+      "expected_software80": "0000456A2E5A12C22000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-170",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16383,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4000FA65B4E025091CAD",
+        "0001CBB60A55920FCC2C"
+      ],
+      "cw": "06FF",
+      "prior_c1": null,
+      "expected_software80": "000034113A5DDD047000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-171",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16435,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6E1C8000000000000001",
+        "2DE9FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "06FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-172",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16433,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6E8BC000000000000000",
+        "2E5A8000000000000001"
+      ],
+      "cw": "06FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-173",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16434,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEA000000000000000",
+        "3FCC9FFFFFFFFFFFFFFF"
+      ],
+      "cw": "06FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-174",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16437,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEC000000000000000",
+        "3FC9FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "06FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-175",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16445,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "403EFFFFFFFFFFFFFFFF",
+        "00018000000000000001"
+      ],
+      "cw": "06FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-176",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16445,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEC000000000000000",
+        "3FC1C000000000000000"
+      ],
+      "cw": "06FF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-177",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6821A000000000000000",
+        "28238000000000000000"
+      ],
+      "cw": "0AEF",
+      "prior_c1": null,
+      "expected_software80": "6000CCCCCCCCCCCCCC01",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-178",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFB3744D861FD610B1",
+        "00019780408F4FD06647"
+      ],
+      "cw": "0AEF",
+      "prior_c1": null,
+      "expected_software80": "6000D81F8EBF81B99201",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-179",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFC1270AC71B948860",
+        "0001AE6676F30B0B989C"
+      ],
+      "cw": "0AEF",
+      "prior_c1": null,
+      "expected_software80": "6000E7256C20462F2001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-180",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16391,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4008C7584568B93533BF",
+        "0001AD58FD1D6869D0B5"
+      ],
+      "cw": "0AEF",
+      "prior_c1": null,
+      "expected_software80": "5FF7DE9D3D5F057FFA01",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-181",
+      "family": "exact-tie",
+      "precision": 53,
+      "raw_gap": 16383,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4000C000000000000000",
+        "0001C000000000000C00"
+      ],
+      "cw": "0AEF",
+      "prior_c1": null,
+      "expected_software80": "60008000000000000800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-182",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16401,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "704BFFFFFFFFFFFFFFFF",
+        "303AFFFFFFFFFFFFFFFF"
+      ],
+      "cw": "0AEF",
+      "prior_c1": null,
+      "expected_software80": "5FEE8000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-183",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16436,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4035A000000000000000",
+        "00019FFFFFFFFFFFFFFF"
+      ],
+      "cw": "0AEF",
+      "prior_c1": null,
+      "expected_software80": "5FCAFFFFFFFFFFFFFE01",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-184",
+      "family": "exact-tie",
+      "precision": 53,
+      "raw_gap": 16434,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "64B4A000000000000000",
+        "2482F000000000000000"
+      ],
+      "cw": "0AEF",
+      "prior_c1": null,
+      "expected_software80": "5FCDC000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-185",
+      "family": "tie-neighbor",
+      "precision": 53,
+      "raw_gap": 16435,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "67368000000000000000",
+        "27038000000000000001"
+      ],
+      "cw": "0AEF",
+      "prior_c1": null,
+      "expected_software80": "5FCC8000000000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-186",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16437,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7B61A000000000000000",
+        "3B2C9FFFFFFFFFFFFFFF"
+      ],
+      "cw": "0AEF",
+      "prior_c1": null,
+      "expected_software80": "5FC9FFFFFFFFFFFFFE01",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-187",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16447,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "5903EF71ECA349AEF249",
+        "18C4AEC66564767060B6"
+      ],
+      "cw": "0AEF",
+      "prior_c1": null,
+      "expected_software80": "5FBFBADBD6E60788DE01",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-188",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16446,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "403F8000000000000000",
+        "0001FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "0AEF",
+      "prior_c1": null,
+      "expected_software80": "5FC1FFFFFFFFFFFFFF01",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-189",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6821A000000000000000",
+        "28238000000000000000"
+      ],
+      "cw": "0AFF",
+      "prior_c1": null,
+      "expected_software80": "00006666666666666800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-190",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEA000000000000000",
+        "40009FFFFFFFFFFFFFFF"
+      ],
+      "cw": "0AFF",
+      "prior_c1": null,
+      "expected_software80": "00008000000000000000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-191",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7C33D35F99EA72F7C25A",
+        "3C35825515DAC3FA5869"
+      ],
+      "cw": "0AFF",
+      "prior_c1": null,
+      "expected_software80": "00004EECABDB748CA000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-192",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16419,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "5048C41A7D95F2CC8E19",
+        "102598A5B73289B56952"
+      ],
+      "cw": "0AFF",
+      "prior_c1": null,
+      "expected_software80": "000000000000031D1800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-193",
+      "family": "tie-neighbor",
+      "precision": 53,
+      "raw_gap": 16432,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "40318000000000000000",
+        "0001EFFFFFFFFFFFFFFF"
+      ],
+      "cw": "0AFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000004000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-194",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16420,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEC0388992924D5DF8",
+        "3FDAC03AA9B289EC0ADD"
+      ],
+      "cw": "0AFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000002000800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-195",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16433,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEA000000000000000",
+        "3FCD9FFFFFFFFFFFFFFF"
+      ],
+      "cw": "0AFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000001000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-196",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16433,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6009FFFFFFFFFFFFFFFF",
+        "1FD88000000000000001"
+      ],
+      "cw": "0AFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000001000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-197",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16434,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "75C88000000000000001",
+        "3596FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "0AFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000001000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-198",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16445,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEF675ED6FEC6566C9",
+        "3FC188B504353B167B4F"
+      ],
+      "cw": "0AFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-199",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16445,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "3FC18000000000000000"
+      ],
+      "cw": "0AFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-200",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16445,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "403E9D2FA8F8BD0FDD5F",
+        "0001B50BCD0287363F4D"
+      ],
+      "cw": "0AFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-201",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFA000000000000000",
+        "00018000000000000001"
+      ],
+      "cw": "0EEF",
+      "prior_c1": null,
+      "expected_software80": "6000CCCCCCCCCCCCCC00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-202",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7549A1513BB6E2DDE1E2",
+        "354B8EFDBA66F32AB483"
+      ],
+      "cw": "0EEF",
+      "prior_c1": null,
+      "expected_software80": "6000E2EAE39E818AD800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-203",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFEB267989AC2CCBC",
+        "4000A9770061DFFA7B7E"
+      ],
+      "cw": "0EEF",
+      "prior_c1": null,
+      "expected_software80": "6000AA54F64D80941600",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-204",
+      "family": "exact-tie",
+      "precision": 53,
+      "raw_gap": 16384,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "61C1A000000000000000",
+        "21C19366A0E84C36A400"
+      ],
+      "cw": "0EEF",
+      "prior_c1": null,
+      "expected_software80": "5FFEEBD767DA138AA000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-205",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16419,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "597BFFFFFFFFFFFFFFFF",
+        "1958FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "0EEF",
+      "prior_c1": null,
+      "expected_software80": "5FDC8000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-206",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16385,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4002C000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0EEF",
+      "prior_c1": null,
+      "expected_software80": "5FFDAAAAAAAAAAAAAA00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-207",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16435,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "3FCB8000000000000000"
+      ],
+      "cw": "0EEF",
+      "prior_c1": null,
+      "expected_software80": "5FCB8000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-208",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16436,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEA000000000000000",
+        "3FCAA000000000000000"
+      ],
+      "cw": "0EEF",
+      "prior_c1": null,
+      "expected_software80": "5FCB8000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-209",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16436,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEA000000000000000",
+        "3FCA8000000000000001"
+      ],
+      "cw": "0EEF",
+      "prior_c1": null,
+      "expected_software80": "5FCACCCCCCCCCCCCCC00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-210",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 32765,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "00018000000000000000"
+      ],
+      "cw": "0EEF",
+      "prior_c1": null,
+      "expected_software80": "20028000000000000000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-211",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16445,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6226A7D19C292C95D3C1",
+        "21E9D4029D2BA3304784"
+      ],
+      "cw": "0EEF",
+      "prior_c1": null,
+      "expected_software80": "5FC2A1B4BD252DCA8000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-212",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 20000,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6F60C000000000000000",
+        "21408000000000000000"
+      ],
+      "cw": "0EEF",
+      "prior_c1": null,
+      "expected_software80": "51DEAAAAAAAAAAAAAA00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-213",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "3FFFFFFFFFFFFFFFFFFF",
+        "0001FFFFFFFFFFFFFFFE"
+      ],
+      "cw": "0EFF",
+      "prior_c1": null,
+      "expected_software80": "00007FFFFFFFFFFFF800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-214",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEC000000000000000",
+        "4000BFFFFFFFFFFFFFFF"
+      ],
+      "cw": "0EFF",
+      "prior_c1": null,
+      "expected_software80": "00007FFFFFFFFFFFF800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-215",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16382,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6821A000000000000000",
+        "28238000000000000000"
+      ],
+      "cw": "0EFF",
+      "prior_c1": null,
+      "expected_software80": "00006666666666666000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-216",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16429,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "402EE2F3E49C14521650",
+        "0001FAEF67132E99F264"
+      ],
+      "cw": "0EFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000011800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-217",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16429,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEA2D5A92D53EEC156",
+        "3FD1967343A27454C954"
+      ],
+      "cw": "0EFF",
+      "prior_c1": null,
+      "expected_software80": "0000000000000000E800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-218",
+      "family": "tie-neighbor",
+      "precision": 53,
+      "raw_gap": 16426,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEA000000000000000",
+        "3FD4A0F0000000000001"
+      ],
+      "cw": "0EFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000080800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-219",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16434,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6676C000000000000000",
+        "2644FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "0EFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-220",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16433,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000001",
+        "3FCD8000000000000002"
+      ],
+      "cw": "0EFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000001000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-221",
+      "family": "boundary",
+      "precision": 53,
+      "raw_gap": 16436,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "40358000000000000001",
+        "00018000000000000002"
+      ],
+      "cw": "0EFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-222",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16446,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "3FC08000000000000001"
+      ],
+      "cw": "0EFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-223",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16445,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "56B28355FD91F89CEB39",
+        "167599F05C8BF4507343"
+      ],
+      "cw": "0EFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-224",
+      "family": "scout",
+      "precision": 53,
+      "raw_gap": 16445,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4A999A8DF5A163C63C99",
+        "0A5CC3118B238F5E6A33"
+      ],
+      "cw": "0EFF",
+      "prior_c1": null,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-225",
+      "family": "seed-UM0/PM0/IEM0",
+      "precision": 53,
+      "raw_gap": 16431,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "43C2C000000000000000",
+        "0393E3FFFFFFFFFFFFFF"
+      ],
+      "cw": "024F",
+      "prior_c1": 0,
+      "expected_software80": "5FD097FFFFFFFFFFFF00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-226",
+      "family": "seed-UM0/PM0/IEM1",
+      "precision": 53,
+      "raw_gap": 16431,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "43C2C000000000000000",
+        "0393E3FFFFFFFFFFFFFF"
+      ],
+      "cw": "02CF",
+      "prior_c1": 1,
+      "expected_software80": "5FD097FFFFFFFFFFFF00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-227",
+      "family": "seed-UM0/PM1/IEM0",
+      "precision": 53,
+      "raw_gap": 16431,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "43C2C000000000000000",
+        "0393E3FFFFFFFFFFFFFF"
+      ],
+      "cw": "026F",
+      "prior_c1": 1,
+      "expected_software80": "5FD097FFFFFFFFFFFF00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-228",
+      "family": "seed-UM0/PM1/IEM1",
+      "precision": 53,
+      "raw_gap": 16431,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "43C2C000000000000000",
+        "0393E3FFFFFFFFFFFFFF"
+      ],
+      "cw": "02EF",
+      "prior_c1": 0,
+      "expected_software80": "5FD097FFFFFFFFFFFF00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-229",
+      "family": "seed-UM1/PM0/IEM0",
+      "precision": 53,
+      "raw_gap": 32765,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "025F",
+      "prior_c1": 1,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-230",
+      "family": "seed-UM1/PM0/IEM1",
+      "precision": 53,
+      "raw_gap": 32765,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "02DF",
+      "prior_c1": 0,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-231",
+      "family": "seed-UM1/PM1/IEM0",
+      "precision": 53,
+      "raw_gap": 32765,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEFFFFFFFFFFFFFFFF",
+        "00018000000000000000"
+      ],
+      "cw": "027F",
+      "prior_c1": 0,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-232",
+      "family": "seed-UM1/PM1/IEM1",
+      "precision": 53,
+      "raw_gap": 16390,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "71F78000000000000000",
+        "31F180000000000C0001"
+      ],
+      "cw": "02FF",
+      "prior_c1": 1,
+      "expected_software80": "00000080000000001000",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-233",
+      "family": "seed-UM0/PM0/IEM0",
+      "precision": 53,
+      "raw_gap": 16383,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4000C000000000000000",
+        "0001C000000000002400"
+      ],
+      "cw": "064F",
+      "prior_c1": 1,
+      "expected_software80": "60008000000000001800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-234",
+      "family": "seed-UM0/PM0/IEM1",
+      "precision": 53,
+      "raw_gap": 16383,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4000C000000000000000",
+        "0001C000000000002400"
+      ],
+      "cw": "06CF",
+      "prior_c1": 0,
+      "expected_software80": "60008000000000001800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-235",
+      "family": "seed-UM0/PM1/IEM0",
+      "precision": 53,
+      "raw_gap": 16383,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4000C000000000000000",
+        "0001C000000000002400"
+      ],
+      "cw": "066F",
+      "prior_c1": 0,
+      "expected_software80": "60008000000000001800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-236",
+      "family": "seed-UM0/PM1/IEM1",
+      "precision": 53,
+      "raw_gap": 16383,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4000C000000000000000",
+        "0001C000000000002400"
+      ],
+      "cw": "06EF",
+      "prior_c1": 1,
+      "expected_software80": "60008000000000001800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-237",
+      "family": "seed-UM1/PM0/IEM0",
+      "precision": 53,
+      "raw_gap": 16432,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEC000000000000000",
+        "3FCED800000000000001"
+      ],
+      "cw": "065F",
+      "prior_c1": 0,
+      "expected_software80": "00000000000000002000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-238",
+      "family": "seed-UM1/PM0/IEM1",
+      "precision": 53,
+      "raw_gap": 16435,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4034C000000000000000",
+        "0001BFFFFFFFFFFFFFFF"
+      ],
+      "cw": "06DF",
+      "prior_c1": 1,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-239",
+      "family": "seed-UM1/PM1/IEM0",
+      "precision": 53,
+      "raw_gap": 16435,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "4034C000000000000000",
+        "0001BFFFFFFFFFFFFFFF"
+      ],
+      "cw": "067F",
+      "prior_c1": 1,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-240",
+      "family": "seed-UM1/PM1/IEM1",
+      "precision": 53,
+      "raw_gap": 16432,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEC000000000000000",
+        "3FCED800000000000001"
+      ],
+      "cw": "06FF",
+      "prior_c1": 0,
+      "expected_software80": "00000000000000002000",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-241",
+      "family": "seed-UM0/PM0/IEM0",
+      "precision": 53,
+      "raw_gap": 16433,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "3FCD8000000000000001"
+      ],
+      "cw": "0A4F",
+      "prior_c1": 0,
+      "expected_software80": "5FCE8000000000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-242",
+      "family": "seed-UM0/PM0/IEM1",
+      "precision": 53,
+      "raw_gap": 16433,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "3FCD8000000000000001"
+      ],
+      "cw": "0ACF",
+      "prior_c1": 1,
+      "expected_software80": "5FCE8000000000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-243",
+      "family": "seed-UM0/PM1/IEM0",
+      "precision": 53,
+      "raw_gap": 16433,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "3FCD8000000000000001"
+      ],
+      "cw": "0A6F",
+      "prior_c1": 1,
+      "expected_software80": "5FCE8000000000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-244",
+      "family": "seed-UM0/PM1/IEM1",
+      "precision": 53,
+      "raw_gap": 16433,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000000",
+        "3FCD8000000000000001"
+      ],
+      "cw": "0AEF",
+      "prior_c1": 0,
+      "expected_software80": "5FCE8000000000000001",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-245",
+      "family": "seed-UM1/PM0/IEM0",
+      "precision": 53,
+      "raw_gap": 16436,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7805C000000000000000",
+        "37D18000000000000000"
+      ],
+      "cw": "0A5F",
+      "prior_c1": 1,
+      "expected_software80": "00000000000000000800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-246",
+      "family": "seed-UM1/PM0/IEM1",
+      "precision": 53,
+      "raw_gap": 16436,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7805C000000000000000",
+        "37D18000000000000000"
+      ],
+      "cw": "0ADF",
+      "prior_c1": 0,
+      "expected_software80": "00000000000000000800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-247",
+      "family": "seed-UM1/PM1/IEM0",
+      "precision": 53,
+      "raw_gap": 16436,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7805C000000000000000",
+        "37D18000000000000000"
+      ],
+      "cw": "0A7F",
+      "prior_c1": 0,
+      "expected_software80": "00000000000000000800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-248",
+      "family": "seed-UM1/PM1/IEM1",
+      "precision": 53,
+      "raw_gap": 16436,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7805C000000000000000",
+        "37D18000000000000000"
+      ],
+      "cw": "0AFF",
+      "prior_c1": 1,
+      "expected_software80": "00000000000000000800",
+      "expected_software_status_defined": "3A30",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-249",
+      "family": "seed-UM0/PM0/IEM0",
+      "precision": 53,
+      "raw_gap": 16426,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000001",
+        "3FD4FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "0E4F",
+      "prior_c1": 1,
+      "expected_software80": "5FD5FFFFFFFFFFFFFF00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-250",
+      "family": "seed-UM0/PM0/IEM1",
+      "precision": 53,
+      "raw_gap": 16426,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000001",
+        "3FD4FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "0ECF",
+      "prior_c1": 0,
+      "expected_software80": "5FD5FFFFFFFFFFFFFF00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-251",
+      "family": "seed-UM0/PM1/IEM0",
+      "precision": 53,
+      "raw_gap": 16426,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000001",
+        "3FD4FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "0E6F",
+      "prior_c1": 0,
+      "expected_software80": "5FD5FFFFFFFFFFFFFF00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-252",
+      "family": "seed-UM0/PM1/IEM1",
+      "precision": 53,
+      "raw_gap": 16426,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFE8000000000000001",
+        "3FD4FFFFFFFFFFFFFFFF"
+      ],
+      "cw": "0EEF",
+      "prior_c1": 1,
+      "expected_software80": "5FD5FFFFFFFFFFFFFF00",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "3FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-253",
+      "family": "seed-UM1/PM0/IEM0",
+      "precision": 53,
+      "raw_gap": 16385,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6A2E8000000000000000",
+        "2A2D8D5DF31A51936001"
+      ],
+      "cw": "0E5F",
+      "prior_c1": 0,
+      "expected_software80": "000011ABBE634A326800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-254",
+      "family": "seed-UM1/PM0/IEM1",
+      "precision": 53,
+      "raw_gap": 16385,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6A2E8000000000000000",
+        "2A2D8D5DF31A51936001"
+      ],
+      "cw": "0EDF",
+      "prior_c1": 1,
+      "expected_software80": "000011ABBE634A326800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-255",
+      "family": "seed-UM1/PM1/IEM0",
+      "precision": 53,
+      "raw_gap": 32765,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "7FFEC000000000000000",
+        "0001C000000000000000"
+      ],
+      "cw": "0E7F",
+      "prior_c1": 1,
+      "expected_software80": "00000000000000000000",
+      "expected_software_status_defined": "3820",
+      "expected_software_tag": "7FFF",
+      "native_result": null
+    },
+    {
+      "id": "FUR-256",
+      "family": "seed-UM1/PM1/IEM1",
+      "precision": 53,
+      "raw_gap": 16385,
+      "opcode_le": "D9F3",
+      "stack80": [
+        "6A2E8000000000000000",
+        "2A2D8D5DF31A51936001"
+      ],
+      "cw": "0EFF",
+      "prior_c1": 0,
+      "expected_software80": "000011ABBE634A326800",
+      "expected_software_status_defined": "3830",
+      "expected_software_tag": "BFFF",
+      "native_result": null
+    }
+  ],
+  "previous_plan": "evidence/fpatan-no-rotation-physical-plan-20261208.json",
+  "note": "PC24/53 U masked and unmasked, near minimum, last nonzero, far zero/directed increment and seeded controls. No original-chip results."
+}

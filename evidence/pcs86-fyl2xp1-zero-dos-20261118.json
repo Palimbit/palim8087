@@ -1,0 +1,62 @@
+{
+  "schema": "palim8087-pcs86-fyl2xp1-zero-package-v1",
+  "passed": true,
+  "native_execution": false,
+  "suite_id": "CEA7EF10DF07EF15",
+  "previous_suite_id": "D357FDE2433B3151",
+  "preserved_modules": 115,
+  "old_rows": 47883,
+  "new_rows": 384,
+  "total_rows": 48267,
+  "added_modules": {
+    "LGX00": 384
+  },
+  "deterministic_zip": true,
+  "all_previous_case_records_preserved": true,
+  "archive_crc_passed": true,
+  "manifest_sha256": "932c7ad9a38fc429af0a6874b4c46c5e3ed7b6be9c2f7cd7b239ea11de84f0cb",
+  "prev_manifest_sha256": "21a43e64ee8e6100ca79fafec18052b2d3ac617db9b6ffe912162b2261dced6a",
+  "synthetic_receipt_sha256": "aba0839d03df3943476ff8cd3931c55fb8a598789ede3af2824e61e2ec1e8381",
+  "software_rehearsal_sha256": "33c7c2caa01ad9d93edffc7cba4e73709d0c9c10b57c7c7fbdff2ba8ff0e04f4",
+  "software_faults": {
+    "lost-sign": [
+      "signed zero ST0"
+    ],
+    "spurious-P": [
+      "pre-cleanup TOP and flags"
+    ],
+    "missing-pop": [
+      "saved TOP and flags"
+    ],
+    "lost-tag": [
+      "environment tags"
+    ]
+  },
+  "synthetic_collection_bytes": 12087502,
+  "analyzers": {
+    "numeric_sha256": "6bde184fbcd9e0b138c15e7f1b15a862e532f56a29ebfe04eba4fe3a65db6910",
+    "numeric_rows": 6384,
+    "f2xm1_sha256": "f21b9d93a5bf4b659558aa25fe6140644557d30fdb90fe9dd5ad38eb075fbc61",
+    "f2xm1_rows": 2163
+  },
+  "archives": {
+    "P87DOS.zip": "e2c92bef8085846143e483844088893a409e2c4ca07f4b2f259fa38559acb737",
+    "DISCO1.zip": "4272fa0997481a186d4e05fa38f369f9fadcddb0736c6799764944e4cd852408",
+    "DISCO2.zip": "3c28c126fa6e984ac63683fc5dce88632b0e90e048c9f2a16cfe1d62a7abc99d",
+    "DISCO3.zip": "00be61b3941ad0a55a4b08fb9e1f0a7f7b166948e946cf81ce3569808e9d4a65",
+    "DISCO4.zip": "2551af3a3b8b88136a78725e5522a546f2cd6b27f0e7258023aac21710baeb8e",
+    "DISCO5.zip": "a42bb157c2d58ce3e98bb0af0f9ff746ff554cb1278da9f80e7d62835cd7afa0"
+  },
+  "export": "<builds>\\palim8087-fyl2xp1-zero-input-20261118\\build\\PCS86-20261118-CEA7EF10DF07EF15",
+  "build": "<builds>\\palim8087-fyl2xp1-zero-input-20261118\\build\\dos-build-v2",
+  "source_git_lf_sha256": {
+    "verification/probe_suite_cases.py": "f2f3e19d468901c5a90f52b215fa1582a2abeb730a56ed95f275bd3cd5256304",
+    "verification/fyl2xp1_zero_reference.py": "cdf0fd3936f47c6e59f2b57b8c5ad4611ac07b0813e69695ba5d1ffe3d2e8519",
+    "tools/build_8087_suite.py": "9a9381a25fd122d2fb21e957e3a1b98104fa2ec8b31c5cb0636d831fc30c682c",
+    "tools/check_8087_suite.py": "1a9f336ec22084807d44849316eb446a834dd4c0b1a01f1e3e109d518b699f5a",
+    "tools/package_8087_media.py": "7977c7643c4dab79b2c759ac37a3e68111e29d5c7cde13c43c866f38de8cb626",
+    "tools/analyze_numeric_campaign.py": "c1423417e2bf88b9fa668dccc11c710437b386d4bdca3a2786d013bebdeb3f7f",
+    "tools/analyze_f2xm1_campaign.py": "8ec0cce70cc597175d1cf73b7a3f73f643e947904c20c8f8950820ef19e8aeaa",
+    "tools/rehearse_fyl2xp1_zero_dos.py": "393a32179f63647f79ac7edae5b30c9b0150f6e18de2a0d5cd6374d07b7a7ce3"
+  }
+}

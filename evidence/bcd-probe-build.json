@@ -1,0 +1,868 @@
+{
+  "schema": "palim8087-bcd-probe-v1",
+  "case_count": 134,
+  "expected_rows": 1072,
+  "sources_sha256": {
+    "diagnostics/probe_bcd.asm": "c6315da8614a6f1c92bfa13335b325b28e5b80177d8789fe70eee6a06006b6c9",
+    "tools/build_8087_probe.py": "6d7ff5cd36a9fc3a17a567fa89e9696b91ab7cb75b256b10905925ac89903cca",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "tools/analyze_8087_probe.py": "7334b502bd57661b606ed2fe045ca958f5485796d80c73e0487d699149a50e33",
+    "verification/test_probe_analysis.py": "f62f4a065e6fc9ea5727d6e6acc941b8dc976ca9ae8dd6b32fbc919a841bf61d",
+    "verification/store_reference.py": "a7511cf49c9fb5aa622401204a414730f4744897ace3fe79967a9838685c81fe",
+    "verification/arithmetic_reference.py": "3542c90ddb8e5e499b593d3188693d53c46154614bb2f23f517ad3442568ff64",
+    "docs/diagnostic-bcd.md": "77d89aa4f826f456a425ec75d634a320ca09b7aedeb2097952689b2fa10dc042",
+    "docs/sources.json": "94561dd86ca1dfaddf435bc87c56d9ddee7f43505fc51d6e81eede6e7948786d"
+  },
+  "tools_sha256": {
+    "nasm": "52b00344d54c5e79ec8b501351246acd3efe285e73ae712ad6f976ced53f49a6",
+    "ndisasm": "5789e415cc0a62b2211dd11c2bbd87225ce300ac45afb8e899f6dc8557bdcbbb"
+  },
+  "binary_sha256": "09f0ecc956c5f10b5860716ddb5b48ddbd46243994b332794e2e7509a91d98d5",
+  "case_binary_sha256": "97390e2627559f32f3cdde8eaa8454e55249f08d7927c3e7011ec085a5cd53fa",
+  "case_include_sha256": "8df95bdeb725a756f8752ef3be38240d8c0f11f301033e9612bcffded7514e6c",
+  "listing_sha256": "46ee3e3616c0e4c51825d49d6587325ce8d618fea7496e506e838f4ac106be8a",
+  "code_bytes": 357,
+  "binary_bytes": 1843,
+  "reproducible": true,
+  "executed": false,
+  "board_tested": false,
+  "original_8087_hardware_vectors": false,
+  "parser_tests_synthetic_only": true,
+  "clock_measurement": false,
+  "stepping_identification": false,
+  "cases": [
+    {
+      "input80": "3FFDFFFFFFFFFFFFFFFE",
+      "label": "+(0+1/2), offset -2 ULP",
+      "exact_value": "9223372036854775807/18446744073709551616",
+      "id": "0000"
+    },
+    {
+      "input80": "BFFDFFFFFFFFFFFFFFFE",
+      "label": "-(0+1/2), offset -2 ULP",
+      "exact_value": "-9223372036854775807/18446744073709551616",
+      "id": "0001"
+    },
+    {
+      "input80": "3FFDFFFFFFFFFFFFFFFF",
+      "label": "+(0+1/2), offset -1 ULP",
+      "exact_value": "18446744073709551615/36893488147419103232",
+      "id": "0002"
+    },
+    {
+      "input80": "BFFDFFFFFFFFFFFFFFFF",
+      "label": "-(0+1/2), offset -1 ULP",
+      "exact_value": "-18446744073709551615/36893488147419103232",
+      "id": "0003"
+    },
+    {
+      "input80": "3FFE8000000000000000",
+      "label": "+(0+1/2), offset +0 ULP",
+      "exact_value": "1/2",
+      "id": "0004"
+    },
+    {
+      "input80": "BFFE8000000000000000",
+      "label": "-(0+1/2), offset +0 ULP",
+      "exact_value": "-1/2",
+      "id": "0005"
+    },
+    {
+      "input80": "3FFE8000000000000001",
+      "label": "+(0+1/2), offset +1 ULP",
+      "exact_value": "9223372036854775809/18446744073709551616",
+      "id": "0006"
+    },
+    {
+      "input80": "BFFE8000000000000001",
+      "label": "-(0+1/2), offset +1 ULP",
+      "exact_value": "-9223372036854775809/18446744073709551616",
+      "id": "0007"
+    },
+    {
+      "input80": "3FFE8000000000000002",
+      "label": "+(0+1/2), offset +2 ULP",
+      "exact_value": "4611686018427387905/9223372036854775808",
+      "id": "0008"
+    },
+    {
+      "input80": "BFFE8000000000000002",
+      "label": "-(0+1/2), offset +2 ULP",
+      "exact_value": "-4611686018427387905/9223372036854775808",
+      "id": "0009"
+    },
+    {
+      "input80": "3FFFBFFFFFFFFFFFFFFE",
+      "label": "+(1+1/2), offset -2 ULP",
+      "exact_value": "6917529027641081855/4611686018427387904",
+      "id": "000A"
+    },
+    {
+      "input80": "BFFFBFFFFFFFFFFFFFFE",
+      "label": "-(1+1/2), offset -2 ULP",
+      "exact_value": "-6917529027641081855/4611686018427387904",
+      "id": "000B"
+    },
+    {
+      "input80": "3FFFBFFFFFFFFFFFFFFF",
+      "label": "+(1+1/2), offset -1 ULP",
+      "exact_value": "13835058055282163711/9223372036854775808",
+      "id": "000C"
+    },
+    {
+      "input80": "BFFFBFFFFFFFFFFFFFFF",
+      "label": "-(1+1/2), offset -1 ULP",
+      "exact_value": "-13835058055282163711/9223372036854775808",
+      "id": "000D"
+    },
+    {
+      "input80": "3FFFC000000000000000",
+      "label": "+(1+1/2), offset +0 ULP",
+      "exact_value": "3/2",
+      "id": "000E"
+    },
+    {
+      "input80": "BFFFC000000000000000",
+      "label": "-(1+1/2), offset +0 ULP",
+      "exact_value": "-3/2",
+      "id": "000F"
+    },
+    {
+      "input80": "3FFFC000000000000001",
+      "label": "+(1+1/2), offset +1 ULP",
+      "exact_value": "13835058055282163713/9223372036854775808",
+      "id": "0010"
+    },
+    {
+      "input80": "BFFFC000000000000001",
+      "label": "-(1+1/2), offset +1 ULP",
+      "exact_value": "-13835058055282163713/9223372036854775808",
+      "id": "0011"
+    },
+    {
+      "input80": "3FFFC000000000000002",
+      "label": "+(1+1/2), offset +2 ULP",
+      "exact_value": "6917529027641081857/4611686018427387904",
+      "id": "0012"
+    },
+    {
+      "input80": "BFFFC000000000000002",
+      "label": "-(1+1/2), offset +2 ULP",
+      "exact_value": "-6917529027641081857/4611686018427387904",
+      "id": "0013"
+    },
+    {
+      "input80": "40009FFFFFFFFFFFFFFE",
+      "label": "+(2+1/2), offset -2 ULP",
+      "exact_value": "5764607523034234879/2305843009213693952",
+      "id": "0014"
+    },
+    {
+      "input80": "C0009FFFFFFFFFFFFFFE",
+      "label": "-(2+1/2), offset -2 ULP",
+      "exact_value": "-5764607523034234879/2305843009213693952",
+      "id": "0015"
+    },
+    {
+      "input80": "40009FFFFFFFFFFFFFFF",
+      "label": "+(2+1/2), offset -1 ULP",
+      "exact_value": "11529215046068469759/4611686018427387904",
+      "id": "0016"
+    },
+    {
+      "input80": "C0009FFFFFFFFFFFFFFF",
+      "label": "-(2+1/2), offset -1 ULP",
+      "exact_value": "-11529215046068469759/4611686018427387904",
+      "id": "0017"
+    },
+    {
+      "input80": "4000A000000000000000",
+      "label": "+(2+1/2), offset +0 ULP",
+      "exact_value": "5/2",
+      "id": "0018"
+    },
+    {
+      "input80": "C000A000000000000000",
+      "label": "-(2+1/2), offset +0 ULP",
+      "exact_value": "-5/2",
+      "id": "0019"
+    },
+    {
+      "input80": "4000A000000000000001",
+      "label": "+(2+1/2), offset +1 ULP",
+      "exact_value": "11529215046068469761/4611686018427387904",
+      "id": "001A"
+    },
+    {
+      "input80": "C000A000000000000001",
+      "label": "-(2+1/2), offset +1 ULP",
+      "exact_value": "-11529215046068469761/4611686018427387904",
+      "id": "001B"
+    },
+    {
+      "input80": "4000A000000000000002",
+      "label": "+(2+1/2), offset +2 ULP",
+      "exact_value": "5764607523034234881/2305843009213693952",
+      "id": "001C"
+    },
+    {
+      "input80": "C000A000000000000002",
+      "label": "-(2+1/2), offset +2 ULP",
+      "exact_value": "-5764607523034234881/2305843009213693952",
+      "id": "001D"
+    },
+    {
+      "input80": "4000DFFFFFFFFFFFFFFE",
+      "label": "+(3+1/2), offset -2 ULP",
+      "exact_value": "8070450532247928831/2305843009213693952",
+      "id": "001E"
+    },
+    {
+      "input80": "C000DFFFFFFFFFFFFFFE",
+      "label": "-(3+1/2), offset -2 ULP",
+      "exact_value": "-8070450532247928831/2305843009213693952",
+      "id": "001F"
+    },
+    {
+      "input80": "4000DFFFFFFFFFFFFFFF",
+      "label": "+(3+1/2), offset -1 ULP",
+      "exact_value": "16140901064495857663/4611686018427387904",
+      "id": "0020"
+    },
+    {
+      "input80": "C000DFFFFFFFFFFFFFFF",
+      "label": "-(3+1/2), offset -1 ULP",
+      "exact_value": "-16140901064495857663/4611686018427387904",
+      "id": "0021"
+    },
+    {
+      "input80": "4000E000000000000000",
+      "label": "+(3+1/2), offset +0 ULP",
+      "exact_value": "7/2",
+      "id": "0022"
+    },
+    {
+      "input80": "C000E000000000000000",
+      "label": "-(3+1/2), offset +0 ULP",
+      "exact_value": "-7/2",
+      "id": "0023"
+    },
+    {
+      "input80": "4000E000000000000001",
+      "label": "+(3+1/2), offset +1 ULP",
+      "exact_value": "16140901064495857665/4611686018427387904",
+      "id": "0024"
+    },
+    {
+      "input80": "C000E000000000000001",
+      "label": "-(3+1/2), offset +1 ULP",
+      "exact_value": "-16140901064495857665/4611686018427387904",
+      "id": "0025"
+    },
+    {
+      "input80": "4000E000000000000002",
+      "label": "+(3+1/2), offset +2 ULP",
+      "exact_value": "8070450532247928833/2305843009213693952",
+      "id": "0026"
+    },
+    {
+      "input80": "C000E000000000000002",
+      "label": "-(3+1/2), offset +2 ULP",
+      "exact_value": "-8070450532247928833/2305843009213693952",
+      "id": "0027"
+    },
+    {
+      "input80": "4001EFFFFFFFFFFFFFFE",
+      "label": "+(7+1/2), offset -2 ULP",
+      "exact_value": "8646911284551352319/1152921504606846976",
+      "id": "0028"
+    },
+    {
+      "input80": "C001EFFFFFFFFFFFFFFE",
+      "label": "-(7+1/2), offset -2 ULP",
+      "exact_value": "-8646911284551352319/1152921504606846976",
+      "id": "0029"
+    },
+    {
+      "input80": "4001EFFFFFFFFFFFFFFF",
+      "label": "+(7+1/2), offset -1 ULP",
+      "exact_value": "17293822569102704639/2305843009213693952",
+      "id": "002A"
+    },
+    {
+      "input80": "C001EFFFFFFFFFFFFFFF",
+      "label": "-(7+1/2), offset -1 ULP",
+      "exact_value": "-17293822569102704639/2305843009213693952",
+      "id": "002B"
+    },
+    {
+      "input80": "4001F000000000000000",
+      "label": "+(7+1/2), offset +0 ULP",
+      "exact_value": "15/2",
+      "id": "002C"
+    },
+    {
+      "input80": "C001F000000000000000",
+      "label": "-(7+1/2), offset +0 ULP",
+      "exact_value": "-15/2",
+      "id": "002D"
+    },
+    {
+      "input80": "4001F000000000000001",
+      "label": "+(7+1/2), offset +1 ULP",
+      "exact_value": "17293822569102704641/2305843009213693952",
+      "id": "002E"
+    },
+    {
+      "input80": "C001F000000000000001",
+      "label": "-(7+1/2), offset +1 ULP",
+      "exact_value": "-17293822569102704641/2305843009213693952",
+      "id": "002F"
+    },
+    {
+      "input80": "4001F000000000000002",
+      "label": "+(7+1/2), offset +2 ULP",
+      "exact_value": "8646911284551352321/1152921504606846976",
+      "id": "0030"
+    },
+    {
+      "input80": "C001F000000000000002",
+      "label": "-(7+1/2), offset +2 ULP",
+      "exact_value": "-8646911284551352321/1152921504606846976",
+      "id": "0031"
+    },
+    {
+      "input80": "4002B7FFFFFFFFFFFFFE",
+      "label": "+(11+1/2), offset -2 ULP",
+      "exact_value": "6629298651489370111/576460752303423488",
+      "id": "0032"
+    },
+    {
+      "input80": "C002B7FFFFFFFFFFFFFE",
+      "label": "-(11+1/2), offset -2 ULP",
+      "exact_value": "-6629298651489370111/576460752303423488",
+      "id": "0033"
+    },
+    {
+      "input80": "4002B7FFFFFFFFFFFFFF",
+      "label": "+(11+1/2), offset -1 ULP",
+      "exact_value": "13258597302978740223/1152921504606846976",
+      "id": "0034"
+    },
+    {
+      "input80": "C002B7FFFFFFFFFFFFFF",
+      "label": "-(11+1/2), offset -1 ULP",
+      "exact_value": "-13258597302978740223/1152921504606846976",
+      "id": "0035"
+    },
+    {
+      "input80": "4002B800000000000000",
+      "label": "+(11+1/2), offset +0 ULP",
+      "exact_value": "23/2",
+      "id": "0036"
+    },
+    {
+      "input80": "C002B800000000000000",
+      "label": "-(11+1/2), offset +0 ULP",
+      "exact_value": "-23/2",
+      "id": "0037"
+    },
+    {
+      "input80": "4002B800000000000001",
+      "label": "+(11+1/2), offset +1 ULP",
+      "exact_value": "13258597302978740225/1152921504606846976",
+      "id": "0038"
+    },
+    {
+      "input80": "C002B800000000000001",
+      "label": "-(11+1/2), offset +1 ULP",
+      "exact_value": "-13258597302978740225/1152921504606846976",
+      "id": "0039"
+    },
+    {
+      "input80": "4002B800000000000002",
+      "label": "+(11+1/2), offset +2 ULP",
+      "exact_value": "6629298651489370113/576460752303423488",
+      "id": "003A"
+    },
+    {
+      "input80": "C002B800000000000002",
+      "label": "-(11+1/2), offset +2 ULP",
+      "exact_value": "-6629298651489370113/576460752303423488",
+      "id": "003B"
+    },
+    {
+      "input80": "4002F7FFFFFFFFFFFFFE",
+      "label": "+(15+1/2), offset -2 ULP",
+      "exact_value": "8935141660703064063/576460752303423488",
+      "id": "003C"
+    },
+    {
+      "input80": "C002F7FFFFFFFFFFFFFE",
+      "label": "-(15+1/2), offset -2 ULP",
+      "exact_value": "-8935141660703064063/576460752303423488",
+      "id": "003D"
+    },
+    {
+      "input80": "4002F7FFFFFFFFFFFFFF",
+      "label": "+(15+1/2), offset -1 ULP",
+      "exact_value": "17870283321406128127/1152921504606846976",
+      "id": "003E"
+    },
+    {
+      "input80": "C002F7FFFFFFFFFFFFFF",
+      "label": "-(15+1/2), offset -1 ULP",
+      "exact_value": "-17870283321406128127/1152921504606846976",
+      "id": "003F"
+    },
+    {
+      "input80": "4002F800000000000000",
+      "label": "+(15+1/2), offset +0 ULP",
+      "exact_value": "31/2",
+      "id": "0040"
+    },
+    {
+      "input80": "C002F800000000000000",
+      "label": "-(15+1/2), offset +0 ULP",
+      "exact_value": "-31/2",
+      "id": "0041"
+    },
+    {
+      "input80": "4002F800000000000001",
+      "label": "+(15+1/2), offset +1 ULP",
+      "exact_value": "17870283321406128129/1152921504606846976",
+      "id": "0042"
+    },
+    {
+      "input80": "C002F800000000000001",
+      "label": "-(15+1/2), offset +1 ULP",
+      "exact_value": "-17870283321406128129/1152921504606846976",
+      "id": "0043"
+    },
+    {
+      "input80": "4002F800000000000002",
+      "label": "+(15+1/2), offset +2 ULP",
+      "exact_value": "8935141660703064065/576460752303423488",
+      "id": "0044"
+    },
+    {
+      "input80": "C002F800000000000002",
+      "label": "-(15+1/2), offset +2 ULP",
+      "exact_value": "-8935141660703064065/576460752303423488",
+      "id": "0045"
+    },
+    {
+      "input80": "4003FBFFFFFFFFFFFFFE",
+      "label": "+(31+1/2), offset -2 ULP",
+      "exact_value": "9079256848778919935/288230376151711744",
+      "id": "0046"
+    },
+    {
+      "input80": "C003FBFFFFFFFFFFFFFE",
+      "label": "-(31+1/2), offset -2 ULP",
+      "exact_value": "-9079256848778919935/288230376151711744",
+      "id": "0047"
+    },
+    {
+      "input80": "4003FBFFFFFFFFFFFFFF",
+      "label": "+(31+1/2), offset -1 ULP",
+      "exact_value": "18158513697557839871/576460752303423488",
+      "id": "0048"
+    },
+    {
+      "input80": "C003FBFFFFFFFFFFFFFF",
+      "label": "-(31+1/2), offset -1 ULP",
+      "exact_value": "-18158513697557839871/576460752303423488",
+      "id": "0049"
+    },
+    {
+      "input80": "4003FC00000000000000",
+      "label": "+(31+1/2), offset +0 ULP",
+      "exact_value": "63/2",
+      "id": "004A"
+    },
+    {
+      "input80": "C003FC00000000000000",
+      "label": "-(31+1/2), offset +0 ULP",
+      "exact_value": "-63/2",
+      "id": "004B"
+    },
+    {
+      "input80": "4003FC00000000000001",
+      "label": "+(31+1/2), offset +1 ULP",
+      "exact_value": "18158513697557839873/576460752303423488",
+      "id": "004C"
+    },
+    {
+      "input80": "C003FC00000000000001",
+      "label": "-(31+1/2), offset +1 ULP",
+      "exact_value": "-18158513697557839873/576460752303423488",
+      "id": "004D"
+    },
+    {
+      "input80": "4003FC00000000000002",
+      "label": "+(31+1/2), offset +2 ULP",
+      "exact_value": "9079256848778919937/288230376151711744",
+      "id": "004E"
+    },
+    {
+      "input80": "C003FC00000000000002",
+      "label": "-(31+1/2), offset +2 ULP",
+      "exact_value": "-9079256848778919937/288230376151711744",
+      "id": "004F"
+    },
+    {
+      "input80": "4005FEFFFFFFFFFFFFFE",
+      "label": "+(127+1/2), offset -2 ULP",
+      "exact_value": "9187343239835811839/72057594037927936",
+      "id": "0050"
+    },
+    {
+      "input80": "C005FEFFFFFFFFFFFFFE",
+      "label": "-(127+1/2), offset -2 ULP",
+      "exact_value": "-9187343239835811839/72057594037927936",
+      "id": "0051"
+    },
+    {
+      "input80": "4005FEFFFFFFFFFFFFFF",
+      "label": "+(127+1/2), offset -1 ULP",
+      "exact_value": "18374686479671623679/144115188075855872",
+      "id": "0052"
+    },
+    {
+      "input80": "C005FEFFFFFFFFFFFFFF",
+      "label": "-(127+1/2), offset -1 ULP",
+      "exact_value": "-18374686479671623679/144115188075855872",
+      "id": "0053"
+    },
+    {
+      "input80": "4005FF00000000000000",
+      "label": "+(127+1/2), offset +0 ULP",
+      "exact_value": "255/2",
+      "id": "0054"
+    },
+    {
+      "input80": "C005FF00000000000000",
+      "label": "-(127+1/2), offset +0 ULP",
+      "exact_value": "-255/2",
+      "id": "0055"
+    },
+    {
+      "input80": "4005FF00000000000001",
+      "label": "+(127+1/2), offset +1 ULP",
+      "exact_value": "18374686479671623681/144115188075855872",
+      "id": "0056"
+    },
+    {
+      "input80": "C005FF00000000000001",
+      "label": "-(127+1/2), offset +1 ULP",
+      "exact_value": "-18374686479671623681/144115188075855872",
+      "id": "0057"
+    },
+    {
+      "input80": "4005FF00000000000002",
+      "label": "+(127+1/2), offset +2 ULP",
+      "exact_value": "9187343239835811841/72057594037927936",
+      "id": "0058"
+    },
+    {
+      "input80": "C005FF00000000000002",
+      "label": "-(127+1/2), offset +2 ULP",
+      "exact_value": "-9187343239835811841/72057594037927936",
+      "id": "0059"
+    },
+    {
+      "input80": "400DFFFEFFFFFFFFFFFE",
+      "label": "+(32767+1/2), offset -2 ULP",
+      "exact_value": "9223231299366420479/281474976710656",
+      "id": "005A"
+    },
+    {
+      "input80": "C00DFFFEFFFFFFFFFFFE",
+      "label": "-(32767+1/2), offset -2 ULP",
+      "exact_value": "-9223231299366420479/281474976710656",
+      "id": "005B"
+    },
+    {
+      "input80": "400DFFFEFFFFFFFFFFFF",
+      "label": "+(32767+1/2), offset -1 ULP",
+      "exact_value": "18446462598732840959/562949953421312",
+      "id": "005C"
+    },
+    {
+      "input80": "C00DFFFEFFFFFFFFFFFF",
+      "label": "-(32767+1/2), offset -1 ULP",
+      "exact_value": "-18446462598732840959/562949953421312",
+      "id": "005D"
+    },
+    {
+      "input80": "400DFFFF000000000000",
+      "label": "+(32767+1/2), offset +0 ULP",
+      "exact_value": "65535/2",
+      "id": "005E"
+    },
+    {
+      "input80": "C00DFFFF000000000000",
+      "label": "-(32767+1/2), offset +0 ULP",
+      "exact_value": "-65535/2",
+      "id": "005F"
+    },
+    {
+      "input80": "400DFFFF000000000001",
+      "label": "+(32767+1/2), offset +1 ULP",
+      "exact_value": "18446462598732840961/562949953421312",
+      "id": "0060"
+    },
+    {
+      "input80": "C00DFFFF000000000001",
+      "label": "-(32767+1/2), offset +1 ULP",
+      "exact_value": "-18446462598732840961/562949953421312",
+      "id": "0061"
+    },
+    {
+      "input80": "400DFFFF000000000002",
+      "label": "+(32767+1/2), offset +2 ULP",
+      "exact_value": "9223231299366420481/281474976710656",
+      "id": "0062"
+    },
+    {
+      "input80": "C00DFFFF000000000002",
+      "label": "-(32767+1/2), offset +2 ULP",
+      "exact_value": "-9223231299366420481/281474976710656",
+      "id": "0063"
+    },
+    {
+      "input80": "4012F423F7FFFFFFFFFE",
+      "label": "+(999999+1/2), offset -2 ULP",
+      "exact_value": "8796088624161488895/8796093022208",
+      "id": "0064"
+    },
+    {
+      "input80": "C012F423F7FFFFFFFFFE",
+      "label": "-(999999+1/2), offset -2 ULP",
+      "exact_value": "-8796088624161488895/8796093022208",
+      "id": "0065"
+    },
+    {
+      "input80": "4012F423F7FFFFFFFFFF",
+      "label": "+(999999+1/2), offset -1 ULP",
+      "exact_value": "17592177248322977791/17592186044416",
+      "id": "0066"
+    },
+    {
+      "input80": "C012F423F7FFFFFFFFFF",
+      "label": "-(999999+1/2), offset -1 ULP",
+      "exact_value": "-17592177248322977791/17592186044416",
+      "id": "0067"
+    },
+    {
+      "input80": "4012F423F80000000000",
+      "label": "+(999999+1/2), offset +0 ULP",
+      "exact_value": "1999999/2",
+      "id": "0068"
+    },
+    {
+      "input80": "C012F423F80000000000",
+      "label": "-(999999+1/2), offset +0 ULP",
+      "exact_value": "-1999999/2",
+      "id": "0069"
+    },
+    {
+      "input80": "4012F423F80000000001",
+      "label": "+(999999+1/2), offset +1 ULP",
+      "exact_value": "17592177248322977793/17592186044416",
+      "id": "006A"
+    },
+    {
+      "input80": "C012F423F80000000001",
+      "label": "-(999999+1/2), offset +1 ULP",
+      "exact_value": "-17592177248322977793/17592186044416",
+      "id": "006B"
+    },
+    {
+      "input80": "4012F423F80000000002",
+      "label": "+(999999+1/2), offset +2 ULP",
+      "exact_value": "8796088624161488897/8796093022208",
+      "id": "006C"
+    },
+    {
+      "input80": "C012F423F80000000002",
+      "label": "-(999999+1/2), offset +2 ULP",
+      "exact_value": "-8796088624161488897/8796093022208",
+      "id": "006D"
+    },
+    {
+      "input80": "403ADE0B6B3A763FFFE6",
+      "label": "+(999999999999999998+1/2), offset -2 ULP",
+      "exact_value": "7999999999999999987/8",
+      "id": "006E"
+    },
+    {
+      "input80": "C03ADE0B6B3A763FFFE6",
+      "label": "-(999999999999999998+1/2), offset -2 ULP",
+      "exact_value": "-7999999999999999987/8",
+      "id": "006F"
+    },
+    {
+      "input80": "403ADE0B6B3A763FFFE7",
+      "label": "+(999999999999999998+1/2), offset -1 ULP",
+      "exact_value": "15999999999999999975/16",
+      "id": "0070"
+    },
+    {
+      "input80": "C03ADE0B6B3A763FFFE7",
+      "label": "-(999999999999999998+1/2), offset -1 ULP",
+      "exact_value": "-15999999999999999975/16",
+      "id": "0071"
+    },
+    {
+      "input80": "403ADE0B6B3A763FFFE8",
+      "label": "+(999999999999999998+1/2), offset +0 ULP",
+      "exact_value": "1999999999999999997/2",
+      "id": "0072"
+    },
+    {
+      "input80": "C03ADE0B6B3A763FFFE8",
+      "label": "-(999999999999999998+1/2), offset +0 ULP",
+      "exact_value": "-1999999999999999997/2",
+      "id": "0073"
+    },
+    {
+      "input80": "403ADE0B6B3A763FFFE9",
+      "label": "+(999999999999999998+1/2), offset +1 ULP",
+      "exact_value": "15999999999999999977/16",
+      "id": "0074"
+    },
+    {
+      "input80": "C03ADE0B6B3A763FFFE9",
+      "label": "-(999999999999999998+1/2), offset +1 ULP",
+      "exact_value": "-15999999999999999977/16",
+      "id": "0075"
+    },
+    {
+      "input80": "403ADE0B6B3A763FFFEA",
+      "label": "+(999999999999999998+1/2), offset +2 ULP",
+      "exact_value": "7999999999999999989/8",
+      "id": "0076"
+    },
+    {
+      "input80": "C03ADE0B6B3A763FFFEA",
+      "label": "-(999999999999999998+1/2), offset +2 ULP",
+      "exact_value": "-7999999999999999989/8",
+      "id": "0077"
+    },
+    {
+      "input80": "00000000000000000000",
+      "label": "+0",
+      "exact_value": "0",
+      "id": "0078"
+    },
+    {
+      "input80": "80000000000000000000",
+      "label": "-0",
+      "exact_value": "0",
+      "id": "0079"
+    },
+    {
+      "input80": "3FFF8000000000000000",
+      "label": "+1",
+      "exact_value": "1",
+      "id": "007A"
+    },
+    {
+      "input80": "BFFF8000000000000000",
+      "label": "-1",
+      "exact_value": "-1",
+      "id": "007B"
+    },
+    {
+      "input80": "4002B000000000000000",
+      "label": "+11",
+      "exact_value": "11",
+      "id": "007C"
+    },
+    {
+      "input80": "C002B000000000000000",
+      "label": "-11",
+      "exact_value": "-11",
+      "id": "007D"
+    },
+    {
+      "input80": "403ADE0B6B3A763FFFF0",
+      "label": "+999999999999999999",
+      "exact_value": "999999999999999999",
+      "id": "007E"
+    },
+    {
+      "input80": "C03ADE0B6B3A763FFFF0",
+      "label": "-999999999999999999",
+      "exact_value": "-999999999999999999",
+      "id": "007F"
+    },
+    {
+      "input80": "403ADE0B6B3A76400000",
+      "label": "+1000000000000000000",
+      "exact_value": "1000000000000000000",
+      "id": "0080"
+    },
+    {
+      "input80": "C03ADE0B6B3A76400000",
+      "label": "-1000000000000000000",
+      "exact_value": "-1000000000000000000",
+      "id": "0081"
+    },
+    {
+      "input80": "7FFF8000000000000000",
+      "label": "+infinity",
+      "exact_value": null,
+      "id": "0082"
+    },
+    {
+      "input80": "FFFF8000000000000000",
+      "label": "-infinity",
+      "exact_value": null,
+      "id": "0083"
+    },
+    {
+      "input80": "7FFFC000000000000123",
+      "label": "+NAN",
+      "exact_value": null,
+      "id": "0084"
+    },
+    {
+      "input80": "FFFFC000000000000123",
+      "label": "-NAN",
+      "exact_value": null,
+      "id": "0085"
+    }
+  ],
+  "steps": [
+    {
+      "name": "version",
+      "exit_code": 0,
+      "log_sha256": "be5c705e4ecaadea624c6a7d23fcedd5fa79edb02a7f3cb60e898dbb57391b36"
+    },
+    {
+      "name": "assemble",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "reproduce",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "disassemble",
+      "exit_code": 0,
+      "log_sha256": "6face126d73b94261c0bd7f63d4484161961a072497ce7d84905f22f7ff62211"
+    },
+    {
+      "name": "parser-tests",
+      "exit_code": 0,
+      "log_sha256": "3bba8067f1cfae6baba6f7fa3097aacf7af917344c49eb90dc5e9ecfa7e9f19a"
+    }
+  ],
+  "date": "2026-10-28",
+  "local_run": "8087-bcd-probe-reviewed"
+}

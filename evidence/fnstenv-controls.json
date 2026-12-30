@@ -1,0 +1,192 @@
+{
+  "schema": "palim8087-FNSTENV-controls-v1",
+  "passed": true,
+  "base_commit": "7234ed57c1efc443a24c855a78506c966bd11b89",
+  "RTL_changed": false,
+  "steps": [
+    {
+      "name": "word",
+      "kind": "word",
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "94ffd19a020e8c4935953310f08f7accb30a5a25683818307652cf19d218f3e1",
+      "checks": 481590,
+      "case_counts": [
+        1458,
+        24
+      ]
+    },
+    {
+      "name": "bytes",
+      "kind": "bytes",
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "838bd532eac25576a9282e5e196acd9e8d8392411460d4379c2e08d1ddae6459",
+      "checks": 1769847,
+      "case_counts": [
+        28,
+        392,
+        448
+      ]
+    },
+    {
+      "name": "omit-mask-all",
+      "kind": "word",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "4c8df6663a7e630bd6ac0fdbb758a810403743c7731995f3501ca9629e6ab4ec",
+      "failure": "FATAL: <repo>\\build\\fnstenv-controls-delivery\\source\\sim\\context_instruction_tb.sv:73: case 0 state 0: FNSTENV masks six classes only, preserving IEM/flags/CC/TOP/tags and validity"
+    },
+    {
+      "name": "mask-before-last-word-ack",
+      "kind": "word",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "f744a816e0fb5a51585160aea5c83ec7a4498105ed433968a18df9cd07161c7b",
+      "failure": "FATAL: <repo>\\build\\fnstenv-controls-delivery\\source\\sim\\context_instruction_tb.sv:73: case 0 state 27: completion classification"
+    },
+    {
+      "name": "mask-changes-IEM",
+      "kind": "word",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "398203076ba3b3d1a28302b8ffe266c3b1c297f2dd30ac87ce8e6065782824e1",
+      "failure": "FATAL: <repo>\\build\\fnstenv-controls-delivery\\source\\sim\\context_instruction_tb.sv:73: case 0 state 0: FNSTENV masks six classes only, preserving IEM/flags/CC/TOP/tags and validity"
+    },
+    {
+      "name": "mask-initializes-bank",
+      "kind": "word",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "398203076ba3b3d1a28302b8ffe266c3b1c297f2dd30ac87ce8e6065782824e1",
+      "failure": "FATAL: <repo>\\build\\fnstenv-controls-delivery\\source\\sim\\context_instruction_tb.sv:73: case 0 state 0: FNSTENV masks six classes only, preserving IEM/flags/CC/TOP/tags and validity"
+    },
+    {
+      "name": "snapshot-post-mask-CW",
+      "kind": "word",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "9fc1e301aff03ef78d47fb063f8d260e2f75fd5b34714229ec95aae3d757de79",
+      "failure": "FATAL: <repo>\\build\\fnstenv-controls-delivery\\source\\sim\\context_instruction_tb.sv:73: case 0 state 26: saved full image and persistent pointers"
+    },
+    {
+      "name": "snapshot-loses-flags",
+      "kind": "word",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "c8ebb6584eb908e49568d8cd5cb086f108f7760809d9dc7a4d7af978c64a5565",
+      "failure": "FATAL: <repo>\\build\\fnstenv-controls-delivery\\source\\sim\\context_instruction_tb.sv:73: case 36 state 26: saved full image and persistent pointers"
+    },
+    {
+      "name": "advance-word-without-ready",
+      "kind": "word",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "9fc1e301aff03ef78d47fb063f8d260e2f75fd5b34714229ec95aae3d757de79",
+      "failure": "FATAL: <repo>\\build\\fnstenv-controls-delivery\\source\\sim\\context_instruction_tb.sv:73: case 0 state 26: saved full image and persistent pointers"
+    },
+    {
+      "name": "unsupported-pending-saves-write",
+      "kind": "word",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "fcb39c088a2f61690a4e588e2a72298aecd550972233899e986492f7bc237bb4",
+      "failure": "FATAL: <repo>\\build\\fnstenv-controls-delivery\\source\\sim\\context_instruction_tb.sv:73: case 0 state 26: pending FNSTENV exposes no memory transaction"
+    },
+    {
+      "name": "CLEX-overwrites-CW",
+      "kind": "word",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "1979a8d0b2333c95cc7702b91b1d7fda2d0b587c9b830431a18d5e1905c59399",
+      "failure": "FATAL: <repo>\\build\\fnstenv-controls-delivery\\source\\sim\\context_instruction_tb.sv:73: case 0 state 0: FNCLEX clears flags only and preserves post-FNSTENV metadata"
+    },
+    {
+      "name": "byte-ack-before-ready",
+      "kind": "bytes",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "fa4c73a11e0e74637b82f87f576ac7620a356002d4215da39c7c9042da00ef1a",
+      "failure": "FATAL: <repo>\\build\\fnstenv-controls-delivery\\source\\sim\\numeric_memory_tb.sv:62: v=0 state=26 byte=1 fault=-1: context command base retained separately from saved numeric pointer"
+    },
+    {
+      "name": "lost-FNINIT-context-cancel",
+      "kind": "bytes",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "aefd34e7399a80acc267d9e041bb69db222691cf25e42374e712c2b17114407c",
+      "failure": "FATAL: <repo>\\build\\fnstenv-controls-delivery\\source\\sim\\numeric_memory_tb.sv:62: v=0 state=0 byte=1 fault=0: FNINIT clears context quarantine"
+    }
+  ],
+  "mutants_rejected": 11,
+  "source_git_lf_sha256": {
+    "rtl/palim8087_arithmetic.sv": "6de6820a276125e241c25583a3f53d81b2904ee5d5a6803ef87d1a62a2c2f009",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_context_header_check.sv": "3614a28f067cfd6638cee1f2ac95812001bc49b09fac3f88c1d87182631005ed",
+    "rtl/palim8087_context_memory_transfer.sv": "0f3c3f9f58d38663023c01b8e85416dba7986905adbbaedbdee8388483486aa8",
+    "rtl/palim8087_context_slice.sv": "89020175c34110d15f5c1f2413a90d223dec452cbb937383c2efca2957a7ba2d",
+    "rtl/palim8087_context_transfer.sv": "da02711aaad7399492eb2c9b27dffc359df8d832eb8c51e6a871455a6ace1550",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_cpu_bus_capture.sv": "d55fa01d8684d2c9a559143e0e7c5a047e1c7b79bbb92e8d8cd87ec475375959",
+    "rtl/palim8087_cpu_first_word.sv": "9b95b73733dd0c0dff71797db4f404a69264c0d6c32189cbdb55cd3699ecbc4f",
+    "rtl/palim8087_cpu_pin_sampler.sv": "7c0540db4ccdedbfddc45c8dcd206e0ae33e64591e1a1fec88d24a6c21cc3aab",
+    "rtl/palim8087_cpu_tracker.sv": "4480aac2ccec4b68eb8fa104fe571a8942029bd454a69162ab49a6d16d5f4092",
+    "rtl/palim8087_cpu_tracking_slice.sv": "b5bd449feefb35201dd2c9740fe9e1cbb6263a97ec109fe55920e290d5f8e7eb",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_grs_add.sv": "90aefa1e6056d9f89ae06dfc7622dd2c44bbdf319323555fdd97f4a599e3d2be",
+    "rtl/palim8087_grs_shift.sv": "8ea0a56c0587868a1603415cca7f0b030ceeab51dd16633df3fa8513878f695e",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_arbiter.sv": "9bfae3102081f35141372d11c73c4407758a4f9101beeeba381656b6e4d51b13",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_memory_word_port.sv": "65c07038e30dea3e1d8625b335f78155d12bde8e08618787d043f45107876f56",
+    "rtl/palim8087_numeric_context_memory_slice.sv": "e9a33afd0bd62e13339e6d8c02c9ef296f589a1e8bfe83a59d814c67bbbf4a2e",
+    "rtl/palim8087_numeric_memory_slice.sv": "ccecaa3adf53a7731220b65e5f43b372cb166c17490b666530860de7cce26646",
+    "rtl/palim8087_numeric_slice.sv": "e67df8b66d48c446aef0ae28cde87288f9094a6a5b263cbc14a57ee1e32b5368",
+    "rtl/palim8087_operand_memory_transfer.sv": "2dbf41673e1e6b2126393cf813068f12f8402e905c865bebe68fcf2d67d3e4fa",
+    "rtl/palim8087_pin_burst_bridge.sv": "0a778dd6ac6c4e999e50d7402682817191935eb2f3b8c395a1e71d8fba2a7b03",
+    "rtl/palim8087_pin_odd_bridge.sv": "6abdffd50b35075b65de279a1eb7944cc56f95659c574532a422d563f580aa35",
+    "rtl/palim8087_pin_slice.sv": "93d3cc991def90ab1e75c4d8092b369be4d8664369134ae471b3a2d8ea65f7c8",
+    "rtl/palim8087_pin_word_bridge.sv": "7d901ae0fecc5f63b4aef6cc5e4d6af4d3f31819cc5c50d13432d45519b7ab5c",
+    "rtl/palim8087_pin_word_master.sv": "67e18b52230796c264d4580ee842c0ca04defc92f94a29f24811ed2d81db9085",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "0a38325ff5a8649d627809605f1446d0a54076d367777057341315a93e14f050",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_round_integer.sv": "44f71d5106a5608e9de66544fda62d052e07c00e7a1f73f3e02d2ee973295176",
+    "rtl/palim8087_rqgt.sv": "d7ff0cee6a27e4e48396a37225b2cea2769347d82e4bfad50bee7c29e0659336",
+    "rtl/palim8087_scale.sv": "5bf7a5fcaecb4aed46ed5b8190ad88cf7c78e505a07e859d6384474e012e4fea",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "889a72667f69a0cace482823f2c11bd38caf76670577a991fa12fd1631ef8e78",
+    "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+    "rtl/palim8087_temporary64.sv": "3d3e2dd1fe1417bb86a2a56fb1656f83e702b2dea308e34d2e4d005a763d695b",
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "rtl/palim8087_transfer_decode.sv": "acd6313f47eb213f6ac025b26e6c9393abbeeadbf430e1757150151799c8deef",
+    "sim/context_instruction_tb.sv": "059ef91ed37b178235d9ce386d4397dd65d0604913eaf453ff81919dcdf86940",
+    "sim/numeric_memory_tb.sv": "e8bb379dfc221593ca6136887204af4974530393620479d2d50dcdb013cae75e",
+    "verification/context_reference.py": "98ee1784535289fb5585c021bfe615c76729604d993198a045c43f486ee6b8a2",
+    "tools/check_fnstenv_controls.py": "b22aa782d23396b9fefc7636d512aecc94f2ef6244dad2ae518c4515413fa4a0"
+  },
+  "fixture_sha256": {
+    "bases.hex": "8a994770af6337843467860e2e3b641a7fa87abcf1e0dd5dc6fc86dcf44435a1",
+    "physical-bytes.hex": "1fffa4fcc299d6f29de8d670dc40726d23dfa42dca2c127d88bd7bb1f7e2e061",
+    "physical.hex": "44dfc99887413bd4d9ac66177ff2ad1d8a52276ed2e4ddc3e55180467e299f77",
+    "vectors-bytes.hex": "3b0d3d7fa53b62add3517d6029a238e7966da5ad5d5fc5fb7a286a7440cccfa7",
+    "vectors.hex": "0e8a24d86a548742bcd277d39f35c673b9e2f7bb3296b8cebfffaca5916a18c0"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "qualification": "Own word/byte project simulation. IR=0 masked-flag FNSTENV snapshot/post-effect/control sequencing, all-byte faults and INIT boundaries. Pending rejection is a bounded unsupported project policy, not an original 8087 answer. No native BUSY/IR/abort-edge/latency qualification."
+}

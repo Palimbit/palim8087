@@ -1,0 +1,336 @@
+name: Control and register storage
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  simulate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install RTL verification tools
+        run: sudo apt-get update && sudo apt-get install -y iverilog verilator nasm
+      - name: Verify register storage
+        run: python3 tools/check_register_file.py
+      - name: Verify control and serial storage
+        run: python3 tools/check_control.py
+      - name: Verify original context layout and serial transfers
+        run: python3 tools/check_context.py
+      - name: Verify context word streams through the byte memory backend
+        run: python3 tools/check_context_memory_transfer.py --iverilog-bin /usr/bin --output build/context-memory
+      - name: Verify persistent pointers and decoded context instructions
+        run: python3 tools/check_context_instructions.py
+      - name: Verify decoded numeric context commands through byte memory
+        run: python3 tools/check_numeric_context_memory.py --iverilog-bin /usr/bin --output build/numeric-context-memory
+      - name: Verify operand assembly and locked shared memory
+        run: python3 tools/check_operand_memory.py --iverilog-bin /usr/bin --output build/operand-memory
+      - name: Verify CPU instruction tracking and acquired operand addresses
+        run: python3 tools/check_cpu_tracking.py --iverilog-bin /usr/bin --verilator-bin /usr/bin --output build/cpu-tracking
+      - name: Verify pin sampling and RQGT word cycles
+        run: python3 tools/check_pin_bus.py --iverilog-bin /usr/bin --verilator-bin /usr/bin --output build/pin-bus
+      - name: Verify odd8086 burst packing and commit boundaries
+        run: python3 tools/check_odd_bursts.py --iverilog-bin /usr/bin --output build/odd-bursts
+      - name: Compare packed odd cadence and detect slower functional variants
+        run: python3 tools/check_odd_cadence.py --iverilog-bin /usr/bin --output build/odd-t4-cadence
+      - name: Verify RQGT acquisition, relay and exceptional return phases
+        run: python3 tools/check_rqgt_timing.py --iverilog-bin /usr/bin --output build/rqgt-timing
+      - name: Verify prefetched FNINIT WAIT and RQGT transfer collisions
+        run: python3 tools/check_pin_control_collisions.py --iverilog-bin /usr/bin --output build/control-collisions
+      - name: Verify quiet context WAIT and full-context FNINIT cancellation
+        run: python3 tools/check_pin_context_control.py --iverilog-bin /usr/bin --output build/pin-context-control
+      - name: Verify CU word WAIT capture retirement and cancellation
+        run: python3 tools/check_cu_word_wait.py --iverilog-bin /usr/bin --output build/cu-word-wait
+      - name: Verify FNSTENV masked flags post-effect and control boundaries
+        run: python3 tools/check_fnstenv_controls.py --iverilog-bin /usr/bin --output build/fnstenv-controls
+      - name: Verify FNSTENV WAIT and prefetched INIT on pins
+        run: python3 tools/check_fnstenv_pins.py --iverilog-bin /usr/bin --output build/fnstenv-pins
+      - name: Verify FLDENV FRSTOR replacement and complete header admission
+        run: python3 tools/check_restore_controls.py --iverilog-bin /usr/bin --output build/restore-controls
+      - name: Verify FLDENV FRSTOR pending state and header barriers on pins
+        run: python3 tools/check_restore_pins.py --iverilog-bin /usr/bin --output build/restore-pins
+      - name: Verify exact PC64 unnormal zero add subtract and prior-unit failure
+        run: python3 tools/check_unnormal_zero.py --iverilog-bin /usr/bin --output build/unnormal-zero
+      - name: Audit arithmetic reference delta against the prior project model
+        run: python3 tools/audit_unnormal_zero_delta.py --output build/unnormal-zero-reference-delta.json
+      - name: Verify exact reduced-PC unnormal zero copies
+        run: python3 tools/check_unnormal_exact_pc.py --iverilog-bin /usr/bin --output build/unnormal-exact-pc
+      - name: Bound exact reduced-PC reference delta
+        run: python3 tools/audit_unnormal_exact_pc_delta.py --output build/unnormal-exact-pc-delta.json
+      - name: Verify unnormal infinity zero specials and before exceptions
+        run: python3 tools/check_unnormal_special.py --iverilog-bin /usr/bin --output build/unnormal-special
+      - name: Verify continuous pin clock ratios and T4 header preparation
+        run: python3 tools/check_pin_ratios.py --iverilog-bin /usr/bin --output build/pin-ratios
+      - name: Verify numeric special results through CPU and memory pins
+        run: python3 tools/check_pin_numeric_special.py --iverilog-bin /usr/bin --output build/pin-numeric-special
+      - name: Verify exact reduced-PC copies through CPU and memory pins
+        run: python3 tools/check_pin_numeric_special.py --exact-zero-pc --iverilog-bin /usr/bin --output build/exact-zero-pc-pins
+      - name: Reject first-word faults specifically at arithmetic operands
+        run: python3 tools/check_pin_word_controls.py --baseline build/pin-numeric-special --iverilog-bin /usr/bin --output build/pin-word-controls
+      - name: Verify unnormal specials through stalled faulted cancelled byte packets
+        run: python3 tools/check_unnormal_special_bytes.py --iverilog-bin /usr/bin --output build/unnormal-special-bytes
+      - name: Audit special reference delta against the prior project model
+        run: python3 tools/audit_unnormal_special_delta.py --output build/unnormal-special-reference-delta.json
+      - name: Compare rejected-header returns against the frozen pin profile
+        run: python3 tools/check_rejected_return.py --iverilog-bin /usr/bin --output build/rejected-return
+      - name: Compare interword cadence and deliberate timing regressions
+        run: python3 tools/check_pin_cadence.py --iverilog-bin /usr/bin --output build/pin-cadence
+      - name: Verify exact load conversion and execution sequencing
+        run: python3 tools/check_numeric.py
+      - name: Verify exact ordinary arithmetic
+        run: python3 tools/check_arithmetic.py
+      - name: Verify normal-dominant unnormal addition and subtraction
+        run: python3 tools/check_unnormal_add.py
+      - name: Verify extended numeric execution
+        run: python3 tools/check_extended.py
+      - name: Verify rounding and partial FPTAN stack policy
+        run: python3 tools/check_rounding_tangent.py --iverilog-bin /usr/bin --output build/rounding-tangent
+      - name: Verify serial transcendental coordinate packing
+        run: python3 tools/check_transcendental_pack.py --iverilog-bin /usr/bin --output build/transcendental-pack
+      - name: Verify serial GRS transfers and deliberate faults
+        run: python3 tools/check_grs_shift.py --iverilog-bin /usr/bin --output build/grs-shift
+      - name: Verify GRS arithmetic, rotation and conservative inverse chain
+        run: python3 tools/check_grs_rotation.py --iverilog-bin /usr/bin --output build/grs-rotation
+      - name: Verify open-interval transfers to temporary64
+        run: python3 tools/check_temporary64.py --iverilog-bin /usr/bin --output build/temporary64
+      - name: Verify experimental tangent profiles with temporary64 stores
+        run: python3 tools/check_tangent64.py --iverilog-bin /usr/bin --output build/tangent64
+      - name: Verify source-derived output scale and literal copy profiles
+        run: python3 tools/check_fptan_scale.py --iverilog-bin /usr/bin --output build/fptan-scale
+      - name: Detect common factor-two errors hidden by the quotient
+        run: python3 tools/check_fptan_common_scale_fault.py --fixtures build/fptan-scale --output build/fptan-common-scale-fault
+      - name: Verify exact full-width transcendental products
+        run: python3 tools/check_transcendental_product.py --iverilog-bin /usr/bin --output build/transcendental-product
+      - name: Verify experimental rational tangent seed and composed rounding
+        run: python3 tools/check_tangent_seed.py --iverilog-bin /usr/bin --output build/tangent-seed
+      - name: Check generated mathematical CORDIC constants
+        run: python3 tools/generate_cordic_constants.py --check
+      - name: Verify normalized CORDIC word reduction
+        run: python3 tools/check_cordic_frontend.py --kind reduce --iverilog-bin /usr/bin --output build/cordic-reduce
+      - name: Verify experimental reduction-to-seed composition
+        run: python3 tools/check_cordic_frontend.py --kind frontend --iverilog-bin /usr/bin --output build/cordic-frontend
+      - name: Verify inverse rotation interval instrument and fault detection
+        run: python3 tools/check_cordic_inverse_interval.py --iverilog-bin /usr/bin --output build/cordic-inverse-interval
+      - name: Verify transcendental arithmetic and composition fault detection
+        run: python3 tools/check_transcendental_arithmetic_mutations.py --product-fixtures build/transcendental-product --seed-fixtures build/tangent-seed --reduction-fixtures build/cordic-reduce --frontend-fixtures build/cordic-frontend --iverilog-bin /usr/bin --output build/transcendental-arithmetic-mutations
+      - name: Verify experimental tangent mathematics (not architectural FPTAN)
+        run: python3 tools/check_tangent_kernel.py
+      - name: Verify exact bounded scaling
+        run: python3 tools/check_scale.py
+      - name: Verify bounded FSCALE EMPTY faults and mutation controls
+        run: python3 tools/check_scale_empty.py --iverilog-bin /usr/bin --output build/scale-empty
+      - name: Verify FSCALE EMPTY through continuous physical bus profiles
+        run: python3 tools/check_scale_empty_pins.py --iverilog-bin /usr/bin --output build/scale-empty-pins
+      - name: Verify retained scaling mutation sensitivity
+        run: python3 tools/check_scale_mutations.py --iverilog-bin /usr/bin --fixtures build/scale --output build/scale-mutations
+      - name: Verify canonical FSCALE NaNs and original FPREM C2
+        run: python3 tools/check_nan_c2.py --iverilog-bin /usr/bin --output build/nan-c2
+      - name: Verify original FSCALE infinity responses
+        run: python3 tools/check_scale_infinity.py --iverilog-bin /usr/bin --output build/scale-infinity
+      - name: Verify FSCALE infinities from continuous pins
+        run: python3 tools/check_scale_infinity_pins.py --iverilog-bin /usr/bin --output build/scale-infinity-pins
+      - name: Audit exact bounded infinity model delta
+        run: python3 tools/audit_scale_infinity_delta.py --output build/scale-infinity-delta.json
+      - name: Check bounded FSCALE denormal and NaN priority
+        run: python3 tools/check_scale_denormal_nan.py --iverilog-bin /usr/bin --output build/scale-denormal
+      - name: Check FSCALE denormal and NaN from pins
+        run: python3 tools/check_scale_denormal_nan_pins.py --iverilog-bin /usr/bin --output build/scale-denormal-pins
+      - name: Verify all canonical NaN fraction comparison bits
+        run: python3 tools/check_scale_nan_bits.py --iverilog-bin /usr/bin --output build/nan-bits
+      - name: Verify NaNs and C2 through continuous pin profiles
+        run: python3 tools/check_nan_c2_pins.py --iverilog-bin /usr/bin --output build/nan-c2-pins
+      - name: Audit bounded FPREM reference delta
+        run: python3 tools/audit_remainder_c2_delta.py --output build/nan-c2-reference-delta.json
+      - name: Audit bounded integrated FSCALE NaN expansion
+        run: python3 tools/audit_scale_nan_delta.py --output build/nan-c2-scale-delta.json
+      - name: Verify bounded FPREM partial reduction and cancellation
+        run: python3 tools/check_remainder_partial.py --iverilog-bin /usr/bin --output build/fprem-partial
+      - name: Verify retained partial-to-complete FPREM loops
+        run: python3 tools/check_remainder_loop.py --iverilog-bin /usr/bin --output build/fprem-loops
+      - name: Verify partial FPREM from continuous pins
+        run: python3 tools/check_remainder_partial_pins.py --iverilog-bin /usr/bin --output build/fprem-partial-pins
+      - name: Audit unchanged previous FPREM domain
+        run: python3 tools/audit_remainder_partial_delta.py --output build/fprem-partial-delta.json
+      - name: Verify canonical denormal FPREM and exception boundaries
+        run: python3 tools/check_remainder_denormal.py --iverilog-bin /usr/bin --output build/fprem-denormal
+      - name: Verify retained tiny-to-denormal FPREM loops
+        run: python3 tools/check_remainder_denormal_loop.py --iverilog-bin /usr/bin --output build/fprem-denormal-loops
+      - name: Verify denormal FPREM from continuous pins
+        run: python3 tools/check_remainder_denormal_pins.py --iverilog-bin /usr/bin --output build/fprem-denormal-pins
+      - name: Verify denormal-only reference expansion
+        run: python3 tools/audit_remainder_denormal_delta.py --output build/fprem-denormal-delta.json
+      - name: Verify exact dominant-unnormal arithmetic and memory
+        run: python3 tools/check_unnormal_dominant.py --iverilog-bin /usr/bin --output build/unnormal-dominant
+      - name: Verify dominant-unnormal arithmetic from continuous pins
+        run: python3 tools/check_unnormal_dominant_pins.py --iverilog-bin /usr/bin --output build/unnormal-dominant-pins
+      - name: Verify exact dominant-unnormal reference expansion
+        run: python3 tools/audit_unnormal_dominant_delta.py --output build/unnormal-dominant-delta.json
+      - name: Verify mixed dense arithmetic and registered restore cancellation
+        run: python3 tools/check_unnormal_dominant_stress.py --iverilog-bin /usr/bin --output build/dense-sequences
+      - name: Verify balanced leading-zero detector against old function
+        run: python3 tools/check_leading_zero_balance.py --iverilog-bin /usr/bin --output build/leading-zero-balance
+      - name: Verify registered FSCALE preparation and publication
+        run: python3 tools/check_scale_pipeline.py --iverilog-bin /usr/bin --output build/scale-pipeline
+      - name: Verify capture analysis and cleanup-field separation
+        run: python3 tools/check_numeric_campaign_analysis.py --output build/numeric-campaign-analysis
+      - name: Verify exact complete remainders and condition history
+        run: python3 tools/check_remainder.py
+      - name: Verify captured FPREM preparation and negative controls
+        run: python3 tools/check_remainder_preparation.py --iverilog-bin /usr/bin --output build/remainder-preparation
+      - name: Compare FPREM responses and enabled-edge delta with the frozen kernel
+        run: python3 tools/check_remainder_equivalence.py --iverilog-bin /usr/bin --fixtures build/remainder --output build/remainder-equivalence
+      - name: Verify original comparison and condition fields
+        run: python3 tools/check_compare.py
+      - name: Verify memory arithmetic and comparison
+        run: python3 tools/check_memory.py
+      - name: Build physical diagnostic and verify synthetic log parsing
+        run: python3 tools/build_8087_probe.py --nasm-bin /usr/bin
+      - name: Build unified physical observation campaign
+        run: python3 tools/build_8087_suite.py --nasm-bin /usr/bin --output build/8087-suite
+      - name: Locate existing cases which distinguish rounding hypotheses
+        run: python3 tools/plan_tangent64_observations.py --manifest build/8087-suite/manifest.json --output build/tangent64-native-plan.json
+      - name: Locate existing cases which distinguish output-copy and scale hypotheses
+        run: python3 tools/plan_fptan_exit_observations.py --manifest build/8087-suite/manifest.json --output build/fptan-exit-plan.json
+      - name: Check DOS collectors with synthetic FPU responses
+        run: |
+          python3 -m pip install --target build/suite-test-deps unicorn==2.1.4
+          python3 tools/check_8087_suite.py build/8087-suite --unicorn-path build/suite-test-deps
+          python3 tools/check_scale_empty_transport.py --build build/8087-suite --unicorn-path build/suite-test-deps --output build/scale-empty-DOS-transport.json
+          python3 tools/check_scale_empty_transport.py --groups SNN,RC2 --build build/8087-suite --unicorn-path build/suite-test-deps --output build/nan-c2-DOS-transport.json
+          python3 tools/check_scale_empty_transport.py --groups IFX --build build/8087-suite --unicorn-path build/suite-test-deps --output build/scale-infinity-DOS-transport.json
+      - name: Validate compiled control snapshots and prepare native capture plan
+        run: python3 tools/plan_control_observations.py --manifest build/8087-suite/manifest.json --output build/control-native-plan.json
+      - name: Validate compiled FNSTENV observation layout without native verdict
+        run: python3 tools/plan_fnstenv_observations.py --manifest build/8087-suite/manifest.json --output build/fnstenv-native-plan.json
+      - name: Validate compiled restore observations without native verdict
+        run: python3 tools/plan_restore_observations.py --manifest build/8087-suite/manifest.json --output build/restore-native-plan.json
+      - name: Validate compiled unnormal zero observations without native verdict
+        run: python3 tools/plan_unnormal_zero_observations.py --manifest build/8087-suite/manifest.json --output build/unnormal-zero-native-plan.json
+      - name: Verify compiled unnormal special observation inventory
+        run: python3 tools/plan_unnormal_special_observations.py --manifest build/8087-suite/manifest.json --output build/unnormal-special-native-plan.json
+      - name: Validate compiled exact reduced-PC observation inventory
+        run: python3 tools/plan_unnormal_exact_pc_observations.py --manifest build/8087-suite/manifest.json --output build/unnormal-exact-pc-native-plan.json
+      - name: Validate compiled FSCALE EMPTY observations without chip verdict
+        run: python3 tools/plan_scale_empty_observations.py --manifest build/8087-suite/manifest.json --output build/scale-empty-native-plan.json
+      - name: Verify compiled NaN and C2 context inventory without chip verdict
+        run: python3 tools/plan_nan_c2_observations.py --manifest build/8087-suite/manifest.json --output build/nan-c2-native-plan.json
+      - name: Verify compiled infinity inputs without chip verdict
+        run: python3 tools/plan_scale_infinity_observations.py --manifest build/8087-suite/manifest.json --output build/scale-infinity-native-plan.json
+      - name: Verify compiled partial FPREM observations
+        run: python3 tools/plan_remainder_partial_observations.py --manifest build/8087-suite/manifest.json --output build/fprem-partial-native-plan.json
+      - name: Verify actual DOS FPREM loop transport
+        run: python3 tools/check_remainder_partial_transport.py --build build/8087-suite --unicorn-path build/suite-test-deps --output build/fprem-partial-DOS-transport.json
+      - name: Verify compiled denormal FPREM questions
+        run: python3 tools/plan_remainder_denormal_observations.py --manifest build/8087-suite/manifest.json --output build/fprem-denormal-native-plan.json
+      - name: Verify actual denormal DOS transport
+        run: python3 tools/check_scale_empty_transport.py --build build/8087-suite --unicorn-path build/suite-test-deps --groups RDN --output build/fprem-denormal-DOS-transport.json
+      - name: Verify compiled dominant-unnormal and product questions
+        run: python3 tools/plan_unnormal_dominant_observations.py --manifest build/8087-suite/manifest.json --output build/unnormal-dominant-native-plan.json
+      - name: Verify actual arithmetic question DOS transport
+        run: python3 tools/check_scale_empty_transport.py --build build/8087-suite --unicorn-path build/suite-test-deps --groups UAD,UMQ --output build/unnormal-dominant-DOS-transport.json
+      - name: Verify FNSAVE after exception remasking
+        run: python3 tools/check_remasked_saves.py --iverilog-bin /usr/bin --output build/remasked-saves
+      - name: Check RTL with Verilator
+        run: python3 tools/check_lint.py --verilator-bin /usr/bin
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: control-and-storage-evidence
+          path: |
+            build/register-file/
+            build/control/
+            build/context/
+            build/context-memory/
+            build/numeric-context-memory/
+            build/operand-memory/
+            build/cpu-tracking/
+            build/pin-bus/
+              build/odd-bursts/
+              build/odd-t4-cadence/
+            build/rqgt-timing/
+            build/control-collisions/
+            build/pin-context-control/
+            build/cu-word-wait/
+            build/fnstenv-controls/
+            build/fnstenv-pins/
+            build/restore-controls/
+            build/restore-pins/
+            build/unnormal-zero/
+            build/unnormal-zero-reference-delta.json
+            build/unnormal-special/
+            build/unnormal-exact-pc/
+            build/unnormal-exact-pc-delta.json
+            build/unnormal-exact-pc-native-plan.json
+            build/pin-ratios/
+            build/pin-numeric-special/
+            build/exact-zero-pc-pins/
+            build/pin-word-controls/
+            build/unnormal-special-bytes/
+            build/unnormal-special-reference-delta.json
+            build/rejected-return/
+            build/pin-cadence/
+            build/context-instructions/
+            build/lint/
+            build/numeric/
+            build/arithmetic/
+            build/extended/
+            build/transcendental-product/
+            build/tangent-seed/
+            build/transcendental-arithmetic-mutations/
+            build/cordic-reduce/
+            build/cordic-frontend/
+            build/cordic-inverse-interval/
+            build/grs-shift/
+            build/grs-rotation/
+            build/temporary64/
+            build/tangent64/
+            build/tangent64-native-plan.json
+            build/fptan-scale/
+            build/fptan-common-scale-fault/
+            build/fptan-exit-plan.json
+            build/control-native-plan.json
+            build/remasked-saves/
+            build/scale/
+            build/scale-mutations/
+            build/scale-empty/
+            build/scale-empty-pins/
+            build/scale-empty-native-plan.json
+            build/scale-empty-DOS-transport.json
+            build/scale-infinity/
+            build/scale-infinity-pins/
+            build/scale-infinity-delta.json
+            build/scale-infinity-native-plan.json
+            build/scale-infinity-DOS-transport.json
+            build/nan-bits/
+            build/nan-c2/
+            build/nan-c2-pins/
+            build/nan-c2-reference-delta.json
+            build/nan-c2-scale-delta.json
+            build/nan-c2-native-plan.json
+            build/nan-c2-DOS-transport.json
+            build/fprem-denormal/
+            build/fprem-denormal-loops/
+            build/fprem-denormal-pins/
+            build/fprem-denormal-delta.json
+            build/fprem-denormal-native-plan.json
+            build/fprem-denormal-DOS-transport.json
+            build/unnormal-dominant/
+            build/unnormal-dominant-pins/
+            build/unnormal-dominant-delta.json
+            build/unnormal-dominant-native-plan.json
+            build/unnormal-dominant-DOS-transport.json
+            build/leading-zero-balance/
+            build/dense-sequences/
+            build/scale-pipeline/
+            build/numeric-campaign-analysis/
+            build/remainder/
+            build/remainder-preparation/
+            build/remainder-equivalence/
+            build/compare/
+            build/memory/
+            build/8087-probe/
+            build/8087-suite/
+            build/fnstenv-native-plan.json
+            build/restore-native-plan.json
+            build/unnormal-zero-native-plan.json
+            build/unnormal-special-native-plan.json

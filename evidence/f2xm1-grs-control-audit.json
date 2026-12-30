@@ -1,0 +1,62 @@
+{
+  "schema": "palim8087-f2xm1-grs-control-audit-v1",
+  "passed": true,
+  "assets": {
+    "listing": {
+      "url": "https://raw.githubusercontent.com/a-mcego/granite/58a1c5a0edba10a63124359a85ad2cb77eee7b35/tools/8087mc/bin/8087mc_out.txt",
+      "bytes": 101452,
+      "sha256": "74fc33b8d01e1fc00fdc2f37256fd3383337e5f18dacce34ae86af6deeb0c088",
+      "retained": false
+    },
+    "documentation": {
+      "url": "https://raw.githubusercontent.com/a-mcego/granite/745f0a9c6d4fdfc1b5d6c41b6ae0d2a98a4be03d/tools/8087mc/bin/8087.md",
+      "bytes": 7489,
+      "sha256": "b3e2cbb165d3aab8d15d7b7a32f9c98edb34f1db3d55354ce4141cb9b8f1ad52",
+      "retained": false
+    }
+  },
+  "consulted_windows": {
+    "F2XM1": [
+      900,
+      1001
+    ],
+    "J14": [
+      859,
+      867
+    ]
+  },
+  "metadata_checks": 7,
+  "findings": [
+    {
+      "id": "fraction-versus-full-residual",
+      "status": "unqualified",
+      "finding": "Same residual temporary is routed to fractionB and another operand destination before the arithmetic helpers. Published docs do not establish all low-bit effects."
+    },
+    {
+      "id": "helper-return-low-fields",
+      "status": "unqualified",
+      "finding": "One J14 call precedes the factor loop; its helper references the quotient register. The pinned operation documentation leaves J14 undefined. Calling it a fully decoded division/GRS interface would overstate the evidence."
+    },
+    {
+      "id": "modified-transfer-and-scale",
+      "status": "unqualified",
+      "finding": "A modified shifted transfer, right shifts and conditional left shift appear in the reconstruction region. Exact scale/low-field predicates remain unresolved."
+    },
+    {
+      "id": "final-round-before-fraction-copy",
+      "status": "unqualified",
+      "finding": "The final copy uses the fraction-only sum selector. Controls before that copy, rather than the copy alone, must settle rounding and low-bit lifetime."
+    }
+  ],
+  "native_capture": false,
+  "original_controls_qualified": false,
+  "RTL_changed": false,
+  "listing_retained": false,
+  "ROM_or_microprogram_distributed": false,
+  "third_party_code_imported": false,
+  "rights": "Granite repository GPL-3.0; documentation consulted, no code imported. Original Intel ROM rights unknown; listing viewed only in RAM. Prior exposure retained, no unexposed clean-room claim.",
+  "source_git_lf_sha256": {
+    "tools/audit_f2xm1_grs_controls.py": "6e288f14b42129eb424837dbc8d051d6f8c9311866e4af3212c6a257762d4444"
+  },
+  "qualification": "Metadata-only primary reverse-engineering consultation at pinned revisions. No assignment of opaque controls and no copied opcode words or translated microprogram."
+}

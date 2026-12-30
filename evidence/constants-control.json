@@ -1,0 +1,188 @@
+{
+  "sources_sha256": {
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "sim/control_decode_tb.sv": "3a96808604b6cc5ae7d150fb4d13c8d3c824756a2e8c5d75c15855d6342b29e3",
+    "sim/control_state_tb.sv": "0daccf9c58b7921873228e6c69cedba6106661c97ef521a0a8c044b01cd93c13",
+    "sim/control_slice_tb.sv": "7fe18768a68af6079d28019254acef826cc61df46f7536a4030d4fd5e9617593",
+    "sim/serial_register_file_tb.sv": "6497c48c91d1289ed73647404fa1e40d3332638231ef2b12d6d8a76fbe13f0f6",
+    "sim/serial_control_slice_tb.sv": "0e7700aee2687229ba971f331d465fe29ff151840d872ab883dd1a8faa31cad5",
+    "verification/control-encodings.json": "5f874547ee0e2063acecf47f23c2c6ee83c2d0ad0fe42601e971b16f1d8e4fc0",
+    "tools/check_control.py": "c1613c67c7ce04ec9afd93b310c88f988da0cc5a6a9a6bc2f40b2331b7e25049",
+    "docs/sources.json": "c3a7cf4eeffe91c0f59ef16c299e598269d1b6585120159248625e3e6e4eecee",
+    "docs/control.md": "effdf2ba9e4c8e0a54e3e5794a75506ef16984cca716d8b48cee469853a9fee2",
+    "docs/serial-register-file.md": "aebd5fe31d5dc73cd2327d7e82092bcb2e9ad6414ce53df33debbebaca8b2e17"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "reference_vector_sha256": "e51ecac2952a83cdcebebff68b438ac39f2caaddf2829598b641a024423ce6bd",
+  "recognized_byte_pairs": 87,
+  "steps": [
+    {
+      "name": "version",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-V"
+      ],
+      "exit_code": 0,
+      "log_sha256": "bf20b19345b419d2dcc3c25cbc90486443fc65bd78046ef96c95532d5d98e8a5"
+    },
+    {
+      "name": "control_decode-compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "control_decode_tb",
+        "-o",
+        "<repo>\\build\\constants-final-20261029-control\\control_decode.vvp",
+        "<repo>\\rtl\\palim8087_control_decode.sv",
+        "<repo>\\sim\\control_decode_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "control_decode-simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\constants-final-20261029-control\\control_decode.vvp",
+        "+vectors=<repo>\\build\\constants-final-20261029-control\\control-vectors.hex"
+      ],
+      "exit_code": 0,
+      "log_sha256": "95c3ea04f39df0dc07179579e9a9e791bb4b900c9dbcd86656346371fad40881",
+      "checks": 131072
+    },
+    {
+      "name": "control_state-compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "control_state_tb",
+        "-o",
+        "<repo>\\build\\constants-final-20261029-control\\control_state.vvp",
+        "<repo>\\rtl\\palim8087_control_state.sv",
+        "<repo>\\sim\\control_state_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "control_state-simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\constants-final-20261029-control\\control_state.vvp",
+        "+vectors=<repo>\\build\\constants-final-20261029-control\\control-vectors.hex"
+      ],
+      "exit_code": 0,
+      "log_sha256": "7ad8e13d08e2b1bc7bc0cd980f09ed35b823f878dfbf48554c9ac90b106d2d94",
+      "checks": 41504
+    },
+    {
+      "name": "control_slice-compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "control_slice_tb",
+        "-o",
+        "<repo>\\build\\constants-final-20261029-control\\control_slice.vvp",
+        "<repo>\\rtl\\palim8087_control_decode.sv",
+        "<repo>\\rtl\\palim8087_control_state.sv",
+        "<repo>\\rtl\\palim8087_control_slice.sv",
+        "<repo>\\rtl\\palim8087_register_file.sv",
+        "<repo>\\rtl\\palim8087_serial_register_file.sv",
+        "<repo>\\rtl\\palim8087_serial_control_slice.sv",
+        "<repo>\\sim\\control_slice_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "control_slice-simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\constants-final-20261029-control\\control_slice.vvp",
+        "+vectors=<repo>\\build\\constants-final-20261029-control\\control-vectors.hex"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e1e73ef8cbbcaa46f75101dedfe77a058830c20e05e3fcf1bab375fe1f4965b3",
+      "checks": 91
+    },
+    {
+      "name": "serial_register_file-compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "serial_register_file_tb",
+        "-o",
+        "<repo>\\build\\constants-final-20261029-control\\serial_register_file.vvp",
+        "<repo>\\rtl\\palim8087_serial_register_file.sv",
+        "<repo>\\sim\\serial_register_file_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "serial_register_file-simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\constants-final-20261029-control\\serial_register_file.vvp",
+        "+vectors=<repo>\\build\\constants-final-20261029-control\\control-vectors.hex"
+      ],
+      "exit_code": 0,
+      "log_sha256": "012d2b46cdf60336e64af0facbca7ad29cd4325d643c7b24713ff19559a6f6cc",
+      "checks": 7500
+    },
+    {
+      "name": "serial_control_slice-compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "serial_control_slice_tb",
+        "-o",
+        "<repo>\\build\\constants-final-20261029-control\\serial_control_slice.vvp",
+        "<repo>\\rtl\\palim8087_control_decode.sv",
+        "<repo>\\rtl\\palim8087_control_state.sv",
+        "<repo>\\rtl\\palim8087_control_slice.sv",
+        "<repo>\\rtl\\palim8087_register_file.sv",
+        "<repo>\\rtl\\palim8087_serial_register_file.sv",
+        "<repo>\\rtl\\palim8087_serial_control_slice.sv",
+        "<repo>\\sim\\serial_control_slice_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "serial_control_slice-simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\constants-final-20261029-control\\serial_control_slice.vvp",
+        "+vectors=<repo>\\build\\constants-final-20261029-control\\control-vectors.hex"
+      ],
+      "exit_code": 0,
+      "log_sha256": "472fbf95011166b6df535cb8c38ba878c1ccc33a84febe953b53c87d557da048",
+      "checks": 273
+    }
+  ],
+  "passed": true,
+  "original_8087_hardware_vectors": false,
+  "synthesized": false,
+  "timing_qualified": false,
+  "board_tested": false,
+  "checks": 180440
+}

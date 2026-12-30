@@ -1,0 +1,204 @@
+{
+  "schema": "palim8087-fptan-software-profile-rtl-v1",
+  "passed": true,
+  "software_observations": 7602,
+  "own_exponent_contract_vectors": 48900,
+  "tiny_software_observations": 1648,
+  "tiny_observations_sha256": "9d0367e1d2b5a6d406b394b7c69c5a3c2215cff080ef57051e40cf017455bec6",
+  "rejected_domain_vectors": 63,
+  "vectors": 56565,
+  "RTL_checks": 909491,
+  "steps": {
+    "lint": {
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_fptan_software_profile",
+        "<repo>\\build\\fptan-tiny-profile-20261031\\source\\rtl\\experimental\\palim8087_fptan_software_profile.sv",
+        "<repo>\\build\\fptan-tiny-profile-20261031\\source\\rtl\\palim8087_transcendental_product.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "387829328f91a50f2391bc5a3ef232e7cbcb923ee008a33730bb7e81ea56853a"
+    },
+    "compile": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "fptan_software_profile_tb",
+        "-o",
+        "<repo>\\build\\fptan-tiny-profile-20261031\\profile.vvp",
+        "<repo>\\build\\fptan-tiny-profile-20261031\\source\\rtl\\experimental\\palim8087_fptan_software_profile.sv",
+        "<repo>\\build\\fptan-tiny-profile-20261031\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\fptan-tiny-profile-20261031\\source\\sim\\fptan_software_profile_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "8a337c2ec25896d398aba27523b23c4fb36cfd069c14e73abe69cd41456e1ab9"
+    },
+    "simulate": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-tiny-profile-20261031\\profile.vvp",
+        "+vectors=<repo>\\build\\fptan-tiny-profile-20261031\\frames.hex",
+        "+count=56565"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b5417cf4781d654ff1cf1e680038d778259f17a9354bfcee9e81fdf5cc0d6a17"
+    }
+  },
+  "detected_faults": {
+    "wrong-atan-half": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-tiny-profile-20261031\\wrong-atan-half.vvp",
+        "+vectors=<repo>\\build\\fptan-tiny-profile-20261031\\frames.hex",
+        "+count=56565"
+      ],
+      "exit_code": 1,
+      "log_sha256": "4eb8a0dafa662be4115f9ee2eb2fde8341bb4ddc5d81b71229a34beeb31ce94f"
+    },
+    "strict-reduction": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-tiny-profile-20261031\\strict-reduction.vvp",
+        "+vectors=<repo>\\build\\fptan-tiny-profile-20261031\\frames.hex",
+        "+count=56565"
+      ],
+      "exit_code": 1,
+      "log_sha256": "aab0fe413949bdb6541b6179e0cf3c3b4b1b3774fe481e091f24fbcf1b09d33c"
+    },
+    "omit-seed-borrow": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-tiny-profile-20261031\\omit-seed-borrow.vvp",
+        "+vectors=<repo>\\build\\fptan-tiny-profile-20261031\\frames.hex",
+        "+count=56565"
+      ],
+      "exit_code": 1,
+      "log_sha256": "2a218931ec6268fcaf560703fd40e1ee16924e78a1746362e2bc686d994f4624"
+    },
+    "extra-inverse-decrement": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-tiny-profile-20261031\\extra-inverse-decrement.vvp",
+        "+vectors=<repo>\\build\\fptan-tiny-profile-20261031\\frames.hex",
+        "+count=56565"
+      ],
+      "exit_code": 1,
+      "log_sha256": "d5a656aafe675141e9677b6d538d71cd5161be6c2bf945fb8071757308eb192f"
+    },
+    "updated-X-in-Y": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-tiny-profile-20261031\\updated-X-in-Y.vvp",
+        "+vectors=<repo>\\build\\fptan-tiny-profile-20261031\\frames.hex",
+        "+count=56565"
+      ],
+      "exit_code": 1,
+      "log_sha256": "72221c073eb1367c49f9f9f0fa01de853ac31b3bcab7ec13f61e40c78bd07a64"
+    },
+    "force-low-X-shift-bit": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-tiny-profile-20261031\\force-low-X-shift-bit.vvp",
+        "+vectors=<repo>\\build\\fptan-tiny-profile-20261031\\frames.hex",
+        "+count=56565"
+      ],
+      "exit_code": 1,
+      "log_sha256": "d5a656aafe675141e9677b6d538d71cd5161be6c2bf945fb8071757308eb192f"
+    },
+    "live-product-input": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-tiny-profile-20261031\\live-product-input.vvp",
+        "+vectors=<repo>\\build\\fptan-tiny-profile-20261031\\frames.hex",
+        "+count=56565"
+      ],
+      "exit_code": 1,
+      "log_sha256": "a043e30bab3a639952917d21846c2e11710bb32993063cedc9a20fc6511eae5d"
+    },
+    "increment-final-Y": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-tiny-profile-20261031\\increment-final-Y.vvp",
+        "+vectors=<repo>\\build\\fptan-tiny-profile-20261031\\frames.hex",
+        "+count=56565"
+      ],
+      "exit_code": 1,
+      "log_sha256": "0a4832f6c52ead99d1bc4c79c0edb3f173a82bad48dcf2ea7d3ce6ec2689eece"
+    },
+    "old-exponent-limit": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-tiny-profile-20261031\\old-exponent-limit.vvp",
+        "+vectors=<repo>\\build\\fptan-tiny-profile-20261031\\frames.hex",
+        "+count=56565"
+      ],
+      "exit_code": 1,
+      "log_sha256": "6b2799e21f7f4921709d0d104158e2887dc45c6828585848c520c8b09789fb69"
+    },
+    "accept-exponent-zero": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-tiny-profile-20261031\\accept-exponent-zero.vvp",
+        "+vectors=<repo>\\build\\fptan-tiny-profile-20261031\\frames.hex",
+        "+count=56565"
+      ],
+      "exit_code": 1,
+      "log_sha256": "f7512ad8f85454c3892f67c375564c8ecf7ac243a34fa7847c2c0f78e82d540d"
+    },
+    "lose-tiny-Y": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-tiny-profile-20261031\\lose-tiny-Y.vvp",
+        "+vectors=<repo>\\build\\fptan-tiny-profile-20261031\\frames.hex",
+        "+count=56565"
+      ],
+      "exit_code": 1,
+      "log_sha256": "7bc19492afc4079f2eb51c8f4362185efd7194ea790a5fa0ff3b3308ddd80765"
+    }
+  },
+  "maximum_service_edges": 69,
+  "fixture_sha256": "49fb3b66cc017e3b82b7cf994ec7faafab66d0887198e6b4342822ff171d8354",
+  "input_receipts_sha256": {
+    "evidence/e8087-numerics.json": "e553770c294df3f8cc63cca8d2f1e3dadab6ebc3c8f5ac7bde5837e4af5cc79e",
+    "evidence/e8087-reconstruction-comparison.json": "fdfd901ba051c97231056b9cc20fcd6eda3ccddbbaea94918e04feebf186d976",
+    "evidence/e8087-constant-isolation.json": "49e138806078a12516ff549ec15c6ae4217627fb0fbe5a8e9968a216a25c9c2a",
+    "evidence/e8087-software-candidate.json": "4b1eda41eb2fe14eddcef0aad9d8739096e30202681c745ce3c1993013dc0fa6"
+  },
+  "source_git_lf_sha256": {
+    "rtl/experimental/palim8087_fptan_software_profile.sv": "a9d636da6599dbd6ba2697c5ccd94a5bdf1ea1e04f7cdfee13421a554bd6c6b4",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "sim/fptan_software_profile_tb.sv": "e4badc9c7828e7018a7c8cdf00fed7ab0a629d115a4342f14ee0e3dd7074b7a7",
+    "tools/check_fptan_software_profile_rtl.py": "7ba54c5dc46a9adc625776326ef4b689896fe3bbe3326edf6343268271614153",
+    "verification/fptan_extended_reference.py": "86c32c0c35b0dd1b78aab2992a5c388375a078a6f3e5be45ef1d7b1155462e44",
+    "verification/fptan_software_candidate_reference.py": "780933b2cf0c9c7810fc7564ff4fa5d0e56b528f3ad32492ecd622f474c3a605",
+    "verification/fptan_constant_isolation_reference.py": "ea17c1ed995c5d4d0ac05f0bdb0c78d74ff817d80cbc847a7356ea57ae32c305",
+    "verification/fptan_reconstruction_reference.py": "21189414f366ac6c4a4fd53ff65f6a04950c1521c006acdfd6e1ea780059e83b",
+    "verification/cordic_reduce_reference.py": "dfbff03db525b21aa4ff0155d2ea658434acfb8c4df2e56c5065da153f5c03fd",
+    "verification/constant_reference.py": "e79aa645f36699096fa103bdae8148265c51cdf89614860dcc7568072c7ea510",
+    "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd",
+    "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09",
+    "verilator_bin.exe": "8987e8fbc4c0e884e4df18bc716c4bfced2973f84ff124ba63f1a747e8191c10"
+  },
+  "native_capture": false,
+  "original_controls_qualified": false,
+  "architectural_numeric_FPTAN_enabled": false,
+  "exception_behavior_qualified": false,
+  "original_instruction_timing": false,
+  "limitation": "Software-constrained experimental RTL. X/Y expected bytes come directly from recorded E8087 outputs; Q and service counts use own model/contract. No hardware conformance, exceptions or timing claim.",
+  "reference_environment_verified_at_publication": {
+    "python": "3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]",
+    "unicorn_dll_sha256": "010d85dce84b8f6ffaec3d5420f1b5f7768f859eb831be574c7da23e656ee8f1",
+    "qualification": "Post-capture dependency identity check; not native evidence."
+  }
+}

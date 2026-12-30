@@ -1,0 +1,165 @@
+{
+  "schema": "palim8087-fptan-software-profile-rtl-v1",
+  "passed": true,
+  "software_observations": 5954,
+  "rejected_domain_vectors": 67,
+  "vectors": 6021,
+  "RTL_checks": 548463,
+  "steps": {
+    "lint": {
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_fptan_software_profile",
+        "<repo>\\build\\fptan-software-profile-rtl-second-20261031\\source\\rtl\\experimental\\palim8087_fptan_software_profile.sv",
+        "<repo>\\build\\fptan-software-profile-rtl-second-20261031\\source\\rtl\\palim8087_transcendental_product.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "3b3d89e664d5e3e48799483100d8a42da3d91f518094a7676ae4117454f02c70"
+    },
+    "compile": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "fptan_software_profile_tb",
+        "-o",
+        "<repo>\\build\\fptan-software-profile-rtl-second-20261031\\profile.vvp",
+        "<repo>\\build\\fptan-software-profile-rtl-second-20261031\\source\\rtl\\experimental\\palim8087_fptan_software_profile.sv",
+        "<repo>\\build\\fptan-software-profile-rtl-second-20261031\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\fptan-software-profile-rtl-second-20261031\\source\\sim\\fptan_software_profile_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ec9ce01e82cacaa1538656cfdc82fa6664546ebd359e17a14265ae83ef059a15"
+    },
+    "simulate": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-software-profile-rtl-second-20261031\\profile.vvp",
+        "+vectors=<repo>\\build\\fptan-software-profile-rtl-second-20261031\\frames.hex",
+        "+count=6021"
+      ],
+      "exit_code": 0,
+      "log_sha256": "11cd5b43978e152edc2cde48aa9338e4bf4f1b58aca5150b68568a26afd7ab0c"
+    }
+  },
+  "detected_faults": {
+    "wrong-atan-half": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-software-profile-rtl-second-20261031\\wrong-atan-half.vvp",
+        "+vectors=<repo>\\build\\fptan-software-profile-rtl-second-20261031\\frames.hex",
+        "+count=6021"
+      ],
+      "exit_code": 1,
+      "log_sha256": "ea0862d9ffdb8ac0db846ff406d77834892ebb9b4277192761f376d65f2df728"
+    },
+    "strict-reduction": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-software-profile-rtl-second-20261031\\strict-reduction.vvp",
+        "+vectors=<repo>\\build\\fptan-software-profile-rtl-second-20261031\\frames.hex",
+        "+count=6021"
+      ],
+      "exit_code": 1,
+      "log_sha256": "af098e3efeb32e503387a2ff08bc38c5a5a1d433432a7fdfc0435283bfa1c30f"
+    },
+    "omit-seed-borrow": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-software-profile-rtl-second-20261031\\omit-seed-borrow.vvp",
+        "+vectors=<repo>\\build\\fptan-software-profile-rtl-second-20261031\\frames.hex",
+        "+count=6021"
+      ],
+      "exit_code": 1,
+      "log_sha256": "ada899263edb40b0b00cb2f49e9dd79ef18ab8ff7b7547196f0e807f793b82c2"
+    },
+    "extra-inverse-decrement": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-software-profile-rtl-second-20261031\\extra-inverse-decrement.vvp",
+        "+vectors=<repo>\\build\\fptan-software-profile-rtl-second-20261031\\frames.hex",
+        "+count=6021"
+      ],
+      "exit_code": 1,
+      "log_sha256": "52e1aaae4a63e4f63a8190e21b41925e715e2a633867571a2092ed5dbfb0f76b"
+    },
+    "updated-X-in-Y": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-software-profile-rtl-second-20261031\\updated-X-in-Y.vvp",
+        "+vectors=<repo>\\build\\fptan-software-profile-rtl-second-20261031\\frames.hex",
+        "+count=6021"
+      ],
+      "exit_code": 1,
+      "log_sha256": "70a26c013604a4d58ef73b24a3558774c5ee93bd9d45239e5d9eeb4dbab58328"
+    },
+    "force-low-X-shift-bit": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-software-profile-rtl-second-20261031\\force-low-X-shift-bit.vvp",
+        "+vectors=<repo>\\build\\fptan-software-profile-rtl-second-20261031\\frames.hex",
+        "+count=6021"
+      ],
+      "exit_code": 1,
+      "log_sha256": "52e1aaae4a63e4f63a8190e21b41925e715e2a633867571a2092ed5dbfb0f76b"
+    },
+    "live-product-input": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-software-profile-rtl-second-20261031\\live-product-input.vvp",
+        "+vectors=<repo>\\build\\fptan-software-profile-rtl-second-20261031\\frames.hex",
+        "+count=6021"
+      ],
+      "exit_code": 1,
+      "log_sha256": "0b6c44b4cab005460c3d8c52e9f0d8093cbae799baecdd496c29eedebea5b75b"
+    },
+    "increment-final-Y": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\fptan-software-profile-rtl-second-20261031\\increment-final-Y.vvp",
+        "+vectors=<repo>\\build\\fptan-software-profile-rtl-second-20261031\\frames.hex",
+        "+count=6021"
+      ],
+      "exit_code": 1,
+      "log_sha256": "96bb825e8508c769b14820a92ac7165cc34db2dda9853bdd6edb4879f7e61ab0"
+    }
+  },
+  "maximum_service_edges": 69,
+  "fixture_sha256": "44966703a61e639dd96e4f4c05178808dce3172146d02fed62e5045c59cba00e",
+  "input_receipts_sha256": {
+    "evidence/e8087-numerics.json": "e553770c294df3f8cc63cca8d2f1e3dadab6ebc3c8f5ac7bde5837e4af5cc79e",
+    "evidence/e8087-reconstruction-comparison.json": "fdfd901ba051c97231056b9cc20fcd6eda3ccddbbaea94918e04feebf186d976",
+    "evidence/e8087-constant-isolation.json": "49e138806078a12516ff549ec15c6ae4217627fb0fbe5a8e9968a216a25c9c2a",
+    "evidence/e8087-software-candidate.json": "4b1eda41eb2fe14eddcef0aad9d8739096e30202681c745ce3c1993013dc0fa6"
+  },
+  "source_git_lf_sha256": {
+    "rtl/experimental/palim8087_fptan_software_profile.sv": "65716571d4b61f0774b5079abe852eeca0921c430abbfc71f74dc861b015efcb",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "sim/fptan_software_profile_tb.sv": "640fc169a208632e50c14553831eed6dc62329e235ba91c902ca51058a80d9f9",
+    "tools/check_fptan_software_profile_rtl.py": "5cbf058cfe85eff63f9c165d818dce724dac4ef02d1454f20b26c3229b477434",
+    "verification/fptan_software_candidate_reference.py": "780933b2cf0c9c7810fc7564ff4fa5d0e56b528f3ad32492ecd622f474c3a605",
+    "verification/fptan_constant_isolation_reference.py": "ea17c1ed995c5d4d0ac05f0bdb0c78d74ff817d80cbc847a7356ea57ae32c305",
+    "verification/fptan_reconstruction_reference.py": "21189414f366ac6c4a4fd53ff65f6a04950c1521c006acdfd6e1ea780059e83b",
+    "verification/cordic_reduce_reference.py": "dfbff03db525b21aa4ff0155d2ea658434acfb8c4df2e56c5065da153f5c03fd",
+    "verification/constant_reference.py": "e79aa645f36699096fa103bdae8148265c51cdf89614860dcc7568072c7ea510",
+    "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd",
+    "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09",
+    "verilator_bin.exe": "8987e8fbc4c0e884e4df18bc716c4bfced2973f84ff124ba63f1a747e8191c10"
+  },
+  "native_capture": false,
+  "original_controls_qualified": false,
+  "architectural_numeric_FPTAN_enabled": false,
+  "exception_behavior_qualified": false,
+  "original_instruction_timing": false,
+  "limitation": "Software-constrained experimental RTL. X/Y expected bytes come directly from recorded E8087 outputs; Q and service counts use own model/contract. No hardware conformance, exceptions or timing claim."
+}

@@ -1,0 +1,664 @@
+{
+  "schema": "palim8087-f2xm1-full-directed-v1",
+  "passed": true,
+  "base": "d1afcdc",
+  "default_enabled": false,
+  "native_capture": false,
+  "original_instruction_timing": false,
+  "board_tested": false,
+  "software": {
+    "path": "<builds>\\palim8087-f2xm1-full-directed-20261118\\build\\software\\result.json",
+    "sha256": "768ff76631339af657712bd1590e0c43ac116d364ed38b1d7e50a96d4f94e985",
+    "cases": 4660,
+    "counts": {
+      "1": {
+        "unit-boundary": 1427,
+        "bounded": 875,
+        "agrees": 875,
+        "c1_set": 0,
+        "promoted": 0,
+        "exact-divisor": 4,
+        "normal": 24
+      },
+      "2": {
+        "unit-boundary": 1427,
+        "bounded": 875,
+        "agrees": 875,
+        "c1_set": 754,
+        "promoted": 0,
+        "exact-divisor": 4,
+        "normal": 24
+      }
+    },
+    "sources_sha256": {
+      "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e",
+      "tools/probe_f2xm1_full_directed.py": "013d00c30b012e55f54fb6198f48466e9f6a5efd5f48203a9a870c2f695520a3",
+      "tools/probe_f2xm1_minimum_exponent.py": "9a384d59df2d2d1e9d7e0df831ce47fb2ba385cf4d8746ac271f484bc268965c",
+      "tools/probe_f2xm1_neighborhood.py": "61c077f9accb46600c33eca2231827c16daef8b0450bf371903ad1cdc6851b5f",
+      "tools/probe_f2xm1_reference.py": "a7e0499d3c069ac983d8097f5e30f2ff129c12c97ac365af16412f2a38f83a95",
+      "tools/probe_fptan_precision.py": "15d728d439a534d3643378e10ec1f37c08fde91112f2305acb331fc54159f317",
+      "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+      "verification/f2xm1_division_exact_reference.py": "3594a92905b62c5016888a9645633454c24c03339964282230003449aad341be",
+      "verification/f2xm1_full_directed_reference.py": "4db9baddc8c0952fa466e83a9daa6fd2c4ba2ceae12c6697d3681979b48119c5",
+      "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d"
+    },
+    "plan_sha256": "15209d4b9c03124cb3f8e27740fed83d56e60e22c6663b7a8824b284de284763",
+    "linked_image_sha256": "b76db2e371ad46e2337ba8f622eb1ce7f13863132c35cc109fe33ae3a75d2ccd"
+  },
+  "short_path_software": {
+    "path": "<builds>\\palim8087-f2xm1-short-pc-20261118\\build\\control\\result.json",
+    "sha256": "530afa124c82e8d88a7195e75e53a16029c443f8e8a3b0be760b27af84ea7155",
+    "cases": 3624,
+    "counts": {
+      "short-pc24-rc0": {
+        "cases": 212,
+        "E8087-lower-PC-word": 38,
+        "E8087-full-PC-word": 29,
+        "E8087-mathematical-word": 38,
+        "E8087-off-PC-grid": 174,
+        "project-fitted-admitted": 212,
+        "project-fitted-disagreement": 0
+      },
+      "short-pc53-rc0": {
+        "cases": 212,
+        "E8087-lower-PC-word": 57,
+        "E8087-full-PC-word": 36,
+        "E8087-mathematical-word": 57,
+        "E8087-off-PC-grid": 155,
+        "project-fitted-admitted": 212,
+        "project-fitted-disagreement": 0
+      },
+      "short-pc64-rc0": {
+        "cases": 212,
+        "E8087-lower-PC-word": 196,
+        "E8087-full-PC-word": 196,
+        "E8087-mathematical-word": 192,
+        "E8087-off-PC-grid": 0,
+        "project-fitted-admitted": 211,
+        "project-fitted-disagreement": 0,
+        "both-precision-hypotheses-agree": 7,
+        "matched-all-hypotheses": 7
+      },
+      "short-pc24-rc1": {
+        "cases": 212,
+        "E8087-lower-PC-word": 38,
+        "E8087-full-PC-word": 25,
+        "E8087-mathematical-word": 38,
+        "E8087-off-PC-grid": 174,
+        "project-fitted-admitted": 212,
+        "project-fitted-disagreement": 0,
+        "both-precision-hypotheses-agree": 14,
+        "matched-all-hypotheses": 14
+      },
+      "short-pc53-rc1": {
+        "cases": 212,
+        "E8087-lower-PC-word": 57,
+        "E8087-full-PC-word": 27,
+        "E8087-mathematical-word": 57,
+        "E8087-off-PC-grid": 155,
+        "project-fitted-admitted": 212,
+        "project-fitted-disagreement": 0,
+        "both-precision-hypotheses-agree": 14,
+        "matched-all-hypotheses": 14
+      },
+      "short-pc64-rc1": {
+        "cases": 212,
+        "E8087-lower-PC-word": 186,
+        "E8087-full-PC-word": 186,
+        "E8087-mathematical-word": 192,
+        "E8087-off-PC-grid": 0,
+        "project-fitted-admitted": 211,
+        "project-fitted-disagreement": 0,
+        "both-precision-hypotheses-agree": 20,
+        "matched-all-hypotheses": 20
+      },
+      "short-pc24-rc2": {
+        "cases": 212,
+        "E8087-lower-PC-word": 0,
+        "E8087-full-PC-word": 18,
+        "E8087-mathematical-word": 0,
+        "E8087-off-PC-grid": 212,
+        "project-fitted-admitted": 212,
+        "project-fitted-disagreement": 0
+      },
+      "short-pc53-rc2": {
+        "cases": 212,
+        "E8087-lower-PC-word": 0,
+        "E8087-full-PC-word": 20,
+        "E8087-mathematical-word": 0,
+        "E8087-off-PC-grid": 212,
+        "project-fitted-admitted": 212,
+        "project-fitted-disagreement": 0
+      },
+      "short-pc64-rc2": {
+        "cases": 212,
+        "E8087-lower-PC-word": 179,
+        "E8087-full-PC-word": 179,
+        "E8087-mathematical-word": 192,
+        "E8087-off-PC-grid": 0,
+        "project-fitted-admitted": 211,
+        "project-fitted-disagreement": 0,
+        "both-precision-hypotheses-agree": 6,
+        "matched-all-hypotheses": 6
+      },
+      "short-pc24-rc3": {
+        "cases": 212,
+        "E8087-lower-PC-word": 38,
+        "E8087-full-PC-word": 25,
+        "E8087-mathematical-word": 38,
+        "E8087-off-PC-grid": 174,
+        "project-fitted-admitted": 212,
+        "project-fitted-disagreement": 0,
+        "both-precision-hypotheses-agree": 14,
+        "matched-all-hypotheses": 14
+      },
+      "short-pc53-rc3": {
+        "cases": 212,
+        "E8087-lower-PC-word": 57,
+        "E8087-full-PC-word": 27,
+        "E8087-mathematical-word": 57,
+        "E8087-off-PC-grid": 155,
+        "project-fitted-admitted": 212,
+        "project-fitted-disagreement": 0,
+        "both-precision-hypotheses-agree": 14,
+        "matched-all-hypotheses": 14
+      },
+      "short-pc64-rc3": {
+        "cases": 212,
+        "E8087-lower-PC-word": 186,
+        "E8087-full-PC-word": 186,
+        "E8087-mathematical-word": 192,
+        "E8087-off-PC-grid": 0,
+        "project-fitted-admitted": 211,
+        "project-fitted-disagreement": 0,
+        "both-precision-hypotheses-agree": 20,
+        "matched-all-hypotheses": 20
+      },
+      "reconstruction-neighbor-pc24-rc0": {
+        "cases": 90,
+        "E8087-lower-PC-word": 14,
+        "E8087-full-PC-word": 11,
+        "E8087-mathematical-word": 27,
+        "E8087-off-PC-grid": 63
+      },
+      "reconstruction-neighbor-pc53-rc0": {
+        "cases": 90,
+        "E8087-lower-PC-word": 0,
+        "E8087-full-PC-word": 0,
+        "E8087-mathematical-word": 0,
+        "E8087-off-PC-grid": 78
+      },
+      "reconstruction-neighbor-pc64-rc0": {
+        "cases": 90,
+        "E8087-lower-PC-word": 44,
+        "E8087-full-PC-word": 44,
+        "E8087-mathematical-word": 84,
+        "E8087-off-PC-grid": 0
+      },
+      "reconstruction-neighbor-pc24-rc1": {
+        "cases": 90,
+        "E8087-lower-PC-word": 14,
+        "E8087-full-PC-word": 9,
+        "E8087-mathematical-word": 27,
+        "E8087-off-PC-grid": 63,
+        "both-precision-hypotheses-agree": 6,
+        "matched-all-hypotheses": 4
+      },
+      "reconstruction-neighbor-pc53-rc1": {
+        "cases": 90,
+        "E8087-lower-PC-word": 0,
+        "E8087-full-PC-word": 0,
+        "E8087-mathematical-word": 0,
+        "E8087-off-PC-grid": 78,
+        "both-precision-hypotheses-agree": 6,
+        "matched-all-hypotheses": 0
+      },
+      "reconstruction-neighbor-pc64-rc1": {
+        "cases": 90,
+        "E8087-lower-PC-word": 26,
+        "E8087-full-PC-word": 26,
+        "E8087-mathematical-word": 49,
+        "E8087-off-PC-grid": 0,
+        "both-precision-hypotheses-agree": 8,
+        "matched-all-hypotheses": 0
+      },
+      "reconstruction-neighbor-pc24-rc2": {
+        "cases": 90,
+        "E8087-lower-PC-word": 7,
+        "E8087-full-PC-word": 11,
+        "E8087-mathematical-word": 0,
+        "E8087-off-PC-grid": 63
+      },
+      "reconstruction-neighbor-pc53-rc2": {
+        "cases": 90,
+        "E8087-lower-PC-word": 0,
+        "E8087-full-PC-word": 0,
+        "E8087-mathematical-word": 0,
+        "E8087-off-PC-grid": 78
+      },
+      "reconstruction-neighbor-pc64-rc2": {
+        "cases": 90,
+        "E8087-lower-PC-word": 46,
+        "E8087-full-PC-word": 46,
+        "E8087-mathematical-word": 41,
+        "E8087-off-PC-grid": 0,
+        "both-precision-hypotheses-agree": 2,
+        "matched-all-hypotheses": 1
+      },
+      "reconstruction-neighbor-pc24-rc3": {
+        "cases": 90,
+        "E8087-lower-PC-word": 14,
+        "E8087-full-PC-word": 9,
+        "E8087-mathematical-word": 27,
+        "E8087-off-PC-grid": 63,
+        "both-precision-hypotheses-agree": 6,
+        "matched-all-hypotheses": 4
+      },
+      "reconstruction-neighbor-pc53-rc3": {
+        "cases": 90,
+        "E8087-lower-PC-word": 0,
+        "E8087-full-PC-word": 0,
+        "E8087-mathematical-word": 0,
+        "E8087-off-PC-grid": 78,
+        "both-precision-hypotheses-agree": 6,
+        "matched-all-hypotheses": 0
+      },
+      "reconstruction-neighbor-pc64-rc3": {
+        "cases": 90,
+        "E8087-lower-PC-word": 26,
+        "E8087-full-PC-word": 26,
+        "E8087-mathematical-word": 49,
+        "E8087-off-PC-grid": 0,
+        "both-precision-hypotheses-agree": 8,
+        "matched-all-hypotheses": 0
+      }
+    },
+    "sources_sha256": {
+      "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e",
+      "tools/probe_f2xm1_division_boundary.py": "98e6d41696289d39401850735f628a19c330f918a1bbd47ce1f7e0a52ca56829",
+      "tools/probe_f2xm1_divisor_exact.py": "a6aa6a958e7c2dc70829763429181eb0c9da032527f6b47be91466015b375f0f",
+      "tools/probe_f2xm1_neighborhood.py": "61c077f9accb46600c33eca2231827c16daef8b0450bf371903ad1cdc6851b5f",
+      "tools/probe_f2xm1_reference.py": "a7e0499d3c069ac983d8097f5e30f2ff129c12c97ac365af16412f2a38f83a95",
+      "tools/probe_f2xm1_short_pc_control.py": "7b30c255d5c996f5a9245378a951c43d16a50f46dfbd3ccd54dfb2010985ef66",
+      "tools/probe_fptan_precision.py": "15d728d439a534d3643378e10ec1f37c08fde91112f2305acb331fc54159f317",
+      "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+      "verification/f2xm1_division_exact_reference.py": "3594a92905b62c5016888a9645633454c24c03339964282230003449aad341be",
+      "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+      "verification/f2xm1_tiny_precision_reference.py": "0ec17d66cc244e9b33a97494ac57b938cb4b645eac7313454b879dbf8f71cbf5",
+      "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b"
+    },
+    "plan_sha256": "8940b372df329cdbdb38dd5e005bfca6b849fc14e2ff0bbd444447b334cfa56b",
+    "linked_image_sha256": "b76db2e371ad46e2337ba8f622eb1ce7f13863132c35cc109fe33ae3a75d2ccd"
+  },
+  "short_path_control_audit": {
+    "path": "<builds>\\palim8087-f2xm1-short-pc-20261118\\build\\micro-control-audit\\result.json",
+    "sha256": "f525db283c987c2f78b080fe177652613385825a44278fa4e1168533e0840d60",
+    "findings": {
+      "shared_exponent_selector_and_transfers": 6,
+      "same_exponent_difference_operation": true,
+      "same_gate_polarity": true,
+      "exponent_copy_destinations_differ": true,
+      "short_division_and_range_handler": true,
+      "constant_selector_shared_by_4_architectural_constant_loads": true,
+      "sign_exponent_inference": "The analogous documented FPTAN branch bypasses division/rational work at unbiased exponent <= -64. The shared comparator supports the same threshold for the F2XM1 short path, pending chip confirmation.",
+      "internal_fraction_mapping_established": false,
+      "full_selected_PC_resolved": false
+    },
+    "listing": {
+      "uri": "https://raw.githubusercontent.com/a-mcego/granite/58a1c5a0edba10a63124359a85ad2cb77eee7b35/tools/8087mc/bin/8087mc_out.txt",
+      "sha256": "74fc33b8d01e1fc00fdc2f37256fd3383337e5f18dacce34ae86af6deeb0c088",
+      "bytes": 101452,
+      "retained": false
+    },
+    "consulted_addresses": {
+      "F2XM1": [
+        900,
+        923
+      ],
+      "FPTAN": [
+        1045,
+        1056
+      ],
+      "constant_load": [
+        1003,
+        1004,
+        1014
+      ]
+    },
+    "source_git_lf_sha256": {
+      "tools/audit_f2xm1_short_controls.py": "203c71e3bcfec42e5f46eae5dd39600f61731abc38bf4f0b9a4bd70921f077bc",
+      "tools/audit_f2xm1_grs_controls.py": "6e288f14b42129eb424837dbc8d051d6f8c9311866e4af3212c6a257762d4444"
+    }
+  },
+  "sequencer": {
+    "path": "<builds>\\palim8087-f2xm1-full-directed-20261118\\build\\seq\\result.json",
+    "sha256": "0354276df77f557668c41fd2de815bf9d388811af1fbeb2aacbfd20885a9c6f1",
+    "experimental_vectors": 17064,
+    "RTL_checks": 4013961,
+    "full_directed_vectors": 192,
+    "fixture_sha256": "8a400c7b865410ee6d72fc4fd4b02aaed015c9f600683e7e471776dcd48c8c43",
+    "detected_faults": [
+      "allow-directed-early-promotion",
+      "allow-early-promotion",
+      "discard-unmasked-result",
+      "drop-denormal-tag",
+      "drop-reduced-precision",
+      "drop-underflow-flag",
+      "ignore-chop-interval",
+      "ignore-divisor-interval",
+      "ignore-exact-divisor",
+      "ignore-full-directed-interval",
+      "ignore-rejection",
+      "ignore-unmasked-P",
+      "ignore-unmasked-U",
+      "ignore-widened-upper-nearest",
+      "live-RC",
+      "normalize-promotion-word",
+      "omit-lower-double-rounding",
+      "omit-upper-double-rounding",
+      "omit-upward-increment",
+      "precision-on-zero",
+      "premature-P",
+      "premature-c1",
+      "publish-uncertain-c1",
+      "publish-uncertain-upward-C1",
+      "raise-masked-directed-U",
+      "uncanceled-child",
+      "wrong-data"
+    ]
+  },
+  "pins": {
+    "path": "<builds>\\palim8087-f2xm1-full-directed-20261118\\build\\pins-v2\\result.json",
+    "sha256": "eb8ec6d0c36d4210ed8b6b965222b19c509d3623c8c2a07c968a711a27515f9d",
+    "results": [
+      {
+        "scenarios": 529,
+        "bus": {
+          "physical_cycles": 24862,
+          "leases": 529,
+          "clock_pairs_checked": 155232,
+          "requested_average_service_edges_per_CPU_clock": "6/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 19109,
+            "5": 4048,
+            "6": 917,
+            "7": 226,
+            "8": 26,
+            "9": 5,
+            "10": 2
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 277
+          },
+          "return_after_T4_end_clocks": {
+            "1": 529
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 12054,
+          "terminal_READY_low_after_valid_sample": 5407
+        }
+      },
+      {
+        "scenarios": 529,
+        "bus": {
+          "physical_cycles": 48668,
+          "leases": 529,
+          "clock_pairs_checked": 258022,
+          "requested_average_service_edges_per_CPU_clock": "6/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 37734,
+            "5": 8172,
+            "6": 1774,
+            "7": 396,
+            "8": 51,
+            "9": 10,
+            "10": 2
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 551
+          },
+          "return_after_T4_end_clocks": {
+            "1": 529
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 23574,
+          "terminal_READY_low_after_valid_sample": 10506
+        }
+      },
+      {
+        "scenarios": 529,
+        "bus": {
+          "physical_cycles": 24862,
+          "leases": 529,
+          "clock_pairs_checked": 161536,
+          "requested_average_service_edges_per_CPU_clock": "24/5",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 18998,
+            "5": 4206,
+            "6": 916,
+            "7": 169,
+            "8": 37,
+            "9": 7
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 648
+          },
+          "return_after_T4_end_clocks": {
+            "1": 529
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 12114,
+          "terminal_READY_low_after_valid_sample": 5402
+        }
+      },
+      {
+        "scenarios": 529,
+        "bus": {
+          "physical_cycles": 48668,
+          "leases": 529,
+          "clock_pairs_checked": 264481,
+          "requested_average_service_edges_per_CPU_clock": "24/5",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 37441,
+            "5": 8387,
+            "6": 1857,
+            "7": 375,
+            "8": 63,
+            "9": 15,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 1259
+          },
+          "return_after_T4_end_clocks": {
+            "1": 529
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 23791,
+          "terminal_READY_low_after_valid_sample": 10370
+        }
+      },
+      {
+        "scenarios": 529,
+        "bus": {
+          "physical_cycles": 24862,
+          "leases": 529,
+          "clock_pairs_checked": 154475,
+          "requested_average_service_edges_per_CPU_clock": "25/4",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 19085,
+            "5": 4105,
+            "6": 909,
+            "7": 194,
+            "8": 30,
+            "9": 9,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 222
+          },
+          "return_after_T4_end_clocks": {
+            "1": 529
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 11913,
+          "terminal_READY_low_after_valid_sample": 5361
+        }
+      },
+      {
+        "scenarios": 529,
+        "bus": {
+          "physical_cycles": 48668,
+          "leases": 529,
+          "clock_pairs_checked": 257387,
+          "requested_average_service_edges_per_CPU_clock": "25/4",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 37654,
+            "5": 8237,
+            "6": 1790,
+            "7": 377,
+            "8": 68,
+            "9": 10,
+            "10": 3
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 453
+          },
+          "return_after_T4_end_clocks": {
+            "1": 529
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 23487,
+          "terminal_READY_low_after_valid_sample": 10636
+        }
+      },
+      {
+        "scenarios": 529,
+        "bus": {
+          "physical_cycles": 24862,
+          "leases": 529,
+          "clock_pairs_checked": 160057,
+          "requested_average_service_edges_per_CPU_clock": "5/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 19045,
+            "5": 4203,
+            "6": 873,
+            "7": 188,
+            "8": 21,
+            "9": 3
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 541
+          },
+          "return_after_T4_end_clocks": {
+            "1": 529
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 11998,
+          "terminal_READY_low_after_valid_sample": 5326
+        }
+      },
+      {
+        "scenarios": 529,
+        "bus": {
+          "physical_cycles": 48668,
+          "leases": 529,
+          "clock_pairs_checked": 262787,
+          "requested_average_service_edges_per_CPU_clock": "5/1",
+          "continuous_clock_spacing_checked": true,
+          "all_intercycle_clocks": {
+            "4": 37766,
+            "5": 8171,
+            "6": 1785,
+            "7": 346,
+            "8": 60,
+            "9": 10,
+            "10": 1
+          },
+          "unstalled_intercycle_clocks": {
+            "4": 1094
+          },
+          "return_after_T4_end_clocks": {
+            "1": 529
+          },
+          "four_clock_unstalled_cadence": true,
+          "active_strobe_READY_low_rises": 23464,
+          "terminal_READY_low_after_valid_sample": 10403
+        }
+      }
+    ],
+    "fixture_sha256": "ea5dd276c0267e580f4b6ec71903e5dcac9d3bb086634d98737d6f43867af3c4",
+    "scenarios": 4232,
+    "physical_cycles": 294120
+  },
+  "fields": {
+    "path": "<builds>\\palim8087-f2xm1-full-directed-20261118\\build\\fields\\result.json",
+    "sha256": "38b14833c106ffd607e6988c16b109808915a21471dbe2deb5dc60f374062cbc",
+    "vectors": 12800,
+    "fixture_sha256": "301e9875f8ce56fe9931aa4209d4c5118ce4be7b62f6e1551603f7dcb06cb192"
+  },
+  "producer_disabled": {
+    "path": "<builds>\\palim8087-f2xm1-full-directed-20261118\\build\\unit-off\\result.json",
+    "sha256": "d05720e75f0de97817d9fba3f2e6d1ee3c9f2a101d1337308b8f15f95032c0ca",
+    "vectors": 4776,
+    "RTL_checks": 220699
+  },
+  "experimental_mister": {
+    "48": {
+      "path": "<builds>\\palim8087-f2xm1-full-directed-20261118\\build\\mister-48\\result.json",
+      "sha256": "b73f50cf67fa7233ca047bdeb82a6c8a96ce44ba4671521f1bd7165d56636ef9",
+      "top": "palim8087_pin_slice",
+      "tool_version": "Quartus Prime Analysis & Synthesis\r\nVersion 21.1.0 Build 842 10/21/2021 SJ Lite Edition\r\nCopyright (C) 2021  Intel Corporation. All rights reserved.",
+      "constraint_service_mhz": 48.0,
+      "device": "5CSEBA6U23I7",
+      "fit_metrics": {
+        "Total registers": 8551,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 14805,
+        "M10K blocks": 2
+      },
+      "internal_slack_ns": {
+        "slow_setup": 1.633,
+        "slow_hold": 0.258,
+        "fast_setup": 11.973,
+        "fast_hold": 0.121
+      },
+      "fit_report_sha256": "64c06d540684ecdef4cee1e9e2c87f8f0e1dfed0d771676b8ddac0316be93dee",
+      "timing_recipe_sha256": "95437b433ee187c3dc2b4d3ac1578e3bbd205542626169fb7c67556b50ae2083"
+    },
+    "50": {
+      "path": "<builds>\\palim8087-f2xm1-full-directed-20261118\\build\\mister-50\\result.json",
+      "sha256": "228570b4152b4dd2507f14db8373eba6121eb4c0e1bf6f631e7b5bf74e87002e",
+      "top": "palim8087_pin_slice",
+      "tool_version": "Quartus Prime Analysis & Synthesis\r\nVersion 21.1.0 Build 842 10/21/2021 SJ Lite Edition\r\nCopyright (C) 2021  Intel Corporation. All rights reserved.",
+      "constraint_service_mhz": 50.0,
+      "device": "5CSEBA6U23I7",
+      "fit_metrics": {
+        "Total registers": 8551,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 14793,
+        "M10K blocks": 2
+      },
+      "internal_slack_ns": {
+        "slow_setup": 1.521,
+        "slow_hold": 0.258,
+        "fast_setup": 11.704,
+        "fast_hold": 0.098
+      },
+      "fit_report_sha256": "3c3efb93dd44540cc7ef9cc4501eded96c71913fcd27d28294ecb34083e34c67",
+      "timing_recipe_sha256": "95437b433ee187c3dc2b4d3ac1578e3bbd205542626169fb7c67556b50ae2083"
+    }
+  },
+  "analyzer": {
+    "path": "<builds>\\palim8087-f2xm1-full-directed-20261118\\build\\dos-analysis.json",
+    "sha256": "1ee9135d4d6819bf55000ad6e7d84348edbd6e614c6844ee1c87d7ddca68d6a7",
+    "rows": 2163
+  }
+}

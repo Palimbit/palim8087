@@ -1,0 +1,743 @@
+{
+  "schema": "palim8087-pin-bus-v1",
+  "passed": true,
+  "baselines": {
+    "rqgt-0": {
+      "checks": 1641
+    },
+    "pin_turnaround-0": {
+      "checks": 2122
+    },
+    "pin_prepare-0": {
+      "checks": 2413
+    },
+    "pin_prepare-1": {
+      "checks": 2845
+    },
+    "pin_write_prepare-0": {
+      "checks": 3221
+    },
+    "pin_write_prepare-1": {
+      "checks": 3636
+    },
+    "context_write_prepare-0": {
+      "checks": 66881
+    },
+    "header_check-0": {
+      "checks": 458752
+    },
+    "pin_word-0": {
+      "checks": 70536
+    },
+    "pin_word-1": {
+      "checks": 106004
+    },
+    "pin_slice-0": {
+      "checks": 58933,
+      "commands": 74
+    },
+    "pin_slice-1": {
+      "checks": 84207,
+      "commands": 74
+    }
+  },
+  "mutants_rejected": 40,
+  "steps": [
+    {
+      "name": "rqgt-0",
+      "suite": "rqgt",
+      "mode_8088": false,
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "0a2162a9dbcfe7f5bcc1f14e03fb907d30c27f4dc545e71b84e71d2f7e43cdbf"
+    },
+    {
+      "name": "pin_turnaround-0",
+      "suite": "pin_turnaround",
+      "mode_8088": false,
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "625dabd7bdfb9a60f0f0d08b43240b4b9f23165cc9565942ac1b308fd3098479"
+    },
+    {
+      "name": "pin_prepare-0",
+      "suite": "pin_prepare",
+      "mode_8088": false,
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "71c9a4f7f01df55258a61b8319523cb53f508cc1786a91fc386269a789b22ea8"
+    },
+    {
+      "name": "pin_prepare-1",
+      "suite": "pin_prepare",
+      "mode_8088": true,
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "77f0d9c2f4e1ff0bfd4a9024ef8f7f4edd1e1a84a3e3d7839c9a65bec3b64aa5"
+    },
+    {
+      "name": "pin_write_prepare-0",
+      "suite": "pin_write_prepare",
+      "mode_8088": false,
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "b4bea8386347f33a4bbf98cc82ed16205e0170b52a0d6f119c81a4385a7238c8"
+    },
+    {
+      "name": "pin_write_prepare-1",
+      "suite": "pin_write_prepare",
+      "mode_8088": true,
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "4349dc84f2ae5ae459d7d4ebb9682f2ffb7a3ccf7b427bd7697339f85ce4d05f"
+    },
+    {
+      "name": "context_write_prepare-0",
+      "suite": "context_write_prepare",
+      "mode_8088": false,
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "e7451aa69d7b8f72605e8fcb463b2c5f089a4dbfa0503f43652c09cb258fac79"
+    },
+    {
+      "name": "header_check-0",
+      "suite": "header_check",
+      "mode_8088": false,
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "1d09b85640653bb299fa33d10482d80199840adf22aec3c37a99037a5f48e03f"
+    },
+    {
+      "name": "pin_word-0",
+      "suite": "pin_word",
+      "mode_8088": false,
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "9469bdf9b3b6b23b35f3ecb48a165a4f152b7642a3ddc26b65a01d46db032f3d"
+    },
+    {
+      "name": "pin_word-1",
+      "suite": "pin_word",
+      "mode_8088": true,
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "1b42dc6b1a24ff4b9862b1f56382b9824fa36ce1118d68c13acd38b3a9637936"
+    },
+    {
+      "name": "pin_slice-0",
+      "suite": "pin_slice",
+      "mode_8088": false,
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "4a3f493c65462647073eb02878c4a934665579f6d94dc6e2c02fff1e031b955f"
+    },
+    {
+      "name": "pin_slice-1",
+      "suite": "pin_slice",
+      "mode_8088": true,
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "d2f4ba44d6013609a5cd5bf1869eb950be832fdfeef4db2458f78a52bfc1cb5c"
+    },
+    {
+      "name": "no-grant-guard",
+      "suite": "rqgt",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "2399be6b023d89556f9da9f6a1fab18c54ec2193f5bbfff3a7406d67f9acd374"
+    },
+    {
+      "name": "release-during-cycle",
+      "suite": "rqgt",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "4b61fd68bd487db592392461f7ee047bfacc2f95b7dc1a3b60e5d630ceb9beb6"
+    },
+    {
+      "name": "lost-downstream-relay",
+      "suite": "rqgt",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "fd3afcd717a6d3621b9095e2f7ae1d73a1657ff4f59bd96a50f7ce72970452fa"
+    },
+    {
+      "name": "byte-only-aligned-word",
+      "suite": "pin_word",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "b8fa04179748f2293a7aca0cf3ff2c08ee0dbe6fcb6f54cbd0806e5504bad0b6"
+    },
+    {
+      "name": "ignore-ready",
+      "suite": "pin_word",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "4e4e61cbcf7d0e22f010b6c9289e7e68b6ebc8feac8ec14fe2911e9c43160ea2"
+    },
+    {
+      "name": "wrong-high-lane",
+      "suite": "pin_word",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "e47e8c3d88e172b30b8d03d49c429cb3e3e7675ae71dd1bd584c9a0f348e587e"
+    },
+    {
+      "name": "float-8088-address",
+      "suite": "pin_word",
+      "mode_8088": true,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "747765abe68ba2f0f442d9241fc79995868047ca720f2f22d830e5d55452e9c3"
+    },
+    {
+      "name": "early-write-ack",
+      "suite": "pin_word",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "aefe89d8f40523d9391acb36f51f3eea585d2e83d55cc3f1413adc0c0223d712"
+    },
+    {
+      "name": "unclocked-busy-irq",
+      "suite": "pin_slice",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "399d06e5138fc0622d31109c1d30569b0721cd8725ed7125cfc3037356b7f711"
+    },
+    {
+      "name": "live-T1-address",
+      "suite": "pin_slice",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "2004838d8c413cd4aa833cf2214e8701e4c7536dc29c9b196587bcd8edc6d2fb"
+    },
+    {
+      "name": "early-release-pulse",
+      "suite": "pin_turnaround",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "953a67675b36c4adb1ce6fbdb2c44550585afd75f5cf552b4183481c62b900cb"
+    },
+    {
+      "name": "ignore-pending-handoff",
+      "suite": "pin_turnaround",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "249894836d67b2aed52ef5593c1b25ee80ab8b13b209d27a511ded4d0f2ddd12"
+    },
+    {
+      "name": "split-idle-clock",
+      "suite": "pin_turnaround",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "35f23564dcb7aba60e3e1112df2d058b5395515823478062d7166ecf38b3bc3d"
+    },
+    {
+      "name": "cancel-announced-split",
+      "suite": "pin_turnaround",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "4966b7bb621d0c5902189b208832b32825e4c8d94a24693c786e798a943e8bea"
+    },
+    {
+      "name": "metadata-delays-release",
+      "suite": "pin_slice",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "ef28f3a3edc90e890be0a6cc953ca4a573c3bd508b92addc8316e5a976f2cb79"
+    },
+    {
+      "name": "reply-before-T4-end",
+      "suite": "pin_word",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "9e29da1b8617a8cd81642c439564d29a6c5290b1e6d9e7d117c608303ccfbed8"
+    },
+    {
+      "name": "lost-last-word-tag",
+      "suite": "pin_slice",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "ef28f3a3edc90e890be0a6cc953ca4a573c3bd508b92addc8316e5a976f2cb79"
+    },
+    {
+      "name": "read-before-header-admission",
+      "suite": "pin_slice",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "c1cd6c0fea1774a98b300f62424aaed00d1903b571c8fd6c34ea9a857f89d08b"
+    },
+    {
+      "name": "overwrite-held-read-cache",
+      "suite": "pin_prepare",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "3f0f73c3ff841e1a33f200fa7066cb42cfe1ad895c7b731c6d4e02d11c09ec74"
+    },
+    {
+      "name": "lost-prepared-terminal-tag",
+      "suite": "pin_prepare",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "75227f4c8654e305db2030fe7b3a2641e6b986d9766a67429386225ac715ae6e"
+    },
+    {
+      "name": "terminal-lease-waits-for-cache",
+      "suite": "pin_prepare",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "b4560e723642119260a337aca44346043fb1d301717f2f2ecb9d077d4e9ef38d"
+    },
+    {
+      "name": "prepared-read-ignores-handoff",
+      "suite": "pin_prepare",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "f4e46f88a7d40f1d820bc2d6e3afca06923a613f9ae09f75a3a06e93f46a0450"
+    },
+    {
+      "name": "early-prepared-write-data",
+      "suite": "pin_write_prepare",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "8e63caf7c639fbb44cc36b655c97a502cd34976f5012ac89da16740600c07db3"
+    },
+    {
+      "name": "lost-prepared-write-data",
+      "suite": "pin_write_prepare",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "7546253c5757fd5a7cae0aad4ee2cd19d0f2bd58e7f992172a589a3bb17849f0"
+    },
+    {
+      "name": "lost-write-adoption",
+      "suite": "pin_write_prepare",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "715a7fa3dc2584bc199feb78a49c500887c1ee7974005f530f88f954dc991582"
+    },
+    {
+      "name": "preview-advances-context",
+      "suite": "context_write_prepare",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "52490acd91e352afd91a456d8e0c9434a82b7f2fd392f923d2b62ea9fbc32fbd"
+    },
+    {
+      "name": "lose-pending-second-rebase",
+      "suite": "context_write_prepare",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "19c5a89474b74a46f7ee54c9b444d535ef7e24a3daa32664c663e4fbe5ca9e5c"
+    },
+    {
+      "name": "lose-coincident-second-reply",
+      "suite": "context_write_prepare",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "db02c4939880af82995b4dd5fdcf35565d7fcf343b2926a89c2fe95a4f19ef4e"
+    },
+    {
+      "name": "early-local-preview-error",
+      "suite": "context_write_prepare",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "557bd1046b9a3a5a27c2c97b5f0a3d012779d162ad0b02bb17f0df7f42138895"
+    },
+    {
+      "name": "lost-buffered-preview-error",
+      "suite": "context_write_prepare",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "aa5b84869225d38b59aa8be2e453b13347940371e10cacca91ca8a50761db198"
+    },
+    {
+      "name": "sample-before-final-T4",
+      "suite": "pin_slice",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "00846b52430557ca07b83e5450ba5b709d8c55aacd2c67cc5c7c7ecba4973e1f"
+    },
+    {
+      "name": "live-header-bus-data",
+      "suite": "pin_slice",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "75760a0f734c335d6ce24f52e2df31ba99525dfe88f84c3a3b38fbcac1dff143"
+    },
+    {
+      "name": "header-misses-status-bit6",
+      "suite": "header_check",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "249b9882f084d449ac740db7ec160b992c0e9ed36a1259403de808b08fab17b6"
+    },
+    {
+      "name": "header-misses-final-reserved",
+      "suite": "pin_slice",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "5e735dc3f42599f3eaf746276417edc411a4d397283644fb73a87b32ccdf3bbb"
+    },
+    {
+      "name": "swapped-acknowledged-header-bytes",
+      "suite": "pin_slice",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "0c688ef1aa45fcc54c03799ee73fd7292dd7bd647106e7664983d2b53de9730b"
+    },
+    {
+      "name": "lost-rejected-end-marker",
+      "suite": "pin_slice",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "086d642f04675fc560d4664030869682d7f03fb64405dc16f5c93c874c2e4f2a"
+    },
+    {
+      "name": "lost-reject-marker-on-pause",
+      "suite": "pin_slice",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "086d642f04675fc560d4664030869682d7f03fb64405dc16f5c93c874c2e4f2a"
+    },
+    {
+      "name": "accept-valid-header-as-terminal",
+      "suite": "pin_slice",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "de1a3cc2a5a6b20fc4968d29458e5019f35e488b9bf6969eba70e6eac9e1f08f"
+    },
+    {
+      "name": "reject-without-registered-check",
+      "suite": "pin_slice",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "e03fd5c752177d5775156957d1fe4ddfff63287b76a20ccc0a999c9df162df5e"
+    },
+    {
+      "name": "partial-header-as-terminal",
+      "suite": "pin_slice",
+      "mode_8088": false,
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "ca0a7fa9e8209ad6606da342170bcf208f973d27756c4bb4446816a359631245"
+    }
+  ],
+  "rejected_header_returns": {
+    "0": [
+      {
+        "header": 0,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 1,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 2,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 3,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 4,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 5,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 6,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 7,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 8,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 9,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 10,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 11,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 12,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 13,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 14,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 15,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 16,
+        "clocks_after_t4": 1
+      }
+    ],
+    "1": [
+      {
+        "header": 0,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 1,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 2,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 3,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 4,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 5,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 6,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 7,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 8,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 9,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 10,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 11,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 12,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 13,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 14,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 15,
+        "clocks_after_t4": 1
+      },
+      {
+        "header": 16,
+        "clocks_after_t4": 1
+      }
+    ]
+  },
+  "parameterized_8088_lint": {
+    "exit_code": 0,
+    "log_sha256": "a6c3a5ad61fae8296f4890352021669d5167cc5d16a60d4aaeefea5826943f86",
+    "command": [
+      "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+      "--lint-only",
+      "-Wall",
+      "--top-module",
+      "palim8087_pin_slice",
+      "-GCPU_8088=1",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_arithmetic.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_arithmetic_decode.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_arithmetic_special.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_compare.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_compare_decode.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_context_decode.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_context_header_check.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_context_memory_transfer.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_context_slice.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_context_transfer.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_control_decode.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_control_slice.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_control_state.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_cpu_bus_capture.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_cpu_first_word.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_cpu_pin_sampler.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_cpu_tracker.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_cpu_tracking_slice.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_environment_codec.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_extract.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_grs_add.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_grs_shift.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_load_convert.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_load_decode.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_memory_arbiter.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_memory_decode.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_memory_word_port.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_numeric_context_memory_slice.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_numeric_memory_slice.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_numeric_slice.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_operand_memory_transfer.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_pin_burst_bridge.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_pin_odd_bridge.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_pin_slice.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_pin_word_bridge.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_pin_word_master.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_pointer_state.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_register_file.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_remainder.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_round.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_round_integer.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_rqgt.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_scale.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_serial_control_slice.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_serial_register_file.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_sqrt.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_store_convert.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_store_decode.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_temporary64.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_transcendental_pack.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_transcendental_product.sv",
+      "<repo>\\build\\pin-ratios-bus-final\\source\\rtl\\palim8087_transfer_decode.sv"
+    ]
+  },
+  "source_git_lf_sha256": {
+    "rtl/palim8087_arithmetic.sv": "9c3c28940fb714a0d280418631ad8f362260d3cb049c10afdc2ea06fd59af31f",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "718eba92b0d8de8d874dbdc5aabebf2c801e112b66a3bd03cab5329b2f8a9956",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_context_header_check.sv": "3614a28f067cfd6638cee1f2ac95812001bc49b09fac3f88c1d87182631005ed",
+    "rtl/palim8087_context_memory_transfer.sv": "0f3c3f9f58d38663023c01b8e85416dba7986905adbbaedbdee8388483486aa8",
+    "rtl/palim8087_context_slice.sv": "89020175c34110d15f5c1f2413a90d223dec452cbb937383c2efca2957a7ba2d",
+    "rtl/palim8087_context_transfer.sv": "da02711aaad7399492eb2c9b27dffc359df8d832eb8c51e6a871455a6ace1550",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_cpu_bus_capture.sv": "d55fa01d8684d2c9a559143e0e7c5a047e1c7b79bbb92e8d8cd87ec475375959",
+    "rtl/palim8087_cpu_first_word.sv": "9b95b73733dd0c0dff71797db4f404a69264c0d6c32189cbdb55cd3699ecbc4f",
+    "rtl/palim8087_cpu_pin_sampler.sv": "7c0540db4ccdedbfddc45c8dcd206e0ae33e64591e1a1fec88d24a6c21cc3aab",
+    "rtl/palim8087_cpu_tracker.sv": "4480aac2ccec4b68eb8fa104fe571a8942029bd454a69162ab49a6d16d5f4092",
+    "rtl/palim8087_cpu_tracking_slice.sv": "b5bd449feefb35201dd2c9740fe9e1cbb6263a97ec109fe55920e290d5f8e7eb",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_grs_add.sv": "90aefa1e6056d9f89ae06dfc7622dd2c44bbdf319323555fdd97f4a599e3d2be",
+    "rtl/palim8087_grs_shift.sv": "8ea0a56c0587868a1603415cca7f0b030ceeab51dd16633df3fa8513878f695e",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_arbiter.sv": "9bfae3102081f35141372d11c73c4407758a4f9101beeeba381656b6e4d51b13",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_memory_word_port.sv": "65c07038e30dea3e1d8625b335f78155d12bde8e08618787d043f45107876f56",
+    "rtl/palim8087_numeric_context_memory_slice.sv": "e9a33afd0bd62e13339e6d8c02c9ef296f589a1e8bfe83a59d814c67bbbf4a2e",
+    "rtl/palim8087_numeric_memory_slice.sv": "ceccfcf3d9d07d85ee317265ee5fcedd6bd433be6fe0ffb54dd65aff41eee1ad",
+    "rtl/palim8087_numeric_slice.sv": "3c49389132b4fc716f0da9a44418a4347ac31b41a4088ae65e5fe3d5c422eb02",
+    "rtl/palim8087_operand_memory_transfer.sv": "2dbf41673e1e6b2126393cf813068f12f8402e905c865bebe68fcf2d67d3e4fa",
+    "rtl/palim8087_pin_burst_bridge.sv": "0a778dd6ac6c4e999e50d7402682817191935eb2f3b8c395a1e71d8fba2a7b03",
+    "rtl/palim8087_pin_odd_bridge.sv": "6abdffd50b35075b65de279a1eb7944cc56f95659c574532a422d563f580aa35",
+    "rtl/palim8087_pin_slice.sv": "93d3cc991def90ab1e75c4d8092b369be4d8664369134ae471b3a2d8ea65f7c8",
+    "rtl/palim8087_pin_word_bridge.sv": "7d901ae0fecc5f63b4aef6cc5e4d6af4d3f31819cc5c50d13432d45519b7ab5c",
+    "rtl/palim8087_pin_word_master.sv": "67e18b52230796c264d4580ee842c0ca04defc92f94a29f24811ed2d81db9085",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "0a38325ff5a8649d627809605f1446d0a54076d367777057341315a93e14f050",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_round_integer.sv": "44f71d5106a5608e9de66544fda62d052e07c00e7a1f73f3e02d2ee973295176",
+    "rtl/palim8087_rqgt.sv": "d7ff0cee6a27e4e48396a37225b2cea2769347d82e4bfad50bee7c29e0659336",
+    "rtl/palim8087_scale.sv": "5bf7a5fcaecb4aed46ed5b8190ad88cf7c78e505a07e859d6384474e012e4fea",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "889a72667f69a0cace482823f2c11bd38caf76670577a991fa12fd1631ef8e78",
+    "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+    "rtl/palim8087_temporary64.sv": "3d3e2dd1fe1417bb86a2a56fb1656f83e702b2dea308e34d2e4d005a763d695b",
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "rtl/palim8087_transfer_decode.sv": "acd6313f47eb213f6ac025b26e6c9393abbeeadbf430e1757150151799c8deef",
+    "sim/rqgt_tb.sv": "fe45a9a3bcf966c93eec1c6d63e6b1dbba40694bc5a060bf067d7ca7f5594de8",
+    "sim/pin_word_tb.sv": "7c6d4b18c6ea45630a3541f295707fe9a0b823dc0fc6caa9c7aaf9b21a05969f",
+    "sim/pin_slice_tb.sv": "09b49ce04d4746b9ee5cb1cd234dead942231cff63dfc5fcfd493fa67d843844",
+    "sim/pin_turnaround_tb.sv": "807ab459f93a4d182c21da98c4c8f02a7c7b840b24d80549d419b2d8c4e0b793",
+    "sim/pin_prepare_tb.sv": "25d21e9eb9b9bf284e351948764d8464bb4c1d8789f88ac3b3693b51a12e7d75",
+    "sim/pin_write_prepare_tb.sv": "dac4d21e5771e238246732d97e414ee21d256671c42e10253307c1d5dc73d041",
+    "sim/context_write_prepare_tb.sv": "9a4f2d13ddc15a68e7d3ea7b08686f15c86314863098bc1f8e6eabca1f88c51b",
+    "sim/header_check_tb.sv": "5bd5d4e913e3316966fbc6384380f75bd3b211982cc67b52c9dbe98ed8a78758",
+    "verification/context_reference.py": "98ee1784535289fb5585c021bfe615c76729604d993198a045c43f486ee6b8a2",
+    "tools/check_pin_bus.py": "7f8d036c7ae398ab0d91793650add8e51e6071f26267d5e8c510d72f010d843a"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09",
+    "verilator_bin.exe": "8987e8fbc4c0e884e4df18bc716c4bfced2973f84ff124ba63f1a747e8191c10"
+  },
+  "fixtures_sha256": {
+    "vectors.hex": "897d603f6c3c0a12c8ea7dfb85c90a7307ccb51922cd79129e21454a84e69f8c",
+    "physical.hex": "3885a0c9a67a2efaae15d01ba70b7ea8a1cc6b09341642f8f2abd70ea67cf6fc"
+  },
+  "qualification": "Synchronous digital rise/fall pin timing profile, fixed8086/8088 configurations. Pad voltages/CDC/native timing, host detection and original instruction latency remain unqualified. Low write-byte ack stages data; only final high-byte ack means physical word completion."
+}

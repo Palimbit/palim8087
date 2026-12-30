@@ -1,0 +1,201 @@
+{
+  "schema": "palim8087-fbstp-adjacent-residue-v1",
+  "native_capture": false,
+  "plan_sha256": "64cfd556017c21093c44375d141130ff44f1b9e66c3e8e2ac151863e850b8bd8",
+  "sources_sha256": {
+    "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e",
+    "tools/link_omf16.py": "4b0b6aeabb368fdaa1a734b823a52c5edec6bc6782c038651bba4d2c370a7687",
+    "tools/probe_f2xm1_neighborhood.py": "61c077f9accb46600c33eca2231827c16daef8b0450bf371903ad1cdc6851b5f",
+    "tools/probe_f2xm1_reference.py": "a7e0499d3c069ac983d8097f5e30f2ff129c12c97ac365af16412f2a38f83a95",
+    "tools/probe_fbstp_adjacent_bits.py": "42cea0d49b26de753231ec740934f88967570b4f670af9ff14387441d889191b",
+    "tools/probe_fbstp_midpoints.py": "170e9477d42a0d03f9c76de99d4b28e365d98cf0a7aac319d29eaa2d08f69564",
+    "tools/probe_fptan_precision.py": "15d728d439a534d3643378e10ec1f37c08fde91112f2305acb331fc54159f317",
+    "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+    "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+    "verification/fbstp_fractional_reference.py": "959211499d4557f1c051f32dc7058f9bea5518af10966b10b60c81682bb32a66",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e"
+  },
+  "linked_image_sha256": "b76db2e371ad46e2337ba8f622eb1ce7f13863132c35cc109fe33ae3a75d2ccd",
+  "effects": [
+    {
+      "exp": 52,
+      "q_low": 0,
+      "phase": "3/16",
+      "counts": {
+        "false": 32,
+        "true": 32
+      },
+      "mixed_by_prefix_bits": {
+        "1": 2,
+        "2": 4,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      }
+    },
+    {
+      "exp": 56,
+      "q_low": 30,
+      "phase": "3/16",
+      "counts": {
+        "false": 32,
+        "true": 32
+      },
+      "mixed_by_prefix_bits": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      }
+    },
+    {
+      "exp": 59,
+      "q_low": 247,
+      "phase": "3/16",
+      "counts": {
+        "true": 57,
+        "false": 7
+      },
+      "mixed_by_prefix_bits": {
+        "1": 1,
+        "2": 2,
+        "3": 4,
+        "4": 7,
+        "5": 7,
+        "6": 0
+      }
+    },
+    {
+      "exp": 59,
+      "q_low": 254,
+      "phase": "3/16",
+      "counts": {
+        "false": 32,
+        "true": 32
+      },
+      "mixed_by_prefix_bits": {
+        "1": 2,
+        "2": 4,
+        "3": 8,
+        "4": 16,
+        "5": 32,
+        "6": 0
+      }
+    }
+  ],
+  "capture_sha256": "23276dcd01e355f914bd4e636b28a2e6155189394afd18366f29a89e34e2e8e2",
+  "cases": 4224,
+  "observed_increments": 3097,
+  "increments_outside_guard": 0,
+  "phase_confirmation_sha256": "9d23369e0596b95ee5198878cdf89ac21c08ff44b0b7444a24b9ead5572f7c31",
+  "phase_comparisons": [
+    {
+      "exponent": 52,
+      "tail": 0,
+      "phase": "767/4096",
+      "same_decision": false,
+      "count": 32
+    },
+    {
+      "exponent": 52,
+      "tail": 0,
+      "phase": "767/4096",
+      "same_decision": true,
+      "count": 32
+    },
+    {
+      "exponent": 52,
+      "tail": 0,
+      "phase": "769/4096",
+      "same_decision": false,
+      "count": 32
+    },
+    {
+      "exponent": 52,
+      "tail": 0,
+      "phase": "769/4096",
+      "same_decision": true,
+      "count": 32
+    },
+    {
+      "exponent": 56,
+      "tail": 30,
+      "phase": "767/4096",
+      "same_decision": true,
+      "count": 64
+    },
+    {
+      "exponent": 56,
+      "tail": 30,
+      "phase": "769/4096",
+      "same_decision": false,
+      "count": 32
+    },
+    {
+      "exponent": 56,
+      "tail": 30,
+      "phase": "769/4096",
+      "same_decision": true,
+      "count": 32
+    },
+    {
+      "exponent": 59,
+      "tail": 247,
+      "phase": "767/4096",
+      "same_decision": false,
+      "count": 7
+    },
+    {
+      "exponent": 59,
+      "tail": 247,
+      "phase": "767/4096",
+      "same_decision": true,
+      "count": 57
+    },
+    {
+      "exponent": 59,
+      "tail": 247,
+      "phase": "769/4096",
+      "same_decision": false,
+      "count": 7
+    },
+    {
+      "exponent": 59,
+      "tail": 247,
+      "phase": "769/4096",
+      "same_decision": true,
+      "count": 57
+    },
+    {
+      "exponent": 59,
+      "tail": 254,
+      "phase": "767/4096",
+      "same_decision": false,
+      "count": 19
+    },
+    {
+      "exponent": 59,
+      "tail": 254,
+      "phase": "767/4096",
+      "same_decision": true,
+      "count": 45
+    },
+    {
+      "exponent": 59,
+      "tail": 254,
+      "phase": "769/4096",
+      "same_decision": false,
+      "count": 5
+    },
+    {
+      "exponent": 59,
+      "tail": 254,
+      "phase": "769/4096",
+      "same_decision": true,
+      "count": 59
+    }
+  ]
+}

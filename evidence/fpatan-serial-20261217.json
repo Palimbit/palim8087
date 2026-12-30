@@ -1,0 +1,126 @@
+{
+ "schema": "palim8087-fpatan-serial-evidence-v1",
+ "date": "2026-12-17",
+ "base": "3ea1e23",
+ "kind": "unit equivalence, sequencer simulation against the chip capture, isolated fit; no pin scenarios, no board",
+ "equivalence": {
+  "schema": "palim8087-fpatan-serial-equivalence-v1",
+  "cases": 80000,
+  "passed": true,
+  "failures": []
+ },
+ "chip": {
+  "reference": "Intel D8087-2 capture, evidence/pcs86-capture-20261216",
+  "passed": {
+   "documented/pc0": [
+    295,
+    295
+   ],
+   "documented/pc2": [
+    329,
+    329
+   ],
+   "documented/pc3": [
+    775,
+    775
+   ],
+   "equal/pc0": [
+    16,
+    16
+   ],
+   "equal/pc2": [
+    16,
+    16
+   ],
+   "equal/pc3": [
+    16,
+    16
+   ],
+   "forced-tag/pc0": [
+    0,
+    1
+   ],
+   "forced-tag/pc2": [
+    0,
+    1
+   ],
+   "forced-tag/pc3": [
+    0,
+    3
+   ],
+   "reversed/pc0": [
+    0,
+    9
+   ],
+   "reversed/pc2": [
+    0,
+    11
+   ],
+   "reversed/pc3": [
+    0,
+    12
+   ],
+   "signed/pc0": [
+    42,
+    42
+   ],
+   "signed/pc2": [
+    44,
+    44
+   ],
+   "signed/pc3": [
+    42,
+    42
+   ],
+   "special/pc0": [
+    40,
+    228
+   ],
+   "special/pc2": [
+    37,
+    232
+   ],
+   "special/pc3": [
+    39,
+    239
+   ],
+   "tiny/pc0": [
+    128,
+    128
+   ],
+   "tiny/pc2": [
+    128,
+    128
+   ],
+   "tiny/pc3": [
+    78,
+    78
+   ]
+  },
+  "unchanged_from_previous": true
+ },
+ "historical_pc64_vectors": {
+  "unique": 50519,
+  "failures": []
+ },
+ "lint_passed": true,
+ "fit": {
+  "device": "5CSEBA6U23I7",
+  "service_mhz": 48,
+  "alm": 12416,
+  "previous_alm": 13075,
+  "registers": 6342,
+  "fpatan_unit_alm": 984.0,
+  "previous_fpatan_unit_alm": 1626.6,
+  "slow_setup": 2.677,
+  "slow_hold": 0.252,
+  "fast_setup": 12.675,
+  "fast_hold": 0.12
+ },
+ "source_git_lf_sha256": {
+  "rtl/palim8087_fpatan_serial.sv": "8e439ba03ee3ac94ad604db8c79e1b1e93ec7e97f04e211500a43b601bc6602e",
+  "rtl/palim8087_numeric_slice.sv": "24f30b09017ce09125852f33059356e284c2a6869570583ccbde6f32845a0054",
+  "sim/fpatan_serial_tb.sv": "04669fd39703fc7b438f1149752beb86d2fa2f3e7d86cc373237fa43153fc6b8",
+  "tools/check_fpatan_serial.py": "2e78067dbce6992d8da0d5e18c14b6bfa25141a795864343e6287cf20554f883"
+ }
+}

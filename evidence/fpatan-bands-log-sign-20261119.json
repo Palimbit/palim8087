@@ -1,0 +1,195 @@
+{
+  "schema": "palim8087-fpatan-bands-log-sign-v1",
+  "tested_base": "a14235dc139814925180128721fa9b5be4005b66",
+  "passed": true,
+  "board_tested": false,
+  "original_instruction_timing": false,
+  "native_capture": false,
+  "profile_default_enabled": false,
+  "rtl_sha256": "502c65f0a6fd498034eb9c53954e1d51d2336736b145e74ef7710d3247f7253f",
+  "evidence": {
+    "fpatan_transitions": {
+      "path": "<builds>\\palim8087-cubic-log-sign-20261119\\build\\fpatan-transitions\\result.json",
+      "sha256": "74603244259bcc376daa7f49faeb5a5670a2643d7ea57e99cc28e28ea5ac0628"
+    },
+    "fpatan_holdout": {
+      "path": "<builds>\\palim8087-cubic-log-sign-20261119\\build\\fpatan-holdout\\result.json",
+      "sha256": "bab9b819ff78fe62211d1345c05111fc2da9cac8d06db9b1bd85da79b727bc59"
+    },
+    "archived_holdout": {
+      "path": "<builds>\\palim8087-correction-24-log58-20261119\\build\\fpatan-holdout\\result.json",
+      "sha256": "e47f31bd911c0f5a70a133472b67d06fd2b234af922aca4bf54be6ff81d75784"
+    },
+    "archived_cells": {
+      "path": "<builds>\\palim8087-correction-24-log58-20261119\\build\\fpatan-cells\\result.json",
+      "sha256": "e88415f6fcf3886fa3377a09b6942482aee2b26471968fb0fb13db967277626a"
+    },
+    "archived_theoretical": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\fpatan-cubic-guard\\result.json",
+      "sha256": "77f83b7d7158cbd0244de1b4d93b909ccae77bfff1ea4636b8449649b53294bb"
+    },
+    "fpatan_control": {
+      "path": "<builds>\\palim8087-cubic-log-sign-20261119\\build\\residue-control\\result.json",
+      "sha256": "1dee9cf71b2484aeea8700d59fde45bc8cf8e320c5603b8c1da1b4df39e98d11"
+    },
+    "fpatan_control_recipe": {
+      "path": "<builds>\\palim8087-cubic-log-sign-20261119\\build\\fpatan-band-control.py",
+      "sha256": "0effab83b38b1e9d9f90354b58d6082eb4b16f7decfe132f79a5803277ec4429"
+    },
+    "fpatan_context": {
+      "path": "<builds>\\palim8087-cubic-log-sign-20261119\\build\\fpatan-band-context.json",
+      "sha256": "36b296dd3a45a9e42cd2e6ee84eac6075e858b8871938309e68544f64504ff9a"
+    },
+    "fpatan_context_recipe": {
+      "path": "<builds>\\palim8087-cubic-log-sign-20261119\\build\\fpatan-band-context.py",
+      "sha256": "c23afe621ef3a4e69db8fedc02a15a13d47d4768caa7dd39073344bf527a08bf"
+    },
+    "log_training": {
+      "path": "<builds>\\palim8087-cubic-log-sign-20261119\\build\\log-signs\\result.json",
+      "sha256": "b6546ae8107733c404997cfcaa7f8d3b121789d2863010ee37c9ac489c96e173"
+    },
+    "log_holdout": {
+      "path": "<builds>\\palim8087-cubic-log-sign-20261119\\build\\log-holdout\\result.json",
+      "sha256": "a17dce800471527fe1e2e779aa88e57cdc2c47c6c7beffa8306f5c2ded280bb3"
+    },
+    "log_scale": {
+      "path": "<builds>\\palim8087-cubic-log-sign-20261119\\build\\log-scale-comparison.json",
+      "sha256": "d3ac050c95895b8ca6f16b73e1fcad865403a69d20b483b6c079ef5433ae9936"
+    },
+    "log_scale_recipe": {
+      "path": "<builds>\\palim8087-cubic-log-sign-20261119\\build\\log-scale-comparison.py",
+      "sha256": "7fd77252bbadd99e0d30ac8839a97acd0f6fe9de794f88f71981545d8bf19374"
+    },
+    "sequencer": {
+      "path": "<builds>\\palim8087-cubic-log-sign-20261119\\build\\sequencer\\result.json",
+      "sha256": "2dcddf9d247e1b93dbd516727b1481c6b464c0cd79babb6f55a9d289e535362f"
+    },
+    "pins": {
+      "path": "<builds>\\palim8087-cubic-log-sign-20261119\\build\\pins\\result.json",
+      "sha256": "b66b86f04d0c05dcb5c91859332c65eae290939597fe50d2e182de8d042b2371"
+    },
+    "ordinary": {
+      "path": "<builds>\\palim8087-cubic-log-sign-20261119\\build\\ordinary\\result.json",
+      "sha256": "7d4e9414eef97feb7a806c5e4c1f028d9b0e6b38e6cfaa6b8f9d25f3d03e25a3"
+    },
+    "mister48": {
+      "path": "<builds>\\palim8087-cubic-log-sign-20261119\\build\\mister-48\\result.json",
+      "sha256": "25c3f035e3e6210cb9e987f05854d19815dc305088b1fea9d3f3ac144363a19d"
+    },
+    "mister50": {
+      "path": "<builds>\\palim8087-cubic-log-sign-20261119\\build\\mister-50\\result.json",
+      "sha256": "70355b3451335b01adecde2c4caa4108dda6928245b62f257dee713152974319"
+    }
+  },
+  "fpatan": {
+    "training_observations": 1124,
+    "thresholds": 6,
+    "archives": {
+      "archived_holdout": 1980,
+      "archived_cells": 1975,
+      "archived_theoretical": 768
+    },
+    "holdout": {
+      "1.3": {
+        "cases": 2106,
+        "matches": 2106
+      },
+      "1.1": {
+        "cases": 162,
+        "matches": 114
+      }
+    },
+    "negative_control": true,
+    "fninit_before_write": true,
+    "context_replayed": 60
+  },
+  "logs": {
+    "signed_coefficient_search": {
+      "arguments": 156,
+      "compatible": 156,
+      "equivalent_differences": 0,
+      "equivalent_pairs": 208,
+      "integer_steps_within_one_ulp": 102,
+      "linear_agrees": 5,
+      "single_grid67": 156
+    },
+    "first_scale_comparison": {
+      "preproduct_pc60": 146,
+      "preproduct_pc64": 146,
+      "preproduct_pc66": 146,
+      "preproduct_pc67": 156
+    },
+    "independent_multiplier_holdout": {
+      "holdout_equivalent_differences": 0,
+      "holdout_equivalent_pairs": 256,
+      "holdout_matches": 1120,
+      "holdout_observations": 1120,
+      "preproduct_pc60": 44,
+      "preproduct_pc64": 44,
+      "preproduct_pc66": 44,
+      "preproduct_pc67": 52,
+      "subjects": 54,
+      "unique67": 54
+    },
+    "explored_scale_models": 84,
+    "best_shared_scale_model": [
+      208,
+      "66/ceil/down"
+    ],
+    "saved_context_counterexample_replays": 32,
+    "RTL_extension": false
+  },
+  "verification": {
+    "sequencer": {
+      "fixed-disabled": {
+        "checks": 1224,
+        "vectors": 36
+      },
+      "profile-0": {
+        "checks": 1824,
+        "vectors": 48
+      },
+      "profile-1": {
+        "checks": 1767607,
+        "vectors": 38510
+      }
+    },
+    "ordinary_vectors": 21285,
+    "pins": {
+      "scenarios": 7424,
+      "transfer_cycles": 515968,
+      "t4_plus_one_returns": 7424,
+      "unstalled_four_clocks": true
+    },
+    "mister": {
+      "48": {
+        "metrics": {
+          "Total registers": 8559,
+          "Total block memory bits": 1664,
+          "Logic utilization (in ALMs)": 15192,
+          "M10K blocks": 2
+        },
+        "slack_ns": {
+          "slow_setup": 1.783,
+          "slow_hold": 0.255,
+          "fast_setup": 12.245,
+          "fast_hold": 0.116
+        }
+      },
+      "50": {
+        "metrics": {
+          "Total registers": 8559,
+          "Total block memory bits": 1664,
+          "Logic utilization (in ALMs)": 15254,
+          "M10K blocks": 2
+        },
+        "slack_ns": {
+          "slow_setup": 1.04,
+          "slow_hold": 0.25,
+          "fast_setup": 11.276,
+          "fast_hold": 0.118
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "kind": "paired-project-RTL-regression-not-formal-chip-equivalence",
+  "baseline_commit": "b08592f437dfd24e7c53d8d53a697eaa97c4f5e5",
+  "baseline_original_sha256": "3fbbe14f75575a0e53c96fd60ed2405785ba11a48a7bed4907774d6c98a069b5",
+  "baseline_renamed_sha256": "c9da6c1be188f36dc7a10031e2492396034024e994431c667979eed93bb1ea50",
+  "source_sha256": {
+    "rtl/palim8087_remainder.sv": "136b8528eb483f3755ba77f01088acae10ffd21559fc31729f04d5f8ac332ab4",
+    "sim/remainder_tb.sv": "48db1bec374ac7a086f555b7718d7ae8756f30a918cbb40cbd54414e22a7bc6a",
+    "tools/check_remainder_equivalence.py": "da551f11605990226ef7f3857f2c4c05df00054d96b300c7331012426a88ffb8",
+    "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e"
+  },
+  "fixture_sha256": "0590a202be249e89678de352960db3e76d1974f0e139c3e8845e5032e0e37277",
+  "fixture_receipt_sha256": "a0815c69c15331890a628a57242108b2862bbd3de10497a134fea103dd7f44a4",
+  "vectors": 33064,
+  "checks": 659795,
+  "exact_enabled_edge_delta": 2,
+  "all_response_bits_equal": true,
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "run_log_sha256": "d8b91baae664a6eb8aebdf266179fdef32e3e8530cdcac9eeaf0d0fb2e7a0356",
+  "paired_driver_sha256": "5fb70a41bc570b05688a95e3171f7dc00b2d620e3c2291465eed1c0bdbfe8181",
+  "hardware_executed": false,
+  "original_timing_qualified": false
+}

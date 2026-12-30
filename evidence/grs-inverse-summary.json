@@ -1,0 +1,129 @@
+{
+  "schema": "palim8087-grs-inverse-summary-v1",
+  "date": "2026-10-30",
+  "base_commit": "c3bcd7711ed3492c282b803aa7b7d947020a7934",
+  "passed": true,
+  "fresh_checks": 1872504,
+  "counts": {
+    "add": 9938,
+    "rotate": 8031,
+    "inverse": 3164
+  },
+  "mutants_killed": 22,
+  "rotation_certificate": {
+    "vectors": 8031,
+    "accepted": 3950,
+    "rejected": 4081,
+    "accepted_negative_x": 1822,
+    "exact_rotation_witnesses": 11302,
+    "maximum_service_edges": 151,
+    "original_chip_profile": false,
+    "architectural_FPTAN": false,
+    "original_instruction_timing": false,
+    "policy": "one mathematical rotation, independent input OR tails, maximal source anchors, exact 68-GRS output classes",
+    "limitation": "Rejection may be conservative after alignment; no original register rounding or full reconstruction"
+  },
+  "inverse_certificate": {
+    "vectors": 3164,
+    "mathematical_vectors": 67524,
+    "mathematical_accepted": 41243,
+    "mathematical_rejected": 26281,
+    "rtl_accepted": 1147,
+    "rtl_rejected": 2017,
+    "exact_trajectory_witnesses": 41523,
+    "frontend_accepted": 77,
+    "frontend_rejected": 1875,
+    "maximum_service_edges": 354,
+    "accepted_chain_examples": [
+      {
+        "decisions": "000f",
+        "x": "3fffffba000001000",
+        "y": "00077fffff1000000",
+        "x_anchor": 0,
+        "y_anchor": 0
+      },
+      {
+        "decisions": "0017",
+        "x": "3fffff82000002000",
+        "y": "000b7ffffe3000000",
+        "x_anchor": 0,
+        "y_anchor": 0
+      },
+      {
+        "decisions": "001b",
+        "x": "3fffff36000004000",
+        "y": "000d7ffffca000000",
+        "x_anchor": 0,
+        "y_anchor": 0
+      },
+      {
+        "decisions": "001d",
+        "x": "3fffff04000008000",
+        "y": "000e7ffffa4000000",
+        "x_anchor": 0,
+        "y_anchor": 0
+      },
+      {
+        "decisions": "001e",
+        "x": "3ffffee8000010000",
+        "y": "000efffff88000000",
+        "x_anchor": 0,
+        "y_anchor": 0
+      },
+      {
+        "decisions": "001f",
+        "x": "3ffffeca00001f000",
+        "y": "000f7ffff65000002",
+        "x_anchor": 0,
+        "y_anchor": 0
+      },
+      {
+        "decisions": "0027",
+        "x": "3fffff12000004000",
+        "y": "00137ffffc7000000",
+        "x_anchor": 0,
+        "y_anchor": 0
+      },
+      {
+        "decisions": "002b",
+        "x": "3ffffe86000008000",
+        "y": "00157ffff96000000",
+        "x_anchor": 0,
+        "y_anchor": 0
+      }
+    ],
+    "frontend_copy_only": 77,
+    "frontend_rotated_accepted": 0,
+    "rtl_mask_policy": "basis, all pairs, consecutive blocks, stride64 and special masks; all frontend inputs retained",
+    "original_chip_profile": false,
+    "architectural_FPTAN": false,
+    "original_instruction_timing": false,
+    "limitation": "Positive coordinates only; conservative rejection; no original intermediate register/rounding policy"
+  },
+  "strict_lint_passed": true,
+  "architectural_RTL_unchanged": true,
+  "ISA_regression_rerun": false,
+  "original_chip_profile": false,
+  "numeric_FPTAN_enabled": false,
+  "original_instruction_timing": false,
+  "synthesis_measured": false,
+  "board_tested": false,
+  "all_masks_exhausted_in_mathematical_reference": true,
+  "all_masks_simulated_in_RTL": false,
+  "frontend_RTL_connected_to_inverse": false,
+  "DOS_campaign_unchanged": true,
+  "suite_id": "8F0D8258CF1CD9F6",
+  "delivery_sha256": {
+    "P87DOS.zip": "839626de5993b040356ec7d7784f4c9a82434b06d514a55e0a6cd83cd2ac5967",
+    "manifest.json": "c3b39d0c6ef6b068d4931130c18a5ffd9b2435683cce80f5011fab728ca1f42c",
+    "verificacion-sintetica.json": "1684d63aaff01fe66f10c0242ccf0246e76e591dc2d64f3fdb896d13a95d641f",
+    "INSTRUCCIONES.md": "b5da4aca7063eae4b2a3429e977a908da29a8484f5ff133ac7f7504103dcd814"
+  },
+  "interrupted_trial": "build/grs-inverse-final-20261030: full-mask RTL trial stopped during inverse baseline; not a pass",
+  "evidence_sha256": {
+    "grs-inverse.json": "6cb74b1ed694b7eca3913671b7d7829deea29cb72380684827f229eb5bc62b2d",
+    "grs-inverse-lint.json": "d75d8758e4e8b0427260bca99595c238b4e17bc9ca8c53d17ed5f9b4d4d2014f",
+    "grs-rotation-certificate.json": "4f8f30a12bef174f0f3766d16e94265eadcb554e16f503531e58adb3bf76373d",
+    "grs-inverse-certificate.json": "e9d5cf7a39b66bb60ff634c92456f79e9f85fa262b5885cf91eb0a182282b9a2"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "palim8087-context-control-source-review-v1",
+  "date": "2026-11-04",
+  "base_commit": "018a0704ac034ccd72f4fb79e0654c00b934cdb3",
+  "source_id": "intel-iapx-august1981-original-consultation",
+  "url": "https://bitsavers.trailing-edge.com/components/intel/8086/1981_iAPX_86_88_Users_Manual.pdf",
+  "original_sha256": "3eea6ca77ad4046ae7ade731410793206eebe8ec9a3f8ae75895685d38f4ffe5",
+  "original_bytes": 57011881,
+  "distribution": "restricted",
+  "custody": "Immutable temporary consultation outside Git",
+  "printed_page": "S-23",
+  "pdf_page_1_based": 706,
+  "render_sha256": "4c30995f5a9a6daddf014ec384c60b995b489cc5c51fd296c59113b0bd4b8c47",
+  "render_recipe": "pdftoppm -f 706 -l 706 -scale-to 1800 -png -singlefile",
+  "render_tool_sha256": "c07bec91311a85951f3aa0ee964eb6374184fd3c35701aa0405b39da632ccf30",
+  "visually_reviewed": true,
+  "prior_related_reviews": [
+    "S-39",
+    "S-40",
+    "S-41"
+  ],
+  "documented": "BUSY/TEST synchronizes CPU WAIT until instruction and relevant memory accesses complete.",
+  "inferred": "Frontend must keep context contribution through transfer, publication and post-effect; this is a functional boundary, not native pad latency.",
+  "unresolved": [
+    "native abort flank FNINIT",
+    "FNDISI/BUSY",
+    "pending FNSTENV and remasked restore"
+  ],
+  "native_hardware_executed": false,
+  "external_code_imported": false,
+  "excluded_source_used": false
+}

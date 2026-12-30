@@ -1,0 +1,64 @@
+{
+  "schema": "palim8087-scale-empty-DOS-transport-v1",
+  "passed": true,
+  "suite_id": "C20BC326CF018635",
+  "manifest_sha256": "311d50493ba524b60910b35c7c3b1610ea748954ec9af1bb4faef5a10b1ada71",
+  "modules": [
+    {
+      "module": "SKE00",
+      "cases": 512,
+      "binary_sha256": "84338c9ecd0644915a177a9e4511492a0b6f34ca2051c3bdb7645074c782a271",
+      "listing_sha256": "d525fe2057d11e83ea61b0f487278f928678c33b838876ec71f2d55b08b948fd",
+      "FPU_intercepted": 9731
+    },
+    {
+      "module": "SKE01",
+      "cases": 512,
+      "binary_sha256": "fffd12fbaba5faff946114140c6b50b01626caa0d6b60ab2289ce636fed8efe0",
+      "listing_sha256": "e4ef1943eb60ca5c54ed0b52512270fce42425e92fa68273d313572317970665",
+      "FPU_intercepted": 9731
+    },
+    {
+      "module": "SKE02",
+      "cases": 320,
+      "binary_sha256": "a8bffe2d4a9a386fa96beec905bdbf23ff0451300371aac682cd0bbcc2f93cd9",
+      "listing_sha256": "96c0ddf00441f9ec56643f9960551c9b2975800a8bdc6100762400542ad861b3",
+      "FPU_intercepted": 6083
+    }
+  ],
+  "corruptions_rejected": [
+    {
+      "name": "wrong-FRSTOR-address",
+      "assertion": "actual FRSTOR address or94-byte data mismatch",
+      "mutant_binary_sha256": "0775ad560f54edda8f9eb568ea32f43bd87f640d5fe6ea1ae82eb73171cc054d"
+    },
+    {
+      "name": "replace-FRSTOR",
+      "assertion": "body must begin full FRSTOR",
+      "mutant_binary_sha256": "81ceada410bec7b2f8d9b9c7c387e25f76c44c05ff9fe213d5a2c00ca1fb6135"
+    },
+    {
+      "name": "replace-FSCALE",
+      "assertion": "body must execute FSCALE",
+      "mutant_binary_sha256": "4c03064f8ebcbffa75edc33c163cae9bcd3e073675d6146ddc00767f6babd037"
+    }
+  ],
+  "source_git_lf_sha256": {
+    "tools/check_scale_empty_transport.py": "52b9f5ad8face17ea594c29816ec58375f3335ffd2b0e5a61efa0e8a7888f714",
+    "verification/suite_dos_harness.py": "32555f4ee09c1b0bdda9136ec1929ff7083cc58c3aafc0f5b94c9f9c3aef4d45"
+  },
+  "unicorn_version": "2.1.4",
+  "unicorn_native_sha256": {
+    "lib/unicorn.dll": "010d85dce84b8f6ffaec3d5420f1b5f7768f859eb831be574c7da23e656ee8f1"
+  },
+  "accepted_native_library_names": [
+    "unicorn.dll",
+    "libunicorn.so",
+    "libunicorn.so.2",
+    "libunicorn.dylib"
+  ],
+  "hardware_executed": false,
+  "all_FPU_intercepted": true,
+  "numerical_oracle": false,
+  "qualification": "Own integer DOS transport executed in Unicorn, all FPU intercepted. Actual opcode/operand address94 bytes, CW/SW and all8 payloads checked before FSCALE. Tag image checked as input bytes; FPU stub is not a tag, numerical or timing oracle. No original chip executed."
+}

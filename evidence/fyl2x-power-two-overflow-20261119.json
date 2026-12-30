@@ -1,0 +1,93 @@
+{
+  "schema": "palim8087-fyl2x-power-two-overflow-verification-v1",
+  "base": "6370f28",
+  "passed": true,
+  "native_capture": false,
+  "board_tested": false,
+  "default_enabled": false,
+  "observations": {
+    "exact-range": 1824,
+    "finite": 2060,
+    "rounding-carry": 244
+  },
+  "capture": {
+    "path": "<builds>\\palim8087-fyl2x-overflow-20261118\\build\\software-final\\result.json",
+    "sha256": "3bff2cc89989f23b15a307ed3c908cb96b46669980af92d961f9256a9624860a"
+  },
+  "reports": {
+    "unit": {
+      "path": "<builds>\\palim8087-fyl2x-range-20261119\\build\\unit\\result.json",
+      "sha256": "9d5de218443f54ea211d45b43c247e628cf468bc4e7cb455c5775654740b9ca7"
+    },
+    "sequencer": {
+      "path": "<builds>\\palim8087-fyl2x-range-20261119\\build\\sequencer\\result.json",
+      "sha256": "f3c84a26098f3b8c594c58b7ed560c2ef9d13a5003c37b59f5f6d901ba176394"
+    },
+    "pins": {
+      "path": "<builds>\\palim8087-fyl2x-range-20261119\\build\\pins\\result.json",
+      "sha256": "619ada361d46c08e4f40cd69c191b48d026b40e9156b116448d9117726a1f806"
+    },
+    "mister-48": {
+      "path": "<builds>\\palim8087-fyl2x-range-20261119\\build\\mister-48\\result.json",
+      "sha256": "a1ae174345abe31a3c41243eebe356253c4d7a3f6619fe0187cff69801577138"
+    },
+    "mister-50": {
+      "path": "<builds>\\palim8087-fyl2x-range-20261119\\build\\mister-50\\result.json",
+      "sha256": "22966daf09b6cb091405fe92ea8aedbfeba548b61b7a8228b758861bf8a48ef0"
+    }
+  },
+  "old_RTL_rejected_overflow_witness": {
+    "path": "<builds>\\palim8087-fyl2x-range-20261119\\build\\baseline-overflow-witness\\sim.log",
+    "sha256": "e3d483ff2c039901a1e40e010104c8674f83f93769c4c4624fe1be8d009c10b2"
+  },
+  "candidate_passed_overflow_witness": {
+    "path": "<builds>\\palim8087-fyl2x-range-20261119\\build\\baseline-overflow-witness\\candidate.log",
+    "sha256": "60a0ae252926a2fa0558838e106a9e802eec928bafccb3d9d53e19dced90d27a"
+  },
+  "sequencer": {
+    "profile-0": {
+      "checks": 1848,
+      "vectors": 48
+    },
+    "profile-1": {
+      "checks": 246585,
+      "vectors": 5280
+    }
+  },
+  "pins": {
+    "scenarios": 3888,
+    "checks": 17785432,
+    "physical_cycles": 270216,
+    "bus_returns_T4_plus_one": 3888
+  },
+  "fit": {
+    "48": {
+      "metrics": {
+        "Total registers": 8554,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 14923,
+        "M10K blocks": 2
+      },
+      "slack_ns": {
+        "slow_setup": 1.551,
+        "slow_hold": 0.254,
+        "fast_setup": 12.284,
+        "fast_hold": 0.118
+      }
+    },
+    "50": {
+      "metrics": {
+        "Total registers": 8554,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 14880,
+        "M10K blocks": 2
+      },
+      "slack_ns": {
+        "slow_setup": 1.552,
+        "slow_hold": 0.254,
+        "fast_setup": 11.578,
+        "fast_hold": 0.118
+      }
+    }
+  }
+}

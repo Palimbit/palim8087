@@ -1,0 +1,201 @@
+{
+  "schema": "palim8087-f2xm1-tiny-envelope-RTL-v1",
+  "passed": true,
+  "software_observations": 3336,
+  "admitted_software": 3333,
+  "ambiguous_software": 3,
+  "own_rejected_domain_vectors": 1344,
+  "vectors": 4680,
+  "RTL_checks": 214733,
+  "detected_faults": {
+    "shift-coefficient": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\shift-coefficient.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\frames.hex",
+        "+count=4680"
+      ],
+      "exit_code": 1,
+      "log_sha256": "8bf1ba846de7ac275004b90d6194155b18baa06f44588da13300df976b2ccfa7"
+    },
+    "accept-ambiguity": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\accept-ambiguity.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\frames.hex",
+        "+count=4680"
+      ],
+      "exit_code": 1,
+      "log_sha256": "0586c6ddad4e1b780244c7c3dc2fdf9bebad8149c5a16a186e05a8a8950989a6"
+    },
+    "lose-zero-sign": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\lose-zero-sign.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\frames.hex",
+        "+count=4680"
+      ],
+      "exit_code": 1,
+      "log_sha256": "954e24bf8b215d4d47baf587589cb735c3591580d556f21296f5c3c1e8c49305"
+    },
+    "ignore-rounding": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\ignore-rounding.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\frames.hex",
+        "+count=4680"
+      ],
+      "exit_code": 1,
+      "log_sha256": "d2c4ee2e486c1585d57ed5cdbe8880ef2865d0edf35b95783178b3bf3e362644"
+    },
+    "wrong-exponent": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\wrong-exponent.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\frames.hex",
+        "+count=4680"
+      ],
+      "exit_code": 1,
+      "log_sha256": "e6dd9620b0a3a0aa6a56054f83311b5b9dac2599f6cb953a81a0540819118a54"
+    },
+    "live-input": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\live-input.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\frames.hex",
+        "+count=4680"
+      ],
+      "exit_code": 1,
+      "log_sha256": "53e63255c2ab5c225ebf2d8adf0a16870efacb8e28f40d906569d34a724d2db0"
+    },
+    "lose-low-product": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\lose-low-product.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\frames.hex",
+        "+count=4680"
+      ],
+      "exit_code": 1,
+      "log_sha256": "53e63255c2ab5c225ebf2d8adf0a16870efacb8e28f40d906569d34a724d2db0"
+    },
+    "uncanceled-child": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\uncanceled-child.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\frames.hex",
+        "+count=4680"
+      ],
+      "exit_code": 1,
+      "log_sha256": "37b073d55296953a1698d3126f1fc4dbed969365c0610b7783f30c7cc1ce11ed"
+    },
+    "ignore-precision": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\ignore-precision.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\frames.hex",
+        "+count=4680"
+      ],
+      "exit_code": 1,
+      "log_sha256": "e6dd9620b0a3a0aa6a56054f83311b5b9dac2599f6cb953a81a0540819118a54"
+    },
+    "drop-PC24-sticky": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\drop-PC24-sticky.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\frames.hex",
+        "+count=4680"
+      ],
+      "exit_code": 1,
+      "log_sha256": "bb868a55b5c2aaaecb251770a4fc3ae8a36f962eb39ca2786111a233c50f85cb"
+    },
+    "wrong-cut-position": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\wrong-cut-position.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\frames.hex",
+        "+count=4680"
+      ],
+      "exit_code": 1,
+      "log_sha256": "e6dd9620b0a3a0aa6a56054f83311b5b9dac2599f6cb953a81a0540819118a54"
+    },
+    "old-domain-limit": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\old-domain-limit.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\frames.hex",
+        "+count=4680"
+      ],
+      "exit_code": 1,
+      "log_sha256": "dedf3bb9139f060058189a8080515d53bd41cb82ee3492d2f4d76c830b1a4d8f"
+    }
+  },
+  "steps": {
+    "lint": {
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_f2xm1_tiny_precision_envelope",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\source\\rtl\\experimental\\palim8087_f2xm1_tiny_precision_envelope.sv",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\source\\rtl\\palim8087_round.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "68330999215ac6bcf5f1c3edc75c4620688b46d19c68f02a38f579c7f345039b"
+    },
+    "compile": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "f2xm1_tiny_precision_envelope_tb",
+        "-o",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\envelope.vvp",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\source\\rtl\\experimental\\palim8087_f2xm1_tiny_precision_envelope.sv",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\source\\sim\\f2xm1_tiny_precision_envelope_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b3196c2d62be5f427bf16dcc1f29396071c1f0e7f0a5efb6917ffb653bb04cf3"
+    },
+    "simulate": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\envelope.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-precision-rtl-20261031c\\frames.hex",
+        "+count=4680"
+      ],
+      "exit_code": 0,
+      "log_sha256": "2b0366024b361b1cc7d99e210e11074b8863b4358a882ed8fc863c9b1913fdf6"
+    }
+  },
+  "fixture_sha256": "68da2ec37b3cc52c8f87dc040105d879eaf1b544f40584a7cb41ed3da8a597d9",
+  "input_receipts_sha256": {
+    "<repo>\\evidence\\f2xm1-reference.json": "8ade9b98861af4e04ebda6f287b8ce65424a5e60bb376596361a8fe32915fecc",
+    "build\\f2xm1-precision-domain-20261031.json": "13086c702ad448a23424b1bd5852e9d9ff8344882bf27181ac47296c44ef8b87"
+  },
+  "source_git_lf_sha256": {
+    "rtl/experimental/palim8087_f2xm1_tiny_precision_envelope.sv": "c4449b35be4011cd3615ed55a3f1e59a0563713aa98b7227369799f7968507f6",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "sim/f2xm1_tiny_precision_envelope_tb.sv": "0de60df5adffbf95f7417d022a7a969eef2aab33ed91d8e1705abf20e507367d",
+    "tools/check_f2xm1_tiny_precision.py": "d9b1e4e5456dfaf412887a7dd3f0446c3539ae8d66c00215f969a848cf0f461d",
+    "verification/f2xm1_tiny_interval_reference.py": "75647bed6d73c75a4436460e45134c397868bb5b4af134057b5c993728996197",
+    "verification/f2xm1_tiny_precision_reference.py": "fc12765b5c7c8852598e91f376fcb82d9213a1518e1854b9b01da1f0498990bb",
+    "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09",
+    "verilator_bin.exe": "8987e8fbc4c0e884e4df18bc716c4bfced2973f84ff124ba63f1a747e8191c10"
+  },
+  "maximum_enabled_service_edges": 36,
+  "native_capture": false,
+  "instruction_F2XM1_enabled": false,
+  "original_controls_qualified": false,
+  "original_instruction_timing": false,
+  "limitation": "Data-only normal-output software envelope, PC0/2/3 tiny software domain biased2..16319.72-bit endpoints are fitted proxies below mathematical ln2, not native constants or datapath width. Ambiguity rejects, no architectural flags/stack/ISA integration."
+}

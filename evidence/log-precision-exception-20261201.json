@@ -1,0 +1,109 @@
+{
+  "schema": "palim8087-log-precision-exception-evidence-v1",
+  "tested_base": "9cbe5bde744e4ecd4177ebd2b8728273d08aa2fc",
+  "tested_date": "2026-12-01",
+  "passed": true,
+  "native_capture": false,
+  "board_tested": false,
+  "original_instruction_timing": false,
+  "reference": "E8087 1.3",
+  "delta_exponent": [
+    -78,
+    -16
+  ],
+  "precision_mode_bits": 13,
+  "default_enabled": false,
+  "precision_exception_masks": [
+    0,
+    1
+  ],
+  "interrupt_enable_masks": [
+    0,
+    1
+  ],
+  "wait_qualification": "project control policy from Intel Numerics Supplement S-27 and S-39",
+  "counts": {
+    "e8087_vectors": 960,
+    "e8087_handler_events": 240,
+    "e8087_discrepancies": 0,
+    "sequencer_enabled": 29346,
+    "sequencer_disabled": 64,
+    "diagnostic_rejections": 34,
+    "sequencer_unmasked_precision": 480,
+    "pin_8_10_mhz_profiles": 8,
+    "pin_scenarios": 5336,
+    "bus_cycles_in_pin_simulation": 370848,
+    "pin_unmasked_precision": 1728,
+    "ordinary_arithmetic_vectors": 21285
+  },
+  "fit": {
+    "mister48": {
+      "service_mhz": 48,
+      "device": "5CSEBA6U23I7",
+      "alm": 17200,
+      "registers": 9645,
+      "m10k": 2,
+      "internal_slack_ns": {
+        "slow_setup": 1.336,
+        "slow_hold": 0.246,
+        "fast_setup": 12.163,
+        "fast_hold": 0.118
+      }
+    },
+    "mister50": {
+      "service_mhz": 50,
+      "device": "5CSEBA6U23I7",
+      "alm": 17221,
+      "registers": 9645,
+      "m10k": 2,
+      "internal_slack_ns": {
+        "slow_setup": 1.001,
+        "slow_hold": 0.257,
+        "fast_setup": 11.378,
+        "fast_hold": 0.109
+      }
+    }
+  },
+  "evidence": {
+    "reference": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\reference\\result.json",
+      "sha256": "dccd32d08c29b0c001458a624f577bfe9af04da2287a9be53c1241e135f0ffff"
+    },
+    "prior_reference": {
+      "path": "<builds>\\palim8087-log-range-20261201\\build\\reference\\result.json",
+      "sha256": "f60d0479ebedbb1cf7ec8bc7cea4a73994aa92d29d381b253b41bed6a0b62ff9"
+    },
+    "sequencer": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\sequencer\\result.json",
+      "sha256": "0fe2ff1410c60ebede1f2c84d752deaaa59514088a7e2255b24de972b5300ab7"
+    },
+    "pins": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\pins\\result.json",
+      "sha256": "893d26678b519fe128b0738c0eba0eba675c58305c25ffc4da7133669890324e"
+    },
+    "ordinary": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\ordinary-final\\result.json",
+      "sha256": "0d9fcb98712035c23e8e591a799af7d21f203e1b32156f6cb3f58e31f97210c5"
+    },
+    "verilator_lint": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\lint.log",
+      "sha256": "089859b1adbb3e00e33addc055693442a93398ddd8c73cf4a8741fcdd626f262"
+    },
+    "negative_controls": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\negative\\result.json",
+      "sha256": "27fd6ba7cfc2b2eefd30b9feb999833624f872f1eff007e211f2108758c04d33"
+    },
+    "negative_recipe": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\check-negative.py",
+      "sha256": "98c70792bcb948eb54e2b4341f7c078312a5eef172469d68c9bf49ad07df9943"
+    },
+    "mister48": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\mister-48\\result.json",
+      "sha256": "0f50e8d9c2a8bae34f0d13f35ebd2911d4e02016f9c3ac0b932de7a9cce8c84e"
+    },
+    "mister50": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\mister-50\\result.json",
+      "sha256": "01a4d1eafd9995d5e35e85a99940743d4466db9c40aa98642cf3ecb97934225d"
+    }
+  }
+}

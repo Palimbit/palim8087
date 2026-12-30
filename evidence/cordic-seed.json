@@ -1,0 +1,64 @@
+{
+  "schema": "palim8087-tangent-seed-v1",
+  "passed": true,
+  "original_hardware": false,
+  "numeric_FPTAN": false,
+  "original_rounding_profile": false,
+  "original_instruction_timing": false,
+  "board_tested": false,
+  "vectors": 5621,
+  "vector_sha256": "77012a214163e0e0a918d36861b73d47f2e743a06044a8b56cf9243cc5606319",
+  "rounded_sha256": "469d99dcaa759d20fc405e2df41d10167e36114dbfee1d4507bf73381e83def8",
+  "sources_sha256": {
+    "rtl/experimental/palim8087_tangent_seed.sv": "e51224e607e8671f06ec9a1d1aa52fe0b0ed38ec213788f11181cd99bc955719",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "sim/tangent_seed_tb.sv": "abf7e24f850613e8bfbc1dd449c235545b4883776acc6b7ef83775bdaefd6ffe",
+    "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "tools/check_tangent_seed.py": "8c88c64b9379c19c588bafedc4fb00f9238da2b11b6766454dcadbf7e70a91d7",
+    "docs/tangent-seed.md": "715cdd3d2aebcf3d3ed1fb4c2e8759a882b68d195cac46f60a615f63b338a1ee",
+    "docs/sources.json": "9cfe18f236c1026c1f95bec45f996cbe9f0a4660aa1b2404c2e37e4123a6d4f6"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "steps": [
+    {
+      "name": "compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "tangent_seed_tb",
+        "-o",
+        "<repo>\\build\\cordic-seed-final-20261029\\seed.vvp",
+        "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+        "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\cordic-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "5f181924be5af588ca6beb064bb9d9a0629f8a5153e741ae752e213ca987f290"
+    },
+    {
+      "name": "simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\cordic-seed-final-20261029\\seed.vvp",
+        "+vectors=<repo>\\build\\cordic-seed-final-20261029\\seed.hex",
+        "+rounded=<repo>\\build\\cordic-seed-final-20261029\\rounded.hex",
+        "+count=5621"
+      ],
+      "exit_code": 0,
+      "log_sha256": "07f8204528977ad9fe61cdf68ae9353019797224c6c964eb16782fe443b4ced9",
+      "checks": 1114119
+    }
+  ],
+  "checks": 1114119
+}

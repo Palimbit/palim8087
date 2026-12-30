@@ -1,0 +1,197 @@
+{
+  "schema": "palim8087-unnormal-remainder-mutations-v1",
+  "base_commit": "c31edbd",
+  "original_hardware": false,
+  "passed": true,
+  "source_sha256": {
+    "rtl/palim8087_remainder.sv": "a489aa5fa35b2cd4624d4319618467e2611c2386908a05fed48aa9b12bfe2045",
+    "sim/remainder_tb.sv": "ff0afd15b4c98d7107a7e531fb2a13b819926af986be4b08cccfff30705e8a7f",
+    "verification/remainder_reference.py": "c57332ea4608533a6d3126bc462316dc45c795ab28d8e5507b12d5424f83ac1f"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "mutations": [
+    {
+      "name": "discard-normalizing-shift",
+      "source": "rtl/palim8087_remainder.sv",
+      "replace": "request_a[63:0]<<a_leading_zeroes",
+      "with_text": "request_a[63:0]",
+      "replacements": 1,
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "3d7a05a5cc93892159a3d7fffc6bb32eec5a6a3b54cd40c693b2f87b44e3e123",
+      "log_sha256": "028fc4b612681c6f2771cb9b42dfad15676992e8049b7eb015cf434fa6c272cb",
+      "failure": "FATAL: <repo>\\build\\unnormal-mutations-20261029\\discard-normalizing-shift\\remainder_tb.sv:33: exact result and original CC history policy vector 8960 result 00014000000000000000 expected 00018000000000000000 cc 0 expected 0 mask f expected f cycles   0 expected   0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "remainder_tb",
+          "-o",
+          "<repo>\\build\\unnormal-mutations-20261029\\discard-normalizing-shift\\test.vvp",
+          "<repo>\\build\\unnormal-mutations-20261029\\discard-normalizing-shift\\palim8087_remainder.sv",
+          "<repo>\\build\\unnormal-mutations-20261029\\discard-normalizing-shift\\remainder_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\unnormal-mutations-20261029\\discard-normalizing-shift\\test.vvp",
+          "+vectors=<repo>\\build\\unnormal-remainder-first-20261029\\remainder.hex",
+          "+count=21224"
+        ]
+      ]
+    },
+    {
+      "name": "retain-wrong-exponent",
+      "source": "rtl/palim8087_remainder.sv",
+      "replace": "$signed({3'd0,request_a[78:64]})-$signed({11'd0,a_leading_zeroes})",
+      "with_text": "$signed({3'd0,request_a[78:64]})",
+      "replacements": 1,
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "75e2c1df7533e891d03d79bf21f29fbaf264898d09778a36f51e83ecf0efba08",
+      "log_sha256": "3e23b714d20a29f2a3034174915843a77c4088691e2a02117ba0e7691e554669",
+      "failure": "FATAL: <repo>\\build\\unnormal-mutations-20261029\\retain-wrong-exponent\\remainder_tb.sv:33: exact result and original CC history policy vector 8960 result 00028000000000000000 expected 00018000000000000000 cc 0 expected 0 mask f expected f cycles   0 expected   0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "remainder_tb",
+          "-o",
+          "<repo>\\build\\unnormal-mutations-20261029\\retain-wrong-exponent\\test.vvp",
+          "<repo>\\build\\unnormal-mutations-20261029\\retain-wrong-exponent\\palim8087_remainder.sv",
+          "<repo>\\build\\unnormal-mutations-20261029\\retain-wrong-exponent\\remainder_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\unnormal-mutations-20261029\\retain-wrong-exponent\\test.vvp",
+          "+vectors=<repo>\\build\\unnormal-remainder-first-20261029\\remainder.hex",
+          "+count=21224"
+        ]
+      ]
+    },
+    {
+      "name": "compare-raw-exponent-gap",
+      "source": "rtl/palim8087_remainder.sv",
+      "replace": "exponent_gap=normalized_a[78:64]-request_b[78:64]",
+      "with_text": "exponent_gap=request_a[78:64]-request_b[78:64]",
+      "replacements": 1,
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "9db3b44501a111555e5add580600376ac4c4be00e36aa7198ab03e7f9c885153",
+      "log_sha256": "1ebd254cb1b89585ee9112497fa3f742b77f8d55a9d7830e99869108640c5e78",
+      "failure": "FATAL: <repo>\\build\\unnormal-mutations-20261029\\compare-raw-exponent-gap\\remainder_tb.sv:33: exact result and original CC history policy vector 8976 result 00000000000000000000 expected 00000000000000000000 cc 8 expected 2 mask f expected f cycles   3 expected   2",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "remainder_tb",
+          "-o",
+          "<repo>\\build\\unnormal-mutations-20261029\\compare-raw-exponent-gap\\test.vvp",
+          "<repo>\\build\\unnormal-mutations-20261029\\compare-raw-exponent-gap\\palim8087_remainder.sv",
+          "<repo>\\build\\unnormal-mutations-20261029\\compare-raw-exponent-gap\\remainder_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\unnormal-mutations-20261029\\compare-raw-exponent-gap\\test.vvp",
+          "+vectors=<repo>\\build\\unnormal-remainder-first-20261029\\remainder.hex",
+          "+count=21224"
+        ]
+      ]
+    },
+    {
+      "name": "short-remainder-copies-raw-input",
+      "source": "rtl/palim8087_remainder.sv",
+      "replace": "response_data<=a_zero ? request_a : normalized_a;",
+      "with_text": "response_data<=request_a;",
+      "replacements": 2,
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "9075a2ee41508e1c3909771ebcb886ab6130cf52f3f5a02bbc48cc48ba8540c0",
+      "log_sha256": "60cfd50241262905732182181c08b4b694c4a6d11bbff1654164c8f86502062a",
+      "failure": "FATAL: <repo>\\build\\unnormal-mutations-20261029\\short-remainder-copies-raw-input\\remainder_tb.sv:33: exact result and original CC history policy vector 8960 result 00024000000000000000 expected 00018000000000000000 cc 0 expected 0 mask f expected f cycles   0 expected   0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "remainder_tb",
+          "-o",
+          "<repo>\\build\\unnormal-mutations-20261029\\short-remainder-copies-raw-input\\test.vvp",
+          "<repo>\\build\\unnormal-mutations-20261029\\short-remainder-copies-raw-input\\palim8087_remainder.sv",
+          "<repo>\\build\\unnormal-mutations-20261029\\short-remainder-copies-raw-input\\remainder_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\unnormal-mutations-20261029\\short-remainder-copies-raw-input\\test.vvp",
+          "+vectors=<repo>\\build\\unnormal-remainder-first-20261029\\remainder.hex",
+          "+count=21224"
+        ]
+      ]
+    },
+    {
+      "name": "divide-raw-significand",
+      "source": "rtl/palim8087_remainder.sv",
+      "replace": "remainder<={1'b0,normalized_a[63:0]}",
+      "with_text": "remainder<={1'b0,request_a[63:0]}",
+      "replacements": 1,
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "3244fc8f861d26eca223524d468cb7e8cb00f0948f432b550ae57706e805b669",
+      "log_sha256": "a3f1dcd94c13bc53853db28fd71b832cb4473946985897e019ae9db12cdbc854",
+      "failure": "FATAL: <repo>\\build\\unnormal-mutations-20261029\\divide-raw-significand\\remainder_tb.sv:33: exact result and original CC history policy vector 8976 result 60008000000000000000 expected 00000000000000000000 cc 0 expected 2 mask f expected f cycles   3 expected   2",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "remainder_tb",
+          "-o",
+          "<repo>\\build\\unnormal-mutations-20261029\\divide-raw-significand\\test.vvp",
+          "<repo>\\build\\unnormal-mutations-20261029\\divide-raw-significand\\palim8087_remainder.sv",
+          "<repo>\\build\\unnormal-mutations-20261029\\divide-raw-significand\\remainder_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\unnormal-mutations-20261029\\divide-raw-significand\\test.vvp",
+          "+vectors=<repo>\\build\\unnormal-remainder-first-20261029\\remainder.hex",
+          "+count=21224"
+        ]
+      ]
+    },
+    {
+      "name": "reject-valid-unnormal",
+      "source": "rtl/palim8087_remainder.sv",
+      "replace": "a_normalizable=a_finite && a_normal_exponent>=1",
+      "with_text": "a_normalizable=a_finite && request_a[63] && a_normal_exponent>=1",
+      "replacements": 1,
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "06838caaf69c3d0480f93c6ea63d55e1fcf26873de18222f1395f1464ad2d126",
+      "log_sha256": "e60b8151a23a7d054eb6d4c89b0330ce76a57292d883a86aa63116dd439a59db",
+      "failure": "FATAL: <repo>\\build\\unnormal-mutations-20261029\\reject-valid-unnormal\\remainder_tb.sv:33: exact result and original CC history policy vector 8960 result 00000000000000000000 expected 00018000000000000000 cc 0 expected 0 mask 0 expected f cycles   0 expected   0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "remainder_tb",
+          "-o",
+          "<repo>\\build\\unnormal-mutations-20261029\\reject-valid-unnormal\\test.vvp",
+          "<repo>\\build\\unnormal-mutations-20261029\\reject-valid-unnormal\\palim8087_remainder.sv",
+          "<repo>\\build\\unnormal-mutations-20261029\\reject-valid-unnormal\\remainder_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\unnormal-mutations-20261029\\reject-valid-unnormal\\test.vvp",
+          "+vectors=<repo>\\build\\unnormal-remainder-first-20261029\\remainder.hex",
+          "+count=21224"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "palim8087-remasked-save-source-review-v1",
+  "date": "2026-11-04",
+  "base_commit": "2b3d5c88a58f3513fdf46cd3aed5a50a06c35ba3",
+  "source_id": "intel-iapx-august1981-original-consultation",
+  "url": "https://bitsavers.trailing-edge.com/components/intel/8086/1981_iAPX_86_88_Users_Manual.pdf",
+  "original_sha256": "3eea6ca77ad4046ae7ade731410793206eebe8ec9a3f8ae75895685d38f4ffe5",
+  "original_bytes": 57011881,
+  "custody": "Immutable temporary consultation outside Git",
+  "distribution": "restricted",
+  "renders": {
+    "envsave-1981-s40.png": {
+      "sha256": "b922089ee6e055671a2294214e0b653216b7db3532e2a8c98438e90a227a5859",
+      "pdf_page_1_based": 723,
+      "scale_to": 1800,
+      "visually_reviewed": true,
+      "recipe": "pdftoppm -f N -l N -scale-to 1800 -png -singlefile"
+    },
+    "envsave-1981-s41.png": {
+      "sha256": "6e8883debd607efb52ea896e123c09facc21ef80927f1b73052c978d73336b70",
+      "pdf_page_1_based": 724,
+      "scale_to": 1800,
+      "visually_reviewed": true,
+      "recipe": "pdftoppm -f N -l N -scale-to 1800 -png -singlefile"
+    }
+  },
+  "documented": [
+    "S-40: FNSAVE saves complete current state and initializes afterwards",
+    "S-41: full94-byte layout versus14-byte environment; pending FNSTENV post-mask wording needs separate reconciliation"
+  ],
+  "inferred": [
+    "A full current-state save must not be rejected solely because FLDCW remasked its retained IR; independent of bounded restore admission"
+  ],
+  "unresolved": [
+    "native sticky IR/remasking behavior",
+    "pending FNSTENV/WAIT semantics",
+    "FNDISI/BUSY conflict",
+    "original FNINIT abort edge"
+  ],
+  "native_hardware_executed": false,
+  "excluded_source_used": false,
+  "external_code_imported": false
+}

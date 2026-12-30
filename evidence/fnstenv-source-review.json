@@ -1,0 +1,46 @@
+{
+  "source_id": "intel-iapx-august1981-original-consultation",
+  "public_document_page": "https://bitsavers.trailing-edge.com/components/intel/8086/",
+  "acquisition_url": "https://bitsavers.trailing-edge.com/components/intel/8086/1981_iAPX_86_88_Users_Manual.pdf",
+  "original_sha256": "3eea6ca77ad4046ae7ade731410793206eebe8ec9a3f8ae75895685d38f4ffe5",
+  "original_bytes": 57011881,
+  "custody": "Immutable temporary consultation outside Git",
+  "distribution": "restricted",
+  "schema": "palim8087-FNSTENV-source-review-v1",
+  "date": "2026-11-05",
+  "base_commit": "7234ed57c1efc443a24c855a78506c966bd11b89",
+  "derived_renders": {
+    "intel1981-s27.png": {
+      "sha256": "2fbfc87a0dca41b86fe5b6a6b8e21ba5c3f173f885522da4b0ae9674ecc82918",
+      "pdf_page_1_based": 710,
+      "visually_reconsulted": true,
+      "recipe": "Reused original pdftoppm derivative; originals not changed or redistributed"
+    },
+    "envsave-1981-s40.png": {
+      "sha256": "b922089ee6e055671a2294214e0b653216b7db3532e2a8c98438e90a227a5859",
+      "pdf_page_1_based": 723,
+      "visually_reconsulted": true,
+      "recipe": "Reused original pdftoppm derivative; originals not changed or redistributed"
+    },
+    "envsave-1981-s41.png": {
+      "sha256": "6e8883debd607efb52ea896e123c09facc21ef80927f1b73052c978d73336b70",
+      "pdf_page_1_based": 724,
+      "visually_reconsulted": true,
+      "recipe": "Reused original pdftoppm derivative; originals not changed or redistributed"
+    }
+  },
+  "documented": [
+    "FNSTENV saves CW/SW/tags/pointers then sets six exception masks, retaining IEM",
+    "FNSTENV must complete before following8087 instructions",
+    "S-41 guarantees following WAIT cannot wait forever after mask-all; S-27 describes sticky IR until explicit clear"
+  ],
+  "unresolved": [
+    "Exact pending-FNSTENV IR/B/pin consequence cannot be selected from the conflicting descriptions alone"
+  ],
+  "implementation_policy": "No RTL change. All IR=0 masked-flag cases checked. Pending rejection remains an explicit unsupported project boundary, not chip behavior.",
+  "search_scope": "Limited primary-publication search also found a1983 ASM86 excerpt repeating mask-all wording; no newly verified waveform/erratum or source asset adopted. Later-x87 and third-party behavioral snippets excluded as original8087 oracles.",
+  "native_hardware_executed": false,
+  "native_timing_qualified": false,
+  "external_code_imported": false,
+  "excluded_source_used": false
+}

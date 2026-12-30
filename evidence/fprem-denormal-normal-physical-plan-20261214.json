@@ -1,0 +1,4005 @@
+{
+  "schema": "palim8087-fprem-denormal-normal-physical-plan-v1",
+  "capture_pending": true,
+  "added_to_dos_package": false,
+  "existing_campaign_id": "7C727934DB7EA379",
+  "existing_manifest_sha256": "ceaffa8db4140eb97fc07348808d7986b8fb00c4b6e4eb777dd397bb79a982b0",
+  "previous_plans_sha256": {
+    "fscale-denormal-finite-physical-plan-20261214.json": "dec294f667643e30bad435de02f8672f2fed8699992e39676ec9ad4c6f00ab50",
+    "fscale-denormal-range-physical-plan-20261214.json": "2e5a2b518be69e7c23d427e753301a0c8913bd63cac6053b3662d325b5764abf",
+    "fscale-exponent-word-physical-plan-20261214.json": "1d11edb2f32d40df62435a0be4e36b5a7d279b6043405a39e1b968b2b86a9a77",
+    "fscale-normal-extreme-physical-plan-20261214.json": "6fe61ce5d1e44395a0bef39a11957341f92b25cfe013187f91837d717686cccd",
+    "fscale-masked-normal-physical-plan-20261214.json": "61d933b9115c3ab0198a55eb0ca0fecf0dc5b75e729e4e871f436ea0cf4540e7",
+    "fprem-raw-tiny-physical-plan-20261214.json": "2aed5aa8bd2e3134cb785e35f6a27a62d31236dad0228cf5af1f62df1e7e9e59",
+    "fprem-finite-tiny-physical-plan-20261214.json": "b6173f2602828052cae6dc0efa4cbaf39de2d871bb188a113d5c3799f2a873bb"
+  },
+  "software_reference": "E8087 1.3 and repeated observations from the 1.1 runtime",
+  "capture_sha256": "1668c4f18b0fc81a591bec94042243758ad10902b5e1449b6e772c1208fa331e",
+  "existing_recipes": [
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF00000002004523551156340020010000000000000000000000000000000080010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig1-sign0-m63-pc0-rc0-repr0",
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000000",
+        "sw": "0032",
+        "tag": 1
+      },
+      "earlier_runtime": {
+        "flags": 50,
+        "input_cc": 0,
+        "result": "00000000000000000000",
+        "sw": "0032",
+        "tag": 1
+      },
+      "existing_recipe": [
+        "RDN00",
+        "932F"
+      ]
+    },
+    {
+      "family": "tiny-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF00000900004523551156340020010000000000000001000000000000000080010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00FF",
+      "top": 1,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 1,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig1-sign0-m63-pc0-rc0-repr1",
+      "software": {
+        "flags": 48,
+        "result": "00000000000000000000",
+        "sw": "0830",
+        "tag": 1
+      },
+      "earlier_runtime": {
+        "flags": 48,
+        "input_cc": 1,
+        "result": "00000000000000000000",
+        "sw": "0830",
+        "tag": 1
+      },
+      "existing_recipe": [
+        "RDN00",
+        "9330"
+      ]
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF02004002004523551156340020010000000000000000800000000000000080018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig1-sign1-m63-pc2-rc0-repr0",
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000000",
+        "sw": "0032",
+        "tag": 1
+      },
+      "earlier_runtime": {
+        "flags": 50,
+        "input_cc": 8,
+        "result": "80000000000000000000",
+        "sw": "0032",
+        "tag": 1
+      },
+      "existing_recipe": [
+        "RDN00",
+        "9397"
+      ]
+    },
+    {
+      "family": "tiny-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF02004900004523551156340020010000000000000001800000000000000080018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02FF",
+      "top": 1,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 9,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig1-sign1-m63-pc2-rc0-repr1",
+      "software": {
+        "flags": 48,
+        "result": "80000000000000000000",
+        "sw": "0830",
+        "tag": 1
+      },
+      "earlier_runtime": {
+        "flags": 48,
+        "input_cc": 9,
+        "result": "80000000000000000000",
+        "sw": "0830",
+        "tag": 1
+      },
+      "existing_recipe": [
+        "RDN00",
+        "9398"
+      ]
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF03000002004523551156340020020000000000000000000000000000000080010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig2-sign0-m63-pc3-rc0-repr0",
+      "software": {
+        "flags": 18,
+        "result": "00000000000000000002",
+        "sw": "0012",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 0,
+        "result": "00000000000000000002",
+        "sw": "0012",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN00",
+        "93FF"
+      ]
+    },
+    {
+      "family": "tiny-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF03000900004523551156340020020000000000000001000000000000000080010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03FF",
+      "top": 1,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 1,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig2-sign0-m63-pc3-rc0-repr1",
+      "software": {
+        "flags": 16,
+        "result": "00000000000000000002",
+        "sw": "0810",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 16,
+        "input_cc": 1,
+        "result": "00000000000000000002",
+        "sw": "0810",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN00",
+        "9400"
+      ]
+    },
+    {
+      "family": "D-normal-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0C00360020452355115634002003000000000000000000FFFFFFFFFFFFFFFFFE7F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CFF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig3-sign0-m63-pc0-rc3-repr0",
+      "software": {
+        "flags": 2,
+        "result": "00010000000000000003",
+        "sw": "3002",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "00010000000000000003",
+        "sw": "3002",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN00",
+        "94B5"
+      ]
+    },
+    {
+      "family": "tiny-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0C003F0000452355115634002003000000000000000100FFFFFFFFFFFFFFFFFE7F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CFF",
+      "top": 7,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 7,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig3-sign0-m63-pc0-rc3-repr1",
+      "software": {
+        "flags": 0,
+        "result": "00010000000000000003",
+        "sw": "3800",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 0,
+        "input_cc": 1,
+        "result": "00010000000000000003",
+        "sw": "3800",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN00",
+        "94B6"
+      ]
+    },
+    {
+      "family": "D-normal-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0E00760020452355115634002003000000000000000080FFFFFFFFFFFFFFFFFEFF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EFF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig3-sign1-m63-pc2-rc3-repr0",
+      "software": {
+        "flags": 2,
+        "result": "80010000000000000003",
+        "sw": "3002",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "80010000000000000003",
+        "sw": "3002",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN00",
+        "951D"
+      ]
+    },
+    {
+      "family": "tiny-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0E007F0000452355115634002003000000000000000180FFFFFFFFFFFFFFFFFEFF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EFF",
+      "top": 7,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 15,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig3-sign1-m63-pc2-rc3-repr1",
+      "software": {
+        "flags": 0,
+        "result": "80010000000000000003",
+        "sw": "3800",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 0,
+        "input_cc": 9,
+        "result": "80010000000000000003",
+        "sw": "3800",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN00",
+        "951E"
+      ]
+    },
+    {
+      "family": "D-normal-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0F003600204523551156340020FF000000000000000000FFFFFFFFFFFFFFFFFE7F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0FFF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sigFF-sign0-m63-pc3-rc3-repr0",
+      "software": {
+        "flags": 2,
+        "result": "000100000000000000FF",
+        "sw": "3002",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "000100000000000000FF",
+        "sw": "3002",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN01",
+        "9585"
+      ]
+    },
+    {
+      "family": "tiny-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0F003F00004523551156340020FF000000000000000100FFFFFFFFFFFFFFFFFE7F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0FFF",
+      "top": 7,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 7,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sigFF-sign0-m63-pc3-rc3-repr1",
+      "software": {
+        "flags": 0,
+        "result": "000100000000000000FF",
+        "sw": "3800",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 0,
+        "input_cc": 1,
+        "result": "000100000000000000FF",
+        "sw": "3800",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN01",
+        "9586"
+      ]
+    },
+    {
+      "family": "D-normal-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF08002400024523551156340020FF0000000000000000800000000000000080FF3F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08FF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sigFF-sign1-m63-pc0-rc2-repr0",
+      "software": {
+        "flags": 2,
+        "result": "800100000000000000FF",
+        "sw": "2002",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "800100000000000000FF",
+        "sw": "2002",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN01",
+        "95D3"
+      ]
+    },
+    {
+      "family": "tiny-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF08002D00004523551156340020FF0000000000000001800000000000000080FF3F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08FF",
+      "top": 5,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 5,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sigFF-sign1-m63-pc0-rc2-repr1",
+      "software": {
+        "flags": 0,
+        "result": "800100000000000000FF",
+        "sw": "2800",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 0,
+        "input_cc": 1,
+        "result": "800100000000000000FF",
+        "sw": "2800",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN01",
+        "95D4"
+      ]
+    },
+    {
+      "family": "D-normal-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0A006400024523551156340020000100000000000000000000000000000080FFBF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0AFF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig100-sign0-m63-pc2-rc2-repr0",
+      "software": {
+        "flags": 2,
+        "result": "00010000000000000100",
+        "sw": "2002",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "00010000000000000100",
+        "sw": "2002",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN01",
+        "963B"
+      ]
+    },
+    {
+      "family": "tiny-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0A006D00004523551156340020000100000000000001000000000000000080FFBF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0AFF",
+      "top": 5,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 13,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig100-sign0-m63-pc2-rc2-repr1",
+      "software": {
+        "flags": 0,
+        "result": "00010000000000000100",
+        "sw": "2800",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 0,
+        "input_cc": 9,
+        "result": "00010000000000000100",
+        "sw": "2800",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN01",
+        "963C"
+      ]
+    },
+    {
+      "family": "D-normal-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0B002400024523551156340020000100000000000000800000000000000080FF3F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0BFF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig100-sign1-m63-pc3-rc2-repr0",
+      "software": {
+        "flags": 2,
+        "result": "80010000000000000100",
+        "sw": "2002",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "80010000000000000100",
+        "sw": "2002",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN01",
+        "96A3"
+      ]
+    },
+    {
+      "family": "tiny-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0B002D00004523551156340020000100000000000001800000000000000080FF3F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0BFF",
+      "top": 5,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 5,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig100-sign1-m63-pc3-rc2-repr1",
+      "software": {
+        "flags": 0,
+        "result": "80010000000000000100",
+        "sw": "2800",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 0,
+        "input_cc": 1,
+        "result": "80010000000000000100",
+        "sw": "2800",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN01",
+        "96A4"
+      ]
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF04001220004523551156340020FFFF0000000000000000FFFFFFFFFFFFFFFF010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04FF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sigFFFF-sign0-m63-pc0-rc1-repr0",
+      "software": {
+        "flags": 34,
+        "result": "00000000000000000000",
+        "sw": "1022",
+        "tag": 1
+      },
+      "earlier_runtime": {
+        "flags": 34,
+        "input_cc": 0,
+        "result": "00000000000000000000",
+        "sw": "1022",
+        "tag": 1
+      },
+      "existing_recipe": [
+        "RDN01",
+        "96F1"
+      ]
+    },
+    {
+      "family": "tiny-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF04001B00004523551156340020FFFF0000000000000100FFFFFFFFFFFFFFFF010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04FF",
+      "top": 3,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 3,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sigFFFF-sign0-m63-pc0-rc1-repr1",
+      "software": {
+        "flags": 32,
+        "result": "00000000000000000000",
+        "sw": "1820",
+        "tag": 1
+      },
+      "earlier_runtime": {
+        "flags": 32,
+        "input_cc": 1,
+        "result": "00000000000000000000",
+        "sw": "1820",
+        "tag": 1
+      },
+      "existing_recipe": [
+        "RDN01",
+        "96F2"
+      ]
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF06005220004523551156340020FFFF0000000000000080FFFFFFFFFFFFFFFF018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06FF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sigFFFF-sign1-m63-pc2-rc1-repr0",
+      "software": {
+        "flags": 34,
+        "result": "80000000000000010000",
+        "sw": "1022",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 34,
+        "input_cc": 8,
+        "result": "80000000000000010000",
+        "sw": "1022",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN02",
+        "9759"
+      ]
+    },
+    {
+      "family": "tiny-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF06005B00004523551156340020FFFF0000000000000180FFFFFFFFFFFFFFFF018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06FF",
+      "top": 3,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 11,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sigFFFF-sign1-m63-pc2-rc1-repr1",
+      "software": {
+        "flags": 32,
+        "result": "80000000000000010000",
+        "sw": "1820",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 32,
+        "input_cc": 9,
+        "result": "80000000000000010000",
+        "sw": "1820",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN02",
+        "975A"
+      ]
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0700122000452355115634002000000100000000000000FFFFFFFFFFFFFFFF010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07FF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig10000-sign0-m63-pc3-rc1-repr0",
+      "software": {
+        "flags": 2,
+        "result": "00000000000000010000",
+        "sw": "1002",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "00000000000000010000",
+        "sw": "1002",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN02",
+        "97C1"
+      ]
+    },
+    {
+      "family": "tiny-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF07001B0000452355115634002000000100000000000100FFFFFFFFFFFFFFFF010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07FF",
+      "top": 3,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 3,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig10000-sign0-m63-pc3-rc1-repr1",
+      "software": {
+        "flags": 0,
+        "result": "00000000000000010000",
+        "sw": "1800",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 0,
+        "input_cc": 1,
+        "result": "00000000000000010000",
+        "sw": "1800",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN02",
+        "97C2"
+      ]
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF00000002004523551156340020000001000000000000800000000000000080010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig10000-sign1-m63-pc0-rc0-repr0",
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000000",
+        "sw": "0032",
+        "tag": 1
+      },
+      "earlier_runtime": {
+        "flags": 50,
+        "input_cc": 0,
+        "result": "80000000000000000000",
+        "sw": "0032",
+        "tag": 1
+      },
+      "existing_recipe": [
+        "RDN02",
+        "980F"
+      ]
+    },
+    {
+      "family": "tiny-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF00000900004523551156340020000001000000000001800000000000000080010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00FF",
+      "top": 1,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 1,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig10000-sign1-m63-pc0-rc0-repr1",
+      "software": {
+        "flags": 48,
+        "result": "80000000000000000000",
+        "sw": "0830",
+        "tag": 1
+      },
+      "earlier_runtime": {
+        "flags": 48,
+        "input_cc": 1,
+        "result": "80000000000000000000",
+        "sw": "0830",
+        "tag": 1
+      },
+      "existing_recipe": [
+        "RDN02",
+        "9810"
+      ]
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF02004002004523551156340020FFFFFF7F0000000000000000000000000080018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig7FFFFFFF-sign0-m63-pc2-rc0-repr0",
+      "software": {
+        "flags": 50,
+        "result": "00000000000080000000",
+        "sw": "0032",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 50,
+        "input_cc": 8,
+        "result": "00000000000080000000",
+        "sw": "0032",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN02",
+        "9877"
+      ]
+    },
+    {
+      "family": "tiny-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF02004900004523551156340020FFFFFF7F0000000001000000000000000080018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02FF",
+      "top": 1,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 9,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig7FFFFFFF-sign0-m63-pc2-rc0-repr1",
+      "software": {
+        "flags": 48,
+        "result": "00000000000080000000",
+        "sw": "0830",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 48,
+        "input_cc": 9,
+        "result": "00000000000080000000",
+        "sw": "0830",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN02",
+        "9878"
+      ]
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF03000002004523551156340020FFFFFF7F0000000000800000000000000080010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig7FFFFFFF-sign1-m63-pc3-rc0-repr0",
+      "software": {
+        "flags": 18,
+        "result": "8000000000007FFFFFFF",
+        "sw": "0012",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 0,
+        "result": "8000000000007FFFFFFF",
+        "sw": "0012",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN02",
+        "98DF"
+      ]
+    },
+    {
+      "family": "tiny-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF03000900004523551156340020FFFFFF7F0000000001800000000000000080010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03FF",
+      "top": 1,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 1,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig7FFFFFFF-sign1-m63-pc3-rc0-repr1",
+      "software": {
+        "flags": 16,
+        "result": "8000000000007FFFFFFF",
+        "sw": "0810",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 16,
+        "input_cc": 1,
+        "result": "8000000000007FFFFFFF",
+        "sw": "0810",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN02",
+        "98E0"
+      ]
+    },
+    {
+      "family": "D-normal-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0C00360020452355115634002000000080000000000080FFFFFFFFFFFFFFFFFE7F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CFF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig80000000-sign1-m63-pc0-rc3-repr0",
+      "software": {
+        "flags": 2,
+        "result": "80010000000080000000",
+        "sw": "3002",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "80010000000080000000",
+        "sw": "3002",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN03",
+        "9995"
+      ]
+    },
+    {
+      "family": "tiny-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0C003F0000452355115634002000000080000000000180FFFFFFFFFFFFFFFFFE7F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CFF",
+      "top": 7,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 7,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig80000000-sign1-m63-pc0-rc3-repr1",
+      "software": {
+        "flags": 0,
+        "result": "80010000000080000000",
+        "sw": "3800",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 0,
+        "input_cc": 1,
+        "result": "80010000000080000000",
+        "sw": "3800",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN03",
+        "9996"
+      ]
+    },
+    {
+      "family": "D-normal-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0E007600204523551156340020FFFFFFFF000000000000FFFFFFFFFFFFFFFFFEFF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EFF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sigFFFFFFFF-sign0-m63-pc2-rc3-repr0",
+      "software": {
+        "flags": 2,
+        "result": "000100000000FFFFFFFF",
+        "sw": "3002",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "000100000000FFFFFFFF",
+        "sw": "3002",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN03",
+        "99FD"
+      ]
+    },
+    {
+      "family": "tiny-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0E007F00004523551156340020FFFFFFFF000000000100FFFFFFFFFFFFFFFFFEFF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EFF",
+      "top": 7,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 15,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sigFFFFFFFF-sign0-m63-pc2-rc3-repr1",
+      "software": {
+        "flags": 0,
+        "result": "000100000000FFFFFFFF",
+        "sw": "3800",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 0,
+        "input_cc": 9,
+        "result": "000100000000FFFFFFFF",
+        "sw": "3800",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN03",
+        "99FE"
+      ]
+    },
+    {
+      "family": "D-normal-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0F003600204523551156340020FFFFFFFF000000000080FFFFFFFFFFFFFFFFFE7F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0FFF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sigFFFFFFFF-sign1-m63-pc3-rc3-repr0",
+      "software": {
+        "flags": 2,
+        "result": "800100000000FFFFFFFF",
+        "sw": "3002",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "800100000000FFFFFFFF",
+        "sw": "3002",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN03",
+        "9A65"
+      ]
+    },
+    {
+      "family": "tiny-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0F003F00004523551156340020FFFFFFFF000000000180FFFFFFFFFFFFFFFFFE7F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0FFF",
+      "top": 7,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 7,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sigFFFFFFFF-sign1-m63-pc3-rc3-repr1",
+      "software": {
+        "flags": 0,
+        "result": "800100000000FFFFFFFF",
+        "sw": "3800",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 0,
+        "input_cc": 1,
+        "result": "800100000000FFFFFFFF",
+        "sw": "3800",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN03",
+        "9A66"
+      ]
+    },
+    {
+      "family": "D-normal-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF08002400024523551156340020000000000000100000000000000000000080FF3F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08FF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig10000000000000-sign0-m63-pc0-rc2-repr0",
+      "software": {
+        "flags": 2,
+        "result": "00010010000000000000",
+        "sw": "2002",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "00010010000000000000",
+        "sw": "2002",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN03",
+        "9AB3"
+      ]
+    },
+    {
+      "family": "tiny-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF08002D00004523551156340020000000000000100001000000000000000080FF3F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08FF",
+      "top": 5,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 5,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig10000000000000-sign0-m63-pc0-rc2-repr1",
+      "software": {
+        "flags": 0,
+        "result": "00010010000000000000",
+        "sw": "2800",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 0,
+        "input_cc": 1,
+        "result": "00010010000000000000",
+        "sw": "2800",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN03",
+        "9AB4"
+      ]
+    },
+    {
+      "family": "D-normal-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0A006400024523551156340020000000000000100000800000000000000080FFBF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0AFF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig10000000000000-sign1-m63-pc2-rc2-repr0",
+      "software": {
+        "flags": 2,
+        "result": "80010010000000000000",
+        "sw": "2002",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "80010010000000000000",
+        "sw": "2002",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN03",
+        "9B1B"
+      ]
+    },
+    {
+      "family": "tiny-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0A006D00004523551156340020000000000000100001800000000000000080FFBF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0AFF",
+      "top": 5,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 13,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig10000000000000-sign1-m63-pc2-rc2-repr1",
+      "software": {
+        "flags": 0,
+        "result": "80010010000000000000",
+        "sw": "2800",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 0,
+        "input_cc": 9,
+        "result": "80010010000000000000",
+        "sw": "2800",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN03",
+        "9B1C"
+      ]
+    },
+    {
+      "family": "D-normal-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0B002400024523551156340020FFFFFFFFFFFF1F0000000000000000000080FF3F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0BFF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig1FFFFFFFFFFFFF-sign0-m63-pc3-rc2-repr0",
+      "software": {
+        "flags": 2,
+        "result": "0001001FFFFFFFFFFFFF",
+        "sw": "2002",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "0001001FFFFFFFFFFFFF",
+        "sw": "2002",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN04",
+        "9B83"
+      ]
+    },
+    {
+      "family": "tiny-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0B002D00004523551156340020FFFFFFFFFFFF1F0001000000000000000080FF3F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0BFF",
+      "top": 5,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 5,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig1FFFFFFFFFFFFF-sign0-m63-pc3-rc2-repr1",
+      "software": {
+        "flags": 0,
+        "result": "0001001FFFFFFFFFFFFF",
+        "sw": "2800",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 0,
+        "input_cc": 1,
+        "result": "0001001FFFFFFFFFFFFF",
+        "sw": "2800",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN04",
+        "9B84"
+      ]
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF04001220004523551156340020FFFFFFFFFFFF1F000080FFFFFFFFFFFFFFFF010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04FF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig1FFFFFFFFFFFFF-sign1-m63-pc0-rc1-repr0",
+      "software": {
+        "flags": 34,
+        "result": "80000020000000000000",
+        "sw": "1022",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 34,
+        "input_cc": 0,
+        "result": "80000020000000000000",
+        "sw": "1022",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN04",
+        "9BD1"
+      ]
+    },
+    {
+      "family": "tiny-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF04001B00004523551156340020FFFFFFFFFFFF1F000180FFFFFFFFFFFFFFFF010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04FF",
+      "top": 3,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 3,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig1FFFFFFFFFFFFF-sign1-m63-pc0-rc1-repr1",
+      "software": {
+        "flags": 32,
+        "result": "80000020000000000000",
+        "sw": "1820",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 32,
+        "input_cc": 1,
+        "result": "80000020000000000000",
+        "sw": "1820",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN04",
+        "9BD2"
+      ]
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0600522000452355115634002000000000000020000000FFFFFFFFFFFFFFFF018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06FF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig20000000000000-sign0-m63-pc2-rc1-repr0",
+      "software": {
+        "flags": 2,
+        "result": "00000020000000000000",
+        "sw": "1002",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "00000020000000000000",
+        "sw": "1002",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN04",
+        "9C39"
+      ]
+    },
+    {
+      "family": "tiny-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF06005B0000452355115634002000000000000020000100FFFFFFFFFFFFFFFF018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06FF",
+      "top": 3,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 11,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig20000000000000-sign0-m63-pc2-rc1-repr1",
+      "software": {
+        "flags": 0,
+        "result": "00000020000000000000",
+        "sw": "1800",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 0,
+        "input_cc": 9,
+        "result": "00000020000000000000",
+        "sw": "1800",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN04",
+        "9C3A"
+      ]
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0700122000452355115634002000000000000020000080FFFFFFFFFFFFFFFF010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07FF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig20000000000000-sign1-m63-pc3-rc1-repr0",
+      "software": {
+        "flags": 2,
+        "result": "80000020000000000000",
+        "sw": "1002",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "80000020000000000000",
+        "sw": "1002",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN04",
+        "9CA1"
+      ]
+    },
+    {
+      "family": "tiny-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF07001B0000452355115634002000000000000020000180FFFFFFFFFFFFFFFF010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07FF",
+      "top": 3,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 3,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig20000000000000-sign1-m63-pc3-rc1-repr1",
+      "software": {
+        "flags": 0,
+        "result": "80000020000000000000",
+        "sw": "1800",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 0,
+        "input_cc": 1,
+        "result": "80000020000000000000",
+        "sw": "1800",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN04",
+        "9CA2"
+      ]
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF00000002004523551156340020000000000000002000000000000000000080010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig2000000000000000-sign0-m63-pc0-rc0-repr0",
+      "software": {
+        "flags": 18,
+        "result": "00002000000000000000",
+        "sw": "0012",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 0,
+        "result": "00002000000000000000",
+        "sw": "0012",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN04",
+        "9CEF"
+      ]
+    },
+    {
+      "family": "tiny-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF00000900004523551156340020000000000000002001000000000000000080010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00FF",
+      "top": 1,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 1,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig2000000000000000-sign0-m63-pc0-rc0-repr1",
+      "software": {
+        "flags": 16,
+        "result": "00002000000000000000",
+        "sw": "0810",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 16,
+        "input_cc": 1,
+        "result": "00002000000000000000",
+        "sw": "0810",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN04",
+        "9CF0"
+      ]
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF02004002004523551156340020000000000000002000800000000000000080018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig2000000000000000-sign1-m63-pc2-rc0-repr0",
+      "software": {
+        "flags": 18,
+        "result": "80002000000000000000",
+        "sw": "0012",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 8,
+        "result": "80002000000000000000",
+        "sw": "0012",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN05",
+        "9D57"
+      ]
+    },
+    {
+      "family": "tiny-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF02004900004523551156340020000000000000002001800000000000000080018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02FF",
+      "top": 1,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 9,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig2000000000000000-sign1-m63-pc2-rc0-repr1",
+      "software": {
+        "flags": 16,
+        "result": "80002000000000000000",
+        "sw": "0810",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 16,
+        "input_cc": 9,
+        "result": "80002000000000000000",
+        "sw": "0810",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN05",
+        "9D58"
+      ]
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF03000002004523551156340020000000000000004000000000000000000080010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig4000000000000000-sign0-m63-pc3-rc0-repr0",
+      "software": {
+        "flags": 18,
+        "result": "00004000000000000000",
+        "sw": "0012",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 18,
+        "input_cc": 0,
+        "result": "00004000000000000000",
+        "sw": "0012",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN05",
+        "9DBF"
+      ]
+    },
+    {
+      "family": "tiny-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF03000900004523551156340020000000000000004001000000000000000080010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03FF",
+      "top": 1,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 1,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig4000000000000000-sign0-m63-pc3-rc0-repr1",
+      "software": {
+        "flags": 16,
+        "result": "00004000000000000000",
+        "sw": "0810",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 16,
+        "input_cc": 1,
+        "result": "00004000000000000000",
+        "sw": "0810",
+        "tag": 2
+      },
+      "existing_recipe": [
+        "RDN05",
+        "9DC0"
+      ]
+    },
+    {
+      "family": "D-normal-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0C003600204523551156340020FFFFFFFFFFFFFF7F0000FFFFFFFFFFFFFFFFFE7F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CFF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig7FFFFFFFFFFFFFFF-sign0-m63-pc0-rc3-repr0",
+      "software": {
+        "flags": 2,
+        "result": "00017FFFFFFFFFFFFFFF",
+        "sw": "3002",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "00017FFFFFFFFFFFFFFF",
+        "sw": "3002",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN05",
+        "9E75"
+      ]
+    },
+    {
+      "family": "tiny-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0C003F00004523551156340020FFFFFFFFFFFFFF7F0100FFFFFFFFFFFFFFFFFE7F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CFF",
+      "top": 7,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 7,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig7FFFFFFFFFFFFFFF-sign0-m63-pc0-rc3-repr1",
+      "software": {
+        "flags": 0,
+        "result": "00017FFFFFFFFFFFFFFF",
+        "sw": "3800",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 0,
+        "input_cc": 1,
+        "result": "00017FFFFFFFFFFFFFFF",
+        "sw": "3800",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN05",
+        "9E76"
+      ]
+    },
+    {
+      "family": "D-normal-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0E007600204523551156340020FFFFFFFFFFFFFF7F0080FFFFFFFFFFFFFFFFFEFF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EFF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig7FFFFFFFFFFFFFFF-sign1-m63-pc2-rc3-repr0",
+      "software": {
+        "flags": 2,
+        "result": "80017FFFFFFFFFFFFFFF",
+        "sw": "3002",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 8,
+        "result": "80017FFFFFFFFFFFFFFF",
+        "sw": "3002",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN05",
+        "9EDD"
+      ]
+    },
+    {
+      "family": "tiny-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0E007F00004523551156340020FFFFFFFFFFFFFF7F0180FFFFFFFFFFFFFFFFFEFF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EFF",
+      "top": 7,
+      "tags": [
+        0,
+        0
+      ],
+      "prior_cc": 15,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": "FPREM-D-pair-sig7FFFFFFFFFFFFFFF-sign1-m63-pc2-rc3-repr1",
+      "software": {
+        "flags": 0,
+        "result": "80017FFFFFFFFFFFFFFF",
+        "sw": "3800",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 0,
+        "input_cc": 9,
+        "result": "80017FFFFFFFFFFFFFFF",
+        "sw": "3800",
+        "tag": 0
+      },
+      "existing_recipe": [
+        "RDN05",
+        "9EDE"
+      ]
+    }
+  ],
+  "counts": {
+    "D-normal-pre": 8,
+    "D-normal-wrap": 7,
+    "D-normal-gradual": 18,
+    "D-normal-copy": 4,
+    "D-normal-gradual-edge": 44,
+    "D-normal-copy-edge": 4
+  },
+  "rows": [
+    {
+      "family": "D-normal-pre",
+      "opcode_le": "D9F8",
+      "memory_le": "ED10001B800045235511563400207216000000000000000060F1125D9D5E06C2010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "10ED",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 2,
+        "result": "00000000000000001672",
+        "sw": "1902",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-001",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-pre",
+      "opcode_le": "D9F8",
+      "memory_le": "ED02001220004523551156340020F09609750000000000803F3F6B273B2DE0D1010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02ED",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 2,
+        "result": "800000000000750996F0",
+        "sw": "1002",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-002",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-wrap",
+      "opcode_le": "D9F8",
+      "memory_le": "EF14002D00084523551156340020D32324520A16000000007BC9ECFC788690B8010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "14EF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 18,
+        "result": "5FEEB05291211E980000",
+        "sw": "2812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 1,
+        "result": "5FEEB05291211E980000",
+        "sw": "2802",
+        "tag": 0
+      },
+      "id": "FDN-003",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-wrap",
+      "opcode_le": "D9F8",
+      "memory_le": "EF0C006D000845235511563400203E293C00000000000080AB92DD94944A7FD4010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CEF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 18,
+        "result": "DFD7F0A4F80000000000",
+        "sw": "2812",
+        "tag": 0
+      },
+      "earlier_runtime": null,
+      "id": "FDN-004",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-pre",
+      "opcode_le": "D9F8",
+      "memory_le": "FD1E006D0008452355115634002070000000000000000000ECBCD2AC4BE18785018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EFD",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 2,
+        "result": "00000000000000000070",
+        "sw": "6902",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-005",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-pre",
+      "opcode_le": "D9F8",
+      "memory_le": "FD120009080045235511563400209E600F00000000000080CA474E78F6C090B9018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "12FD",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 2,
+        "result": "800000000000000F609E",
+        "sw": "0902",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 1,
+        "result": "800000000000000F609E",
+        "sw": "0902",
+        "tag": 2
+      },
+      "id": "FDN-006",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF06002D0008452355115634002048643E930100000000003B1105F90284F88B018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06FF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "000000000001933E6000",
+        "sw": "2822",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-007",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF1B005220004523551156340020948D165F980F000000006E08E6AB17155DC5018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1BFF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 2,
+        "result": "000000000F985F168D94",
+        "sw": "1002",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-008",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-pre",
+      "opcode_le": "D9F8",
+      "memory_le": "ED1C007F00804523551156340020448D01000000000000007AED5A63BA84F887030012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CED",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 2,
+        "result": "00000000000000018D44",
+        "sw": "7902",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-009",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-pre",
+      "opcode_le": "D9F8",
+      "memory_le": "ED0C00760020452355115634002063050000000000000080F4750DC85CE2D3C7FF3F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CED",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 2,
+        "result": "80000000000000000563",
+        "sw": "7002",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-010",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "EF0F007F00804523551156340020FEA953BB540400000000D3DEEEC582A294EAFF3F12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0FEF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 2,
+        "result": "000100000454BB53A9FE",
+        "sw": "3802",
+        "tag": 0
+      },
+      "earlier_runtime": null,
+      "id": "FDN-011",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "EF1C007F0080452355115634002098D709000000000000809125CEBAC31DECE1030012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CEF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 2,
+        "result": "8001000000000009D798",
+        "sw": "3802",
+        "tag": 0
+      },
+      "earlier_runtime": null,
+      "id": "FDN-012",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-pre",
+      "opcode_le": "D9F8",
+      "memory_le": "FD0E0064000245235511563400208A0000000000000000004ABBD7FF4AACCBDF038012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EFD",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 2,
+        "result": "0000000000000000008A",
+        "sw": "6002",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-013",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-pre",
+      "opcode_le": "D9F8",
+      "memory_le": "FD04002D000845235511563400204693CE00000000000080D1474332BF3366D8FFBF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04FD",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 2,
+        "result": "80000000000000CE9346",
+        "sw": "2902",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 1,
+        "result": "80000000000000CE9346",
+        "sw": "2902",
+        "tag": 2
+      },
+      "id": "FDN-014",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF1F00760020452355115634002031C1000000000000000068A31FDA537F9DC2028012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FFF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 2,
+        "result": "0001000000000000C131",
+        "sw": "3002",
+        "tag": 0
+      },
+      "earlier_runtime": null,
+      "id": "FDN-015",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-copy",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0F007F008045235511563400209B24261188EC0000008013D75B503C41FCB3FFBF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0FFF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 2,
+        "result": "80010000EC881126249B",
+        "sw": "3802",
+        "tag": 0
+      },
+      "earlier_runtime": null,
+      "id": "FDN-016",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF18005B80004523551156340020A35B41A2E208000000803E60267BACB5DBC5018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "18FF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "80000000080000000000",
+        "sw": "1822",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-017",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0A0040020045235511563400205A9FE73C0000000000005716D719B6C901B7018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0AFF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "0000000000003CE7A000",
+        "sw": "0022",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-018",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0C007F00804523551156340020C317069854F15F0000009E2748043C4A39A5018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CFF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "0000005FF10000000000",
+        "sw": "3832",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-019",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0E006D000845235511563400209DD34E6637943401000077C9663D2333FCCF018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EFF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "000001349437664ED000",
+        "sw": "2832",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 50,
+        "input_cc": 9,
+        "result": "000001349437664ED000",
+        "sw": "2832",
+        "tag": 2
+      },
+      "id": "FDN-020",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0F007F008045235511563400207F888000000000000080A6A54B7947BA639E018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0FFF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 18,
+        "result": "8000000000000080887F",
+        "sw": "3812",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-021",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF1200000200452355115634002023BF380E02EA5B0000802BEC22619AB417C8018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "12FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "8000005BEA020E38C000",
+        "sw": "0032",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-022",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF030000020045235511563400205D886AD6320000000000E11C68D30642C788018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 18,
+        "result": "000000000032D66A885D",
+        "sw": "0012",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-023",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF10001220004523551156340020575A9824C2440B000000912F4C7B79DF9E88018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "10FF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "0000000B450000000000",
+        "sw": "1032",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-024",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF17002D00084523551156340020BAA10100000000000000A7057568EEFA74DC018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "17FF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 2,
+        "result": "0000000000000001A1BA",
+        "sw": "2802",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-025",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF04002D000845235511563400200300000000000000008099AFD94D767442AC018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04FF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "80000000010000000000",
+        "sw": "2822",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-026",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0C006D00084523551156340020ECABDE01000000000000706DFDFAB87028F4018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CFF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000000",
+        "sw": "2832",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-027",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF10001B800045235511563400209E9F0500000000000000D425B1E7784ABA9C018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "10FF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000000",
+        "sw": "1832",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-028",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF04003F008045235511563400203D42FD6C000000000000680CD97EEDADC0DD018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04FF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "00000000000000000000",
+        "sw": "3822",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-029",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF08005220004523551156340020D035A816000000000080A43CDDC339E8E8EA018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08FF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "80000000000000000000",
+        "sw": "1022",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-030",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF1E006D00084523551156340020BC0100000000000000002E28BE14BFAB3791018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EFF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000000",
+        "sw": "2832",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-031",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual",
+      "opcode_le": "D9F8",
+      "memory_le": "FF020000020045235511563400203500000000000000000009EC09292207B0CD018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000000",
+        "sw": "0032",
+        "tag": 1
+      },
+      "earlier_runtime": {
+        "flags": 50,
+        "input_cc": 0,
+        "result": "00000000000000000000",
+        "sw": "0032",
+        "tag": 1
+      },
+      "id": "FDN-032",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF00004402004523551156340020FFFFFFFF7F0000000080338AA32FBE9C14BB010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00DF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000000",
+        "sw": "0032",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-033",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-copy-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF000048080045235511563400200100000080000000000041ACBA5D42B86BBD020012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00DF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 2,
+        "result": "00010000008000000001",
+        "sw": "0802",
+        "tag": 0
+      },
+      "earlier_runtime": null,
+      "id": "FDN-034",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF00001420004523551156340020010000000000000000808FCD810FB5A366B1018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00FF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000000",
+        "sw": "1032",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-035",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-copy-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0C007B00804523551156340020FFFFFFFF7FFFFF7F0000A003EE4D67E7ED9D028012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CFF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 2,
+        "result": "00017FFFFF7FFFFFFFFF",
+        "sw": "3802",
+        "tag": 0
+      },
+      "earlier_runtime": null,
+      "id": "FDN-036",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF04006100024523551156340020FFFFFFFF7F0000000000FF23928F2FF461DC010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04DF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "00000000000000000000",
+        "sw": "2022",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-037",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0400310020452355115634002001000000000000000000C5F40D868DCF06C6018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04FF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "00000000000000000000",
+        "sw": "3022",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-038",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF08004602004523551156340020000000008001000000800AF901F1B0CB40C0010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08DF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "80000000010000000000",
+        "sw": "0022",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-039",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF08001620004523551156340020FFFFFFFFFFFFFF7F00805526B3E063D5FBE6018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08FF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "80007FFFFF0000000000",
+        "sw": "1022",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-040",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF0C00270002452355115634002001000000000000000080CC7182A4F8697B9D010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CDF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000000",
+        "sw": "2032",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-041",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0C003300204523551156340020010000000000000000007317BE9BCFAF0CEF018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CFF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000000",
+        "sw": "3032",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-042",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-copy-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF0A000E0800452355115634002001000000000000000080AF105F6D3A61DB89020012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0ADF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 2,
+        "result": "80010000000000000001",
+        "sw": "0802",
+        "tag": 0
+      },
+      "earlier_runtime": null,
+      "id": "FDN-043",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-copy-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0E007F00804523551156340020000C0000000000000080FB429B0DD6F071C9028012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EFF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 2,
+        "result": "80010000000000000C00",
+        "sw": "3802",
+        "tag": 0
+      },
+      "earlier_runtime": null,
+      "id": "FDN-044",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF04006100024523551156340020FFFFFFFF7FFFFF7F00008DD9CF4AB43D6FDA010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04DF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "00007FFFFF0000000000",
+        "sw": "2022",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-045",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0400350020452355115634002001000000800100000080B37DE96978907184018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04FF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "80000000020000000000",
+        "sw": "3022",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-046",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF0800460200452355115634002001000000800000000080128632BC5FC3FAD5010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08DF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "80000000000000000000",
+        "sw": "0022",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-047",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0800162000452355115634002001000000000000000080CB21FAE68309C6CB018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08FF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "80000000000000000000",
+        "sw": "1022",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-048",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF00004002004523551156340020000000008001000000007961BCD2755E1ED7010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00DF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "00000000020000000000",
+        "sw": "0032",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-049",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF00001020004523551156340020FFFFFFFF7F01000000006B622B56F90C5CFB018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00FF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "00000000010000000000",
+        "sw": "1032",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-050",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF0C002300024523551156340020FFFFFFFF7F01000000000C55D48E740659DF010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CDF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "00000000010000000000",
+        "sw": "2032",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 50,
+        "input_cc": 1,
+        "result": "00000000010000000000",
+        "sw": "2032",
+        "tag": 2
+      },
+      "id": "FDN-051",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0C00370020452355115634002001000000800100000080F1BAF1CB6ACD7681018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CFF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "80000000010000000000",
+        "sw": "3032",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-052",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF08000202004523551156340020FFFFFFFFFFFFFF7F00007E2E490BF28D2EF0010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08DF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "00008000000000000000",
+        "sw": "0022",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-053",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF08005220004523551156340020FFFFFFFF7FFFFF7F000013FECAD39A28BDEA018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08FF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "00008000000000000000",
+        "sw": "1022",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-054",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF040025000245235511563400200000000080FFFF7F0080F08755B19C3A5ED1010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04DF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "80008000000000000000",
+        "sw": "2022",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 34,
+        "input_cc": 1,
+        "result": "80008000000000000000",
+        "sw": "2022",
+        "tag": 2
+      },
+      "id": "FDN-055",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF04003500204523551156340020FFFFFFFFFFFFFF7F00800F77E096F17189AF018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04FF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "80008000000000000000",
+        "sw": "3022",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-056",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF000040020045235511563400200100000080FFFF7F0000F9A9E6DD1982C09F010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00DF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "00008000000000000000",
+        "sw": "0032",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-057",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF000014200045235511563400200000000080FFFF7F0080195B026C47DCC0C2018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00FF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "80008000000000000000",
+        "sw": "1032",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-058",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF02004402004523551156340020FF030000000000000080FBFE29C20632D6F3010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02DF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000000",
+        "sw": "0032",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-059",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF020010200045235511563400200004000000000000000018CB28DED1E1F39E018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02FF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000000",
+        "sw": "1032",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-060",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF06006100024523551156340020FF0300000000000000006F6DE68A0111A1CB010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06DF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "00000000000000000000",
+        "sw": "2022",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-061",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0600310020452355115634002001000000000000000000DA8D9CB1FD5316B4018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06FF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "00000000000000000000",
+        "sw": "3022",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-062",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF0A0042020045235511563400200104000000000000000027E8A62E2CD706AB010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0ADF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "00000000000000000800",
+        "sw": "0022",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-063",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0A001620004523551156340020010C0000000000000080FB1E5736DABD4FD1018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0AFF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "80000000000000000800",
+        "sw": "1022",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-064",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF0E00270002452355115634002000040000000000000080556529CDB0C66BB9010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EDF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000000",
+        "sw": "2032",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-065",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0E00770020452355115634002001040000000000000080905E1AC6F2AF31E8018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EFF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000000",
+        "sw": "3032",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-066",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF06006500024523551156340020000C000000000000008073F77D498212CAE3010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06DF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "80000000000000001000",
+        "sw": "2022",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-067",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF06003100204523551156340020FF0B0000000000000000EA5C1EC6C94C86BC018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06FF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "00000000000000000800",
+        "sw": "3022",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-068",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF0A000602004523551156340020000400000000000000805180B65A68DC45C7010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0ADF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "80000000000000000000",
+        "sw": "0022",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-069",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0A00562000452355115634002001040000000000000080B18ECC1A9300308D018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0AFF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "80000000000000000000",
+        "sw": "1022",
+        "tag": 1
+      },
+      "earlier_runtime": null,
+      "id": "FDN-070",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF02000002004523551156340020FF0B0000000000000000D7D8C2B1C02742C2010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02DF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000800",
+        "sw": "0032",
+        "tag": 2
+      },
+      "earlier_runtime": {
+        "flags": 50,
+        "input_cc": 0,
+        "result": "00000000000000000800",
+        "sw": "0032",
+        "tag": 2
+      },
+      "id": "FDN-071",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF02001420004523551156340020FF0B000000000000008054E84B0A50419698018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02FF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000800",
+        "sw": "1032",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-072",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF0E006300024523551156340020000C0000000000000000AD154B0B6444FCF3010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EDF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000800",
+        "sw": "2032",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-073",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0E00370020452355115634002000FCFFFFFFFFFF7F00809A3F81C78F2B22AF018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EFF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "80007FFFFFFFFFFFF800",
+        "sw": "3032",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-074",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF0A00420200452355115634002001FCFFFFFFFFFF7F00004A052E8418CDD0A7010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0ADF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "00008000000000000000",
+        "sw": "0022",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-075",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0A005220004523551156340020FFFBFFFFFFFFFF7F00005A0D17FE04730686018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0AFF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "00008000000000000000",
+        "sw": "1022",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-076",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF0600250002452355115634002000FCFFFFFFFFFF7F00800BAA276A884F9EAB010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06DF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "80008000000000000000",
+        "sw": "2022",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-077",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF06007500204523551156340020FFFBFFFFFFFFFF7F00804EBCCE5B4225088D018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06FF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 34,
+        "result": "80008000000000000000",
+        "sw": "3022",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-078",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "DF0200400200452355115634002001FCFFFFFFFFFF7F0000E62234347F6795FD010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02DF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "00008000000000000000",
+        "sw": "0032",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-079",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-gradual-edge",
+      "opcode_le": "D9F8",
+      "memory_le": "FF0200542000452355115634002001FCFFFFFFFFFF7F00803CC62861E8C3FDE9018012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02FF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 50,
+        "result": "80008000000000000000",
+        "sw": "1032",
+        "tag": 2
+      },
+      "earlier_runtime": null,
+      "id": "FDN-080",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-wrap",
+      "opcode_le": "D9F8",
+      "memory_le": "EF060024000245235511563400201A58E412B5E2D03100002F4E2A051FC9B3B9010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06EF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 18,
+        "result": "5FFFC7438AD44B916068",
+        "sw": "2012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "5FFFC7438AD44B916068",
+        "sw": "2002",
+        "tag": 0
+      },
+      "id": "FDN-081",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-wrap",
+      "opcode_le": "D9F8",
+      "memory_le": "EF04002400024523551156340020F73AD75900000000008018E9F3B5E14B68CC010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04EF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 18,
+        "result": "DFE0B3AE75EE00000000",
+        "sw": "2012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "DFE0B3AE75EE00000000",
+        "sw": "2002",
+        "tag": 0
+      },
+      "id": "FDN-082",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-wrap",
+      "opcode_le": "D9F8",
+      "memory_le": "EF07003600204523551156340020C3A6A20F000000000000AAA718E8A09E8EC0010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07EF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 18,
+        "result": "5FDDFA2A6C3000000000",
+        "sw": "3012",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 0,
+        "result": "5FDDFA2A6C3000000000",
+        "sw": "3002",
+        "tag": 0
+      },
+      "id": "FDN-083",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-wrap",
+      "opcode_le": "D9F8",
+      "memory_le": "EF17002D000845235511563400201E3D0000000000000080BC37FEE586477689010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "17EF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 18,
+        "result": "DFCFF478000000000000",
+        "sw": "2812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 1,
+        "result": "DFCFF478000000000000",
+        "sw": "2802",
+        "tag": 0
+      },
+      "id": "FDN-084",
+      "native_result": null
+    },
+    {
+      "family": "D-normal-wrap",
+      "opcode_le": "D9F8",
+      "memory_le": "EF16003F00804523551156340020E505000000000000000089C65E2AB5ABE59E010012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "16EF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "historic_case": null,
+      "software": {
+        "flags": 18,
+        "result": "5FCCBCA0000000000000",
+        "sw": "3812",
+        "tag": 0
+      },
+      "earlier_runtime": {
+        "flags": 2,
+        "input_cc": 1,
+        "result": "5FCCBCA0000000000000",
+        "sw": "3802",
+        "tag": 0
+      },
+      "id": "FDN-085",
+      "native_result": null
+    }
+  ],
+  "sequence": "Use quiet FRSTOR/FNSAVE control and trap capture from the finite-denormal plan. Compare full word, tag, raw CC and D/U/P across modulus exponents 1 and 2. Include masked U with P unmasked, and wrapped-U differences between runtimes."
+}

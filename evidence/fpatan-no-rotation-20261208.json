@@ -1,0 +1,7471 @@
+{
+  "schema": "palim8087-fpatan-no-rotation-20261208-v1",
+  "date": "2026-12-08",
+  "base": "d86d19fb82b98828418ac0965255c84a1aef541b",
+  "branch": "research/fpatan-pc64-general-20261206",
+  "passed": true,
+  "profile": "EXPERIMENTAL_FPATAN_NO_ROTATION",
+  "default_enabled": false,
+  "domain": {
+    "PC24_raw_gap": "15 B<A and 16..23",
+    "PC53_raw_gap": "15 B<A and 16..63",
+    "equal_precisions": [
+      24,
+      53,
+      64
+    ],
+    "normal_positive_only": true,
+    "excluded": [
+      "FPATAN U PC24/53",
+      "other special formats and signs"
+    ]
+  },
+  "rtl": {
+    "tests": [
+      {
+        "name": "unit-direct",
+        "cases": 18711,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 3429155,
+        "log_sha256": "4ce901a0ad1bb7737aaedfd0709eca6b6f0526ac88f84eb33726d116654ff463"
+      },
+      {
+        "name": "seq-primary",
+        "cases": 4726,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1868336,
+        "log_sha256": "8475ff4bf35ee02fc3c7461cc6efd8178131d770fcdb2e6575901447a7225f05"
+      },
+      {
+        "name": "seq-primary-c1-off",
+        "cases": 4726,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1868336,
+        "log_sha256": "8475ff4bf35ee02fc3c7461cc6efd8178131d770fcdb2e6575901447a7225f05"
+      },
+      {
+        "name": "seq-replace-fixed",
+        "cases": 13985,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 7661763,
+        "log_sha256": "b423eb135ea3258cda388ed1484d704a3ad8fd9dd337d36be1d85e2097a1f872"
+      },
+      {
+        "name": "seq-combined-fixed",
+        "cases": 13985,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 7661763,
+        "log_sha256": "b423eb135ea3258cda388ed1484d704a3ad8fd9dd337d36be1d85e2097a1f872"
+      },
+      {
+        "name": "unit-previous",
+        "cases": 30107,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 8815028,
+        "log_sha256": "b74f69808028b77cf56cee368446b29028f0104f6252291f84ff4a7ac63e2c74"
+      },
+      {
+        "name": "unit-common",
+        "cases": 18350,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 3249820,
+        "log_sha256": "21cd9e196b405dacdc0e4476457566bcdb7695d2f989b62f2cfffcb1ae203325"
+      },
+      {
+        "name": "seq-previous-reduced",
+        "cases": 6800,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 4009536,
+        "log_sha256": "cdfbc9977a6d5ea14f6ac2f9a2eeffe346e589a0b7f3c638136a16934261edbb"
+      },
+      {
+        "name": "seq-previous-pc64",
+        "cases": 9074,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 7910106,
+        "log_sha256": "28a16908c54e241cf8e08b3cea7f8e559a822553e92a1612a29e998ea4f9cc91"
+      },
+      {
+        "name": "seq-common",
+        "cases": 9402,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 6356182,
+        "log_sha256": "3f726e80adf436d0e8f1570bda4771a6c688cd2cf0a4c73e5a9ce1a0fdf3da15"
+      },
+      {
+        "name": "seq-mixed",
+        "cases": 2048,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1230396,
+        "log_sha256": "a7c88c7faa281abc798887eec1bb503c9d5db70831ba6ccb92aaa03c1c00186a"
+      },
+      {
+        "name": "borrow-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "341de2dae979c2c23c278a57ed4b0dadc6e956c7458eaf943117171fd93db162"
+      },
+      {
+        "name": "clear-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "b978b384f445d723c2224dedc0a675b20bdf428cd7f2ab83bbc7888ca213b783"
+      },
+      {
+        "name": "equal-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "43ec31de7c9e4404f2ca3dbad14b345f1b7d6c692d2614ae64a619523ecde066"
+      },
+      {
+        "name": "integer-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "e7e2d2d8f08a2fcb4ec64f8b870dddbf32c7e214b2b4bf605b7aad5fcb568320"
+      },
+      {
+        "name": "renorm-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "3774d386fc3493c6cf9be10bfbffc056c05e3455bb2885cfb39cd6c95943928c"
+      },
+      {
+        "name": "shift-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "6dce43ded36bbd336dc130215dacdd64f43640a3cb0f76f298aae3566cec903f"
+      },
+      {
+        "name": "skip-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "f7c93f5b1cc94d717920385e646cf183b3201432a33315eec77fd8f94da41aa9"
+      },
+      {
+        "name": "pc24-disabled",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "49fa71faffc3acea4d8589bb8f8ba133d3348eae7ab5e2205d3c82648775a0f1"
+      },
+      {
+        "name": "equal-disabled",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "35635b6694f6cd9a33be6f22f22771d7fce4ee98404c19eca75d5774191fb122"
+      },
+      {
+        "name": "pc53-disabled",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "log_sha256": "4660219fd737fb9ead8b4d22e386452028bbc01eff810f7541298c6dd211be14"
+      }
+    ],
+    "unit_cases": 18711,
+    "primary_sequences": 4726,
+    "replaced_table_sequences": 13985,
+    "latency_enabled_service_edges": {
+      "PC24": 68,
+      "PC53_d15_30": 180,
+      "PC53_d31_63": 68,
+      "equal": 1
+    },
+    "cancellations": {
+      "pc24": {
+        "phases": 3,
+        "checks": 1811
+      },
+      "pc53-long": {
+        "phases": 10,
+        "checks": 10083
+      },
+      "pc53-short": {
+        "phases": 3,
+        "checks": 1811
+      },
+      "equal": {
+        "phases": 1,
+        "checks": 415
+      }
+    },
+    "negative_controls": 10,
+    "adapted_previous_negative_controls": [
+      {
+        "name": "pc64-square",
+        "fixture_sha256": "7f95592ffbbc313f4786c98336144c613830b117419e23ba5d0fd878ccff1aab",
+        "mutation": [
+          [
+            "raw_shift ? {q67[66:1],1'b0} : q67;",
+            "(raw_shift || (rotation && state==MUL_COARSE)) ? {q67[66:1],1'b0} : q67;"
+          ]
+        ],
+        "log_sha256": "5caec04c45cf03e399b475ba770c8eea41057662ca8bafd0d96ebf4d979e29c5",
+        "exit": 1
+      },
+      {
+        "name": "pc64-product",
+        "fixture_sha256": "8514eeab2608f58b789adba8e42e8da0eccacd080bf21656f8ef6f71e1a423c7",
+        "mutation": [
+          [
+            "k1<=quotient+{37'd0,(rotation && !reduced_pc53 && q67[0]) ?\n                        remainder>{32'd0,denominator[34:0]} : remainder!=0};",
+            "k1<=quotient+{37'd0,remainder!=0};"
+          ]
+        ],
+        "log_sha256": "49663c1e45e9779e3c3f5f9e7809bf9d4af5c74bf48f5ea74c38706bf4065574",
+        "exit": 1
+      },
+      {
+        "name": "pc53-high",
+        "fixture_sha256": "948162a4d7d5fc2b7d4105a87e17448b5e7165556f1fb0f90f44785071fedc34",
+        "mutation": [
+          [
+            "{71'd0,rotation_q_next[66:36]}",
+            "{70'd0,rotation_q_next[66:35]}"
+          ],
+          [
+            "product[101:56]",
+            "{1'b0,product[101:57]}"
+          ]
+        ],
+        "log_sha256": "262c1407a79e3b9549572308dee2714770fe5efe1a0e0b564af7a6f010fca6dd",
+        "exit": 1
+      },
+      {
+        "name": "pc53-low",
+        "fixture_sha256": "c5a4744c8ee2265abfd136bff358b68ad3b13da807b4577a6ed385df394e16d2",
+        "mutation": [
+          [
+            "reduced_pc53 ? {11'd0,q67[66:11]}",
+            "reduced_pc53 ? (state==MUL_COARSE ? {12'd0,q67[66:12]} : {11'd0,q67[66:11]})"
+          ],
+          [
+            "product[101:56]",
+            "product[100:55]"
+          ]
+        ],
+        "log_sha256": "525eafd83bd30dcd46e661da0557fa837a5f191e3b05f1de2b44ec8ee18c1f96",
+        "exit": 1
+      }
+    ],
+    "skip_numeric_negative": {
+      "passed": true,
+      "expected_failure": true,
+      "mutation": "skip PC53 correction also at d30",
+      "changed_fixture_latency_from": 180,
+      "to": 68,
+      "source_sha256": "80e289209a5c559bddd446db9276d94cec5d4996bbd44b6d6e208036a57a92e1",
+      "fixture_sha256": "bf476df5bfed969b24e0d75db77e603ed033bda9f76d0d63ae4c7a4904b7601f",
+      "log_sha256": "6029b186e60f9562b321663c157c832c3f6e406878296ec165652e86fbd7c56a"
+    }
+  },
+  "regressions": {
+    "historical": 38510,
+    "historical_checks": 1765557,
+    "new_historical_admissions": [
+      {
+        "index": 10646,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "03FF"
+      },
+      {
+        "index": 10647,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "03FF"
+      },
+      {
+        "index": 10648,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "03FF"
+      },
+      {
+        "index": 10649,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "03FF"
+      },
+      {
+        "index": 10650,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "03FF"
+      },
+      {
+        "index": 10651,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "03FF"
+      },
+      {
+        "index": 10652,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "03FF"
+      },
+      {
+        "index": 10653,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "03FF"
+      },
+      {
+        "index": 10654,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "07FF"
+      },
+      {
+        "index": 10655,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "07FF"
+      },
+      {
+        "index": 10656,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "07FF"
+      },
+      {
+        "index": 10657,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "07FF"
+      },
+      {
+        "index": 10658,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "07FF"
+      },
+      {
+        "index": 10659,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "07FF"
+      },
+      {
+        "index": 10660,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "07FF"
+      },
+      {
+        "index": 10661,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "07FF"
+      },
+      {
+        "index": 10662,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "0BFF"
+      },
+      {
+        "index": 10663,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "0BFF"
+      },
+      {
+        "index": 10664,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "0BFF"
+      },
+      {
+        "index": 10665,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "0BFF"
+      },
+      {
+        "index": 10666,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "0BFF"
+      },
+      {
+        "index": 10667,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "0BFF"
+      },
+      {
+        "index": 10668,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "0BFF"
+      },
+      {
+        "index": 10669,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "0BFF"
+      },
+      {
+        "index": 10670,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "0FFF"
+      },
+      {
+        "index": 10671,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "0FFF"
+      },
+      {
+        "index": 10672,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "0FFF"
+      },
+      {
+        "index": 10673,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "0FFF"
+      },
+      {
+        "index": 10674,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "0FFF"
+      },
+      {
+        "index": 10675,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "0FFF"
+      },
+      {
+        "index": 10676,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "0FFF"
+      },
+      {
+        "index": 10677,
+        "kind": "pc64-gap33",
+        "word": "3FDECF806E7AF213C211",
+        "cw": "0FFF"
+      },
+      {
+        "index": 10678,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "03FF"
+      },
+      {
+        "index": 10679,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "03FF"
+      },
+      {
+        "index": 10680,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "03FF"
+      },
+      {
+        "index": 10681,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "03FF"
+      },
+      {
+        "index": 10682,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "03FF"
+      },
+      {
+        "index": 10683,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "03FF"
+      },
+      {
+        "index": 10684,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "03FF"
+      },
+      {
+        "index": 10685,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "03FF"
+      },
+      {
+        "index": 10686,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "07FF"
+      },
+      {
+        "index": 10687,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "07FF"
+      },
+      {
+        "index": 10688,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "07FF"
+      },
+      {
+        "index": 10689,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "07FF"
+      },
+      {
+        "index": 10690,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "07FF"
+      },
+      {
+        "index": 10691,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "07FF"
+      },
+      {
+        "index": 10692,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "07FF"
+      },
+      {
+        "index": 10693,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "07FF"
+      },
+      {
+        "index": 10694,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "0BFF"
+      },
+      {
+        "index": 10695,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "0BFF"
+      },
+      {
+        "index": 10696,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "0BFF"
+      },
+      {
+        "index": 10697,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "0BFF"
+      },
+      {
+        "index": 10698,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "0BFF"
+      },
+      {
+        "index": 10699,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "0BFF"
+      },
+      {
+        "index": 10700,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "0BFF"
+      },
+      {
+        "index": 10701,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "0BFF"
+      },
+      {
+        "index": 10702,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "0FFF"
+      },
+      {
+        "index": 10703,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "0FFF"
+      },
+      {
+        "index": 10704,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "0FFF"
+      },
+      {
+        "index": 10705,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "0FFF"
+      },
+      {
+        "index": 10706,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "0FFF"
+      },
+      {
+        "index": 10707,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "0FFF"
+      },
+      {
+        "index": 10708,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "0FFF"
+      },
+      {
+        "index": 10709,
+        "kind": "pc64-gap33",
+        "word": "3FDEC8183C8424DF34B4",
+        "cw": "0FFF"
+      },
+      {
+        "index": 21375,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 21376,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 21377,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "08FF"
+      },
+      {
+        "index": 21378,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 21383,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 21384,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 21385,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "087F"
+      },
+      {
+        "index": 21386,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 21391,
+        "kind": "middle",
+        "word": "3FBFFFFFFFC000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 21392,
+        "kind": "middle",
+        "word": "3FBFFFFFFFC000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 21393,
+        "kind": "middle",
+        "word": "3FBFFFFFFFC000000000",
+        "cw": "08FF"
+      },
+      {
+        "index": 21394,
+        "kind": "middle",
+        "word": "3FBFFFFFFFC000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 21399,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 21400,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 21401,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "087F"
+      },
+      {
+        "index": 21402,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 21407,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 21408,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 21409,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "08FF"
+      },
+      {
+        "index": 21410,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 21415,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 21416,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 21417,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "087F"
+      },
+      {
+        "index": 21418,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 21423,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 21424,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 21425,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "08FF"
+      },
+      {
+        "index": 21426,
+        "kind": "middle",
+        "word": "3FC08000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 21431,
+        "kind": "middle",
+        "word": "3FC08000026000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 21432,
+        "kind": "middle",
+        "word": "3FC08000026000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 21433,
+        "kind": "middle",
+        "word": "3FC08000026000000000",
+        "cw": "087F"
+      },
+      {
+        "index": 21434,
+        "kind": "middle",
+        "word": "3FC08000026000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 21439,
+        "kind": "middle",
+        "word": "3FC08000028000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 21440,
+        "kind": "middle",
+        "word": "3FC08000028000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 21441,
+        "kind": "middle",
+        "word": "3FC08000028000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 21446,
+        "kind": "middle",
+        "word": "3FC08000028000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 21447,
+        "kind": "middle",
+        "word": "3FC08000028000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 21448,
+        "kind": "middle",
+        "word": "3FC08000028000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 21457,
+        "kind": "middle",
+        "word": "3FC0800004E000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 21458,
+        "kind": "middle",
+        "word": "3FC0800004E000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 21459,
+        "kind": "middle",
+        "word": "3FC0800004E000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 21464,
+        "kind": "middle",
+        "word": "3FC08000050000000000",
+        "cw": "08FF"
+      },
+      {
+        "index": 21473,
+        "kind": "middle",
+        "word": "3FC09FFFFFE000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 21474,
+        "kind": "middle",
+        "word": "3FC09FFFFFE000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 21475,
+        "kind": "middle",
+        "word": "3FC09FFFFFE000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 21480,
+        "kind": "middle",
+        "word": "3FC0A000000000000000",
+        "cw": "087F"
+      },
+      {
+        "index": 21545,
+        "kind": "middle",
+        "word": "3FC0A000000000000000",
+        "cw": "087F"
+      },
+      {
+        "index": 21562,
+        "kind": "middle",
+        "word": "3FC08000050000000000",
+        "cw": "087F"
+      },
+      {
+        "index": 22091,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 22092,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 22093,
+        "kind": "short",
+        "word": "3FBF8000000000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 22094,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 22095,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "02DF"
+      },
+      {
+        "index": 22096,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "06DF"
+      },
+      {
+        "index": 22097,
+        "kind": "short",
+        "word": "3FBF8000000000000001",
+        "cw": "0ADF"
+      },
+      {
+        "index": 22098,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "0EDF"
+      },
+      {
+        "index": 22099,
+        "kind": "short",
+        "word": "3FBEFFFFFFC000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 22100,
+        "kind": "short",
+        "word": "3FBEFFFFFFC000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 22101,
+        "kind": "short",
+        "word": "3FBEFFFFFFC000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 22102,
+        "kind": "short",
+        "word": "3FBEFFFFFFC000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 22103,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "025F"
+      },
+      {
+        "index": 22104,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "065F"
+      },
+      {
+        "index": 22105,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE01",
+        "cw": "0A5F"
+      },
+      {
+        "index": 22106,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "0E5F"
+      },
+      {
+        "index": 22115,
+        "kind": "short",
+        "word": "3FBFC331A76000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 22116,
+        "kind": "short",
+        "word": "3FBFC331A76000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 22117,
+        "kind": "short",
+        "word": "3FBFC331A76000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 22118,
+        "kind": "short",
+        "word": "3FBFC331A76000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 22119,
+        "kind": "short",
+        "word": "3FBFC331A7606D48BE00",
+        "cw": "025F"
+      },
+      {
+        "index": 22120,
+        "kind": "short",
+        "word": "3FBFC331A7606D48BE00",
+        "cw": "065F"
+      },
+      {
+        "index": 22121,
+        "kind": "short",
+        "word": "3FBFC331A7606D48BE01",
+        "cw": "0A5F"
+      },
+      {
+        "index": 22122,
+        "kind": "short",
+        "word": "3FBFC331A7606D48BE00",
+        "cw": "0E5F"
+      },
+      {
+        "index": 22123,
+        "kind": "short",
+        "word": "3FBFCD15AB6000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 22124,
+        "kind": "short",
+        "word": "3FBFCD15AB6000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 22125,
+        "kind": "short",
+        "word": "3FBFCD15AB6000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 22126,
+        "kind": "short",
+        "word": "3FBFCD15AB6000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 22127,
+        "kind": "short",
+        "word": "3FBFCD15AB6E7F5B4200",
+        "cw": "02DF"
+      },
+      {
+        "index": 22128,
+        "kind": "short",
+        "word": "3FBFCD15AB6E7F5B4200",
+        "cw": "06DF"
+      },
+      {
+        "index": 22129,
+        "kind": "short",
+        "word": "3FBFCD15AB6E7F5B4201",
+        "cw": "0ADF"
+      },
+      {
+        "index": 22130,
+        "kind": "short",
+        "word": "3FBFCD15AB6E7F5B4200",
+        "cw": "0EDF"
+      },
+      {
+        "index": 22131,
+        "kind": "short",
+        "word": "3FBFAFCBD72000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 22132,
+        "kind": "short",
+        "word": "3FBFAFCBD72000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 22133,
+        "kind": "short",
+        "word": "3FBFAFCBD72000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 22134,
+        "kind": "short",
+        "word": "3FBFAFCBD72000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 22135,
+        "kind": "short",
+        "word": "3FBFAFCBD73CBDF08F00",
+        "cw": "025F"
+      },
+      {
+        "index": 22136,
+        "kind": "short",
+        "word": "3FBFAFCBD73CBDF08F00",
+        "cw": "065F"
+      },
+      {
+        "index": 22137,
+        "kind": "short",
+        "word": "3FBFAFCBD73CBDF08F01",
+        "cw": "0A5F"
+      },
+      {
+        "index": 22138,
+        "kind": "short",
+        "word": "3FBFAFCBD73CBDF08F00",
+        "cw": "0E5F"
+      },
+      {
+        "index": 22139,
+        "kind": "short",
+        "word": "3FBF800004E000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 22140,
+        "kind": "short",
+        "word": "3FBF800004E000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 22141,
+        "kind": "short",
+        "word": "3FBF800004E000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 22142,
+        "kind": "short",
+        "word": "3FBF800004E000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 22143,
+        "kind": "short",
+        "word": "3FBF800004FFFFFFFF00",
+        "cw": "02DF"
+      },
+      {
+        "index": 22144,
+        "kind": "short",
+        "word": "3FBF800004FFFFFFFF00",
+        "cw": "06DF"
+      },
+      {
+        "index": 22145,
+        "kind": "short",
+        "word": "3FBF800004FFFFFFFF01",
+        "cw": "0ADF"
+      },
+      {
+        "index": 22146,
+        "kind": "short",
+        "word": "3FBF800004FFFFFFFF00",
+        "cw": "0EDF"
+      },
+      {
+        "index": 22155,
+        "kind": "short",
+        "word": "3FBF8000050000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 22156,
+        "kind": "short",
+        "word": "3FBF8000050000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 22157,
+        "kind": "short",
+        "word": "3FBF8000050000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 22158,
+        "kind": "short",
+        "word": "3FBF8000050000000000",
+        "cw": "02DF"
+      },
+      {
+        "index": 22159,
+        "kind": "short",
+        "word": "3FBF8000050000000000",
+        "cw": "06DF"
+      },
+      {
+        "index": 22160,
+        "kind": "short",
+        "word": "3FBF8000050000000000",
+        "cw": "0EDF"
+      },
+      {
+        "index": 22161,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 22162,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 22163,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 22164,
+        "kind": "short",
+        "word": "3FBF8000000000000100",
+        "cw": "025F"
+      },
+      {
+        "index": 22165,
+        "kind": "short",
+        "word": "3FBF8000000000000100",
+        "cw": "065F"
+      },
+      {
+        "index": 22166,
+        "kind": "short",
+        "word": "3FBF8000000000000100",
+        "cw": "0E5F"
+      },
+      {
+        "index": 22167,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 22168,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 22169,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 22170,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 22171,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 22172,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 22173,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 22174,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 22175,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 22180,
+        "kind": "short",
+        "word": "3FBF8000000000000800",
+        "cw": "02DF"
+      },
+      {
+        "index": 22181,
+        "kind": "short",
+        "word": "3FBF8000000000000800",
+        "cw": "06DF"
+      },
+      {
+        "index": 22182,
+        "kind": "short",
+        "word": "3FBF8000000000000800",
+        "cw": "0EDF"
+      },
+      {
+        "index": 22183,
+        "kind": "short",
+        "word": "3FBF800004E000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 22184,
+        "kind": "short",
+        "word": "3FBF800004E000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 22185,
+        "kind": "short",
+        "word": "3FBF800004E000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 22194,
+        "kind": "short",
+        "word": "3FBF8000050000000000",
+        "cw": "025F"
+      },
+      {
+        "index": 22195,
+        "kind": "short",
+        "word": "3FBF8000050000000000",
+        "cw": "065F"
+      },
+      {
+        "index": 22196,
+        "kind": "short",
+        "word": "3FBF8000050000000000",
+        "cw": "0E5F"
+      },
+      {
+        "index": 22201,
+        "kind": "short",
+        "word": "3FBF8000028000000000",
+        "cw": "02DF"
+      },
+      {
+        "index": 22202,
+        "kind": "short",
+        "word": "3FBF8000028000000000",
+        "cw": "06DF"
+      },
+      {
+        "index": 22203,
+        "kind": "short",
+        "word": "3FBF8000028000000000",
+        "cw": "0EDF"
+      },
+      {
+        "index": 22208,
+        "kind": "short",
+        "word": "3FBF8000000000000800",
+        "cw": "025F"
+      },
+      {
+        "index": 22209,
+        "kind": "short",
+        "word": "3FBF8000000000000800",
+        "cw": "065F"
+      },
+      {
+        "index": 22210,
+        "kind": "short",
+        "word": "3FBF8000000000000800",
+        "cw": "0E5F"
+      },
+      {
+        "index": 22455,
+        "kind": "short",
+        "word": "3FBE8000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 22456,
+        "kind": "short",
+        "word": "3FBE8000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 22457,
+        "kind": "short",
+        "word": "3FBE8000000000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 22458,
+        "kind": "short",
+        "word": "3FBE8000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 22459,
+        "kind": "short",
+        "word": "3FBE8000000000000000",
+        "cw": "025F"
+      },
+      {
+        "index": 22460,
+        "kind": "short",
+        "word": "3FBE8000000000000000",
+        "cw": "065F"
+      },
+      {
+        "index": 22461,
+        "kind": "short",
+        "word": "3FBE8000000000000001",
+        "cw": "0A5F"
+      },
+      {
+        "index": 22462,
+        "kind": "short",
+        "word": "3FBE8000000000000000",
+        "cw": "0E5F"
+      },
+      {
+        "index": 22463,
+        "kind": "short",
+        "word": "3FBDFFFFFFC000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 22464,
+        "kind": "short",
+        "word": "3FBDFFFFFFC000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 22465,
+        "kind": "short",
+        "word": "3FBDFFFFFFC000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 22466,
+        "kind": "short",
+        "word": "3FBDFFFFFFC000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 22467,
+        "kind": "short",
+        "word": "3FBDFFFFFFFFFFFFFE00",
+        "cw": "02DF"
+      },
+      {
+        "index": 22468,
+        "kind": "short",
+        "word": "3FBDFFFFFFFFFFFFFE00",
+        "cw": "06DF"
+      },
+      {
+        "index": 22469,
+        "kind": "short",
+        "word": "3FBDFFFFFFFFFFFFFE01",
+        "cw": "0ADF"
+      },
+      {
+        "index": 22470,
+        "kind": "short",
+        "word": "3FBDFFFFFFFFFFFFFE00",
+        "cw": "0EDF"
+      },
+      {
+        "index": 22479,
+        "kind": "short",
+        "word": "3FBEBDBFF68000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 22480,
+        "kind": "short",
+        "word": "3FBEBDBFF68000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 22481,
+        "kind": "short",
+        "word": "3FBEBDBFF68000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 22482,
+        "kind": "short",
+        "word": "3FBEBDBFF68000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 22483,
+        "kind": "short",
+        "word": "3FBEBDBFF698BC3B4A00",
+        "cw": "02DF"
+      },
+      {
+        "index": 22484,
+        "kind": "short",
+        "word": "3FBEBDBFF698BC3B4A00",
+        "cw": "06DF"
+      },
+      {
+        "index": 22485,
+        "kind": "short",
+        "word": "3FBEBDBFF698BC3B4A01",
+        "cw": "0ADF"
+      },
+      {
+        "index": 22486,
+        "kind": "short",
+        "word": "3FBEBDBFF698BC3B4A00",
+        "cw": "0EDF"
+      },
+      {
+        "index": 22487,
+        "kind": "short",
+        "word": "3FBE8000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 22488,
+        "kind": "short",
+        "word": "3FBE8000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 22489,
+        "kind": "short",
+        "word": "3FBE8000000000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 22490,
+        "kind": "short",
+        "word": "3FBE8000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 22491,
+        "kind": "short",
+        "word": "3FBE8000000000000700",
+        "cw": "025F"
+      },
+      {
+        "index": 22492,
+        "kind": "short",
+        "word": "3FBE8000000000000700",
+        "cw": "065F"
+      },
+      {
+        "index": 22493,
+        "kind": "short",
+        "word": "3FBE8000000000000701",
+        "cw": "0A5F"
+      },
+      {
+        "index": 22494,
+        "kind": "short",
+        "word": "3FBE8000000000000700",
+        "cw": "0E5F"
+      },
+      {
+        "index": 22495,
+        "kind": "short",
+        "word": "3FBE8000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 22496,
+        "kind": "short",
+        "word": "3FBE8000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 22497,
+        "kind": "short",
+        "word": "3FBE8000000000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 22498,
+        "kind": "short",
+        "word": "3FBE8000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 22503,
+        "kind": "short",
+        "word": "3FBE8000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 22504,
+        "kind": "short",
+        "word": "3FBE8000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 22505,
+        "kind": "short",
+        "word": "3FBE8000000000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 22506,
+        "kind": "short",
+        "word": "3FBE8000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 22507,
+        "kind": "short",
+        "word": "3FBE8000000000000800",
+        "cw": "025F"
+      },
+      {
+        "index": 22508,
+        "kind": "short",
+        "word": "3FBE8000000000000800",
+        "cw": "065F"
+      },
+      {
+        "index": 22509,
+        "kind": "short",
+        "word": "3FBE8000000000000801",
+        "cw": "0A5F"
+      },
+      {
+        "index": 22510,
+        "kind": "short",
+        "word": "3FBE8000000000000800",
+        "cw": "0E5F"
+      },
+      {
+        "index": 22511,
+        "kind": "short",
+        "word": "3FBE8000026000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 22512,
+        "kind": "short",
+        "word": "3FBE8000026000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 22513,
+        "kind": "short",
+        "word": "3FBE8000026000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 22514,
+        "kind": "short",
+        "word": "3FBE8000027FFFFFFF00",
+        "cw": "02DF"
+      },
+      {
+        "index": 22515,
+        "kind": "short",
+        "word": "3FBE8000027FFFFFFF00",
+        "cw": "06DF"
+      },
+      {
+        "index": 22516,
+        "kind": "short",
+        "word": "3FBE8000027FFFFFFF01",
+        "cw": "0ADF"
+      },
+      {
+        "index": 22517,
+        "kind": "short",
+        "word": "3FBE8000027FFFFFFF00",
+        "cw": "0EDF"
+      },
+      {
+        "index": 22518,
+        "kind": "short",
+        "word": "3FBE8000028000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 22519,
+        "kind": "short",
+        "word": "3FBE8000028000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 22520,
+        "kind": "short",
+        "word": "3FBE8000028000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 22525,
+        "kind": "short",
+        "word": "3FBE8000028000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 22526,
+        "kind": "short",
+        "word": "3FBE8000028000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 22527,
+        "kind": "short",
+        "word": "3FBE8000028000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 22528,
+        "kind": "short",
+        "word": "3FBE8000028000000000",
+        "cw": "02DF"
+      },
+      {
+        "index": 22529,
+        "kind": "short",
+        "word": "3FBE8000028000000000",
+        "cw": "06DF"
+      },
+      {
+        "index": 22530,
+        "kind": "short",
+        "word": "3FBE8000028000000000",
+        "cw": "0EDF"
+      },
+      {
+        "index": 22531,
+        "kind": "short",
+        "word": "3FBE8000026000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 22532,
+        "kind": "short",
+        "word": "3FBE8000026000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 22533,
+        "kind": "short",
+        "word": "3FBE8000026000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 22534,
+        "kind": "short",
+        "word": "3FBE8000027FFFFFFF00",
+        "cw": "025F"
+      },
+      {
+        "index": 22535,
+        "kind": "short",
+        "word": "3FBE8000027FFFFFFF00",
+        "cw": "065F"
+      },
+      {
+        "index": 22536,
+        "kind": "short",
+        "word": "3FBE8000027FFFFFFF00",
+        "cw": "0E5F"
+      },
+      {
+        "index": 22541,
+        "kind": "short",
+        "word": "3FBE8000028000000000",
+        "cw": "025F"
+      },
+      {
+        "index": 22542,
+        "kind": "short",
+        "word": "3FBE8000028000000000",
+        "cw": "065F"
+      },
+      {
+        "index": 22543,
+        "kind": "short",
+        "word": "3FBE8000028000000000",
+        "cw": "0E5F"
+      },
+      {
+        "index": 22544,
+        "kind": "short",
+        "word": "3FBDF6CF7F0000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 22545,
+        "kind": "short",
+        "word": "3FBDF6CF7F0000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 22546,
+        "kind": "short",
+        "word": "3FBDF6CF7F0000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 22547,
+        "kind": "short",
+        "word": "3FBDF6CF7F2EDC22E200",
+        "cw": "02DF"
+      },
+      {
+        "index": 22548,
+        "kind": "short",
+        "word": "3FBDF6CF7F2EDC22E200",
+        "cw": "06DF"
+      },
+      {
+        "index": 22549,
+        "kind": "short",
+        "word": "3FBDF6CF7F2EDC22E200",
+        "cw": "0EDF"
+      },
+      {
+        "index": 22554,
+        "kind": "short",
+        "word": "3FBE8000028000000000",
+        "cw": "025F"
+      },
+      {
+        "index": 22555,
+        "kind": "short",
+        "word": "3FBE8000028000000000",
+        "cw": "065F"
+      },
+      {
+        "index": 22556,
+        "kind": "short",
+        "word": "3FBE8000028000000000",
+        "cw": "0E5F"
+      },
+      {
+        "index": 22565,
+        "kind": "short",
+        "word": "3FBE8000050000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 22566,
+        "kind": "short",
+        "word": "3FBE8000050000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 22567,
+        "kind": "short",
+        "word": "3FBE8000050000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 22568,
+        "kind": "short",
+        "word": "3FBE8000050000000000",
+        "cw": "02DF"
+      },
+      {
+        "index": 22569,
+        "kind": "short",
+        "word": "3FBE8000050000000000",
+        "cw": "06DF"
+      },
+      {
+        "index": 22570,
+        "kind": "short",
+        "word": "3FBE8000050000000000",
+        "cw": "0EDF"
+      },
+      {
+        "index": 22851,
+        "kind": "short",
+        "word": "3F808000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 22852,
+        "kind": "short",
+        "word": "3F808000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 22853,
+        "kind": "short",
+        "word": "3F808000000000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 22854,
+        "kind": "short",
+        "word": "3F808000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 22855,
+        "kind": "short",
+        "word": "3F808000000000000000",
+        "cw": "02DF"
+      },
+      {
+        "index": 22856,
+        "kind": "short",
+        "word": "3F808000000000000000",
+        "cw": "06DF"
+      },
+      {
+        "index": 22857,
+        "kind": "short",
+        "word": "3F808000000000000001",
+        "cw": "0ADF"
+      },
+      {
+        "index": 22858,
+        "kind": "short",
+        "word": "3F808000000000000000",
+        "cw": "0EDF"
+      },
+      {
+        "index": 22859,
+        "kind": "short",
+        "word": "3F7FFFFFFFC000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 22860,
+        "kind": "short",
+        "word": "3F7FFFFFFFC000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 22861,
+        "kind": "short",
+        "word": "3F7FFFFFFFC000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 22862,
+        "kind": "short",
+        "word": "3F7FFFFFFFC000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 22863,
+        "kind": "short",
+        "word": "3F7FFFFFFFFFFFFFFE00",
+        "cw": "025F"
+      },
+      {
+        "index": 22864,
+        "kind": "short",
+        "word": "3F7FFFFFFFFFFFFFFE00",
+        "cw": "065F"
+      },
+      {
+        "index": 22865,
+        "kind": "short",
+        "word": "3F7FFFFFFFFFFFFFFE01",
+        "cw": "0A5F"
+      },
+      {
+        "index": 22866,
+        "kind": "short",
+        "word": "3F7FFFFFFFFFFFFFFE00",
+        "cw": "0E5F"
+      },
+      {
+        "index": 22875,
+        "kind": "short",
+        "word": "3F80A79D540000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 22876,
+        "kind": "short",
+        "word": "3F80A79D540000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 22877,
+        "kind": "short",
+        "word": "3F80A79D540000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 22878,
+        "kind": "short",
+        "word": "3F80A79D540000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 22879,
+        "kind": "short",
+        "word": "3F80A79D541AB0BC1900",
+        "cw": "025F"
+      },
+      {
+        "index": 22880,
+        "kind": "short",
+        "word": "3F80A79D541AB0BC1900",
+        "cw": "065F"
+      },
+      {
+        "index": 22881,
+        "kind": "short",
+        "word": "3F80A79D541AB0BC1901",
+        "cw": "0A5F"
+      },
+      {
+        "index": 22882,
+        "kind": "short",
+        "word": "3F80A79D541AB0BC1900",
+        "cw": "0E5F"
+      },
+      {
+        "index": 22883,
+        "kind": "short",
+        "word": "3F808000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 22884,
+        "kind": "short",
+        "word": "3F808000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 22885,
+        "kind": "short",
+        "word": "3F808000000000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 22886,
+        "kind": "short",
+        "word": "3F808000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 22887,
+        "kind": "short",
+        "word": "3F808000000000000100",
+        "cw": "02DF"
+      },
+      {
+        "index": 22888,
+        "kind": "short",
+        "word": "3F808000000000000100",
+        "cw": "06DF"
+      },
+      {
+        "index": 22889,
+        "kind": "short",
+        "word": "3F808000000000000101",
+        "cw": "0ADF"
+      },
+      {
+        "index": 22890,
+        "kind": "short",
+        "word": "3F808000000000000100",
+        "cw": "0EDF"
+      },
+      {
+        "index": 22891,
+        "kind": "short",
+        "word": "3F808000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 22892,
+        "kind": "short",
+        "word": "3F808000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 22893,
+        "kind": "short",
+        "word": "3F808000000000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 22894,
+        "kind": "short",
+        "word": "3F808000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 22895,
+        "kind": "short",
+        "word": "3F808000000000000200",
+        "cw": "025F"
+      },
+      {
+        "index": 22896,
+        "kind": "short",
+        "word": "3F808000000000000200",
+        "cw": "065F"
+      },
+      {
+        "index": 22897,
+        "kind": "short",
+        "word": "3F808000000000000200",
+        "cw": "0A5F"
+      },
+      {
+        "index": 22898,
+        "kind": "short",
+        "word": "3F808000000000000200",
+        "cw": "0E5F"
+      },
+      {
+        "index": 22899,
+        "kind": "short",
+        "word": "3F808000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 22900,
+        "kind": "short",
+        "word": "3F808000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 22901,
+        "kind": "short",
+        "word": "3F808000000000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 22902,
+        "kind": "short",
+        "word": "3F808000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 22903,
+        "kind": "short",
+        "word": "3F808000000000000200",
+        "cw": "02DF"
+      },
+      {
+        "index": 22904,
+        "kind": "short",
+        "word": "3F808000000000000200",
+        "cw": "06DF"
+      },
+      {
+        "index": 22905,
+        "kind": "short",
+        "word": "3F808000000000000201",
+        "cw": "0ADF"
+      },
+      {
+        "index": 22906,
+        "kind": "short",
+        "word": "3F808000000000000200",
+        "cw": "0EDF"
+      },
+      {
+        "index": 22907,
+        "kind": "short",
+        "word": "3F80E4A8934000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 22908,
+        "kind": "short",
+        "word": "3F80E4A8934000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 22909,
+        "kind": "short",
+        "word": "3F80E4A8934000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 22910,
+        "kind": "short",
+        "word": "3F80E4A893546AE01900",
+        "cw": "025F"
+      },
+      {
+        "index": 22911,
+        "kind": "short",
+        "word": "3F80E4A893546AE01900",
+        "cw": "065F"
+      },
+      {
+        "index": 22912,
+        "kind": "short",
+        "word": "3F80E4A893546AE01900",
+        "cw": "0E5F"
+      },
+      {
+        "index": 22913,
+        "kind": "short",
+        "word": "3F80A4704BA000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 22914,
+        "kind": "short",
+        "word": "3F80A4704BA000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 22915,
+        "kind": "short",
+        "word": "3F80A4704BA000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 22916,
+        "kind": "short",
+        "word": "3F809FFFFFE000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 22917,
+        "kind": "short",
+        "word": "3F809FFFFFE000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 22918,
+        "kind": "short",
+        "word": "3F809FFFFFE000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 22927,
+        "kind": "short",
+        "word": "3F80A000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 22928,
+        "kind": "short",
+        "word": "3F80A000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 22929,
+        "kind": "short",
+        "word": "3F80A000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 22930,
+        "kind": "short",
+        "word": "3F80A000000000000000",
+        "cw": "025F"
+      },
+      {
+        "index": 22931,
+        "kind": "short",
+        "word": "3F80A000000000000000",
+        "cw": "065F"
+      },
+      {
+        "index": 22932,
+        "kind": "short",
+        "word": "3F80A000000000000000",
+        "cw": "0E5F"
+      },
+      {
+        "index": 22933,
+        "kind": "short",
+        "word": "3F809FFFFFE000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 22934,
+        "kind": "short",
+        "word": "3F809FFFFFE000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 22935,
+        "kind": "short",
+        "word": "3F809FFFFFE000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 22944,
+        "kind": "short",
+        "word": "3F80A000000000000000",
+        "cw": "02DF"
+      },
+      {
+        "index": 22945,
+        "kind": "short",
+        "word": "3F80A000000000000000",
+        "cw": "06DF"
+      },
+      {
+        "index": 22946,
+        "kind": "short",
+        "word": "3F80A000000000000000",
+        "cw": "0EDF"
+      },
+      {
+        "index": 22947,
+        "kind": "short",
+        "word": "3F808000026000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 22948,
+        "kind": "short",
+        "word": "3F808000026000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 22949,
+        "kind": "short",
+        "word": "3F808000026000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 22954,
+        "kind": "short",
+        "word": "3F808000028000000000",
+        "cw": "025F"
+      },
+      {
+        "index": 22955,
+        "kind": "short",
+        "word": "3F808000028000000000",
+        "cw": "065F"
+      },
+      {
+        "index": 22956,
+        "kind": "short",
+        "word": "3F808000028000000000",
+        "cw": "0E5F"
+      },
+      {
+        "index": 22965,
+        "kind": "short",
+        "word": "3F80A000000000000000",
+        "cw": "02DF"
+      },
+      {
+        "index": 22966,
+        "kind": "short",
+        "word": "3F80A000000000000000",
+        "cw": "06DF"
+      },
+      {
+        "index": 22967,
+        "kind": "short",
+        "word": "3F80A000000000000000",
+        "cw": "0EDF"
+      },
+      {
+        "index": 22972,
+        "kind": "short",
+        "word": "3F808000000000000800",
+        "cw": "025F"
+      },
+      {
+        "index": 22973,
+        "kind": "short",
+        "word": "3F808000000000000800",
+        "cw": "065F"
+      },
+      {
+        "index": 22974,
+        "kind": "short",
+        "word": "3F808000000000000800",
+        "cw": "0E5F"
+      },
+      {
+        "index": 23199,
+        "kind": "short",
+        "word": "3BFF8000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 23200,
+        "kind": "short",
+        "word": "3BFF8000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 23201,
+        "kind": "short",
+        "word": "3BFF8000000000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 23202,
+        "kind": "short",
+        "word": "3BFF8000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 23203,
+        "kind": "short",
+        "word": "3BFF8000000000000000",
+        "cw": "025F"
+      },
+      {
+        "index": 23204,
+        "kind": "short",
+        "word": "3BFF8000000000000000",
+        "cw": "065F"
+      },
+      {
+        "index": 23205,
+        "kind": "short",
+        "word": "3BFF8000000000000001",
+        "cw": "0A5F"
+      },
+      {
+        "index": 23206,
+        "kind": "short",
+        "word": "3BFF8000000000000000",
+        "cw": "0E5F"
+      },
+      {
+        "index": 23207,
+        "kind": "short",
+        "word": "3BFEFFFFFFC000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 23208,
+        "kind": "short",
+        "word": "3BFEFFFFFFC000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 23209,
+        "kind": "short",
+        "word": "3BFEFFFFFFC000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 23210,
+        "kind": "short",
+        "word": "3BFEFFFFFFC000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 23211,
+        "kind": "short",
+        "word": "3BFEFFFFFFFFFFFFFE00",
+        "cw": "02DF"
+      },
+      {
+        "index": 23212,
+        "kind": "short",
+        "word": "3BFEFFFFFFFFFFFFFE00",
+        "cw": "06DF"
+      },
+      {
+        "index": 23213,
+        "kind": "short",
+        "word": "3BFEFFFFFFFFFFFFFE01",
+        "cw": "0ADF"
+      },
+      {
+        "index": 23214,
+        "kind": "short",
+        "word": "3BFEFFFFFFFFFFFFFE00",
+        "cw": "0EDF"
+      },
+      {
+        "index": 23223,
+        "kind": "short",
+        "word": "3BFF8000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 23224,
+        "kind": "short",
+        "word": "3BFF8000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 23225,
+        "kind": "short",
+        "word": "3BFF8000000000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 23226,
+        "kind": "short",
+        "word": "3BFF8000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 23227,
+        "kind": "short",
+        "word": "3BFF8000000000000100",
+        "cw": "02DF"
+      },
+      {
+        "index": 23228,
+        "kind": "short",
+        "word": "3BFF8000000000000100",
+        "cw": "06DF"
+      },
+      {
+        "index": 23229,
+        "kind": "short",
+        "word": "3BFF8000000000000101",
+        "cw": "0ADF"
+      },
+      {
+        "index": 23230,
+        "kind": "short",
+        "word": "3BFF8000000000000100",
+        "cw": "0EDF"
+      },
+      {
+        "index": 23231,
+        "kind": "short",
+        "word": "3BFF8000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 23232,
+        "kind": "short",
+        "word": "3BFF8000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 23233,
+        "kind": "short",
+        "word": "3BFF8000000000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 23234,
+        "kind": "short",
+        "word": "3BFF8000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 23235,
+        "kind": "short",
+        "word": "3BFF8000000000000200",
+        "cw": "025F"
+      },
+      {
+        "index": 23236,
+        "kind": "short",
+        "word": "3BFF8000000000000200",
+        "cw": "065F"
+      },
+      {
+        "index": 23237,
+        "kind": "short",
+        "word": "3BFF8000000000000200",
+        "cw": "0A5F"
+      },
+      {
+        "index": 23238,
+        "kind": "short",
+        "word": "3BFF8000000000000200",
+        "cw": "0E5F"
+      },
+      {
+        "index": 23239,
+        "kind": "short",
+        "word": "3BFF8000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 23240,
+        "kind": "short",
+        "word": "3BFF8000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 23241,
+        "kind": "short",
+        "word": "3BFF8000000000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 23242,
+        "kind": "short",
+        "word": "3BFF8000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 23243,
+        "kind": "short",
+        "word": "3BFF8000000000000200",
+        "cw": "02DF"
+      },
+      {
+        "index": 23244,
+        "kind": "short",
+        "word": "3BFF8000000000000200",
+        "cw": "06DF"
+      },
+      {
+        "index": 23245,
+        "kind": "short",
+        "word": "3BFF8000000000000201",
+        "cw": "0ADF"
+      },
+      {
+        "index": 23246,
+        "kind": "short",
+        "word": "3BFF8000000000000200",
+        "cw": "0EDF"
+      },
+      {
+        "index": 23247,
+        "kind": "short",
+        "word": "3BFEFFB8938000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 23248,
+        "kind": "short",
+        "word": "3BFEFFB8938000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 23249,
+        "kind": "short",
+        "word": "3BFEFFB8938000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 23250,
+        "kind": "short",
+        "word": "3BFEFFB8938000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 23251,
+        "kind": "short",
+        "word": "3BFEFFB893B6A2047E00",
+        "cw": "025F"
+      },
+      {
+        "index": 23252,
+        "kind": "short",
+        "word": "3BFEFFB893B6A2047E00",
+        "cw": "065F"
+      },
+      {
+        "index": 23253,
+        "kind": "short",
+        "word": "3BFEFFB893B6A2047E01",
+        "cw": "0A5F"
+      },
+      {
+        "index": 23254,
+        "kind": "short",
+        "word": "3BFEFFB893B6A2047E00",
+        "cw": "0E5F"
+      },
+      {
+        "index": 23255,
+        "kind": "short",
+        "word": "3BFFB17553C000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 23256,
+        "kind": "short",
+        "word": "3BFFB17553C000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 23257,
+        "kind": "short",
+        "word": "3BFFB17553C000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 23258,
+        "kind": "short",
+        "word": "3BFFB17553CA667C5800",
+        "cw": "02DF"
+      },
+      {
+        "index": 23259,
+        "kind": "short",
+        "word": "3BFFB17553CA667C5800",
+        "cw": "06DF"
+      },
+      {
+        "index": 23260,
+        "kind": "short",
+        "word": "3BFFB17553CA667C5800",
+        "cw": "0EDF"
+      },
+      {
+        "index": 23261,
+        "kind": "short",
+        "word": "3BFF8000026000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 23262,
+        "kind": "short",
+        "word": "3BFF8000026000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 23263,
+        "kind": "short",
+        "word": "3BFF8000026000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 23264,
+        "kind": "short",
+        "word": "3BFF8000027FFFFFFF00",
+        "cw": "025F"
+      },
+      {
+        "index": 23265,
+        "kind": "short",
+        "word": "3BFF8000027FFFFFFF00",
+        "cw": "065F"
+      },
+      {
+        "index": 23266,
+        "kind": "short",
+        "word": "3BFF8000027FFFFFFF00",
+        "cw": "0E5F"
+      },
+      {
+        "index": 23267,
+        "kind": "short",
+        "word": "3BFF8000028000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 23268,
+        "kind": "short",
+        "word": "3BFF8000028000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 23269,
+        "kind": "short",
+        "word": "3BFF8000028000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 23274,
+        "kind": "short",
+        "word": "3BFF8000028000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 23275,
+        "kind": "short",
+        "word": "3BFF8000028000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 23276,
+        "kind": "short",
+        "word": "3BFF8000028000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 23277,
+        "kind": "short",
+        "word": "3BFF8000028000000000",
+        "cw": "025F"
+      },
+      {
+        "index": 23278,
+        "kind": "short",
+        "word": "3BFF8000028000000000",
+        "cw": "065F"
+      },
+      {
+        "index": 23279,
+        "kind": "short",
+        "word": "3BFF8000028000000000",
+        "cw": "0E5F"
+      },
+      {
+        "index": 23288,
+        "kind": "short",
+        "word": "3BFEE000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 23289,
+        "kind": "short",
+        "word": "3BFEE000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 23290,
+        "kind": "short",
+        "word": "3BFEE000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 23291,
+        "kind": "short",
+        "word": "3BFEE000000000000000",
+        "cw": "025F"
+      },
+      {
+        "index": 23292,
+        "kind": "short",
+        "word": "3BFEE000000000000000",
+        "cw": "065F"
+      },
+      {
+        "index": 23293,
+        "kind": "short",
+        "word": "3BFEE000000000000000",
+        "cw": "0E5F"
+      },
+      {
+        "index": 23294,
+        "kind": "short",
+        "word": "3BFF8000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 23295,
+        "kind": "short",
+        "word": "3BFF8000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 23296,
+        "kind": "short",
+        "word": "3BFF8000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 23305,
+        "kind": "short",
+        "word": "3BFEE000000000000000",
+        "cw": "025F"
+      },
+      {
+        "index": 23306,
+        "kind": "short",
+        "word": "3BFEE000000000000000",
+        "cw": "065F"
+      },
+      {
+        "index": 23307,
+        "kind": "short",
+        "word": "3BFEE000000000000000",
+        "cw": "0E5F"
+      },
+      {
+        "index": 23312,
+        "kind": "short",
+        "word": "3BFF8000000000000800",
+        "cw": "02DF"
+      },
+      {
+        "index": 23313,
+        "kind": "short",
+        "word": "3BFF8000000000000800",
+        "cw": "06DF"
+      },
+      {
+        "index": 23314,
+        "kind": "short",
+        "word": "3BFF8000000000000800",
+        "cw": "0EDF"
+      },
+      {
+        "index": 23563,
+        "kind": "short",
+        "word": "1FFF8000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 23564,
+        "kind": "short",
+        "word": "1FFF8000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 23565,
+        "kind": "short",
+        "word": "1FFF8000000000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 23566,
+        "kind": "short",
+        "word": "1FFF8000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 23567,
+        "kind": "short",
+        "word": "1FFF8000000000000000",
+        "cw": "02DF"
+      },
+      {
+        "index": 23568,
+        "kind": "short",
+        "word": "1FFF8000000000000000",
+        "cw": "06DF"
+      },
+      {
+        "index": 23569,
+        "kind": "short",
+        "word": "1FFF8000000000000001",
+        "cw": "0ADF"
+      },
+      {
+        "index": 23570,
+        "kind": "short",
+        "word": "1FFF8000000000000000",
+        "cw": "0EDF"
+      },
+      {
+        "index": 23571,
+        "kind": "short",
+        "word": "1FFEFFFFFFC000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 23572,
+        "kind": "short",
+        "word": "1FFEFFFFFFC000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 23573,
+        "kind": "short",
+        "word": "1FFEFFFFFFC000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 23574,
+        "kind": "short",
+        "word": "1FFEFFFFFFC000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 23575,
+        "kind": "short",
+        "word": "1FFEFFFFFFFFFFFFFE00",
+        "cw": "025F"
+      },
+      {
+        "index": 23576,
+        "kind": "short",
+        "word": "1FFEFFFFFFFFFFFFFE00",
+        "cw": "065F"
+      },
+      {
+        "index": 23577,
+        "kind": "short",
+        "word": "1FFEFFFFFFFFFFFFFE01",
+        "cw": "0A5F"
+      },
+      {
+        "index": 23578,
+        "kind": "short",
+        "word": "1FFEFFFFFFFFFFFFFE00",
+        "cw": "0E5F"
+      },
+      {
+        "index": 23587,
+        "kind": "short",
+        "word": "1FFFB8453F4000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 23588,
+        "kind": "short",
+        "word": "1FFFB8453F4000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 23589,
+        "kind": "short",
+        "word": "1FFFB8453F4000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 23590,
+        "kind": "short",
+        "word": "1FFFB8453F4000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 23591,
+        "kind": "short",
+        "word": "1FFFB8453F5FE4A43F00",
+        "cw": "025F"
+      },
+      {
+        "index": 23592,
+        "kind": "short",
+        "word": "1FFFB8453F5FE4A43F00",
+        "cw": "065F"
+      },
+      {
+        "index": 23593,
+        "kind": "short",
+        "word": "1FFFB8453F5FE4A43F01",
+        "cw": "0A5F"
+      },
+      {
+        "index": 23594,
+        "kind": "short",
+        "word": "1FFFB8453F5FE4A43F00",
+        "cw": "0E5F"
+      },
+      {
+        "index": 23595,
+        "kind": "short",
+        "word": "1FFF8000026000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 23596,
+        "kind": "short",
+        "word": "1FFF8000026000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 23597,
+        "kind": "short",
+        "word": "1FFF8000026000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 23598,
+        "kind": "short",
+        "word": "1FFF8000026000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 23599,
+        "kind": "short",
+        "word": "1FFF8000027FFFFFFF00",
+        "cw": "02DF"
+      },
+      {
+        "index": 23600,
+        "kind": "short",
+        "word": "1FFF8000027FFFFFFF00",
+        "cw": "06DF"
+      },
+      {
+        "index": 23601,
+        "kind": "short",
+        "word": "1FFF8000027FFFFFFF01",
+        "cw": "0ADF"
+      },
+      {
+        "index": 23602,
+        "kind": "short",
+        "word": "1FFF8000027FFFFFFF00",
+        "cw": "0EDF"
+      },
+      {
+        "index": 23603,
+        "kind": "short",
+        "word": "1FFF8000028000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 23604,
+        "kind": "short",
+        "word": "1FFF8000028000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 23605,
+        "kind": "short",
+        "word": "1FFF8000028000000000",
+        "cw": "087F"
+      },
+      {
+        "index": 23606,
+        "kind": "short",
+        "word": "1FFF8000028000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 23611,
+        "kind": "short",
+        "word": "1FFF8000028000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 23612,
+        "kind": "short",
+        "word": "1FFF8000028000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 23613,
+        "kind": "short",
+        "word": "1FFF8000028000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 23614,
+        "kind": "short",
+        "word": "1FFF8000028000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 23615,
+        "kind": "short",
+        "word": "1FFF8000028000000000",
+        "cw": "02DF"
+      },
+      {
+        "index": 23616,
+        "kind": "short",
+        "word": "1FFF8000028000000000",
+        "cw": "06DF"
+      },
+      {
+        "index": 23617,
+        "kind": "short",
+        "word": "1FFF8000028000000001",
+        "cw": "0ADF"
+      },
+      {
+        "index": 23618,
+        "kind": "short",
+        "word": "1FFF8000028000000000",
+        "cw": "0EDF"
+      },
+      {
+        "index": 23619,
+        "kind": "short",
+        "word": "1FFEF685914000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 23620,
+        "kind": "short",
+        "word": "1FFEF685914000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 23621,
+        "kind": "short",
+        "word": "1FFEF685914000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 23622,
+        "kind": "short",
+        "word": "1FFEF68591624A8D2800",
+        "cw": "025F"
+      },
+      {
+        "index": 23623,
+        "kind": "short",
+        "word": "1FFEF68591624A8D2800",
+        "cw": "065F"
+      },
+      {
+        "index": 23624,
+        "kind": "short",
+        "word": "1FFEF68591624A8D2801",
+        "cw": "0A5F"
+      },
+      {
+        "index": 23625,
+        "kind": "short",
+        "word": "1FFEF68591624A8D2800",
+        "cw": "0E5F"
+      },
+      {
+        "index": 23626,
+        "kind": "short",
+        "word": "1FFF8000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 23627,
+        "kind": "short",
+        "word": "1FFF8000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 23628,
+        "kind": "short",
+        "word": "1FFF8000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 23629,
+        "kind": "short",
+        "word": "1FFF8000000000000700",
+        "cw": "02DF"
+      },
+      {
+        "index": 23630,
+        "kind": "short",
+        "word": "1FFF8000000000000700",
+        "cw": "06DF"
+      },
+      {
+        "index": 23631,
+        "kind": "short",
+        "word": "1FFF8000000000000700",
+        "cw": "0EDF"
+      },
+      {
+        "index": 23632,
+        "kind": "short",
+        "word": "1FFF8000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 23633,
+        "kind": "short",
+        "word": "1FFF8000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 23634,
+        "kind": "short",
+        "word": "1FFF8000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 23639,
+        "kind": "short",
+        "word": "1FFF8000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 23640,
+        "kind": "short",
+        "word": "1FFF8000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 23641,
+        "kind": "short",
+        "word": "1FFF8000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 23642,
+        "kind": "short",
+        "word": "1FFF8000000000000800",
+        "cw": "02DF"
+      },
+      {
+        "index": 23643,
+        "kind": "short",
+        "word": "1FFF8000000000000800",
+        "cw": "06DF"
+      },
+      {
+        "index": 23644,
+        "kind": "short",
+        "word": "1FFF8000000000000800",
+        "cw": "0EDF"
+      },
+      {
+        "index": 23645,
+        "kind": "short",
+        "word": "1FFF9FFFFFFFFFFFFF00",
+        "cw": "025F"
+      },
+      {
+        "index": 23646,
+        "kind": "short",
+        "word": "1FFF9FFFFFFFFFFFFF00",
+        "cw": "065F"
+      },
+      {
+        "index": 23647,
+        "kind": "short",
+        "word": "1FFF9FFFFFFFFFFFFF00",
+        "cw": "0E5F"
+      },
+      {
+        "index": 23656,
+        "kind": "short",
+        "word": "1FFFA000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 23657,
+        "kind": "short",
+        "word": "1FFFA000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 23658,
+        "kind": "short",
+        "word": "1FFFA000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 23659,
+        "kind": "short",
+        "word": "1FFFA000000000000000",
+        "cw": "025F"
+      },
+      {
+        "index": 23660,
+        "kind": "short",
+        "word": "1FFFA000000000000000",
+        "cw": "065F"
+      },
+      {
+        "index": 23661,
+        "kind": "short",
+        "word": "1FFFA000000000000000",
+        "cw": "0E5F"
+      },
+      {
+        "index": 23662,
+        "kind": "short",
+        "word": "1FFF869F440000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 23663,
+        "kind": "short",
+        "word": "1FFF869F440000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 23664,
+        "kind": "short",
+        "word": "1FFF869F440000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 23665,
+        "kind": "short",
+        "word": "1FFF869F4400B0C4A600",
+        "cw": "02DF"
+      },
+      {
+        "index": 23666,
+        "kind": "short",
+        "word": "1FFF869F4400B0C4A600",
+        "cw": "06DF"
+      },
+      {
+        "index": 23667,
+        "kind": "short",
+        "word": "1FFF869F4400B0C4A600",
+        "cw": "0EDF"
+      },
+      {
+        "index": 23672,
+        "kind": "short",
+        "word": "1FFF8000000000000800",
+        "cw": "025F"
+      },
+      {
+        "index": 23673,
+        "kind": "short",
+        "word": "1FFF8000000000000800",
+        "cw": "065F"
+      },
+      {
+        "index": 23674,
+        "kind": "short",
+        "word": "1FFF8000000000000800",
+        "cw": "0E5F"
+      },
+      {
+        "index": 23951,
+        "kind": "short",
+        "word": "00028000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 23952,
+        "kind": "short",
+        "word": "00028000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 23953,
+        "kind": "short",
+        "word": "00028000000000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 23954,
+        "kind": "short",
+        "word": "00028000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 23955,
+        "kind": "short",
+        "word": "00028000000000000000",
+        "cw": "02DF"
+      },
+      {
+        "index": 23956,
+        "kind": "short",
+        "word": "00028000000000000000",
+        "cw": "06DF"
+      },
+      {
+        "index": 23957,
+        "kind": "short",
+        "word": "00028000000000000001",
+        "cw": "0ADF"
+      },
+      {
+        "index": 23958,
+        "kind": "short",
+        "word": "00028000000000000000",
+        "cw": "0EDF"
+      },
+      {
+        "index": 23959,
+        "kind": "short",
+        "word": "0001FFFFFFC000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 23960,
+        "kind": "short",
+        "word": "0001FFFFFFC000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 23961,
+        "kind": "short",
+        "word": "0001FFFFFFC000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 23962,
+        "kind": "short",
+        "word": "0001FFFFFFC000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 23963,
+        "kind": "short",
+        "word": "0001FFFFFFFFFFFFFE00",
+        "cw": "025F"
+      },
+      {
+        "index": 23964,
+        "kind": "short",
+        "word": "0001FFFFFFFFFFFFFE00",
+        "cw": "065F"
+      },
+      {
+        "index": 23965,
+        "kind": "short",
+        "word": "0001FFFFFFFFFFFFFE01",
+        "cw": "0A5F"
+      },
+      {
+        "index": 23966,
+        "kind": "short",
+        "word": "0001FFFFFFFFFFFFFE00",
+        "cw": "0E5F"
+      },
+      {
+        "index": 23975,
+        "kind": "short",
+        "word": "00028000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 23976,
+        "kind": "short",
+        "word": "00028000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 23977,
+        "kind": "short",
+        "word": "00028000000000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 23978,
+        "kind": "short",
+        "word": "00028000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 23979,
+        "kind": "short",
+        "word": "00028000000000000100",
+        "cw": "025F"
+      },
+      {
+        "index": 23980,
+        "kind": "short",
+        "word": "00028000000000000100",
+        "cw": "065F"
+      },
+      {
+        "index": 23981,
+        "kind": "short",
+        "word": "00028000000000000101",
+        "cw": "0A5F"
+      },
+      {
+        "index": 23982,
+        "kind": "short",
+        "word": "00028000000000000100",
+        "cw": "0E5F"
+      },
+      {
+        "index": 23983,
+        "kind": "short",
+        "word": "00028000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 23984,
+        "kind": "short",
+        "word": "00028000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 23985,
+        "kind": "short",
+        "word": "00028000000000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 23986,
+        "kind": "short",
+        "word": "00028000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 23987,
+        "kind": "short",
+        "word": "00028000000000000200",
+        "cw": "02DF"
+      },
+      {
+        "index": 23988,
+        "kind": "short",
+        "word": "00028000000000000200",
+        "cw": "06DF"
+      },
+      {
+        "index": 23989,
+        "kind": "short",
+        "word": "00028000000000000200",
+        "cw": "0ADF"
+      },
+      {
+        "index": 23990,
+        "kind": "short",
+        "word": "00028000000000000200",
+        "cw": "0EDF"
+      },
+      {
+        "index": 23991,
+        "kind": "short",
+        "word": "00028000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 23992,
+        "kind": "short",
+        "word": "00028000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 23993,
+        "kind": "short",
+        "word": "00028000000000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 23994,
+        "kind": "short",
+        "word": "00028000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 23995,
+        "kind": "short",
+        "word": "00028000000000000200",
+        "cw": "025F"
+      },
+      {
+        "index": 23996,
+        "kind": "short",
+        "word": "00028000000000000200",
+        "cw": "065F"
+      },
+      {
+        "index": 23997,
+        "kind": "short",
+        "word": "00028000000000000201",
+        "cw": "0A5F"
+      },
+      {
+        "index": 23998,
+        "kind": "short",
+        "word": "00028000000000000200",
+        "cw": "0E5F"
+      },
+      {
+        "index": 23999,
+        "kind": "short",
+        "word": "00029FFFFFE000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 24000,
+        "kind": "short",
+        "word": "00029FFFFFE000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 24001,
+        "kind": "short",
+        "word": "00029FFFFFE000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 24002,
+        "kind": "short",
+        "word": "00029FFFFFE000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 24003,
+        "kind": "short",
+        "word": "00029FFFFFFFFFFFFF00",
+        "cw": "02DF"
+      },
+      {
+        "index": 24004,
+        "kind": "short",
+        "word": "00029FFFFFFFFFFFFF00",
+        "cw": "06DF"
+      },
+      {
+        "index": 24005,
+        "kind": "short",
+        "word": "00029FFFFFFFFFFFFF01",
+        "cw": "0ADF"
+      },
+      {
+        "index": 24006,
+        "kind": "short",
+        "word": "00029FFFFFFFFFFFFF00",
+        "cw": "0EDF"
+      },
+      {
+        "index": 24015,
+        "kind": "short",
+        "word": "0002A000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 24016,
+        "kind": "short",
+        "word": "0002A000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 24017,
+        "kind": "short",
+        "word": "0002A000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 24018,
+        "kind": "short",
+        "word": "0002A000000000000000",
+        "cw": "02DF"
+      },
+      {
+        "index": 24019,
+        "kind": "short",
+        "word": "0002A000000000000000",
+        "cw": "06DF"
+      },
+      {
+        "index": 24020,
+        "kind": "short",
+        "word": "0002A000000000000000",
+        "cw": "0EDF"
+      },
+      {
+        "index": 24021,
+        "kind": "short",
+        "word": "0002800004E000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 24022,
+        "kind": "short",
+        "word": "0002800004E000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 24023,
+        "kind": "short",
+        "word": "0002800004E000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 24024,
+        "kind": "short",
+        "word": "0002800004FFFFFFFF00",
+        "cw": "025F"
+      },
+      {
+        "index": 24025,
+        "kind": "short",
+        "word": "0002800004FFFFFFFF00",
+        "cw": "065F"
+      },
+      {
+        "index": 24026,
+        "kind": "short",
+        "word": "0002800004FFFFFFFF00",
+        "cw": "0E5F"
+      },
+      {
+        "index": 24035,
+        "kind": "short",
+        "word": "00028000050000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 24036,
+        "kind": "short",
+        "word": "00028000050000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 24037,
+        "kind": "short",
+        "word": "00028000050000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 24038,
+        "kind": "short",
+        "word": "00028000050000000000",
+        "cw": "025F"
+      },
+      {
+        "index": 24039,
+        "kind": "short",
+        "word": "00028000050000000000",
+        "cw": "065F"
+      },
+      {
+        "index": 24040,
+        "kind": "short",
+        "word": "00028000050000000000",
+        "cw": "0E5F"
+      },
+      {
+        "index": 24041,
+        "kind": "short",
+        "word": "00028000026000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 24042,
+        "kind": "short",
+        "word": "00028000026000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 24043,
+        "kind": "short",
+        "word": "00028000026000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 24044,
+        "kind": "short",
+        "word": "00028000028000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 24045,
+        "kind": "short",
+        "word": "00028000028000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 24046,
+        "kind": "short",
+        "word": "00028000028000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 24051,
+        "kind": "short",
+        "word": "00028000028000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 24052,
+        "kind": "short",
+        "word": "00028000028000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 24053,
+        "kind": "short",
+        "word": "00028000028000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 24054,
+        "kind": "short",
+        "word": "00028000028000000000",
+        "cw": "02DF"
+      },
+      {
+        "index": 24055,
+        "kind": "short",
+        "word": "00028000028000000000",
+        "cw": "06DF"
+      },
+      {
+        "index": 24056,
+        "kind": "short",
+        "word": "00028000028000000000",
+        "cw": "0EDF"
+      },
+      {
+        "index": 24061,
+        "kind": "short",
+        "word": "00028000000000000800",
+        "cw": "025F"
+      },
+      {
+        "index": 24062,
+        "kind": "short",
+        "word": "00028000000000000800",
+        "cw": "065F"
+      },
+      {
+        "index": 24063,
+        "kind": "short",
+        "word": "00028000000000000800",
+        "cw": "0E5F"
+      },
+      {
+        "index": 24072,
+        "kind": "short",
+        "word": "00028000050000000000",
+        "cw": "02DF"
+      },
+      {
+        "index": 24073,
+        "kind": "short",
+        "word": "00028000050000000000",
+        "cw": "06DF"
+      },
+      {
+        "index": 24074,
+        "kind": "short",
+        "word": "00028000050000000000",
+        "cw": "0EDF"
+      },
+      {
+        "index": 24347,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 24348,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 24349,
+        "kind": "short",
+        "word": "00018000000000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 24350,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 24351,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "025F"
+      },
+      {
+        "index": 24352,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "065F"
+      },
+      {
+        "index": 24353,
+        "kind": "short",
+        "word": "00018000000000000001",
+        "cw": "0A5F"
+      },
+      {
+        "index": 24354,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "0E5F"
+      },
+      {
+        "index": 24363,
+        "kind": "short",
+        "word": "0001BE34B2C000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 24364,
+        "kind": "short",
+        "word": "0001BE34B2C000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 24365,
+        "kind": "short",
+        "word": "0001BE34B2C000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 24366,
+        "kind": "short",
+        "word": "0001BE34B2C000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 24367,
+        "kind": "short",
+        "word": "0001BE34B2DFED8E0E00",
+        "cw": "025F"
+      },
+      {
+        "index": 24368,
+        "kind": "short",
+        "word": "0001BE34B2DFED8E0E00",
+        "cw": "065F"
+      },
+      {
+        "index": 24369,
+        "kind": "short",
+        "word": "0001BE34B2DFED8E0E01",
+        "cw": "0A5F"
+      },
+      {
+        "index": 24370,
+        "kind": "short",
+        "word": "0001BE34B2DFED8E0E00",
+        "cw": "0E5F"
+      },
+      {
+        "index": 24371,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 24372,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 24373,
+        "kind": "short",
+        "word": "00018000000000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 24374,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 24375,
+        "kind": "short",
+        "word": "00018000000000000700",
+        "cw": "02DF"
+      },
+      {
+        "index": 24376,
+        "kind": "short",
+        "word": "00018000000000000700",
+        "cw": "06DF"
+      },
+      {
+        "index": 24377,
+        "kind": "short",
+        "word": "00018000000000000701",
+        "cw": "0ADF"
+      },
+      {
+        "index": 24378,
+        "kind": "short",
+        "word": "00018000000000000700",
+        "cw": "0EDF"
+      },
+      {
+        "index": 24379,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 24380,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 24381,
+        "kind": "short",
+        "word": "00018000000000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 24382,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 24387,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 24388,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 24389,
+        "kind": "short",
+        "word": "00018000000000000001",
+        "cw": "08FF"
+      },
+      {
+        "index": 24390,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 24391,
+        "kind": "short",
+        "word": "00018000000000000800",
+        "cw": "02DF"
+      },
+      {
+        "index": 24392,
+        "kind": "short",
+        "word": "00018000000000000800",
+        "cw": "06DF"
+      },
+      {
+        "index": 24393,
+        "kind": "short",
+        "word": "00018000000000000801",
+        "cw": "0ADF"
+      },
+      {
+        "index": 24394,
+        "kind": "short",
+        "word": "00018000000000000800",
+        "cw": "0EDF"
+      },
+      {
+        "index": 24395,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 24396,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 24397,
+        "kind": "short",
+        "word": "00018000000000000001",
+        "cw": "087F"
+      },
+      {
+        "index": 24398,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 24399,
+        "kind": "short",
+        "word": "00018000000000000700",
+        "cw": "025F"
+      },
+      {
+        "index": 24400,
+        "kind": "short",
+        "word": "00018000000000000700",
+        "cw": "065F"
+      },
+      {
+        "index": 24401,
+        "kind": "short",
+        "word": "00018000000000000701",
+        "cw": "0A5F"
+      },
+      {
+        "index": 24402,
+        "kind": "short",
+        "word": "00018000000000000700",
+        "cw": "0E5F"
+      },
+      {
+        "index": 24403,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 24404,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 24405,
+        "kind": "short",
+        "word": "00018000000000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 24410,
+        "kind": "short",
+        "word": "00018000000000000800",
+        "cw": "025F"
+      },
+      {
+        "index": 24411,
+        "kind": "short",
+        "word": "00018000000000000800",
+        "cw": "065F"
+      },
+      {
+        "index": 24412,
+        "kind": "short",
+        "word": "00018000000000000801",
+        "cw": "0A5F"
+      },
+      {
+        "index": 24413,
+        "kind": "short",
+        "word": "00018000000000000800",
+        "cw": "0E5F"
+      },
+      {
+        "index": 24414,
+        "kind": "short",
+        "word": "0001C34CFF2000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 24415,
+        "kind": "short",
+        "word": "0001C34CFF2000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 24416,
+        "kind": "short",
+        "word": "0001C34CFF2000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 24417,
+        "kind": "short",
+        "word": "0001C34CFF2A83365700",
+        "cw": "02DF"
+      },
+      {
+        "index": 24418,
+        "kind": "short",
+        "word": "0001C34CFF2A83365700",
+        "cw": "06DF"
+      },
+      {
+        "index": 24419,
+        "kind": "short",
+        "word": "0001C34CFF2A83365700",
+        "cw": "0EDF"
+      },
+      {
+        "index": 24420,
+        "kind": "short",
+        "word": "00018000000000000100",
+        "cw": "025F"
+      },
+      {
+        "index": 24421,
+        "kind": "short",
+        "word": "00018000000000000100",
+        "cw": "065F"
+      },
+      {
+        "index": 24422,
+        "kind": "short",
+        "word": "00018000000000000100",
+        "cw": "0E5F"
+      },
+      {
+        "index": 24423,
+        "kind": "short",
+        "word": "00018000000000000200",
+        "cw": "02DF"
+      },
+      {
+        "index": 24424,
+        "kind": "short",
+        "word": "00018000000000000200",
+        "cw": "06DF"
+      },
+      {
+        "index": 24425,
+        "kind": "short",
+        "word": "00018000000000000200",
+        "cw": "0EDF"
+      },
+      {
+        "index": 24426,
+        "kind": "short",
+        "word": "0001800004E000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 24427,
+        "kind": "short",
+        "word": "0001800004E000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 24428,
+        "kind": "short",
+        "word": "0001800004E000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 24437,
+        "kind": "short",
+        "word": "00018000050000000000",
+        "cw": "02DF"
+      },
+      {
+        "index": 24438,
+        "kind": "short",
+        "word": "00018000050000000000",
+        "cw": "06DF"
+      },
+      {
+        "index": 24439,
+        "kind": "short",
+        "word": "00018000050000000000",
+        "cw": "0EDF"
+      },
+      {
+        "index": 24440,
+        "kind": "short",
+        "word": "0001E33A738000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 24441,
+        "kind": "short",
+        "word": "0001E33A738000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 24442,
+        "kind": "short",
+        "word": "0001E33A738000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 24443,
+        "kind": "short",
+        "word": "00019FFFFFE000000000",
+        "cw": "00FF"
+      },
+      {
+        "index": 24444,
+        "kind": "short",
+        "word": "00019FFFFFE000000000",
+        "cw": "04FF"
+      },
+      {
+        "index": 24445,
+        "kind": "short",
+        "word": "00019FFFFFE000000000",
+        "cw": "0CFF"
+      },
+      {
+        "index": 24454,
+        "kind": "short",
+        "word": "0001A000000000000000",
+        "cw": "02DF"
+      },
+      {
+        "index": 24455,
+        "kind": "short",
+        "word": "0001A000000000000000",
+        "cw": "06DF"
+      },
+      {
+        "index": 24456,
+        "kind": "short",
+        "word": "0001A000000000000000",
+        "cw": "0EDF"
+      },
+      {
+        "index": 24457,
+        "kind": "short",
+        "word": "0001ABE2304000000000",
+        "cw": "007F"
+      },
+      {
+        "index": 24458,
+        "kind": "short",
+        "word": "0001ABE2304000000000",
+        "cw": "047F"
+      },
+      {
+        "index": 24459,
+        "kind": "short",
+        "word": "0001ABE2304000000000",
+        "cw": "0C7F"
+      },
+      {
+        "index": 24460,
+        "kind": "short",
+        "word": "0001C2510F3CF359B000",
+        "cw": "02DF"
+      },
+      {
+        "index": 24461,
+        "kind": "short",
+        "word": "0001C2510F3CF359B000",
+        "cw": "06DF"
+      },
+      {
+        "index": 24462,
+        "kind": "short",
+        "word": "0001C2510F3CF359B000",
+        "cw": "0EDF"
+      },
+      {
+        "index": 34047,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "02FF"
+      },
+      {
+        "index": 34048,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "06FF"
+      },
+      {
+        "index": 34049,
+        "kind": "short",
+        "word": "3FBF8000000000000001",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34050,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34051,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "02FF"
+      },
+      {
+        "index": 34052,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "06FF"
+      },
+      {
+        "index": 34053,
+        "kind": "short",
+        "word": "3FBF8000000000000001",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34054,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34055,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "02FF"
+      },
+      {
+        "index": 34056,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "06FF"
+      },
+      {
+        "index": 34057,
+        "kind": "short",
+        "word": "3FBF8000000000000701",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34058,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34059,
+        "kind": "short",
+        "word": "3FBF8000000000000800",
+        "cw": "02FF"
+      },
+      {
+        "index": 34060,
+        "kind": "short",
+        "word": "3FBF8000000000000800",
+        "cw": "06FF"
+      },
+      {
+        "index": 34061,
+        "kind": "short",
+        "word": "3FBF8000000000000801",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34062,
+        "kind": "short",
+        "word": "3FBF8000000000000800",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34063,
+        "kind": "short",
+        "word": "3FBFFFFFFFFFFFFFFF00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34064,
+        "kind": "short",
+        "word": "3FBFFFFFFFFFFFFFFF00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34065,
+        "kind": "short",
+        "word": "3FBFFFFFFFFFFFFFFF01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34066,
+        "kind": "short",
+        "word": "3FBFFFFFFFFFFFFFFF00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34067,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34068,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34069,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34070,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34071,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34072,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34073,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34074,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34075,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34076,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34077,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34078,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34079,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "02FF"
+      },
+      {
+        "index": 34080,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "06FF"
+      },
+      {
+        "index": 34081,
+        "kind": "short",
+        "word": "3FBF8000000000000001",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34082,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34083,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "02FF"
+      },
+      {
+        "index": 34084,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "06FF"
+      },
+      {
+        "index": 34085,
+        "kind": "short",
+        "word": "3FBF8000000000000001",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34086,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34087,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "02FF"
+      },
+      {
+        "index": 34088,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "06FF"
+      },
+      {
+        "index": 34089,
+        "kind": "short",
+        "word": "3FBF8000000000000701",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34090,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34091,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "02FF"
+      },
+      {
+        "index": 34092,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "06FF"
+      },
+      {
+        "index": 34093,
+        "kind": "short",
+        "word": "3FBF8000000000000701",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34094,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34095,
+        "kind": "short",
+        "word": "3FBF8000000000000800",
+        "cw": "02FF"
+      },
+      {
+        "index": 34096,
+        "kind": "short",
+        "word": "3FBF8000000000000800",
+        "cw": "06FF"
+      },
+      {
+        "index": 34097,
+        "kind": "short",
+        "word": "3FBF8000000000000801",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34098,
+        "kind": "short",
+        "word": "3FBF8000000000000800",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34099,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34100,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34101,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34102,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34103,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34104,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34105,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34106,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34107,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "02FF"
+      },
+      {
+        "index": 34108,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "06FF"
+      },
+      {
+        "index": 34109,
+        "kind": "short",
+        "word": "3FBF8000000000000001",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34110,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34111,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "02FF"
+      },
+      {
+        "index": 34112,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "06FF"
+      },
+      {
+        "index": 34113,
+        "kind": "short",
+        "word": "3FBF8000000000000001",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34114,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34115,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "02FF"
+      },
+      {
+        "index": 34116,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "06FF"
+      },
+      {
+        "index": 34117,
+        "kind": "short",
+        "word": "3FBF8000000000000701",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34118,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34119,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "02FF"
+      },
+      {
+        "index": 34120,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "06FF"
+      },
+      {
+        "index": 34121,
+        "kind": "short",
+        "word": "3FBF8000000000000701",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34122,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34123,
+        "kind": "short",
+        "word": "3FBF8000000000000800",
+        "cw": "02FF"
+      },
+      {
+        "index": 34124,
+        "kind": "short",
+        "word": "3FBF8000000000000800",
+        "cw": "06FF"
+      },
+      {
+        "index": 34125,
+        "kind": "short",
+        "word": "3FBF8000000000000801",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34126,
+        "kind": "short",
+        "word": "3FBF8000000000000800",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34127,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34128,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34129,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34130,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34131,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34132,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34133,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34134,
+        "kind": "short",
+        "word": "3FBEFFFFFFFFFFFFFE00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34135,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "02FF"
+      },
+      {
+        "index": 34136,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "06FF"
+      },
+      {
+        "index": 34137,
+        "kind": "short",
+        "word": "3FBF8000000000000001",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34138,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34139,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "02FF"
+      },
+      {
+        "index": 34140,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "06FF"
+      },
+      {
+        "index": 34141,
+        "kind": "short",
+        "word": "3FBF8000000000000001",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34142,
+        "kind": "short",
+        "word": "3FBF8000000000000000",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34143,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "02FF"
+      },
+      {
+        "index": 34144,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "06FF"
+      },
+      {
+        "index": 34145,
+        "kind": "short",
+        "word": "3FBF8000000000000701",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34146,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34147,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "02FF"
+      },
+      {
+        "index": 34148,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "06FF"
+      },
+      {
+        "index": 34149,
+        "kind": "short",
+        "word": "3FBF8000000000000701",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34150,
+        "kind": "short",
+        "word": "3FBF8000000000000700",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34151,
+        "kind": "short",
+        "word": "3FBF8000000000000800",
+        "cw": "02FF"
+      },
+      {
+        "index": 34152,
+        "kind": "short",
+        "word": "3FBF8000000000000800",
+        "cw": "06FF"
+      },
+      {
+        "index": 34153,
+        "kind": "short",
+        "word": "3FBF8000000000000801",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34154,
+        "kind": "short",
+        "word": "3FBF8000000000000800",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34155,
+        "kind": "short",
+        "word": "3FBFA226C1072213C700",
+        "cw": "02FF"
+      },
+      {
+        "index": 34156,
+        "kind": "short",
+        "word": "3FBFA226C1072213C700",
+        "cw": "06FF"
+      },
+      {
+        "index": 34157,
+        "kind": "short",
+        "word": "3FBFA226C1072213C701",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34158,
+        "kind": "short",
+        "word": "3FBFA226C1072213C700",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34159,
+        "kind": "short",
+        "word": "3FBFA5BA26675D998600",
+        "cw": "02FF"
+      },
+      {
+        "index": 34160,
+        "kind": "short",
+        "word": "3FBFA5BA26675D998600",
+        "cw": "06FF"
+      },
+      {
+        "index": 34161,
+        "kind": "short",
+        "word": "3FBFA5BA26675D998601",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34162,
+        "kind": "short",
+        "word": "3FBFA5BA26675D998600",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34163,
+        "kind": "short",
+        "word": "3FBFBBB27DF1BBD87000",
+        "cw": "02FF"
+      },
+      {
+        "index": 34164,
+        "kind": "short",
+        "word": "3FBFBBB27DF1BBD87000",
+        "cw": "06FF"
+      },
+      {
+        "index": 34165,
+        "kind": "short",
+        "word": "3FBFBBB27DF1BBD87001",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34166,
+        "kind": "short",
+        "word": "3FBFBBB27DF1BBD87000",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34167,
+        "kind": "short",
+        "word": "3FBFC44D820E44278F00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34168,
+        "kind": "short",
+        "word": "3FBFC44D820E44278F00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34169,
+        "kind": "short",
+        "word": "3FBFC44D820E44278F01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34170,
+        "kind": "short",
+        "word": "3FBFC44D820E44278F00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34171,
+        "kind": "short",
+        "word": "3FBFDDD93EF8DDEC3800",
+        "cw": "02FF"
+      },
+      {
+        "index": 34172,
+        "kind": "short",
+        "word": "3FBFDDD93EF8DDEC3800",
+        "cw": "06FF"
+      },
+      {
+        "index": 34173,
+        "kind": "short",
+        "word": "3FBFDDD93EF8DDEC3801",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34174,
+        "kind": "short",
+        "word": "3FBFDDD93EF8DDEC3800",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34175,
+        "kind": "short",
+        "word": "3FBF93EF3D185D53EF00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34176,
+        "kind": "short",
+        "word": "3FBF93EF3D185D53EF00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34177,
+        "kind": "short",
+        "word": "3FBF93EF3D185D53EF01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34178,
+        "kind": "short",
+        "word": "3FBF93EF3D185D53EF00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34179,
+        "kind": "short",
+        "word": "3FBFA41FC7179D6DAF00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34180,
+        "kind": "short",
+        "word": "3FBFA41FC7179D6DAF00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34181,
+        "kind": "short",
+        "word": "3FBFA41FC7179D6DAF01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34182,
+        "kind": "short",
+        "word": "3FBFA41FC7179D6DAF00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34183,
+        "kind": "short",
+        "word": "3FBFADF01C7431492800",
+        "cw": "02FF"
+      },
+      {
+        "index": 34184,
+        "kind": "short",
+        "word": "3FBFADF01C7431492800",
+        "cw": "06FF"
+      },
+      {
+        "index": 34185,
+        "kind": "short",
+        "word": "3FBFADF01C7431492801",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34186,
+        "kind": "short",
+        "word": "3FBFADF01C7431492800",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34187,
+        "kind": "short",
+        "word": "3FBFD20FE38BCEB6D700",
+        "cw": "02FF"
+      },
+      {
+        "index": 34188,
+        "kind": "short",
+        "word": "3FBFD20FE38BCEB6D700",
+        "cw": "06FF"
+      },
+      {
+        "index": 34189,
+        "kind": "short",
+        "word": "3FBFD20FE38BCEB6D701",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34190,
+        "kind": "short",
+        "word": "3FBFD20FE38BCEB6D700",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34191,
+        "kind": "short",
+        "word": "3FBFDBE038E862925000",
+        "cw": "02FF"
+      },
+      {
+        "index": 34192,
+        "kind": "short",
+        "word": "3FBFDBE038E862925000",
+        "cw": "06FF"
+      },
+      {
+        "index": 34193,
+        "kind": "short",
+        "word": "3FBFDBE038E862925001",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34194,
+        "kind": "short",
+        "word": "3FBFDBE038E862925000",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34195,
+        "kind": "short",
+        "word": "3FBF99E5CF0DC87E7000",
+        "cw": "02FF"
+      },
+      {
+        "index": 34196,
+        "kind": "short",
+        "word": "3FBF99E5CF0DC87E7000",
+        "cw": "06FF"
+      },
+      {
+        "index": 34197,
+        "kind": "short",
+        "word": "3FBF99E5CF0DC87E7001",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34198,
+        "kind": "short",
+        "word": "3FBF99E5CF0DC87E7000",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34199,
+        "kind": "short",
+        "word": "3FBFB30D18791BC0C700",
+        "cw": "02FF"
+      },
+      {
+        "index": 34200,
+        "kind": "short",
+        "word": "3FBFB30D18791BC0C700",
+        "cw": "06FF"
+      },
+      {
+        "index": 34201,
+        "kind": "short",
+        "word": "3FBFB30D18791BC0C701",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34202,
+        "kind": "short",
+        "word": "3FBFB30D18791BC0C700",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34203,
+        "kind": "short",
+        "word": "3FBFCCF2E786E43F3800",
+        "cw": "02FF"
+      },
+      {
+        "index": 34204,
+        "kind": "short",
+        "word": "3FBFCCF2E786E43F3800",
+        "cw": "06FF"
+      },
+      {
+        "index": 34205,
+        "kind": "short",
+        "word": "3FBFCCF2E786E43F3801",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34206,
+        "kind": "short",
+        "word": "3FBFCCF2E786E43F3800",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34207,
+        "kind": "short",
+        "word": "3FBFDA6CC8F120020A00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34208,
+        "kind": "short",
+        "word": "3FBFDA6CC8F120020A00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34209,
+        "kind": "short",
+        "word": "3FBFDA6CC8F120020A01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34210,
+        "kind": "short",
+        "word": "3FBFDA6CC8F120020A00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34211,
+        "kind": "short",
+        "word": "3FBFE61A30F237818F00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34212,
+        "kind": "short",
+        "word": "3FBFE61A30F237818F00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34213,
+        "kind": "short",
+        "word": "3FBFE61A30F237818F01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34214,
+        "kind": "short",
+        "word": "3FBFE61A30F237818F00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34215,
+        "kind": "short",
+        "word": "3FBFA4AE16386461C800",
+        "cw": "02FF"
+      },
+      {
+        "index": 34216,
+        "kind": "short",
+        "word": "3FBFA4AE16386461C800",
+        "cw": "06FF"
+      },
+      {
+        "index": 34217,
+        "kind": "short",
+        "word": "3FBFA4AE16386461C801",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34218,
+        "kind": "short",
+        "word": "3FBFA4AE16386461C800",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34219,
+        "kind": "short",
+        "word": "3FBFB6A3D38F373C6F00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34220,
+        "kind": "short",
+        "word": "3FBFB6A3D38F373C6F00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34221,
+        "kind": "short",
+        "word": "3FBFB6A3D38F373C6F01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34222,
+        "kind": "short",
+        "word": "3FBFB6A3D38F373C6F00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34223,
+        "kind": "short",
+        "word": "3FBFBCAFB8752D1C0E00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34224,
+        "kind": "short",
+        "word": "3FBFBCAFB8752D1C0E00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34225,
+        "kind": "short",
+        "word": "3FBFBCAFB8752D1C0E01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34226,
+        "kind": "short",
+        "word": "3FBFBCAFB8752D1C0E00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34227,
+        "kind": "short",
+        "word": "3FBED874AA8D16196000",
+        "cw": "02FF"
+      },
+      {
+        "index": 34228,
+        "kind": "short",
+        "word": "3FBED874AA8D16196000",
+        "cw": "06FF"
+      },
+      {
+        "index": 34229,
+        "kind": "short",
+        "word": "3FBED874AA8D16196001",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34230,
+        "kind": "short",
+        "word": "3FBED874AA8D16196000",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34231,
+        "kind": "short",
+        "word": "3FBF93C5AAB974F34F00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34232,
+        "kind": "short",
+        "word": "3FBF93C5AAB974F34F00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34233,
+        "kind": "short",
+        "word": "3FBF93C5AAB974F34F01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34234,
+        "kind": "short",
+        "word": "3FBF93C5AAB974F34F00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34235,
+        "kind": "short",
+        "word": "3FBF96D13D4CF1E7E900",
+        "cw": "02FF"
+      },
+      {
+        "index": 34236,
+        "kind": "short",
+        "word": "3FBF96D13D4CF1E7E900",
+        "cw": "06FF"
+      },
+      {
+        "index": 34237,
+        "kind": "short",
+        "word": "3FBF96D13D4CF1E7E901",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34238,
+        "kind": "short",
+        "word": "3FBF96D13D4CF1E7E900",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34239,
+        "kind": "short",
+        "word": "3FBFB61D2AA345865800",
+        "cw": "02FF"
+      },
+      {
+        "index": 34240,
+        "kind": "short",
+        "word": "3FBFB61D2AA345865800",
+        "cw": "06FF"
+      },
+      {
+        "index": 34241,
+        "kind": "short",
+        "word": "3FBFB61D2AA345865801",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34242,
+        "kind": "short",
+        "word": "3FBFB61D2AA345865800",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34243,
+        "kind": "short",
+        "word": "3FBEB6A288943FDBA000",
+        "cw": "02FF"
+      },
+      {
+        "index": 34244,
+        "kind": "short",
+        "word": "3FBEB6A288943FDBA000",
+        "cw": "06FF"
+      },
+      {
+        "index": 34245,
+        "kind": "short",
+        "word": "3FBEB6A288943FDBA001",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34246,
+        "kind": "short",
+        "word": "3FBEB6A288943FDBA000",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34247,
+        "kind": "short",
+        "word": "3FBEB71872B6463C5200",
+        "cw": "02FF"
+      },
+      {
+        "index": 34248,
+        "kind": "short",
+        "word": "3FBEB71872B6463C5200",
+        "cw": "06FF"
+      },
+      {
+        "index": 34249,
+        "kind": "short",
+        "word": "3FBEB71872B6463C5201",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34250,
+        "kind": "short",
+        "word": "3FBEB71872B6463C5200",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34251,
+        "kind": "short",
+        "word": "3FBFA4AEBBB5E0122F00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34252,
+        "kind": "short",
+        "word": "3FBFA4AEBBB5E0122F00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34253,
+        "kind": "short",
+        "word": "3FBFA4AEBBB5E0122F01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34254,
+        "kind": "short",
+        "word": "3FBFA4AEBBB5E0122F00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34255,
+        "kind": "short",
+        "word": "3FBECC0A6FAEF22F3000",
+        "cw": "02FF"
+      },
+      {
+        "index": 34256,
+        "kind": "short",
+        "word": "3FBECC0A6FAEF22F3000",
+        "cw": "06FF"
+      },
+      {
+        "index": 34257,
+        "kind": "short",
+        "word": "3FBECC0A6FAEF22F3001",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34258,
+        "kind": "short",
+        "word": "3FBECC0A6FAEF22F3000",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34259,
+        "kind": "short",
+        "word": "3FBF9312F8DBD2EE6400",
+        "cw": "02FF"
+      },
+      {
+        "index": 34260,
+        "kind": "short",
+        "word": "3FBF9312F8DBD2EE6400",
+        "cw": "06FF"
+      },
+      {
+        "index": 34261,
+        "kind": "short",
+        "word": "3FBF9312F8DBD2EE6401",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34262,
+        "kind": "short",
+        "word": "3FBF9312F8DBD2EE6400",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34263,
+        "kind": "short",
+        "word": "3FBF99FAC82886E86700",
+        "cw": "02FF"
+      },
+      {
+        "index": 34264,
+        "kind": "short",
+        "word": "3FBF99FAC82886E86700",
+        "cw": "06FF"
+      },
+      {
+        "index": 34265,
+        "kind": "short",
+        "word": "3FBF99FAC82886E86701",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34266,
+        "kind": "short",
+        "word": "3FBF99FAC82886E86700",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34267,
+        "kind": "short",
+        "word": "3FBEB0F011B73F359E00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34268,
+        "kind": "short",
+        "word": "3FBEB0F011B73F359E00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34269,
+        "kind": "short",
+        "word": "3FBEB0F011B73F359E01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34270,
+        "kind": "short",
+        "word": "3FBEB0F011B73F359E00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34271,
+        "kind": "short",
+        "word": "3FBEBBCE7E4B53339C00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34272,
+        "kind": "short",
+        "word": "3FBEBBCE7E4B53339C00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34273,
+        "kind": "short",
+        "word": "3FBEBBCE7E4B53339C01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34274,
+        "kind": "short",
+        "word": "3FBEBBCE7E4B53339C00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34275,
+        "kind": "short",
+        "word": "3FBED87808DB9F9ACE00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34276,
+        "kind": "short",
+        "word": "3FBED87808DB9F9ACE00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34277,
+        "kind": "short",
+        "word": "3FBED87808DB9F9ACE01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34278,
+        "kind": "short",
+        "word": "3FBED87808DB9F9ACE00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34279,
+        "kind": "short",
+        "word": "3FBF93C3FB9230329800",
+        "cw": "02FF"
+      },
+      {
+        "index": 34280,
+        "kind": "short",
+        "word": "3FBF93C3FB9230329800",
+        "cw": "06FF"
+      },
+      {
+        "index": 34281,
+        "kind": "short",
+        "word": "3FBF93C3FB9230329801",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34282,
+        "kind": "short",
+        "word": "3FBF93C3FB9230329800",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34283,
+        "kind": "short",
+        "word": "3FBED3FC261CA3BCDE00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34284,
+        "kind": "short",
+        "word": "3FBED3FC261CA3BCDE00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34285,
+        "kind": "short",
+        "word": "3FBED3FC261CA3BCDE01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34286,
+        "kind": "short",
+        "word": "3FBED3FC261CA3BCDE00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34287,
+        "kind": "short",
+        "word": "3FBEDB758027BA5A5600",
+        "cw": "02FF"
+      },
+      {
+        "index": 34288,
+        "kind": "short",
+        "word": "3FBEDB758027BA5A5600",
+        "cw": "06FF"
+      },
+      {
+        "index": 34289,
+        "kind": "short",
+        "word": "3FBEDB758027BA5A5601",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34290,
+        "kind": "short",
+        "word": "3FBEDB758027BA5A5600",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34291,
+        "kind": "short",
+        "word": "3FBEE9FE130E51DE6E00",
+        "cw": "02FF"
+      },
+      {
+        "index": 34292,
+        "kind": "short",
+        "word": "3FBEE9FE130E51DE6E00",
+        "cw": "06FF"
+      },
+      {
+        "index": 34293,
+        "kind": "short",
+        "word": "3FBEE9FE130E51DE6E01",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34294,
+        "kind": "short",
+        "word": "3FBEE9FE130E51DE6E00",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34295,
+        "kind": "short",
+        "word": "3FBF8B00F678D710C800",
+        "cw": "02FF"
+      },
+      {
+        "index": 34296,
+        "kind": "short",
+        "word": "3FBF8B00F678D710C800",
+        "cw": "06FF"
+      },
+      {
+        "index": 34297,
+        "kind": "short",
+        "word": "3FBF8B00F678D710C801",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34298,
+        "kind": "short",
+        "word": "3FBF8B00F678D710C800",
+        "cw": "0EFF"
+      },
+      {
+        "index": 34299,
+        "kind": "short",
+        "word": "3FBE8000000000000000",
+        "cw": "02FF"
+      },
+      {
+        "index": 34300,
+        "kind": "short",
+        "word": "3FBE8000000000000000",
+        "cw": "06FF"
+      },
+      {
+        "index": 34301,
+        "kind": "short",
+        "word": "3FBE8000000000000001",
+        "cw": "0AFF"
+      },
+      {
+        "index": 34302,
+        "kind": "short",
+        "word": "3FBE8000000000000000",
+        "cw": "0EFF"
+      },
+      {
+        "index": 36348,
+        "kind": "no-rotation",
+        "word": "3FE607FFFFFFFFFFFF80",
+        "cw": "02FF"
+      },
+      {
+        "index": 36349,
+        "kind": "no-rotation",
+        "word": "3FE607FFFFFFFFFFFF80",
+        "cw": "02FF"
+      },
+      {
+        "index": 36350,
+        "kind": "no-rotation",
+        "word": "3FE607FFFFFFFFFFFF80",
+        "cw": "02FF"
+      },
+      {
+        "index": 36351,
+        "kind": "no-rotation",
+        "word": "3FE607FFFFFFFFFFFF80",
+        "cw": "02FF"
+      },
+      {
+        "index": 36352,
+        "kind": "no-rotation",
+        "word": "3FE607FFFFFFFFFFFF80",
+        "cw": "02FF"
+      },
+      {
+        "index": 36353,
+        "kind": "no-rotation",
+        "word": "3FE607FFFFFFFFFFFF80",
+        "cw": "02FF"
+      },
+      {
+        "index": 36354,
+        "kind": "no-rotation",
+        "word": "3FE607FFFFFFFFFFFF80",
+        "cw": "02FF"
+      },
+      {
+        "index": 36355,
+        "kind": "no-rotation",
+        "word": "3FE607FFFFFFFFFFFF80",
+        "cw": "02FF"
+      }
+    ],
+    "ordinary": 21285,
+    "ordinary_checks": 3471099,
+    "lint_steps": 72
+  },
+  "pin": {
+    "scenarios": 4208,
+    "cycles": 292456,
+    "profiles": {
+      "0": [
+        {
+          "service_mhz": 48,
+          "external_mhz": 8,
+          "mode_8088": 0,
+          "start_phase": 0,
+          "scenarios": 158,
+          "checks": 557825,
+          "commands": 474,
+          "simulated_bus": {
+            "physical_cycles": 7426,
+            "leases": 158,
+            "clock_pairs_checked": 44536,
+            "requested_average_service_edges_per_CPU_clock": "6/1",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 5638,
+              "5": 1308,
+              "6": 261,
+              "7": 52,
+              "8": 7,
+              "9": 2
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 90
+            },
+            "return_after_T4_end_clocks": {
+              "1": 158
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 3674,
+            "terminal_READY_low_after_valid_sample": 1627
+          },
+          "detailed_bus_sha256": "1007ab2df30771a58d657938e8ea4e32bfeaf90c6e4414372df009a29005c4fd",
+          "compile_log_sha256": "f53e35fcc8d4af252fc80d2e02655f82ad09cb435f0893ade99ed34a04c03531",
+          "sim_log_sha256": "2dd004b8e90a199deaee206f73ce10013d263f4a18bdbee8aaba00f9a41785be",
+          "raw_wave_sha256": "f24814976b1e12bac26ca21b1ded63855eadb1b8c09cfef36b17107f4554d6f3",
+          "wave_archive_sha256": "77ef8b3a766f1d8d4d57029a0c2bdd6a92d7380b88c53e9d22d954da1f4c4fc1"
+        },
+        {
+          "service_mhz": 48,
+          "external_mhz": 8,
+          "mode_8088": 1,
+          "start_phase": 0,
+          "scenarios": 158,
+          "checks": 940063,
+          "commands": 474,
+          "simulated_bus": {
+            "physical_cycles": 14536,
+            "leases": 158,
+            "clock_pairs_checked": 75270,
+            "requested_average_service_edges_per_CPU_clock": "6/1",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 11217,
+              "5": 2494,
+              "6": 512,
+              "7": 136,
+              "8": 13,
+              "9": 4,
+              "10": 2
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 166
+            },
+            "return_after_T4_end_clocks": {
+              "1": 158
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 7147,
+            "terminal_READY_low_after_valid_sample": 3079
+          },
+          "detailed_bus_sha256": "67ef700ea1d1b3600f0fe87e7da007230dbbd416c392a44ebd77ffac39a18793",
+          "compile_log_sha256": "f53e35fcc8d4af252fc80d2e02655f82ad09cb435f0893ade99ed34a04c03531",
+          "sim_log_sha256": "873b15fd4fc3081a3f9787c980f372578211c95ff17d46f4f1ae6a8a67136992",
+          "raw_wave_sha256": "de55b5779e85a276c471e404dd45f4e25a34bae3ab42683af8b151f8b63b1fcf",
+          "wave_archive_sha256": "bbfa7d4e213933dd12a25fde8d9c138fcc19318d1a065a142fd53b4b8f490ee8"
+        },
+        {
+          "service_mhz": 48,
+          "external_mhz": 10,
+          "mode_8088": 0,
+          "start_phase": 0,
+          "scenarios": 158,
+          "checks": 462999,
+          "commands": 474,
+          "simulated_bus": {
+            "physical_cycles": 7426,
+            "leases": 158,
+            "clock_pairs_checked": 45838,
+            "requested_average_service_edges_per_CPU_clock": "24/5",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 5695,
+              "5": 1226,
+              "6": 283,
+              "7": 52,
+              "8": 9,
+              "9": 3
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 165
+            },
+            "return_after_T4_end_clocks": {
+              "1": 158
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 3607,
+            "terminal_READY_low_after_valid_sample": 1643
+          },
+          "detailed_bus_sha256": "814a42e984723015f42514fa43d24e219e5e9254dc102ca7bd1aa8616e62a483",
+          "compile_log_sha256": "f53e35fcc8d4af252fc80d2e02655f82ad09cb435f0893ade99ed34a04c03531",
+          "sim_log_sha256": "7a36d25e12e38292560ac6b714b19bff1684d20312ba9210cc97410474af8411",
+          "raw_wave_sha256": "0c44d97d3da95c9100387f8d10d764ae2a138a5ea2f5647909940f8f8b38eb86",
+          "wave_archive_sha256": "e6cfff753e553f51abfe7cf8a7da817f436f1909eab7c46217dee280a77003c2"
+        },
+        {
+          "service_mhz": 48,
+          "external_mhz": 10,
+          "mode_8088": 1,
+          "start_phase": 0,
+          "scenarios": 158,
+          "checks": 771689,
+          "commands": 474,
+          "simulated_bus": {
+            "physical_cycles": 14536,
+            "leases": 158,
+            "clock_pairs_checked": 76595,
+            "requested_average_service_edges_per_CPU_clock": "24/5",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 11229,
+              "5": 2478,
+              "6": 535,
+              "7": 106,
+              "8": 25,
+              "9": 4,
+              "10": 1
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 368
+            },
+            "return_after_T4_end_clocks": {
+              "1": 158
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 7084,
+            "terminal_READY_low_after_valid_sample": 3127
+          },
+          "detailed_bus_sha256": "d0e2705b58e50ac40d7b0896f1427fdd6aef0020c1129b367833f21d8e309d64",
+          "compile_log_sha256": "f53e35fcc8d4af252fc80d2e02655f82ad09cb435f0893ade99ed34a04c03531",
+          "sim_log_sha256": "bdc2b6a2aaca076ea1925466a282c3b318302a656136dcc4ed480089c9b47692",
+          "raw_wave_sha256": "98762744ed9269ba6c89fdd19b8c673807fee3287d039e7d0b9525422f22e4fb",
+          "wave_archive_sha256": "ca2c3d1eca1d301961ed319043db91e9406050a92ae707a76719cb8552e01abf"
+        },
+        {
+          "service_mhz": 50,
+          "external_mhz": 8,
+          "mode_8088": 0,
+          "start_phase": 0,
+          "scenarios": 158,
+          "checks": 576283,
+          "commands": 474,
+          "simulated_bus": {
+            "physical_cycles": 7426,
+            "leases": 158,
+            "clock_pairs_checked": 44203,
+            "requested_average_service_edges_per_CPU_clock": "25/4",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 5709,
+              "5": 1226,
+              "6": 258,
+              "7": 68,
+              "8": 5,
+              "9": 1,
+              "10": 1
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 70
+            },
+            "return_after_T4_end_clocks": {
+              "1": 158
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 3553,
+            "terminal_READY_low_after_valid_sample": 1584
+          },
+          "detailed_bus_sha256": "0c0841094f202366ec9864e28f6b37ff8ac6a3d79e52405d983f42bdc1005d72",
+          "compile_log_sha256": "f53e35fcc8d4af252fc80d2e02655f82ad09cb435f0893ade99ed34a04c03531",
+          "sim_log_sha256": "df6fcdfc85b4babfaa667a07a3736e3f28fddfe54c7edbeda53ebfcb22725b89",
+          "raw_wave_sha256": "32f663c677c28010b17decdc9563525c067c54e77044fbeca3f44e9e2eed1503",
+          "wave_archive_sha256": "6af8241e63fb55751459dc42b58c4534084cbae9c61b61ff6a493eb1b96b396e"
+        },
+        {
+          "service_mhz": 50,
+          "external_mhz": 8,
+          "mode_8088": 1,
+          "start_phase": 0,
+          "scenarios": 158,
+          "checks": 972666,
+          "commands": 474,
+          "simulated_bus": {
+            "physical_cycles": 14536,
+            "leases": 158,
+            "clock_pairs_checked": 74839,
+            "requested_average_service_edges_per_CPU_clock": "25/4",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 11351,
+              "5": 2354,
+              "6": 530,
+              "7": 124,
+              "8": 16,
+              "9": 2,
+              "10": 1
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 123
+            },
+            "return_after_T4_end_clocks": {
+              "1": 158
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 6943,
+            "terminal_READY_low_after_valid_sample": 3135
+          },
+          "detailed_bus_sha256": "aeba870f4d05dc75376b49a9174d66c9f4640a859c345c59751c92995513349e",
+          "compile_log_sha256": "f53e35fcc8d4af252fc80d2e02655f82ad09cb435f0893ade99ed34a04c03531",
+          "sim_log_sha256": "64a4bed8285db42d8910cbe4d08e6f032902a33e1d5d21b472fd105b372b70d3",
+          "raw_wave_sha256": "adeabc450ac71481718827c41a328bbe67dbdfac0b3e64904b671e1edc1fd356",
+          "wave_archive_sha256": "df7c1fe69d60a43ad4031169ebed28391f848f04dde94ad420b308bf285edb56"
+        },
+        {
+          "service_mhz": 50,
+          "external_mhz": 10,
+          "mode_8088": 0,
+          "start_phase": 0,
+          "scenarios": 158,
+          "checks": 477687,
+          "commands": 474,
+          "simulated_bus": {
+            "physical_cycles": 7426,
+            "leases": 158,
+            "clock_pairs_checked": 45467,
+            "requested_average_service_edges_per_CPU_clock": "5/1",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 5688,
+              "5": 1274,
+              "6": 256,
+              "7": 43,
+              "8": 5,
+              "9": 2
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 153
+            },
+            "return_after_T4_end_clocks": {
+              "1": 158
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 3522,
+            "terminal_READY_low_after_valid_sample": 1598
+          },
+          "detailed_bus_sha256": "49cf9d953f3678248ca21990ea53e755a655b5f873fc2be9d6018b2a090b3923",
+          "compile_log_sha256": "f53e35fcc8d4af252fc80d2e02655f82ad09cb435f0893ade99ed34a04c03531",
+          "sim_log_sha256": "1c521e4f30e72ffe5c84ff7bcc7d243f1573fabd6b65647f7996f24262f76875",
+          "raw_wave_sha256": "da9cb77af388bd21101e06fabed76e00a33ac3dd3ebc5cd9f80de99579a421b1",
+          "wave_archive_sha256": "6faffd473c2fd72bd0d0405d7270c14cac6720df16b49337642cf17d0015760d"
+        },
+        {
+          "service_mhz": 50,
+          "external_mhz": 10,
+          "mode_8088": 1,
+          "start_phase": 0,
+          "scenarios": 158,
+          "checks": 798947,
+          "commands": 474,
+          "simulated_bus": {
+            "physical_cycles": 14536,
+            "leases": 158,
+            "clock_pairs_checked": 76250,
+            "requested_average_service_edges_per_CPU_clock": "5/1",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 11213,
+              "5": 2484,
+              "6": 570,
+              "7": 91,
+              "8": 16,
+              "9": 3,
+              "10": 1
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 312
+            },
+            "return_after_T4_end_clocks": {
+              "1": 158
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 7047,
+            "terminal_READY_low_after_valid_sample": 3051
+          },
+          "detailed_bus_sha256": "046b98db4323a73e214bcdb63281506ee2a39c0a5d2da06e64e96fd7b166f39e",
+          "compile_log_sha256": "f53e35fcc8d4af252fc80d2e02655f82ad09cb435f0893ade99ed34a04c03531",
+          "sim_log_sha256": "2a7e3fb005ed6d008e6f8face3a544d3f9b998f1a447c61940201a89e7764cef",
+          "raw_wave_sha256": "52e32ca370c3d94dd2fb7a8a509f9d46b0e4edb519c128fba35525a5b7ba1bd7",
+          "wave_archive_sha256": "139f6ea30572eaa846f5502ab2c6316a99d72a5249ee99611ea43eabf06b4e8b"
+        }
+      ],
+      "2": [
+        {
+          "service_mhz": 48,
+          "external_mhz": 8,
+          "mode_8088": 0,
+          "start_phase": 0,
+          "scenarios": 336,
+          "checks": 1243009,
+          "commands": 1008,
+          "simulated_bus": {
+            "physical_cycles": 15792,
+            "leases": 336,
+            "clock_pairs_checked": 99435,
+            "requested_average_service_edges_per_CPU_clock": "6/1",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 12189,
+              "5": 2604,
+              "6": 529,
+              "7": 119,
+              "8": 11,
+              "9": 2,
+              "10": 2
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 166
+            },
+            "return_after_T4_end_clocks": {
+              "1": 336
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 7536,
+            "terminal_READY_low_after_valid_sample": 3395
+          },
+          "detailed_bus_sha256": "2852b02fdffd1056df79b0fe673e65a38f52fc626763cbbc51cafd8a58ecb78a",
+          "compile_log_sha256": "b2b704ecbe154477fc2a6af6c390565b894b42fc0bdd715071f6c1223dff21ad",
+          "sim_log_sha256": "a4a3feb0a012a7169f521b5a790929f6b991bebe44b2a7fe9ed62de65ccab4c2",
+          "raw_wave_sha256": "0d3c210c7aac0793588f48766cd8671f0b73bbd925d933427a0147be3ea2ae0f",
+          "wave_archive_sha256": "d5d15651703e96c7a6fe28745b886d3d3d6800527d0bc0c4ec52722b3d705b24"
+        },
+        {
+          "service_mhz": 48,
+          "external_mhz": 8,
+          "mode_8088": 1,
+          "start_phase": 0,
+          "scenarios": 336,
+          "checks": 2056129,
+          "commands": 1008,
+          "simulated_bus": {
+            "physical_cycles": 30912,
+            "leases": 336,
+            "clock_pairs_checked": 164815,
+            "requested_average_service_edges_per_CPU_clock": "6/1",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 24048,
+              "5": 5083,
+              "6": 1150,
+              "7": 252,
+              "8": 33,
+              "9": 8,
+              "10": 2
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 324
+            },
+            "return_after_T4_end_clocks": {
+              "1": 336
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 14905,
+            "terminal_READY_low_after_valid_sample": 6692
+          },
+          "detailed_bus_sha256": "f29a82783930b00caa3d6a8e7af86cab66a82965fd3001cb8cd35afdc48a94d8",
+          "compile_log_sha256": "b2b704ecbe154477fc2a6af6c390565b894b42fc0bdd715071f6c1223dff21ad",
+          "sim_log_sha256": "ce2906e3b1ff2e4e0d42fc0a0bdec760e318c29172d302a6086d63b95a64d920",
+          "raw_wave_sha256": "94c5dee53d5d5410e3c393c7a84746fedee3c82cf5c2c1ad349e8385f855c50a",
+          "wave_archive_sha256": "3fb55b842086aa68f2e643d486306f25dbf5ae0515aa80dd48f52f94f295797b"
+        },
+        {
+          "service_mhz": 48,
+          "external_mhz": 10,
+          "mode_8088": 0,
+          "start_phase": 0,
+          "scenarios": 336,
+          "checks": 1042515,
+          "commands": 1008,
+          "simulated_bus": {
+            "physical_cycles": 15792,
+            "leases": 336,
+            "clock_pairs_checked": 103543,
+            "requested_average_service_edges_per_CPU_clock": "24/5",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 12080,
+              "5": 2626,
+              "6": 594,
+              "7": 127,
+              "8": 23,
+              "9": 4,
+              "10": 2
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 397
+            },
+            "return_after_T4_end_clocks": {
+              "1": 336
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 7692,
+            "terminal_READY_low_after_valid_sample": 3406
+          },
+          "detailed_bus_sha256": "c49adb9e6011f03de08f0e7333a1c328b5c07cee3d1057045692f3fc84f4ac82",
+          "compile_log_sha256": "b2b704ecbe154477fc2a6af6c390565b894b42fc0bdd715071f6c1223dff21ad",
+          "sim_log_sha256": "c1ee7c21b0d624045bd8fd5b4740460dd28576725a192b833ed6343d4e3c34bc",
+          "raw_wave_sha256": "280344b8bbe11c0f7c6bb1c9f309cd35228856fd7c1c0175ff925c8591c46253",
+          "wave_archive_sha256": "3c513255bf261cb22ac87f4eca132543188993380781f851f55d959356b6f016"
+        },
+        {
+          "service_mhz": 48,
+          "external_mhz": 10,
+          "mode_8088": 1,
+          "start_phase": 0,
+          "scenarios": 336,
+          "checks": 1698437,
+          "commands": 1008,
+          "simulated_bus": {
+            "physical_cycles": 30912,
+            "leases": 336,
+            "clock_pairs_checked": 168891,
+            "requested_average_service_edges_per_CPU_clock": "24/5",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 23849,
+              "5": 5310,
+              "6": 1131,
+              "7": 235,
+              "8": 41,
+              "9": 8,
+              "10": 2
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 824
+            },
+            "return_after_T4_end_clocks": {
+              "1": 336
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 14961,
+            "terminal_READY_low_after_valid_sample": 6621
+          },
+          "detailed_bus_sha256": "cf458217c46da946f77f47c28ce70362e226de93b47461f0092d7020bc3f07e8",
+          "compile_log_sha256": "b2b704ecbe154477fc2a6af6c390565b894b42fc0bdd715071f6c1223dff21ad",
+          "sim_log_sha256": "02c716411100baac6745066e06b3ba92362460540c1c78b062a4d93fab0556d0",
+          "raw_wave_sha256": "9e8a4a259bc9358be6586a9e218cbf72d4b7038ee9e71eb58ec060ccb8567f68",
+          "wave_archive_sha256": "dbb15b0cc18cab2208183e0c752e8959950bb79ff3ab140a7b3f4305debdcac9"
+        },
+        {
+          "service_mhz": 50,
+          "external_mhz": 8,
+          "mode_8088": 0,
+          "start_phase": 0,
+          "scenarios": 336,
+          "checks": 1281100,
+          "commands": 1008,
+          "simulated_bus": {
+            "physical_cycles": 15792,
+            "leases": 336,
+            "clock_pairs_checked": 98487,
+            "requested_average_service_edges_per_CPU_clock": "25/4",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 12201,
+              "5": 2550,
+              "6": 551,
+              "7": 136,
+              "8": 14,
+              "9": 3,
+              "10": 1
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 160
+            },
+            "return_after_T4_end_clocks": {
+              "1": 336
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 7470,
+            "terminal_READY_low_after_valid_sample": 3442
+          },
+          "detailed_bus_sha256": "fecd43aea300256d28c33e6fa6ce7e175d11f71e6aa6338e9db573230e9b3d91",
+          "compile_log_sha256": "b2b704ecbe154477fc2a6af6c390565b894b42fc0bdd715071f6c1223dff21ad",
+          "sim_log_sha256": "78c106dcbc01055de7159ab3ec3aa71659c43d585c652fba47283de8bec902f2",
+          "raw_wave_sha256": "fe5e4eda8dc1aad921101e3626b7cb737225c3d4b41389f46083f49c3d41e6d3",
+          "wave_archive_sha256": "e02173c12f16ddd1b25d8c18c1f29f4e728c5d598e8c974467c93e072274bcbd"
+        },
+        {
+          "service_mhz": 50,
+          "external_mhz": 8,
+          "mode_8088": 1,
+          "start_phase": 0,
+          "scenarios": 336,
+          "checks": 2125949,
+          "commands": 1008,
+          "simulated_bus": {
+            "physical_cycles": 30912,
+            "leases": 336,
+            "clock_pairs_checked": 163795,
+            "requested_average_service_edges_per_CPU_clock": "25/4",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 24028,
+              "5": 5156,
+              "6": 1111,
+              "7": 235,
+              "8": 39,
+              "9": 7
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 281
+            },
+            "return_after_T4_end_clocks": {
+              "1": 336
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 14789,
+            "terminal_READY_low_after_valid_sample": 6613
+          },
+          "detailed_bus_sha256": "0a99e6abd58077e62d7bb2b95398f72eda8bcb509ebde59e97a0a6d1e274c36d",
+          "compile_log_sha256": "b2b704ecbe154477fc2a6af6c390565b894b42fc0bdd715071f6c1223dff21ad",
+          "sim_log_sha256": "91a2689386e82a1f1f385c3203a549ead38b737f1f1b1aa5c8b2778a5955728e",
+          "raw_wave_sha256": "4ebef011c339697f75d2ac0810b94a67d470178d26b350a60d47791ffca7cdbb",
+          "wave_archive_sha256": "9073da3055765e1c1ff1bfb8911e6e3129fcea8b87485e4bb43cd19ae746ed96"
+        },
+        {
+          "service_mhz": 50,
+          "external_mhz": 10,
+          "mode_8088": 0,
+          "start_phase": 0,
+          "scenarios": 336,
+          "checks": 1074755,
+          "commands": 1008,
+          "simulated_bus": {
+            "physical_cycles": 15792,
+            "leases": 336,
+            "clock_pairs_checked": 102617,
+            "requested_average_service_edges_per_CPU_clock": "5/1",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 12051,
+              "5": 2682,
+              "6": 594,
+              "7": 102,
+              "8": 23,
+              "9": 3,
+              "10": 1
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 321
+            },
+            "return_after_T4_end_clocks": {
+              "1": 336
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 7742,
+            "terminal_READY_low_after_valid_sample": 3406
+          },
+          "detailed_bus_sha256": "de31cc74350672d6f48ac8caeab02ab81111be44864b74e29bf74837ac7b826f",
+          "compile_log_sha256": "b2b704ecbe154477fc2a6af6c390565b894b42fc0bdd715071f6c1223dff21ad",
+          "sim_log_sha256": "85d67b7ac2de9d19e12e6ccade2726e3ed1d4ddc28f8b09b9b683f02c9f872ba",
+          "raw_wave_sha256": "04df5ba132a6ca376a0b24651da32ba77c6a3d22cdb7f5e22296cbff60a9bbfc",
+          "wave_archive_sha256": "863167751cffd7bb96bdc6630135633e058c209a5cd41548aec82b7cf12878e6"
+        },
+        {
+          "service_mhz": 50,
+          "external_mhz": 10,
+          "mode_8088": 1,
+          "start_phase": 0,
+          "scenarios": 336,
+          "checks": 1755285,
+          "commands": 1008,
+          "simulated_bus": {
+            "physical_cycles": 30912,
+            "leases": 336,
+            "clock_pairs_checked": 167814,
+            "requested_average_service_edges_per_CPU_clock": "5/1",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 23966,
+              "5": 5214,
+              "6": 1130,
+              "7": 217,
+              "8": 39,
+              "9": 7,
+              "10": 3
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 695
+            },
+            "return_after_T4_end_clocks": {
+              "1": 336
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 14985,
+            "terminal_READY_low_after_valid_sample": 6628
+          },
+          "detailed_bus_sha256": "55299b14c62ad767dbbccdd3ec4d96e95695f60444ae7396299a7c198117f5ee",
+          "compile_log_sha256": "b2b704ecbe154477fc2a6af6c390565b894b42fc0bdd715071f6c1223dff21ad",
+          "sim_log_sha256": "abaa071dafb631cbe89f94ac6e60df43b0fd75bbbc7224443a2888976136220c",
+          "raw_wave_sha256": "dfc19bb0e082ea17b9ba61c8f19b6cc8ed08870911ed1525bf74d966dd85a876",
+          "wave_archive_sha256": "25c9187bcde0bf5b47619c84a92fb0478d6c818d1c816fa5352044192997b3aa"
+        }
+      ],
+      "3": [
+        {
+          "service_mhz": 48,
+          "external_mhz": 8,
+          "mode_8088": 0,
+          "start_phase": 0,
+          "scenarios": 32,
+          "checks": 110201,
+          "commands": 96,
+          "simulated_bus": {
+            "physical_cycles": 1504,
+            "leases": 32,
+            "clock_pairs_checked": 8788,
+            "requested_average_service_edges_per_CPU_clock": "6/1",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 1113,
+              "5": 273,
+              "6": 72,
+              "7": 13,
+              "8": 1
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 19
+            },
+            "return_after_T4_end_clocks": {
+              "1": 32
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 785,
+            "terminal_READY_low_after_valid_sample": 358
+          },
+          "detailed_bus_sha256": "33bf1e704eb21c5a17b9dd2ae981a9ba1465a3bf58e04a8f70879c2acfa57cff",
+          "compile_log_sha256": "02616b5f89b95ec09913ee01c3ff69fcbb5291d6e4198073c011202812515e78",
+          "sim_log_sha256": "eb1fd32c922508b510b9eaad0ccf4f21ea3056a3150489f4b5a9a3d768cad458",
+          "raw_wave_sha256": "1c1942283dcd406d7b60067bc484ca88eda3b3621ff26b4241b1963e0a5516d3",
+          "wave_archive_sha256": "f4e63fcf910ceeaff78f860571693559dc0bccb1579d6dfdfc214eeb2af5d5be"
+        },
+        {
+          "service_mhz": 48,
+          "external_mhz": 8,
+          "mode_8088": 1,
+          "start_phase": 0,
+          "scenarios": 32,
+          "checks": 188221,
+          "commands": 96,
+          "simulated_bus": {
+            "physical_cycles": 2944,
+            "leases": 32,
+            "clock_pairs_checked": 15063,
+            "requested_average_service_edges_per_CPU_clock": "6/1",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 2204,
+              "5": 549,
+              "6": 125,
+              "7": 29,
+              "8": 2,
+              "9": 3
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 35
+            },
+            "return_after_T4_end_clocks": {
+              "1": 32
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 1545,
+            "terminal_READY_low_after_valid_sample": 645
+          },
+          "detailed_bus_sha256": "7b48c6846374c2f108e6ef17d92bce2c717921e2a0b7c4d28f8b4088f05357a2",
+          "compile_log_sha256": "02616b5f89b95ec09913ee01c3ff69fcbb5291d6e4198073c011202812515e78",
+          "sim_log_sha256": "3fa5e0be766086393c705b7f2756da234ff44ab3004cc5ca7bb2ab4c7727b956",
+          "raw_wave_sha256": "6b823ef910681247b3ddd8a781b1791518d2786b4110cd02f4bbc00d06113abb",
+          "wave_archive_sha256": "acf41d919db422e1399d11c30bd4397e69a5720af896e4e3d766bba704b07f25"
+        },
+        {
+          "service_mhz": 48,
+          "external_mhz": 10,
+          "mode_8088": 0,
+          "start_phase": 0,
+          "scenarios": 32,
+          "checks": 89947,
+          "commands": 96,
+          "simulated_bus": {
+            "physical_cycles": 1504,
+            "leases": 32,
+            "clock_pairs_checked": 8888,
+            "requested_average_service_edges_per_CPU_clock": "24/5",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 1179,
+              "5": 225,
+              "6": 58,
+              "7": 7,
+              "8": 3
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 32
+            },
+            "return_after_T4_end_clocks": {
+              "1": 32
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 693,
+            "terminal_READY_low_after_valid_sample": 341
+          },
+          "detailed_bus_sha256": "96fd14edb6351f3ce89aebc94a7e786c20f27966fa380b40b09c83e0c0ff3a26",
+          "compile_log_sha256": "02616b5f89b95ec09913ee01c3ff69fcbb5291d6e4198073c011202812515e78",
+          "sim_log_sha256": "f88a87bb78be44abadc04ffac245e67e898b840ff2efad45d543b4de42ccc387",
+          "raw_wave_sha256": "525bfc7fb0c1dbc1004275d8850cfc8e9aac4ebbd98f99a8eafb692b9a7ce2c0",
+          "wave_archive_sha256": "6ccd7513a0825bdcb92c9507edbfdcbc78e8b3c298353d6ae86271d8e306201a"
+        },
+        {
+          "service_mhz": 48,
+          "external_mhz": 10,
+          "mode_8088": 1,
+          "start_phase": 0,
+          "scenarios": 32,
+          "checks": 152479,
+          "commands": 96,
+          "simulated_bus": {
+            "physical_cycles": 2944,
+            "leases": 32,
+            "clock_pairs_checked": 15118,
+            "requested_average_service_edges_per_CPU_clock": "24/5",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 2311,
+              "5": 454,
+              "6": 123,
+              "7": 18,
+              "8": 5,
+              "9": 1
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 57
+            },
+            "return_after_T4_end_clocks": {
+              "1": 32
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 1404,
+            "terminal_READY_low_after_valid_sample": 654
+          },
+          "detailed_bus_sha256": "2497948e35b0e9d902ea204f5deb77bab6dc0af9774f4eb9a30c7ea686f20c6c",
+          "compile_log_sha256": "02616b5f89b95ec09913ee01c3ff69fcbb5291d6e4198073c011202812515e78",
+          "sim_log_sha256": "2f925b838b3dfc5978196cb9a31cac786b2264274df9b3bc6a795f75f712bd0b",
+          "raw_wave_sha256": "4176cf77ae868857f5bb565a40c6ec343b1e45cc7715acd0a4903e3098b5c8f2",
+          "wave_archive_sha256": "431ed2cc17ef7a79061755bbf5139e2d1861557f1355ae1bf1c5fcfa383f8137"
+        },
+        {
+          "service_mhz": 50,
+          "external_mhz": 8,
+          "mode_8088": 0,
+          "start_phase": 0,
+          "scenarios": 32,
+          "checks": 113411,
+          "commands": 96,
+          "simulated_bus": {
+            "physical_cycles": 1504,
+            "leases": 32,
+            "clock_pairs_checked": 8687,
+            "requested_average_service_edges_per_CPU_clock": "25/4",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 1138,
+              "5": 271,
+              "6": 49,
+              "7": 12,
+              "8": 2
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 8
+            },
+            "return_after_T4_end_clocks": {
+              "1": 32
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 739,
+            "terminal_READY_low_after_valid_sample": 332
+          },
+          "detailed_bus_sha256": "6b8096ab994e0a6ccb2f204aa9ff525efbed21cedbfa29a6641dab9477b3cf3f",
+          "compile_log_sha256": "02616b5f89b95ec09913ee01c3ff69fcbb5291d6e4198073c011202812515e78",
+          "sim_log_sha256": "c8e22665e705908f56aa87db3c71c35d263cefa8c51bf0304dd79c2c05def97d",
+          "raw_wave_sha256": "81428a31057aee70eb46a0f3afb7ca6f92bace35ed5941453298d6c1fcc9fbfe",
+          "wave_archive_sha256": "804f0e358188d02dcf95d4437bf670160ec5a4f3e58331abfe83c628576c80bb"
+        },
+        {
+          "service_mhz": 50,
+          "external_mhz": 8,
+          "mode_8088": 1,
+          "start_phase": 0,
+          "scenarios": 32,
+          "checks": 193649,
+          "commands": 96,
+          "simulated_bus": {
+            "physical_cycles": 2944,
+            "leases": 32,
+            "clock_pairs_checked": 14891,
+            "requested_average_service_edges_per_CPU_clock": "25/4",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 2293,
+              "5": 485,
+              "6": 105,
+              "7": 25,
+              "8": 4
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 23
+            },
+            "return_after_T4_end_clocks": {
+              "1": 32
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 1389,
+            "terminal_READY_low_after_valid_sample": 642
+          },
+          "detailed_bus_sha256": "593e0cc3e3d001b0914c7b6c34b502a65278737f805efe91da85adf3854a2026",
+          "compile_log_sha256": "02616b5f89b95ec09913ee01c3ff69fcbb5291d6e4198073c011202812515e78",
+          "sim_log_sha256": "9bfbf2bd35d1d8551071678bb051735a8bb01e184f6bd3408d0f5d8783672852",
+          "raw_wave_sha256": "c47056cc5613b7aadb0a8a56d86367c84f6b5aa37ed007ea9f3b215c7b8cabdc",
+          "wave_archive_sha256": "4c302d8d7df1272455ff7a5f86c71a45e6cbbb3c949938a9d2e42057e72c724d"
+        },
+        {
+          "service_mhz": 50,
+          "external_mhz": 10,
+          "mode_8088": 0,
+          "start_phase": 0,
+          "scenarios": 32,
+          "checks": 93421,
+          "commands": 96,
+          "simulated_bus": {
+            "physical_cycles": 1504,
+            "leases": 32,
+            "clock_pairs_checked": 8880,
+            "requested_average_service_edges_per_CPU_clock": "5/1",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 1133,
+              "5": 264,
+              "6": 64,
+              "7": 11
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 29
+            },
+            "return_after_T4_end_clocks": {
+              "1": 32
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 715,
+            "terminal_READY_low_after_valid_sample": 312
+          },
+          "detailed_bus_sha256": "0594afc90411eb1132cc16501fe8eb3e531a124efb4f3911ce8adbcd9230fe80",
+          "compile_log_sha256": "02616b5f89b95ec09913ee01c3ff69fcbb5291d6e4198073c011202812515e78",
+          "sim_log_sha256": "895a8058e55ada4ddd922b91d4660a7c8dcbf7ee8371284b7235ba8c3e4284ab",
+          "raw_wave_sha256": "b7dca994fb9760a7f7f23d3a4be18008716d0e7e000e6904c97e3254ff5c4150",
+          "wave_archive_sha256": "81b99483bc4c5de492af29b9b7398e53cff51a641af816f0b3d692d558b5840c"
+        },
+        {
+          "service_mhz": 50,
+          "external_mhz": 10,
+          "mode_8088": 1,
+          "start_phase": 0,
+          "scenarios": 32,
+          "checks": 158091,
+          "commands": 96,
+          "simulated_bus": {
+            "physical_cycles": 2944,
+            "leases": 32,
+            "clock_pairs_checked": 15075,
+            "requested_average_service_edges_per_CPU_clock": "5/1",
+            "continuous_clock_spacing_checked": true,
+            "all_intercycle_clocks": {
+              "4": 2268,
+              "5": 514,
+              "6": 111,
+              "7": 18,
+              "8": 1
+            },
+            "unstalled_intercycle_clocks": {
+              "4": 65
+            },
+            "return_after_T4_end_clocks": {
+              "1": 32
+            },
+            "four_clock_unstalled_cadence": true,
+            "active_strobe_READY_low_rises": 1427,
+            "terminal_READY_low_after_valid_sample": 617
+          },
+          "detailed_bus_sha256": "e5149c9bc04319a36f0f176d1cf7cb408f4b7b0cc920c4416aa3caddca8c6b4c",
+          "compile_log_sha256": "02616b5f89b95ec09913ee01c3ff69fcbb5291d6e4198073c011202812515e78",
+          "sim_log_sha256": "375e77f6c4e5ef5bb423bb6c304d74b117bc7f46f1adc466a6ffa72dfc54f4dd",
+          "raw_wave_sha256": "d62cd78d68996b2661ca68a1d1b98c269933210989744f8c224281d6cb45cfcd",
+          "wave_archive_sha256": "d98f2b013e2e829b25e06bb33796c86bb917ba40da720736fe862845dbf65560"
+        }
+      ]
+    },
+    "all_four_clock_unstalled": true,
+    "all_return_T4_plus_one": true,
+    "acknowledgements_not_advanced": true
+  },
+  "fit": {
+    "device": "5CSEBA6U23I7",
+    "service_mhz": 48,
+    "external_targets_mhz": [
+      8,
+      10
+    ],
+    "metrics": {
+      "Total registers": 10348,
+      "Total block memory bits": 1664,
+      "Logic utilization (in ALMs)": 19431,
+      "M10K blocks": 2
+    },
+    "slack_ns": {
+      "slow_setup": 1.473,
+      "slow_hold": 0.245,
+      "fast_setup": 12.007,
+      "fast_hold": 0.118
+    },
+    "internal_timing_passed": true,
+    "prior_ALM": 19585,
+    "delta_ALM": -154,
+    "delta_registers": 2,
+    "includes_machine_core": false,
+    "includes_CPU": false,
+    "legacy_PC53_fixed": false
+  },
+  "reduced_underflow_next_phase": {
+    "model_only": true,
+    "rtl_enabled": false,
+    "scout_total": 6624,
+    "scout_tiny_replayed": 6176,
+    "holdout_fresh": 7424,
+    "total_matching_tiny": 13600,
+    "seeded": 208,
+    "half_up_tie_witnesses": 125,
+    "even_tie_matches": 0,
+    "all_matched": true,
+    "scout_counts": {
+      "pc0/0/normal": {
+        "cases": 112,
+        "short-normal": 112
+      },
+      "pc0/0/underflow": {
+        "cases": 1544,
+        "full-wrapped": 255,
+        "short-wrapped": 1544
+      },
+      "pc0/1/normal": {
+        "cases": 112,
+        "short-normal": 112
+      },
+      "pc0/1/underflow": {
+        "cases": 1544,
+        "full-even": 372,
+        "full-half-up": 369,
+        "reduced-chop": 343,
+        "reduced-even": 345,
+        "reduced-half-up": 343,
+        "temp-then-chop": 361,
+        "temp-then-round": 343
+      },
+      "pc2/0/normal": {
+        "cases": 112,
+        "short-normal": 112
+      },
+      "pc2/0/underflow": {
+        "cases": 1544,
+        "full-wrapped": 258,
+        "short-wrapped": 1544
+      },
+      "pc2/1/normal": {
+        "cases": 112,
+        "short-normal": 112
+      },
+      "pc2/1/underflow": {
+        "cases": 1544,
+        "full-even": 462,
+        "full-half-up": 459,
+        "reduced-chop": 448,
+        "reduced-even": 452,
+        "reduced-half-up": 450,
+        "temp-then-chop": 434,
+        "temp-then-round": 450
+      }
+    },
+    "holdout_counts": {
+      "pc0/um0": 1852,
+      "pc0/um0-match": 1852,
+      "pc0/um1": 1852,
+      "pc0/um1-match": 1852,
+      "pc2/um0": 1860,
+      "pc2/um0-match": 1860,
+      "pc2/um1": 1860,
+      "pc2/um1-match": 1860,
+      "replayed": 6176,
+      "replayed-match": 6176,
+      "seeded": 208,
+      "seeded-match": 208,
+      "ties-discriminating": 125,
+      "ties-even-match": 0,
+      "ties-half-up-match": 125
+    }
+  },
+  "physical_plan": {
+    "repo_path": "evidence/fpatan-no-rotation-physical-plan-20261208.json",
+    "sha256": "05d180ae35c4b57be452b1bc122b2e92e65a3f7e3550bd87bdb67dcca9b3b93c",
+    "existing_P87ALL_cases": 232,
+    "new_pending": 296,
+    "all_pending": 1464,
+    "added_to_DOS": false
+  },
+  "original_chip_tested": false,
+  "native_timing": false,
+  "new_full_core_fit": false,
+  "new_board_tested": false,
+  "R3_preserved": true,
+  "evidence": {
+    "rtl-final/unit-direct/compile.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-final\\unit-direct\\compile.log",
+      "sha256": "2a8aed4069c5c65339b9c98f23abe2e058b512b7b2ad8b8ae7fd6831b82de418",
+      "size": 874
+    },
+    "rtl-verified/result.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\result.json",
+      "sha256": "259fc19c9fa283d701ce88675648ffedb6ac5904581d49c245e5bfd3fded05a9",
+      "size": 17318
+    },
+    "rtl-verified/rows.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\rows.json",
+      "sha256": "eae6a1a78ac2c8a852c81e34ada3bf9255454c3ca17cb033b8cb555264108f65",
+      "size": 8615761
+    },
+    "rtl-verified/unit.hex": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\unit.hex",
+      "sha256": "d89ba875d68b297b154e1787753ca4917fe2bd7b247329ab0d6451b6237c1739",
+      "size": 1085238
+    },
+    "rtl-verified/primary.hex": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\primary.hex",
+      "sha256": "c7c0ba8ed83796d01613cdcb5f62025c00723a7c2669c76d05fc213fdb7ecc64",
+      "size": 1030268
+    },
+    "rtl-verified/compat.hex": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\compat.hex",
+      "sha256": "997858c9c288c62242726455890c0f1b26f33e2e8cd7db5f88c1b8b98a1d369d",
+      "size": 3048730
+    },
+    "rtl-verified/mixed.hex": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\mixed.hex",
+      "sha256": "e4f5c90c8e64aec15d8dfb8c773eeae0fb153fa648e6c4e02c47864e5955d623",
+      "size": 446464
+    },
+    "adapted-negatives/result.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\adapted-negatives\\result.json",
+      "sha256": "1b1d9e59d4f5d0fcf031d3a6bb7aacdfe0693e906af2c06fbac55a55d46384a0",
+      "size": 2106
+    },
+    "skip-numeric-negative/result.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\skip-numeric-negative\\result.json",
+      "sha256": "8f095edeb4b9ac836209c720545449bfe507cedb1991c8b27c84874fe8f72a75",
+      "size": 419
+    },
+    "skip-numeric-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\skip-numeric-negative\\run.log",
+      "sha256": "6029b186e60f9562b321663c157c832c3f6e406878296ec165652e86fbd7c56a",
+      "size": 234
+    },
+    "historical/result.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\historical\\result.json",
+      "sha256": "dd353c20ab4bb6f6c95a6ca496ab4aad25df219dcac948695a8f37fb7a5c084c",
+      "size": 121709
+    },
+    "ordinary/result.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\ordinary\\result.json",
+      "sha256": "d7f03367ce3020cb8409493ad472e9f2f3ab5a2edabbc3cc0c3730e9f384d5db",
+      "size": 24446
+    },
+    "lint/result.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\lint\\result.json",
+      "sha256": "92295bfe6c38b62bd6291f0127aaf1c42a6f74510f899a6a1091281a4936960f",
+      "size": 71713
+    },
+    "active-lint.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\active-lint.log",
+      "sha256": "ab6bb8b8ff59d0e01049cab287461d95c9feb6f773a0d10fd2b4438b88dea1bc",
+      "size": 309
+    },
+    "mister-48/result.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\mister-48\\result.json",
+      "sha256": "f09aa336d8d7fa72b835f8e24ff839a5395b17a663ae760c3fc2ddd3ed6610fd",
+      "size": 22049
+    },
+    "mister-48/5CSEBA6U23I7/probe-input.qsf": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\mister-48\\5CSEBA6U23I7\\probe-input.qsf",
+      "sha256": "3ce4d8245cfb008c4a09a8b70a9e0b3da124d339c86bd945b89a74cda9a083c3",
+      "size": 10015
+    },
+    "mister-48/5CSEBA6U23I7/probe.sdc": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\mister-48\\5CSEBA6U23I7\\probe.sdc",
+      "sha256": "77e3093d5d7881c6c296c58cb02a49c0abb5fe7400a366ab9751bf9d20a7be50",
+      "size": 91
+    },
+    "mister-48/5CSEBA6U23I7/internal-slack.txt": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\mister-48\\5CSEBA6U23I7\\internal-slack.txt",
+      "sha256": "222aca04984d381be6a717e7f47c78a0ced626b26bbef02ef6615a3faae2e516",
+      "size": 71
+    },
+    "reduced-underflow-scout/result.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\reduced-underflow-scout\\result.json",
+      "sha256": "114a487e91a6833932c9fd7aa7d2c622281df3e588cea4d6925bb85b89987ea1",
+      "size": 2420352
+    },
+    "reduced-underflow-scout/plan.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\reduced-underflow-scout\\plan.json",
+      "sha256": "32f45dc25406e011dc6c453b25122494c2fdcee80a964cba39532c214960572c",
+      "size": 2038881
+    },
+    "reduced-underflow-holdout/result.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\reduced-underflow-holdout\\result.json",
+      "sha256": "849ab07306274e985416145b3f8e44371f6ccf7bb7c235977ab091a4b42debd6",
+      "size": 2388777
+    },
+    "reduced-underflow-holdout/plan.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\reduced-underflow-holdout\\plan.json",
+      "sha256": "d1619a618b59d22331ea615493b165f8aeaead4f35e5dff6569d1a15baffed05",
+      "size": 1879105
+    },
+    "rtl-verified/unit-direct/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\unit-direct\\run.log",
+      "sha256": "4ce901a0ad1bb7737aaedfd0709eca6b6f0526ac88f84eb33726d116654ff463",
+      "size": 169
+    },
+    "rtl-verified/seq-primary/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\seq-primary\\run.log",
+      "sha256": "8475ff4bf35ee02fc3c7461cc6efd8178131d770fcdb2e6575901447a7225f05",
+      "size": 154
+    },
+    "rtl-verified/seq-primary-c1-off/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\seq-primary-c1-off\\run.log",
+      "sha256": "8475ff4bf35ee02fc3c7461cc6efd8178131d770fcdb2e6575901447a7225f05",
+      "size": 154
+    },
+    "rtl-verified/seq-replace-fixed/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\seq-replace-fixed\\run.log",
+      "sha256": "b423eb135ea3258cda388ed1484d704a3ad8fd9dd337d36be1d85e2097a1f872",
+      "size": 156
+    },
+    "rtl-verified/seq-combined-fixed/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\seq-combined-fixed\\run.log",
+      "sha256": "b423eb135ea3258cda388ed1484d704a3ad8fd9dd337d36be1d85e2097a1f872",
+      "size": 156
+    },
+    "rtl-verified/unit-previous/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\unit-previous\\run.log",
+      "sha256": "b74f69808028b77cf56cee368446b29028f0104f6252291f84ff4a7ac63e2c74",
+      "size": 181
+    },
+    "rtl-verified/unit-common/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\unit-common\\run.log",
+      "sha256": "21cd9e196b405dacdc0e4476457566bcdb7695d2f989b62f2cfffcb1ae203325",
+      "size": 172
+    },
+    "rtl-verified/seq-previous-reduced/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\seq-previous-reduced\\run.log",
+      "sha256": "cdfbc9977a6d5ea14f6ac2f9a2eeffe346e589a0b7f3c638136a16934261edbb",
+      "size": 154
+    },
+    "rtl-verified/seq-previous-pc64/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\seq-previous-pc64\\run.log",
+      "sha256": "28a16908c54e241cf8e08b3cea7f8e559a822553e92a1612a29e998ea4f9cc91",
+      "size": 154
+    },
+    "rtl-verified/seq-common/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\seq-common\\run.log",
+      "sha256": "3f726e80adf436d0e8f1570bda4771a6c688cd2cf0a4c73e5a9ce1a0fdf3da15",
+      "size": 154
+    },
+    "rtl-verified/seq-mixed/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\seq-mixed\\run.log",
+      "sha256": "a7c88c7faa281abc798887eec1bb503c9d5db70831ba6ccb92aaa03c1c00186a",
+      "size": 153
+    },
+    "rtl-verified/borrow-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\borrow-negative\\run.log",
+      "sha256": "341de2dae979c2c23c278a57ed4b0dadc6e956c7458eaf943117171fd93db162",
+      "size": 259
+    },
+    "rtl-verified/clear-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\clear-negative\\run.log",
+      "sha256": "b978b384f445d723c2224dedc0a675b20bdf428cd7f2ab83bbc7888ca213b783",
+      "size": 259
+    },
+    "rtl-verified/equal-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\equal-negative\\run.log",
+      "sha256": "43ec31de7c9e4404f2ca3dbad14b345f1b7d6c692d2614ae64a619523ecde066",
+      "size": 258
+    },
+    "rtl-verified/integer-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\integer-negative\\run.log",
+      "sha256": "e7e2d2d8f08a2fcb4ec64f8b870dddbf32c7e214b2b4bf605b7aad5fcb568320",
+      "size": 259
+    },
+    "rtl-verified/renorm-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\renorm-negative\\run.log",
+      "sha256": "3774d386fc3493c6cf9be10bfbffc056c05e3455bb2885cfb39cd6c95943928c",
+      "size": 259
+    },
+    "rtl-verified/shift-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\shift-negative\\run.log",
+      "sha256": "6dce43ded36bbd336dc130215dacdd64f43640a3cb0f76f298aae3566cec903f",
+      "size": 260
+    },
+    "rtl-verified/skip-negative/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\skip-negative\\run.log",
+      "sha256": "f7c93f5b1cc94d717920385e646cf183b3201432a33315eec77fd8f94da41aa9",
+      "size": 259
+    },
+    "rtl-verified/pc24-disabled/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\pc24-disabled\\run.log",
+      "sha256": "49fa71faffc3acea4d8589bb8f8ba133d3348eae7ab5e2205d3c82648775a0f1",
+      "size": 161
+    },
+    "rtl-verified/equal-disabled/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\equal-disabled\\run.log",
+      "sha256": "35635b6694f6cd9a33be6f22f22771d7fce4ee98404c19eca75d5774191fb122",
+      "size": 161
+    },
+    "rtl-verified/pc53-disabled/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\rtl-verified\\pc53-disabled\\run.log",
+      "sha256": "4660219fd737fb9ead8b4d22e386452028bbc01eff810f7541298c6dd211be14",
+      "size": 161
+    },
+    "cancel-pc24/result.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\cancel-pc24\\result.json",
+      "sha256": "5ad49d3a69e867f2cc50a41d1279bd336bc255d6d49fd710e395ab91ccb6fe78",
+      "size": 6690
+    },
+    "cancel-pc53-long/result.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\cancel-pc53-long\\result.json",
+      "sha256": "5f048d90630a44a5a89df00873de94bccdcf807cdde6a6ab24cf4d9efc3269c5",
+      "size": 6697
+    },
+    "cancel-pc53-short/result.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\cancel-pc53-short\\result.json",
+      "sha256": "2d9aae7534dc13bd90e7b1543bec84a24730328b4e47ad10a61343a62247fe2e",
+      "size": 6696
+    },
+    "cancel-equal/result.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\cancel-equal\\result.json",
+      "sha256": "331259b7b4ffc765bc927205388418fe3480c7677e44df30432c649017b3c38d",
+      "size": 6690
+    },
+    "pins-pc0/result.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\pins-pc0\\result.json",
+      "sha256": "1dfb7029f74d601175ca2addfc8afc4b300ce9bd16462f27312ee069496c7a6c",
+      "size": 18658
+    },
+    "pins-pc2/result.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\pins-pc2\\result.json",
+      "sha256": "b9702a4c859edfb832465ea77c8b931461eb5d36eed26c8bca662c137547016e",
+      "size": 18746
+    },
+    "pins-pc3/result.json": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\pins-pc3\\result.json",
+      "sha256": "b3444127bf028b7f30d64ee8be706c5a210a7cbe1a17a3ac0a8d92cb00ad076b",
+      "size": 18351
+    },
+    "adapted-negatives/pc64-square/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\adapted-negatives\\pc64-square\\run.log",
+      "sha256": "5caec04c45cf03e399b475ba770c8eea41057662ca8bafd0d96ebf4d979e29c5",
+      "size": 241
+    },
+    "adapted-negatives/pc64-product/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\adapted-negatives\\pc64-product\\run.log",
+      "sha256": "49663c1e45e9779e3c3f5f9e7809bf9d4af5c74bf48f5ea74c38706bf4065574",
+      "size": 241
+    },
+    "adapted-negatives/pc53-high/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\adapted-negatives\\pc53-high\\run.log",
+      "sha256": "262c1407a79e3b9549572308dee2714770fe5efe1a0e0b564af7a6f010fca6dd",
+      "size": 247
+    },
+    "adapted-negatives/pc53-low/run.log": {
+      "path": "<builds>\\palim8087-fpatan-no-rotation-20261208\\build\\adapted-negatives\\pc53-low\\run.log",
+      "sha256": "525eafd83bd30dcd46e661da0557fa837a5f191e3b05f1de2b44ec8ee18c1f96",
+      "size": 247
+    }
+  },
+  "previous_receipt": {
+    "repo_path": "evidence/fpatan-reduced-vectoring-20261208.json",
+    "sha256": "02b717ed1a987cf6da1ce8686478e3b7205f47294048f67c65858295fb5870f1"
+  },
+  "source_sha256": {
+    "rtl/palim8087_cpu_tracking_slice.sv": "57129ad0fa5b091592eac27c5fd3a9354ec2698ffdcdfda3a844833027d9b72e",
+    "rtl/palim8087_fpatan_pc64_general.sv": "80e289209a5c559bddd446db9276d94cec5d4996bbd44b6d6e208036a57a92e1",
+    "rtl/palim8087_numeric_memory_slice.sv": "92b283b9754db331498ae7f23d90afeb69ef3792abd88c73ec5c7bef76262571",
+    "rtl/palim8087_numeric_slice.sv": "91f35c30fc7a1d4faf64f32a173ab59d5bf91ec13c37af86a4a7926159972f1e",
+    "rtl/palim8087_pin_slice.sv": "908906ea0107e0c19435e338c8bfe5460f4e324491be449aef8ca69e2daeb4b5",
+    "sim/fpatan_no_rotation_tb.sv": "a1164afcd3ff438b35e0c013b1f7822347060ad9c8300383dcd908bbf925e06b",
+    "sim/fpatan_pc64_d14_tb.sv": "12c063c7b4109271cb7b20b04d06189d3b2e66bec5ab5fe8024a41728bee951f",
+    "sim/fpatan_pc64_first_rotation_tb.sv": "592393a20b9c7e73cb1a7e695fe0c5f2d9f726b18f6fb41e46fa28a2aad1bd92",
+    "sim/fpatan_pc64_general_tb.sv": "6ef60822322775c4712a3399b0b5a53faec81f08603be618c1f72591b534c559",
+    "sim/fpatan_pc64_vectoring_tb.sv": "7d777bb3e65295cd66eeef0e7379917955841e11f0efa2888671e7bbadfa0be9",
+    "sim/fpatan_reduced_vectoring_tb.sv": "7d79823ac69541549db4a4b8c7ec399e439e681e73d96d5120fed2ae2a72c08a",
+    "sim/fyl2x_numeric_slice_tb.sv": "13657e7151757b165eb7eb09f656d547b53103ccc2f816408578c4dad9c63379",
+    "sim/round_c1_tb.sv": "1ce80c9a831a16068a8b8970750335859c2d6a21ba674b6cec332c7ccbba7566",
+    "tools/check_fpatan_no_rotation.py": "1a0b8de54eed9706fa61213f380cd3ba353a2bbd2669829efb7e11329c3bfcf0",
+    "tools/check_fpatan_pc64_first_rotation_cancel.py": "1b1da7cfbb40a700d1755757493ab066b3be06eb52b9a2996c08db96a39670be",
+    "tools/check_fpatan_pc64_vectoring.py": "05f7fc064914b570de741cf1250972f87289dcfdb8ccdd9e6b631adf465ecada",
+    "tools/check_fpatan_reduced_vectoring.py": "71e7d64745c8b77aa8f669adca801195811c9a0beabcded59f421edf4efbc23e",
+    "tools/check_round_c1_pins.py": "8faff01c4837f603a9c7be7532fcc0b6530ef27411e09b70698681b8d5041e03",
+    "tools/measure_current_resources.py": "cf1c2db379781fb95d31605f3a17b008315b88bdbf946bffc4be8b3a1484540c",
+    "tools/probe_fpatan_reduced_underflow.py": "11e5390cd54a2ad674467fa8163f90a1325b13ea0220098202c3183449ae496e",
+    "tools/probe_fpatan_reduced_underflow_holdout.py": "6b8094727c3cbb6f8149ebc2e20b31984ac46df3ee403a828cbadae7262f387b",
+    "tools/replay_fpatan_reduced_profiles.py": "dc0f1fc5eb2d5e148338021c15b7105d987523e2e9b164802893d40eed473604",
+    "verification/fpatan_reduced_underflow_reference.py": "0c13306c919f939cf8fd736d92b181873857c687902d366b53ccb7efcdb81cca"
+  },
+  "source_git_lf_sha256": {
+    "rtl/palim8087_cpu_tracking_slice.sv": "57129ad0fa5b091592eac27c5fd3a9354ec2698ffdcdfda3a844833027d9b72e",
+    "rtl/palim8087_fpatan_pc64_general.sv": "80e289209a5c559bddd446db9276d94cec5d4996bbd44b6d6e208036a57a92e1",
+    "rtl/palim8087_numeric_memory_slice.sv": "92b283b9754db331498ae7f23d90afeb69ef3792abd88c73ec5c7bef76262571",
+    "rtl/palim8087_numeric_slice.sv": "91f35c30fc7a1d4faf64f32a173ab59d5bf91ec13c37af86a4a7926159972f1e",
+    "rtl/palim8087_pin_slice.sv": "908906ea0107e0c19435e338c8bfe5460f4e324491be449aef8ca69e2daeb4b5",
+    "sim/fpatan_no_rotation_tb.sv": "a1164afcd3ff438b35e0c013b1f7822347060ad9c8300383dcd908bbf925e06b",
+    "sim/fpatan_pc64_d14_tb.sv": "12c063c7b4109271cb7b20b04d06189d3b2e66bec5ab5fe8024a41728bee951f",
+    "sim/fpatan_pc64_first_rotation_tb.sv": "592393a20b9c7e73cb1a7e695fe0c5f2d9f726b18f6fb41e46fa28a2aad1bd92",
+    "sim/fpatan_pc64_general_tb.sv": "6ef60822322775c4712a3399b0b5a53faec81f08603be618c1f72591b534c559",
+    "sim/fpatan_pc64_vectoring_tb.sv": "7d777bb3e65295cd66eeef0e7379917955841e11f0efa2888671e7bbadfa0be9",
+    "sim/fpatan_reduced_vectoring_tb.sv": "7d79823ac69541549db4a4b8c7ec399e439e681e73d96d5120fed2ae2a72c08a",
+    "sim/fyl2x_numeric_slice_tb.sv": "13657e7151757b165eb7eb09f656d547b53103ccc2f816408578c4dad9c63379",
+    "sim/round_c1_tb.sv": "1ce80c9a831a16068a8b8970750335859c2d6a21ba674b6cec332c7ccbba7566",
+    "tools/check_fpatan_no_rotation.py": "1a0b8de54eed9706fa61213f380cd3ba353a2bbd2669829efb7e11329c3bfcf0",
+    "tools/check_fpatan_pc64_first_rotation_cancel.py": "1b1da7cfbb40a700d1755757493ab066b3be06eb52b9a2996c08db96a39670be",
+    "tools/check_fpatan_pc64_vectoring.py": "05f7fc064914b570de741cf1250972f87289dcfdb8ccdd9e6b631adf465ecada",
+    "tools/check_fpatan_reduced_vectoring.py": "71e7d64745c8b77aa8f669adca801195811c9a0beabcded59f421edf4efbc23e",
+    "tools/check_round_c1_pins.py": "8faff01c4837f603a9c7be7532fcc0b6530ef27411e09b70698681b8d5041e03",
+    "tools/measure_current_resources.py": "cf1c2db379781fb95d31605f3a17b008315b88bdbf946bffc4be8b3a1484540c",
+    "tools/probe_fpatan_reduced_underflow.py": "8b46b3488cc668f01eed08d8f0009b0132e6f59ecde8af3dc29aca59c41d6638",
+    "tools/probe_fpatan_reduced_underflow_holdout.py": "978dccfcef59bef245e2de2e0e890a416e23f937526017cd4cc669cebc3a4239",
+    "tools/replay_fpatan_reduced_profiles.py": "dc0f1fc5eb2d5e148338021c15b7105d987523e2e9b164802893d40eed473604",
+    "verification/fpatan_reduced_underflow_reference.py": "63e1684cc7a31cd6bbdba1bea7fd69f04a50e304dd0a6aeb09fcc64ff0a44fb0"
+  },
+  "notes": [
+    "Generator initial attempt used wrong reference signature; corrected. First Icarus unit elaboration rejected a declaration after use; RTL and sequencer passed, testbench declaration moved and full suite repeated. No RTL changes after final tests started.",
+    "The reduced-U scout rejected unscaled denormal hypotheses. The new model uses the absolute PC grid; all archived/new observations and seeded controls pass, but U RTL remains outside this commit."
+  ],
+  "pending": [
+    "FPATAN reduced U integration",
+    "other FPATAN special/sign formats",
+    "general FYL2X/FYL2XP1",
+    "FBSTP and F2XM1/FSCALE/FPREM unresolved edge cases",
+    "original chip numeric/status/instruction clocks",
+    "final machine refit and board validation"
+  ]
+}

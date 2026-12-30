@@ -1,0 +1,1659 @@
+{
+  "schema": "palim8087-context-control-suite-v1",
+  "base_commit": "018a0704ac034ccd72f4fb79e0654c00b934cdb3",
+  "suite_id": "5BBFBC7922BA055C",
+  "prior_generic_cases": 21683,
+  "new_generic_cases": 21747,
+  "added_CWT": 64,
+  "expected_rows": 22819,
+  "modules": 52,
+  "prior_metadata_global_ids_compiled_code_CRC_record_hashes_unchanged": true,
+  "prior_BCD_binary_unchanged": true,
+  "verified_prior_manifest_sha256": "33763d8b63601c8494417e74fecead2f1a9c546d8cbdf8895bde57303ab3f49c",
+  "baseline_generator_git_sha256": "b946b5fd401a5c79f17e91d2b0f074f1111e44a6f56380fe549cf8f62057144a",
+  "manifest_sha256": "7b86b390ffcf1ed5c1ae8b0340844af6b3a4db96950833dd42319a70c584aceb",
+  "source_sha256": {
+    "diagnostics/suite_runner.asm": "bd85ccd910035e9d77629721ad238e3caecf619e65631b8c9f3a12bc1d5d09f8",
+    "verification/probe_suite_cases.py": "0d3aedf3373048cccc2d48e5db36584be2521c6ad060e702f6333e35a669d53b",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "tools/build_8087_suite.py": "4e4ff608bf9617dae185da8a93a4641649d5c55936b368eec3c64062982c6bcb",
+    "tools/analyze_8087_suite.py": "1da517f95067054a571e225e30aea076d40bf089dca6acd49b299942f10af5ed",
+    "tools/build_8087_probe.py": "3f74d46885c39d91588644b68b0d1a6a343585ea3aa8a0dbd0f9f192c55ec0ed",
+    "tools/analyze_8087_probe.py": "c2ed3bf966fbc68c324c7d5a1e976ea343dbfbb231a5e80f91e86c3ce920f268",
+    "diagnostics/probe_bcd.asm": "c6315da8614a6f1c92bfa13335b325b28e5b80177d8789fe70eee6a06006b6c9",
+    "verification/store_reference.py": "a34d588085f04e5f4161695b1448860f92df4c599bc89400da3d193a1ee3c02d",
+    "verification/bcd_store_reference.py": "be5ec28bffdb82b0beceab6019b0590efbb835b0ac81c3ee1cb5f7a9a4c3839e",
+    "verification/arithmetic_reference.py": "5eb299ceb96ddcbb5bb7c6844d898042d2a1f047c4656718bbb776da07395de6",
+    "verification/test_probe_analysis.py": "597e8d204bbaf891a5c2a30566bb67994a10a29a1bd403b9e33435231a090cbc",
+    "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+    "verification/constant_reference.py": "a9f62e6c16361c2295528b0c760b0e6bd14ce1ed281c2930fd992377f259f1e1",
+    "verification/suite_dos_harness.py": "32555f4ee09c1b0bdda9136ec1929ff7083cc58c3aafc0f5b94c9f9c3aef4d45",
+    "verification/suite_batch_harness.py": "b4257d9c70ba43e04e63fe9ceb0c961f670b10e5d96dc333c9a11489f553e01f",
+    "tools/check_8087_suite.py": "1a9f336ec22084807d44849316eb446a834dd4c0b1a01f1e3e109d518b699f5a",
+    "tools/plan_control_observations.py": "ca42dda1442580352d9654149577a6fa0dc6dbdf68214813b29db4e5a8dcb33f",
+    "docs/diagnostic-suite.md": "e79aba9fa50e455393069ed523c14a02ae2517def17709827532c86b956299ea",
+    "LICENSE": "b2acff68393bed55796164c1e09f6b234c4a0ca775526dfb8057a32ae207a77c"
+  },
+  "zip_path": "build/context-control-suite/P87DOS.zip",
+  "zip_sha256": "e1e40585ef5d555e128bc8021449b6aaf507742ab1fa5bd7d460b451eb54bc04",
+  "allocated_720k_bytes": 890880,
+  "fits_one_720k_disk": false,
+  "new_cases": [
+    {
+      "group": "CWT",
+      "name": "FLDENV-quiet-WAIT-sample0",
+      "code": [
+        "d926",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF03000000000000000000000000",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54B3",
+      "crc16": "845E",
+      "compiled_code_le": "D9265C05",
+      "record_sha256": "b4069514cd8f377408e59260a0a488ce0e7f613496756ffdf9e5bf7ad87b102a"
+    },
+    {
+      "group": "CWT",
+      "name": "FRSTOR-quiet-WAIT-sample0",
+      "code": [
+        "dd26",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0300000000000000000000000000000000000000B0024000000000000000C0024000000000000000D0024000000000000000E0024000000000000000F00240000000000000008003400000000000000088034000000000000000900340",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54B4",
+      "crc16": "AF28",
+      "compiled_code_le": "DD265C05",
+      "record_sha256": "ef8706fa1f14b3c0e26d4bb30beb14873518f8859fb747c7e66fca96d9876368"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSTENV-quiet-WAIT-sample0",
+      "code": [
+        "d936",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 16,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54B5",
+      "crc16": "86B1",
+      "compiled_code_le": "D936DC05",
+      "record_sha256": "79a0314343746c913858d3efee95cd8fae9324a205729418a7d1e5e40436be26"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSAVE-quiet-WAIT-sample0",
+      "code": [
+        "dd36",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 96,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54B6",
+      "crc16": "EEA2",
+      "compiled_code_le": "DD36DC05",
+      "record_sha256": "a550a930022f6d32ad6d457254911f828a963006e8c54030ca13666d88fc8951"
+    },
+    {
+      "group": "CWT",
+      "name": "FLDENV-quiet-WAIT-sample1",
+      "code": [
+        "d926",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF03000000000000000000000000",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54B7",
+      "crc16": "D1C6",
+      "compiled_code_le": "D9265C05",
+      "record_sha256": "ae0a7f100194d67ec3171c5f78d61ac92d7adb410e571888d96e4053d288e148"
+    },
+    {
+      "group": "CWT",
+      "name": "FRSTOR-quiet-WAIT-sample1",
+      "code": [
+        "dd26",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0300000000000000000000000000000000000000B0024000000000000000C0024000000000000000D0024000000000000000E0024000000000000000F00240000000000000008003400000000000000088034000000000000000900340",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54B8",
+      "crc16": "421B",
+      "compiled_code_le": "DD265C05",
+      "record_sha256": "52418b2732bbfd44db403b77c8597b7a8b3900f2943f52b989cd44c85296e854"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSTENV-quiet-WAIT-sample1",
+      "code": [
+        "d936",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 16,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54B9",
+      "crc16": "BFE7",
+      "compiled_code_le": "D936DC05",
+      "record_sha256": "17fee14d8f278ad1daa7a99d69da49d644d435f394a9d2e69f81354047154eb5"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSAVE-quiet-WAIT-sample1",
+      "code": [
+        "dd36",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 96,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54BA",
+      "crc16": "D7F4",
+      "compiled_code_le": "DD36DC05",
+      "record_sha256": "da36dfed956802a71bcc96e8addbc967d9fb2bcdcf2d1adc7bb9a7c946fac38a"
+    },
+    {
+      "group": "CWT",
+      "name": "FLDENV-quiet-WAIT-sample2",
+      "code": [
+        "d926",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF03000000000000000000000000",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54BB",
+      "crc16": "2F6E",
+      "compiled_code_le": "D9265C05",
+      "record_sha256": "ba4ef04530d6cb67fc63f27b628e8acc3f1915670f8a3eda38ecd2e68c2741dd"
+    },
+    {
+      "group": "CWT",
+      "name": "FRSTOR-quiet-WAIT-sample2",
+      "code": [
+        "dd26",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0300000000000000000000000000000000000000B0024000000000000000C0024000000000000000D0024000000000000000E0024000000000000000F00240000000000000008003400000000000000088034000000000000000900340",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54BC",
+      "crc16": "190A",
+      "compiled_code_le": "DD265C05",
+      "record_sha256": "87868a7cb838913370999a7eb5ff19207e8cebbcd3256017d62c24bdae94638d"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSTENV-quiet-WAIT-sample2",
+      "code": [
+        "d936",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 16,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54BD",
+      "crc16": "A8D5",
+      "compiled_code_le": "D936DC05",
+      "record_sha256": "abc3e85a4ac16f6100cc4af86d7bf628c295c260ddd01e7de84880f405af6831"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSAVE-quiet-WAIT-sample2",
+      "code": [
+        "dd36",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 96,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54BE",
+      "crc16": "C0C6",
+      "compiled_code_le": "DD36DC05",
+      "record_sha256": "04b9e0c56cb57c4a351495aee3762c98ccff37a476bfb61fa71195903f69d3b7"
+    },
+    {
+      "group": "CWT",
+      "name": "FLDENV-quiet-WAIT-sample3",
+      "code": [
+        "d926",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF03000000000000000000000000",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54BF",
+      "crc16": "7AF6",
+      "compiled_code_le": "D9265C05",
+      "record_sha256": "431e11e11308a564ac0a533577b049a9f8b0129c8a576ab0428bfe692d5c6aca"
+    },
+    {
+      "group": "CWT",
+      "name": "FRSTOR-quiet-WAIT-sample3",
+      "code": [
+        "dd26",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0300000000000000000000000000000000000000B0024000000000000000C0024000000000000000D0024000000000000000E0024000000000000000F00240000000000000008003400000000000000088034000000000000000900340",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54C0",
+      "crc16": "9123",
+      "compiled_code_le": "DD265C05",
+      "record_sha256": "9d4014732a1fb5903f0f91ea19f917e52831234ba4215be2ad15046d272a01d9"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSTENV-quiet-WAIT-sample3",
+      "code": [
+        "d936",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 16,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54C1",
+      "crc16": "17DA",
+      "compiled_code_le": "D936DC05",
+      "record_sha256": "92ad800694005dccc23b27f7a8a4dc15bceae8487b6ba70554928cde18511e28"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSAVE-quiet-WAIT-sample3",
+      "code": [
+        "dd36",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 96,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54C2",
+      "crc16": "7FC9",
+      "compiled_code_le": "DD36DC05",
+      "record_sha256": "0ef5a08095545653626b5b119ad9625410a9ad7099c22f3f91c3f0d5b9642839"
+    },
+    {
+      "group": "CWT",
+      "name": "FLDENV-quiet-WAIT-sample4",
+      "code": [
+        "d926",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF03000000000000000000000000",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54C3",
+      "crc16": "47B8",
+      "compiled_code_le": "D9265C05",
+      "record_sha256": "7122d3ee7174ce57bbfe4bd5d646efc685dadb22eb58b980da072f03257709b8"
+    },
+    {
+      "group": "CWT",
+      "name": "FRSTOR-quiet-WAIT-sample4",
+      "code": [
+        "dd26",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0300000000000000000000000000000000000000B0024000000000000000C0024000000000000000D0024000000000000000E0024000000000000000F00240000000000000008003400000000000000088034000000000000000900340",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54C4",
+      "crc16": "CA32",
+      "compiled_code_le": "DD265C05",
+      "record_sha256": "8f9335aeca5d231deddb6fce8ce2b2237cb9071580d00b0b3236a189a2b7574f"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSTENV-quiet-WAIT-sample4",
+      "code": [
+        "d936",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 16,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54C5",
+      "crc16": "00E8",
+      "compiled_code_le": "D936DC05",
+      "record_sha256": "4a6de53c167ffc831b17b9e37ce957a779c259e8d1c6c3dc620ec9698701f21e"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSAVE-quiet-WAIT-sample4",
+      "code": [
+        "dd36",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 96,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54C6",
+      "crc16": "68FB",
+      "compiled_code_le": "DD36DC05",
+      "record_sha256": "9ddcef98dbf615fd3448a68f4b01137a901441646f49a0a216cf6fbc95c4b4fc"
+    },
+    {
+      "group": "CWT",
+      "name": "FLDENV-quiet-WAIT-sample5",
+      "code": [
+        "d926",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF03000000000000000000000000",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54C7",
+      "crc16": "1220",
+      "compiled_code_le": "D9265C05",
+      "record_sha256": "aa7ea1d9a58527eb0c041c710a24b1084a791a38f444e035e9dce56a44b43ba9"
+    },
+    {
+      "group": "CWT",
+      "name": "FRSTOR-quiet-WAIT-sample5",
+      "code": [
+        "dd26",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0300000000000000000000000000000000000000B0024000000000000000C0024000000000000000D0024000000000000000E0024000000000000000F00240000000000000008003400000000000000088034000000000000000900340",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54C8",
+      "crc16": "2701",
+      "compiled_code_le": "DD265C05",
+      "record_sha256": "e30aa68b26ffcf288b51566b44d656457aab5b74f739fed17442a0f98c7d30b2"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSTENV-quiet-WAIT-sample5",
+      "code": [
+        "d936",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 16,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54C9",
+      "crc16": "39BE",
+      "compiled_code_le": "D936DC05",
+      "record_sha256": "bf95251d6e8d3df482ca04aca1caca12374029294fbc69b9cb25dddaec7afd21"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSAVE-quiet-WAIT-sample5",
+      "code": [
+        "dd36",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 96,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54CA",
+      "crc16": "51AD",
+      "compiled_code_le": "DD36DC05",
+      "record_sha256": "f082c4255d7d44bad15d5ec14c334b65325200656fd808f004cf1829ed644bec"
+    },
+    {
+      "group": "CWT",
+      "name": "FLDENV-quiet-WAIT-sample6",
+      "code": [
+        "d926",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF03000000000000000000000000",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54CB",
+      "crc16": "EC88",
+      "compiled_code_le": "D9265C05",
+      "record_sha256": "370a42f547ae27d688461465970c2c80efc5733592d90856af3f131a65bda4b6"
+    },
+    {
+      "group": "CWT",
+      "name": "FRSTOR-quiet-WAIT-sample6",
+      "code": [
+        "dd26",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0300000000000000000000000000000000000000B0024000000000000000C0024000000000000000D0024000000000000000E0024000000000000000F00240000000000000008003400000000000000088034000000000000000900340",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54CC",
+      "crc16": "7C10",
+      "compiled_code_le": "DD265C05",
+      "record_sha256": "18f4dfed3ef9a99cc4ae9d24a09335025b7dd8a019bb36048e802942881a80e9"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSTENV-quiet-WAIT-sample6",
+      "code": [
+        "d936",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 16,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54CD",
+      "crc16": "2E8C",
+      "compiled_code_le": "D936DC05",
+      "record_sha256": "ee547a9ace5848da9c645cab2147dd052bb2534433362191b4b10251d5f7de50"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSAVE-quiet-WAIT-sample6",
+      "code": [
+        "dd36",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 96,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54CE",
+      "crc16": "469F",
+      "compiled_code_le": "DD36DC05",
+      "record_sha256": "68bc2d8be4081804282c15760cdad11ed644d3d2107cd8cee218af19191f7cf5"
+    },
+    {
+      "group": "CWT",
+      "name": "FLDENV-quiet-WAIT-sample7",
+      "code": [
+        "d926",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF03000000000000000000000000",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54CF",
+      "crc16": "B910",
+      "compiled_code_le": "D9265C05",
+      "record_sha256": "cb880722e2cec368d8e11bb4cdb7adb1690404fb2487749458ed9bdd1ebd3ea9"
+    },
+    {
+      "group": "CWT",
+      "name": "FRSTOR-quiet-WAIT-sample7",
+      "code": [
+        "dd26",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0300000000000000000000000000000000000000B0024000000000000000C0024000000000000000D0024000000000000000E0024000000000000000F00240000000000000008003400000000000000088034000000000000000900340",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54D0",
+      "crc16": "ED46",
+      "compiled_code_le": "DD265C05",
+      "record_sha256": "d0448079045d39b827797070bdb7eaf9933f909579250266eccd249c0e18c300"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSTENV-quiet-WAIT-sample7",
+      "code": [
+        "d936",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 16,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54D1",
+      "crc16": "4B12",
+      "compiled_code_le": "D936DC05",
+      "record_sha256": "0d815ac5d09b70ee5579d15d4fe1fcf1c616e7fde23ce8c8a35a74a7d962edf4"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSAVE-quiet-WAIT-sample7",
+      "code": [
+        "dd36",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 96,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54D2",
+      "crc16": "2301",
+      "compiled_code_le": "DD36DC05",
+      "record_sha256": "9fa6d5d161a7d39773c68ec2c584ca0fbcd81aa36ec5fa23bb4d65b41d9fda1a"
+    },
+    {
+      "group": "CWT",
+      "name": "FLDENV-quiet-WAIT-sample8",
+      "code": [
+        "d926",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF03000000000000000000000000",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54D3",
+      "crc16": "01F9",
+      "compiled_code_le": "D9265C05",
+      "record_sha256": "385cbda764a84e12695f630451dea4e4898c7f89d79d49e3cc88f9570f975b49"
+    },
+    {
+      "group": "CWT",
+      "name": "FRSTOR-quiet-WAIT-sample8",
+      "code": [
+        "dd26",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0300000000000000000000000000000000000000B0024000000000000000C0024000000000000000D0024000000000000000E0024000000000000000F00240000000000000008003400000000000000088034000000000000000900340",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54D4",
+      "crc16": "B657",
+      "compiled_code_le": "DD265C05",
+      "record_sha256": "4a3c9b1d3fefdeb55a60e199f690109f025c60983cb3f597b2d3c6017d5f704a"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSTENV-quiet-WAIT-sample8",
+      "code": [
+        "d936",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 16,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54D5",
+      "crc16": "5C20",
+      "compiled_code_le": "D936DC05",
+      "record_sha256": "01776de651d5bc581f134d0d2ca77cd249a3083cf9bd91a28df929198a096c33"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSAVE-quiet-WAIT-sample8",
+      "code": [
+        "dd36",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 96,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54D6",
+      "crc16": "3433",
+      "compiled_code_le": "DD36DC05",
+      "record_sha256": "d5515273f8dab2edee942a13a4f3e93b32203dcd1ae78016678109c7ac7995da"
+    },
+    {
+      "group": "CWT",
+      "name": "FLDENV-quiet-WAIT-sample9",
+      "code": [
+        "d926",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF03000000000000000000000000",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54D7",
+      "crc16": "5461",
+      "compiled_code_le": "D9265C05",
+      "record_sha256": "aa5116ef250bf55497ecc18bad0f66e1e4ec1888ef3ecacd7d1cc77e3797a627"
+    },
+    {
+      "group": "CWT",
+      "name": "FRSTOR-quiet-WAIT-sample9",
+      "code": [
+        "dd26",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0300000000000000000000000000000000000000B0024000000000000000C0024000000000000000D0024000000000000000E0024000000000000000F00240000000000000008003400000000000000088034000000000000000900340",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54D8",
+      "crc16": "5B64",
+      "compiled_code_le": "DD265C05",
+      "record_sha256": "c63d541d51c4d0b1cce71f00c844ec1da591dc527fb15cf40dd4677b8408dc39"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSTENV-quiet-WAIT-sample9",
+      "code": [
+        "d936",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 16,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54D9",
+      "crc16": "6576",
+      "compiled_code_le": "D936DC05",
+      "record_sha256": "c0472143b1ee3ab77d03a9c9d7ff48155caec8546fff7f74b2300aa39b913475"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSAVE-quiet-WAIT-sample9",
+      "code": [
+        "dd36",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 96,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54DA",
+      "crc16": "0D65",
+      "compiled_code_le": "DD36DC05",
+      "record_sha256": "ead96d1ee031ea28edcabd38468a51c9b759cd9566f12a2f6464ae7921339298"
+    },
+    {
+      "group": "CWT",
+      "name": "FLDENV-quiet-WAIT-sample10",
+      "code": [
+        "d926",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF03000000000000000000000000",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54DB",
+      "crc16": "AAC9",
+      "compiled_code_le": "D9265C05",
+      "record_sha256": "6a5758257e4f32a7309768351cd180c4826869e2ca37fea92d9766ee014f1d0f"
+    },
+    {
+      "group": "CWT",
+      "name": "FRSTOR-quiet-WAIT-sample10",
+      "code": [
+        "dd26",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0300000000000000000000000000000000000000B0024000000000000000C0024000000000000000D0024000000000000000E0024000000000000000F00240000000000000008003400000000000000088034000000000000000900340",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54DC",
+      "crc16": "0075",
+      "compiled_code_le": "DD265C05",
+      "record_sha256": "f751ab928ac55434a23917ffc2a036465604e5c207ff9a482aa0217aeaccb755"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSTENV-quiet-WAIT-sample10",
+      "code": [
+        "d936",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 16,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54DD",
+      "crc16": "7244",
+      "compiled_code_le": "D936DC05",
+      "record_sha256": "512d83595bd44352a55bf996f572c5f795d91ec82263e54c57128a575104d363"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSAVE-quiet-WAIT-sample10",
+      "code": [
+        "dd36",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 96,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54DE",
+      "crc16": "1A57",
+      "compiled_code_le": "DD36DC05",
+      "record_sha256": "495e59c5031be7878456cd8b62fc336a166300dcf00e59c6a372376786764f0a"
+    },
+    {
+      "group": "CWT",
+      "name": "FLDENV-quiet-WAIT-sample11",
+      "code": [
+        "d926",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF03000000000000000000000000",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54DF",
+      "crc16": "FF51",
+      "compiled_code_le": "D9265C05",
+      "record_sha256": "f2a1531f8d9a4f8323802bd4d5abc44ab14c8e7dd9b58f218e67ef74a5a6c993"
+    },
+    {
+      "group": "CWT",
+      "name": "FRSTOR-quiet-WAIT-sample11",
+      "code": [
+        "dd26",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0300000000000000000000000000000000000000B0024000000000000000C0024000000000000000D0024000000000000000E0024000000000000000F00240000000000000008003400000000000000088034000000000000000900340",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54E0",
+      "crc16": "69E9",
+      "compiled_code_le": "DD265C05",
+      "record_sha256": "0cc6871394e5cae170dd74b2a425c4f6bcc004c0f70e34a5d133a3ba2cb59c2f"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSTENV-quiet-WAIT-sample11",
+      "code": [
+        "d936",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 16,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54E1",
+      "crc16": "AE4A",
+      "compiled_code_le": "D936DC05",
+      "record_sha256": "7f6e2ffb9f7424cf93b28c8aaafb4ebe7029ee25638da61c9ef7bdd18e9bbdbe"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSAVE-quiet-WAIT-sample11",
+      "code": [
+        "dd36",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 96,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54E2",
+      "crc16": "C659",
+      "compiled_code_le": "DD36DC05",
+      "record_sha256": "d8f50928e51ddcca96d335e8dc091756d3f7a181c2138250f0bfa464aa3bbfd3"
+    },
+    {
+      "group": "CWT",
+      "name": "FLDENV-quiet-WAIT-sample12",
+      "code": [
+        "d926",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF03000000000000000000000000",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54E3",
+      "crc16": "CB3A",
+      "compiled_code_le": "D9265C05",
+      "record_sha256": "5b83c9677fe891785a940f5b18ac42b7762150a4462e774109342dc1f1c1a1b1"
+    },
+    {
+      "group": "CWT",
+      "name": "FRSTOR-quiet-WAIT-sample12",
+      "code": [
+        "dd26",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0300000000000000000000000000000000000000B0024000000000000000C0024000000000000000D0024000000000000000E0024000000000000000F00240000000000000008003400000000000000088034000000000000000900340",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54E4",
+      "crc16": "32F8",
+      "compiled_code_le": "DD265C05",
+      "record_sha256": "a0c65f5f5776432846e50ab76604b291f877d0758f7e9265e0475f6558e11122"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSTENV-quiet-WAIT-sample12",
+      "code": [
+        "d936",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 16,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54E5",
+      "crc16": "B978",
+      "compiled_code_le": "D936DC05",
+      "record_sha256": "ef9f37b8091f1f8bda2ba12e08a84c3838e04341ab6c69b93456e2078e9c19bd"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSAVE-quiet-WAIT-sample12",
+      "code": [
+        "dd36",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 96,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54E6",
+      "crc16": "D16B",
+      "compiled_code_le": "DD36DC05",
+      "record_sha256": "fe99b73a9531a3fc9197a5fc438c0996310d6eda9e5d6a0ccc4e44adac6050c6"
+    },
+    {
+      "group": "CWT",
+      "name": "FLDENV-quiet-WAIT-sample13",
+      "code": [
+        "d926",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF03000000000000000000000000",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54E7",
+      "crc16": "9EA2",
+      "compiled_code_le": "D9265C05",
+      "record_sha256": "89bc2289a441624ae5bea1c59f5e0190c36e44234ad827982d61909ce301c1a7"
+    },
+    {
+      "group": "CWT",
+      "name": "FRSTOR-quiet-WAIT-sample13",
+      "code": [
+        "dd26",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0300000000000000000000000000000000000000B0024000000000000000C0024000000000000000D0024000000000000000E0024000000000000000F00240000000000000008003400000000000000088034000000000000000900340",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54E8",
+      "crc16": "DFCB",
+      "compiled_code_le": "DD265C05",
+      "record_sha256": "d218334088066f74a648b115eded70c9cee56cfec31ddf4443340fe817eab588"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSTENV-quiet-WAIT-sample13",
+      "code": [
+        "d936",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 16,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54E9",
+      "crc16": "802E",
+      "compiled_code_le": "D936DC05",
+      "record_sha256": "113129c324b7a74ed93bc63ede82ff2aa3366809348e06d6e7a476e5ce6cdd44"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSAVE-quiet-WAIT-sample13",
+      "code": [
+        "dd36",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 96,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54EA",
+      "crc16": "E83D",
+      "compiled_code_le": "DD36DC05",
+      "record_sha256": "162a7e6b1bbdd7f83e33edeb48472adc6da5db27a269e4814b270cd1e495e5fc"
+    },
+    {
+      "group": "CWT",
+      "name": "FLDENV-quiet-WAIT-sample14",
+      "code": [
+        "d926",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF03000000000000000000000000",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54EB",
+      "crc16": "600A",
+      "compiled_code_le": "D9265C05",
+      "record_sha256": "276dacd709d08788f12cec3e5d27b6d4f9aa961ee44e8c6af458e5da516f6c70"
+    },
+    {
+      "group": "CWT",
+      "name": "FRSTOR-quiet-WAIT-sample14",
+      "code": [
+        "dd26",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0300000000000000000000000000000000000000B0024000000000000000C0024000000000000000D0024000000000000000E0024000000000000000F00240000000000000008003400000000000000088034000000000000000900340",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54EC",
+      "crc16": "84DA",
+      "compiled_code_le": "DD265C05",
+      "record_sha256": "79aa1209d7c845471284331e7fdd57c1ac78836d0266c89db726c23e1432503f"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSTENV-quiet-WAIT-sample14",
+      "code": [
+        "d936",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 16,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54ED",
+      "crc16": "971C",
+      "compiled_code_le": "D936DC05",
+      "record_sha256": "05bd899bb3e545d7e4a9f1aab3d19a778f5e447072d8aaaf2802eae1f7006786"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSAVE-quiet-WAIT-sample14",
+      "code": [
+        "dd36",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 96,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54EE",
+      "crc16": "FF0F",
+      "compiled_code_le": "DD36DC05",
+      "record_sha256": "f77d0698203f7888a59aa6079fe8f0e4359617537495659bd542aaa31cc2bbc3"
+    },
+    {
+      "group": "CWT",
+      "name": "FLDENV-quiet-WAIT-sample15",
+      "code": [
+        "d926",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF03000000000000000000000000",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54EF",
+      "crc16": "3592",
+      "compiled_code_le": "D9265C05",
+      "record_sha256": "ea07d21354f9a1fd5e339a7988c2572c1fa81631f7233809152ba15902197174"
+    },
+    {
+      "group": "CWT",
+      "name": "FRSTOR-quiet-WAIT-sample15",
+      "code": [
+        "dd26",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0300000000000000000000000000000000000000B0024000000000000000C0024000000000000000D0024000000000000000E0024000000000000000F00240000000000000008003400000000000000088034000000000000000900340",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54F0",
+      "crc16": "158C",
+      "compiled_code_le": "DD265C05",
+      "record_sha256": "b1d2683cf3f6a1723ad561055fc96f46114a8c8ab1fdf0e0f2c952d3511ef594"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSTENV-quiet-WAIT-sample15",
+      "code": [
+        "d936",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 16,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54F1",
+      "crc16": "F282",
+      "compiled_code_le": "D936DC05",
+      "record_sha256": "6e5d2fa10e2673599a547729485359f1353d96f6eb5dd3e9f792d768563f3555"
+    },
+    {
+      "group": "CWT",
+      "name": "FNSAVE-quiet-WAIT-sample15",
+      "code": [
+        "dd36",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 96,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked context then collector CPU WAIT; raw PIT latch pair only, no native cycles/frequency/BUSY edge assumed",
+      "id": "54F2",
+      "crc16": "9A91",
+      "compiled_code_le": "DD36DC05",
+      "record_sha256": "c4f069842280fd9a157e4122f93d515f1e6795127dadf1327a5e70a309a06aae"
+    }
+  ],
+  "modules_built": [
+    {
+      "tag": "CTL00",
+      "kind": "suite",
+      "binary_sha256": "2d8ddb7096f58bf7066c3aa5403bee9113021b0dda0231d805b0e42d117d677d",
+      "binary_bytes": 5721,
+      "case_count": 152
+    },
+    {
+      "tag": "REG00",
+      "kind": "suite",
+      "binary_sha256": "4b2b52070f7f963ca651aa6fdd108fccc9e97f1f1fc525c9adcf18ef4b92b414",
+      "binary_bytes": 21725,
+      "case_count": 440
+    },
+    {
+      "tag": "FMT00",
+      "kind": "suite",
+      "binary_sha256": "3b5c7d09be48ce0f42e3fb47aecb744fcf89e4f961ca2e99b401f342b1355919",
+      "binary_bytes": 14066,
+      "case_count": 512
+    },
+    {
+      "tag": "FMT01",
+      "kind": "suite",
+      "binary_sha256": "752b9fd2090fb2255a59d6ebdc38f2f05afa79556d3e1b182ef70035f5a875ca",
+      "binary_bytes": 14421,
+      "case_count": 512
+    },
+    {
+      "tag": "FMT02",
+      "kind": "suite",
+      "binary_sha256": "7ec3c41e394c431ba843552565c199e4fbe9ef7b44abfe6441e0e0ec77797810",
+      "binary_bytes": 14421,
+      "case_count": 512
+    },
+    {
+      "tag": "FMT03",
+      "kind": "suite",
+      "binary_sha256": "053c6533c3729ce75ad12c43d981c52b3a8ec02b13d0ec1e3130f99e2174b8eb",
+      "binary_bytes": 11971,
+      "case_count": 402
+    },
+    {
+      "tag": "ARI00",
+      "kind": "suite",
+      "binary_sha256": "1394568e275bf5cf7d8ea8a5d3d2b248153779611e82a1a477358e79830aa954",
+      "binary_bytes": 18517,
+      "case_count": 512
+    },
+    {
+      "tag": "ARI01",
+      "kind": "suite",
+      "binary_sha256": "dab680acd96da4d1ce596d4be0ac1e32d2f3975dc7e8ad72f90639a9bc6c6037",
+      "binary_bytes": 18517,
+      "case_count": 512
+    },
+    {
+      "tag": "ARI02",
+      "kind": "suite",
+      "binary_sha256": "49beeeec3b2459287dc256d1da06646efebbae8ce2fb184413f0c2fbc0cdb02e",
+      "binary_bytes": 18517,
+      "case_count": 512
+    },
+    {
+      "tag": "ARI03",
+      "kind": "suite",
+      "binary_sha256": "1abe8c85299b8fa91547d72beab6245891b9363617ace443e672bc552c90dcca",
+      "binary_bytes": 18517,
+      "case_count": 512
+    },
+    {
+      "tag": "ARI04",
+      "kind": "suite",
+      "binary_sha256": "65ccc479e61b6243095908235ba51e97311596adcba5b2306d1c2f53c083946d",
+      "binary_bytes": 18517,
+      "case_count": 512
+    },
+    {
+      "tag": "ARI05",
+      "kind": "suite",
+      "binary_sha256": "8e1caa1c2ba2febee6ca0aab0e918dabfed86093efa9fc551072cda5d635468e",
+      "binary_bytes": 21733,
+      "case_count": 512
+    },
+    {
+      "tag": "ARI06",
+      "kind": "suite",
+      "binary_sha256": "ffe049fd4460a997eacc05c474ba71b683df7afee9c2095caa66504a067f259d",
+      "binary_bytes": 52821,
+      "case_count": 512
+    },
+    {
+      "tag": "ARI07",
+      "kind": "suite",
+      "binary_sha256": "c7757a7783bfa7b0716fb1fa7ae8c28d760ea46e9a5ff57a54a3915987659336",
+      "binary_bytes": 52821,
+      "case_count": 512
+    },
+    {
+      "tag": "ARI08",
+      "kind": "suite",
+      "binary_sha256": "f494489f9e2511db13ade1f5bbccb0f488bdd9806c5e4cab36b592878872b69c",
+      "binary_bytes": 11973,
+      "case_count": 128
+    },
+    {
+      "tag": "MEM00",
+      "kind": "suite",
+      "binary_sha256": "61465733a72e559e7c8beed3ef6e3e57e70ca348df85e5c6c02e83ae00745a1b",
+      "binary_bytes": 24125,
+      "case_count": 512
+    },
+    {
+      "tag": "MEM01",
+      "kind": "suite",
+      "binary_sha256": "240f80c7a57d774c8f9b608bd51936aefd3ce94e22ac5021b2ced6d25559f580",
+      "binary_bytes": 13133,
+      "case_count": 256
+    },
+    {
+      "tag": "CMP00",
+      "kind": "suite",
+      "binary_sha256": "14195ca3cea259b6538b19e4ae4cdec3edfb6b5dd403b3910b0c79d1acd214cb",
+      "binary_bytes": 13929,
+      "case_count": 364
+    },
+    {
+      "tag": "SPC00",
+      "kind": "suite",
+      "binary_sha256": "b8253f415d65a5d64491277391b9db45383dd0b136bf647c0044f261e3d79e1f",
+      "binary_bytes": 12977,
+      "case_count": 512
+    },
+    {
+      "tag": "SPC01",
+      "kind": "suite",
+      "binary_sha256": "74b6150570eef677a3a533b313b57936ef647065e8ce1d0ff0ac2e71b97a103b",
+      "binary_bytes": 13047,
+      "case_count": 512
+    },
+    {
+      "tag": "SPC02",
+      "kind": "suite",
+      "binary_sha256": "8daafb3d3a132432fb9d2a263ec6d01fd4472437f8c4744ea8ecfb14d45cd112",
+      "binary_bytes": 16659,
+      "case_count": 512
+    },
+    {
+      "tag": "SPC03",
+      "kind": "suite",
+      "binary_sha256": "6e3315cda1d41690c2c114b9d6ec17edc1c0803339cfe88b1db15d9959be5206",
+      "binary_bytes": 25483,
+      "case_count": 512
+    },
+    {
+      "tag": "SPC04",
+      "kind": "suite",
+      "binary_sha256": "d2a76f40b99f453f32a35804f8684d473e12fd1b82e503317cd2192f05410116",
+      "binary_bytes": 28245,
+      "case_count": 512
+    },
+    {
+      "tag": "SPC05",
+      "kind": "suite",
+      "binary_sha256": "c73dcdfdd55dc096f89c1666c537c078f3809e9f9362353c9c7c8d55369767aa",
+      "binary_bytes": 26459,
+      "case_count": 512
+    },
+    {
+      "tag": "SPC06",
+      "kind": "suite",
+      "binary_sha256": "db695480120a4294d2a2e05e134592224cea80c2420da9f4850404a704243816",
+      "binary_bytes": 21057,
+      "case_count": 512
+    },
+    {
+      "tag": "SPC07",
+      "kind": "suite",
+      "binary_sha256": "504840b53156f2636fd5f2449586f62176e6578e8e9f912971f25d8dbb9d150a",
+      "binary_bytes": 24661,
+      "case_count": 512
+    },
+    {
+      "tag": "SPC08",
+      "kind": "suite",
+      "binary_sha256": "7373c7c7a94c12d23602d43473280d8260121a7365e5ca0c4ab7bf1f54efb073",
+      "binary_bytes": 12620,
+      "case_count": 224
+    },
+    {
+      "tag": "TRN00",
+      "kind": "suite",
+      "binary_sha256": "8a5a9c6aaa6ca56d66d07e4bd2339a5628f736540ef2c6119f3791c184d36cbe",
+      "binary_bytes": 17557,
+      "case_count": 512
+    },
+    {
+      "tag": "TRN01",
+      "kind": "suite",
+      "binary_sha256": "2f2d9b166065da26d234e38171ac5d7c9bb85cd4d9177b7f73f8246bd0256034",
+      "binary_bytes": 8589,
+      "case_count": 208
+    },
+    {
+      "tag": "EXC00",
+      "kind": "suite",
+      "binary_sha256": "185897cb539a38130a291cfcf474d7aceed7bd5152708e2f194df1711401aab3",
+      "binary_bytes": 13868,
+      "case_count": 512
+    },
+    {
+      "tag": "EXC01",
+      "kind": "suite",
+      "binary_sha256": "020624b43aaadc8f069b0aaaaeaca95125d3bed1dcd1f997cf2e3d71083625dc",
+      "binary_bytes": 13397,
+      "case_count": 512
+    },
+    {
+      "tag": "EXC02",
+      "kind": "suite",
+      "binary_sha256": "8c67bf3c16702700302ed57340b5b77486fe9c53231b8e9862a0c759814fe338",
+      "binary_bytes": 13397,
+      "case_count": 512
+    },
+    {
+      "tag": "EXC03",
+      "kind": "suite",
+      "binary_sha256": "86f4e42b934fe56217d77addc7797910b1f607843699bb9245639d848cb07e8d",
+      "binary_bytes": 13397,
+      "case_count": 512
+    },
+    {
+      "tag": "EXC04",
+      "kind": "suite",
+      "binary_sha256": "64f72769959cfe1ee71ee0b6e076287f6d22d5747b5f5eb35ceb01da856a4311",
+      "binary_bytes": 13397,
+      "case_count": 512
+    },
+    {
+      "tag": "EXC05",
+      "kind": "suite",
+      "binary_sha256": "d438b1440b0e715064c9206018429614758f962717ecd5749a8c9c402de43e1c",
+      "binary_bytes": 13397,
+      "case_count": 512
+    },
+    {
+      "tag": "EXC06",
+      "kind": "suite",
+      "binary_sha256": "20ffbe9a37539a3291b7eef35f9434abfe4b5bb59ef444cb11830174e04bc628",
+      "binary_bytes": 13397,
+      "case_count": 512
+    },
+    {
+      "tag": "EXC07",
+      "kind": "suite",
+      "binary_sha256": "1bd25ce0e3260c0c3b6a69ed9c8d2d728b318327aa9604957a64d7e6aa40f295",
+      "binary_bytes": 13397,
+      "case_count": 512
+    },
+    {
+      "tag": "EXC08",
+      "kind": "suite",
+      "binary_sha256": "ffe17f2ec1a0758071b41c6c951e1de889401236a6c9f5345249ae92c755e45a",
+      "binary_bytes": 13397,
+      "case_count": 512
+    },
+    {
+      "tag": "EXC09",
+      "kind": "suite",
+      "binary_sha256": "0438d52260262b95e1b150deb9130ac6338f7eb07b32221ae033e4e4cd076ef5",
+      "binary_bytes": 13397,
+      "case_count": 512
+    },
+    {
+      "tag": "EXC10",
+      "kind": "suite",
+      "binary_sha256": "e29355b7b50595f4dc4c20ff8af7691289ba147a7f73e7b5b910b63b7dbf794c",
+      "binary_bytes": 13397,
+      "case_count": 512
+    },
+    {
+      "tag": "EXC11",
+      "kind": "suite",
+      "binary_sha256": "168a3d3d2be6359b0de3589db78b23e815cd929c14f9b2e784819364c1253c0f",
+      "binary_bytes": 13397,
+      "case_count": 512
+    },
+    {
+      "tag": "EXC12",
+      "kind": "suite",
+      "binary_sha256": "25219aa0b72c197599b182cce0cdb035f3e7a0562cc8eae42761baef21646fd9",
+      "binary_bytes": 13397,
+      "case_count": 512
+    },
+    {
+      "tag": "EXC13",
+      "kind": "suite",
+      "binary_sha256": "f044c911e867f88defd8dbba706ead39ac1dc07b116478139036d0be9c5310e5",
+      "binary_bytes": 13397,
+      "case_count": 512
+    },
+    {
+      "tag": "EXC14",
+      "kind": "suite",
+      "binary_sha256": "841cdf12bd7eea70f79eef00133575468a0a5eca51fe252a259cc0eda513cc31",
+      "binary_bytes": 13397,
+      "case_count": 512
+    },
+    {
+      "tag": "EXC15",
+      "kind": "suite",
+      "binary_sha256": "6b70020b34f021b28349f00f537b55f8f6598da41c6ea8a10d1894f72f15fd9f",
+      "binary_bytes": 13397,
+      "case_count": 512
+    },
+    {
+      "tag": "EXC16",
+      "kind": "suite",
+      "binary_sha256": "4954dabbed1b376f5f1a15181637cee329ed3d73d401e38bba01bca002b6cdac",
+      "binary_bytes": 6887,
+      "case_count": 202
+    },
+    {
+      "tag": "ENV00",
+      "kind": "suite",
+      "binary_sha256": "d30416e91af229eea8f15cea0c56313a33b0da6d074f08b2c64cd0f7f66f8f77",
+      "binary_bytes": 11565,
+      "case_count": 151
+    },
+    {
+      "tag": "TIM00",
+      "kind": "suite",
+      "binary_sha256": "a32d68a4e0a80c3fca54f1828894e63a1369934839cf2c9a69fb13470b5f2985",
+      "binary_bytes": 7125,
+      "case_count": 176
+    },
+    {
+      "tag": "IEM00",
+      "kind": "suite",
+      "binary_sha256": "69aa70551cb2785c59dc31d919c9496a849c9cb1dcca7403940074ad9452b6a9",
+      "binary_bytes": 4325,
+      "case_count": 30
+    },
+    {
+      "tag": "RMS00",
+      "kind": "suite",
+      "binary_sha256": "a840d1e36ecd738d1919fa3cc9f32e2675c987fb2a43265d54ad332d4f5568b5",
+      "binary_bytes": 2921,
+      "case_count": 6
+    },
+    {
+      "tag": "CWT00",
+      "kind": "suite",
+      "binary_sha256": "286d176cf7755874a4e455ee3bc0e82a8fb5585b8a03ce459be6bd3ed91e3490",
+      "binary_bytes": 5845,
+      "case_count": 64
+    },
+    {
+      "tag": "P87BCD",
+      "kind": "bcd",
+      "binary_sha256": "09f0ecc956c5f10b5860716ddb5b48ddbd46243994b332794e2e7509a91d98d5",
+      "binary_bytes": 1843,
+      "case_count": 1072
+    }
+  ],
+  "native_hardware_executed": false,
+  "numerical_pass": null
+}

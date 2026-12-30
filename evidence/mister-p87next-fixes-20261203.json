@@ -1,0 +1,427 @@
+{
+  "schema": "palim8087-p87next-fixes-20261203-v1",
+  "passed": true,
+  "tested_base": "d57eebe62e6391ac0093a358c88bc97e3727bf8c",
+  "branch": "research/mister-p87next-fixes-20261203",
+  "original_chip_tested": false,
+  "corrected_mister_rbf_tested": false,
+  "native_timing_qualified": false,
+  "triggering_physical_evidence": {
+    "pc1512_commit": "10dcb265a1aa82a76f5186e94e2dd15ed7e4058a",
+    "physical_rbf_sha256": "704bda540d0481c7907b4ae67d76cd6cf6b52dbfaf87ccf84c72089ff6b747a1",
+    "capture_sha256": "c35cce3bbaadf2ed77caf38ae9698459ffd720a459cbd19d130d986841ecb965",
+    "report_sha256": "3b3e1d55d76e6dde5abd4b736fdacb5bc67d39a7f23a8ccb32b93cc6cd711059",
+    "pre_correction_cases": 308,
+    "pre_correction_differences": [
+      "3284",
+      "3118"
+    ]
+  },
+  "corrected_profiles": {
+    "raw_denormal": {
+      "operations": [
+        "FADD",
+        "FSUB",
+        "FSUBR",
+        "pop forms"
+      ],
+      "normal_biased_exponent": [
+        70,
+        32765
+      ],
+      "raw_denormal": "exponent 0, integer bit 0, nonzero fraction",
+      "precisions": [
+        24,
+        53,
+        64
+      ],
+      "unmasked_D": "pre-exception",
+      "masked_D": "D and P"
+    },
+    "fpatan": {
+      "option": "EXPERIMENTAL_FPATAN_TINY",
+      "normal_positive_equal_significands": true,
+      "precision": 64,
+      "biased_exponent_gaps": [
+        26,
+        33
+      ],
+      "masked_or_unmasked_P": true
+    }
+  },
+  "software": {
+    "denormal": 601,
+    "fpatan": 257,
+    "all_match": true,
+    "runtime_version": "1.3",
+    "linked_image_sha256": "b76db2e371ad46e2337ba8f622eb1ce7f13863132c35cc109fe33ae3a75d2ccd"
+  },
+  "simulation": {
+    "unit": 1452,
+    "register": 9723,
+    "fpatan": 267,
+    "option_disabled": 194,
+    "negative_base_tests": 3,
+    "ordinary_arithmetic_vectors": 21285,
+    "ordinary_checks": 3471099,
+    "memory_cases": 3468,
+    "memory_faults": 18,
+    "memory_cancellations": 22,
+    "previous_fpatan_vectors": 38510,
+    "previous_fpatan_unchanged_expectations": 38502,
+    "previous_fpatan_new_admissions": [
+      {
+        "row": 38462,
+        "gap": 33,
+        "cw": "03FF",
+        "result": "3FDE8000000000000000"
+      },
+      {
+        "row": 38463,
+        "gap": 33,
+        "cw": "03FF",
+        "result": "3FDE8000000000000000"
+      },
+      {
+        "row": 38464,
+        "gap": 33,
+        "cw": "03FF",
+        "result": "3FDE8000000000000000"
+      },
+      {
+        "row": 38465,
+        "gap": 33,
+        "cw": "03FF",
+        "result": "3FDE8000000000000000"
+      },
+      {
+        "row": 38466,
+        "gap": 33,
+        "cw": "03FF",
+        "result": "3FDE8000000000000000"
+      },
+      {
+        "row": 38467,
+        "gap": 33,
+        "cw": "03FF",
+        "result": "3FDE8000000000000000"
+      },
+      {
+        "row": 38468,
+        "gap": 33,
+        "cw": "03FF",
+        "result": "3FDE8000000000000000"
+      },
+      {
+        "row": 38469,
+        "gap": 33,
+        "cw": "03FF",
+        "result": "3FDE8000000000000000"
+      }
+    ],
+    "pin_scenarios": 712,
+    "pin_bus_cycles": 49480,
+    "pin_returns_one_clock": 712
+  },
+  "lint": {
+    "strict_pass": false,
+    "passing": 63,
+    "total": 71,
+    "preexisting_failed_cases": 8,
+    "new_warnings": 0,
+    "warning": "VARHIDDEN existing local logarithm inputs shadow top-level request_valid/response_ready"
+  },
+  "fit": {
+    "device": "5CSEBA6U23I7",
+    "isolated_8087": true,
+    "service_mhz": 48,
+    "external_simulation_mhz": [
+      8,
+      10
+    ],
+    "fit_metrics": {
+      "Total registers": 9650,
+      "Total block memory bits": 1664,
+      "Logic utilization (in ALMs)": 17309,
+      "M10K blocks": 2
+    },
+    "internal_slack_ns": {
+      "slow_setup": 1.24,
+      "slow_hold": 0.257,
+      "fast_setup": 11.963,
+      "fast_hold": 0.12
+    },
+    "passed": true
+  },
+  "remaining_condition_codes": {
+    "count": 30,
+    "only": "C1",
+    "bit": 9,
+    "physical_clear_software_set": true,
+    "groups": {
+      "FMT": 6,
+      "ARI": 7,
+      "SPC": 6,
+      "TRN": 1,
+      "EXC": 2,
+      "TIM": 8
+    },
+    "rows": [
+      {
+        "id": "033B",
+        "group": "FMT",
+        "name": "FST-i16-three-halves-rc0-align1",
+        "physical_status": "3820",
+        "software_status": "3A20"
+      },
+      {
+        "id": "033F",
+        "group": "FMT",
+        "name": "FST-i16-three-halves-rc2-align1",
+        "physical_status": "3820",
+        "software_status": "3A20"
+      },
+      {
+        "id": "0433",
+        "group": "FMT",
+        "name": "FST-i32-three-halves-rc0-align1",
+        "physical_status": "3820",
+        "software_status": "3A20"
+      },
+      {
+        "id": "0437",
+        "group": "FMT",
+        "name": "FST-i32-three-halves-rc2-align1",
+        "physical_status": "3820",
+        "software_status": "3A20"
+      },
+      {
+        "id": "052B",
+        "group": "FMT",
+        "name": "FST-i64-three-halves-rc0-align1",
+        "physical_status": "0020",
+        "software_status": "0220"
+      },
+      {
+        "id": "052F",
+        "group": "FMT",
+        "name": "FST-i64-three-halves-rc2-align1",
+        "physical_status": "0020",
+        "software_status": "0220"
+      },
+      {
+        "id": "0A10",
+        "group": "ARI",
+        "name": "D8-g0-rounding-pc3-rc2",
+        "physical_status": "3020",
+        "software_status": "3220"
+      },
+      {
+        "id": "0D2A",
+        "group": "ARI",
+        "name": "D8-g7-ordinary-pc0-rc0",
+        "physical_status": "3020",
+        "software_status": "3220"
+      },
+      {
+        "id": "0D2E",
+        "group": "ARI",
+        "name": "D8-g7-ordinary-pc2-rc0",
+        "physical_status": "3020",
+        "software_status": "3220"
+      },
+      {
+        "id": "111A",
+        "group": "ARI",
+        "name": "DC-g7-ordinary-pc0-rc0",
+        "physical_status": "3020",
+        "software_status": "3220"
+      },
+      {
+        "id": "111E",
+        "group": "ARI",
+        "name": "DC-g7-ordinary-pc2-rc0",
+        "physical_status": "3020",
+        "software_status": "3220"
+      },
+      {
+        "id": "150A",
+        "group": "ARI",
+        "name": "DE-g7-ordinary-pc0-rc0",
+        "physical_status": "3820",
+        "software_status": "3A20"
+      },
+      {
+        "id": "150E",
+        "group": "ARI",
+        "name": "DE-g7-ordinary-pc2-rc0",
+        "physical_status": "3820",
+        "software_status": "3A20"
+      },
+      {
+        "id": "1EE8",
+        "group": "SPC",
+        "name": "FRNDINT-three-halves-pc0-rc0",
+        "physical_status": "3820",
+        "software_status": "3A20"
+      },
+      {
+        "id": "1FB0",
+        "group": "SPC",
+        "name": "FRNDINT-three-halves-pc0-rc2",
+        "physical_status": "3820",
+        "software_status": "3A20"
+      },
+      {
+        "id": "2078",
+        "group": "SPC",
+        "name": "FRNDINT-three-halves-pc2-rc0",
+        "physical_status": "3820",
+        "software_status": "3A20"
+      },
+      {
+        "id": "2140",
+        "group": "SPC",
+        "name": "FRNDINT-three-halves-pc2-rc2",
+        "physical_status": "3820",
+        "software_status": "3A20"
+      },
+      {
+        "id": "2208",
+        "group": "SPC",
+        "name": "FRNDINT-three-halves-pc3-rc0",
+        "physical_status": "3820",
+        "software_status": "3A20"
+      },
+      {
+        "id": "22D0",
+        "group": "SPC",
+        "name": "FRNDINT-three-halves-pc3-rc2",
+        "physical_status": "3820",
+        "software_status": "3A20"
+      },
+      {
+        "id": "313F",
+        "group": "TRN",
+        "name": "FYL2XP1-x1/1073741824-y3-pc3-rc0",
+        "physical_status": "3820",
+        "software_status": "3A20"
+      },
+      {
+        "id": "3296",
+        "group": "EXC",
+        "name": "underflow-mask3F-affine0",
+        "physical_status": "3030",
+        "software_status": "3230"
+      },
+      {
+        "id": "329C",
+        "group": "EXC",
+        "name": "precision-mask3F-affine0",
+        "physical_status": "3020",
+        "software_status": "3220"
+      },
+      {
+        "id": "540F",
+        "group": "TIM",
+        "name": "FDIV-trial0",
+        "physical_status": "3020",
+        "software_status": "3220"
+      },
+      {
+        "id": "5410",
+        "group": "TIM",
+        "name": "FDIV-trial1",
+        "physical_status": "3020",
+        "software_status": "3220"
+      },
+      {
+        "id": "5411",
+        "group": "TIM",
+        "name": "FDIV-trial2",
+        "physical_status": "3020",
+        "software_status": "3220"
+      },
+      {
+        "id": "5412",
+        "group": "TIM",
+        "name": "FDIV-trial3",
+        "physical_status": "3020",
+        "software_status": "3220"
+      },
+      {
+        "id": "542F",
+        "group": "TIM",
+        "name": "FRNDINT-trial0",
+        "physical_status": "3820",
+        "software_status": "3A20"
+      },
+      {
+        "id": "5430",
+        "group": "TIM",
+        "name": "FRNDINT-trial1",
+        "physical_status": "3820",
+        "software_status": "3A20"
+      },
+      {
+        "id": "5431",
+        "group": "TIM",
+        "name": "FRNDINT-trial2",
+        "physical_status": "3820",
+        "software_status": "3A20"
+      },
+      {
+        "id": "5432",
+        "group": "TIM",
+        "name": "FRNDINT-trial3",
+        "physical_status": "3820",
+        "software_status": "3A20"
+      }
+    ]
+  },
+  "evidence": {
+    "focused": {
+      "path": "<builds>\\palim8087-p87next-fixes-20261203\\build\\focused-final\\result.json",
+      "sha256": "432b4fb8407aea9ba2d84ce286ca4870762c6d14ce708382bf22eb3e531b120c"
+    },
+    "software": {
+      "path": "<builds>\\palim8087-p87next-fixes-20261203\\build\\reference-final\\result.json",
+      "sha256": "05f1d8c88da7b0f9cc8370265d65a77c214c59d31bb48c6fea4d4ba059819382"
+    },
+    "ordinary": {
+      "path": "<builds>\\palim8087-p87next-fixes-20261203\\build\\ordinary\\result.json",
+      "sha256": "0d5b0b20fe3a41427be7c517c549a44851a84768a72ff54d0298faf0f1460682"
+    },
+    "previous_fpatan": {
+      "path": "<builds>\\palim8087-p87next-fixes-20261203\\build\\previous-fpatan\\result.json",
+      "sha256": "93d8bf3695a2ca3da6dbc3ebaa554896097c46f03d291a700254dc40d47234a3"
+    },
+    "memory": {
+      "path": "<builds>\\palim8087-p87next-fixes-20261203\\build\\memory\\result.json",
+      "sha256": "0d2d438b961201776a30bdb39e91fec6036244e8d91f1487700fdee18baeb32a"
+    },
+    "fit_48": {
+      "path": "<builds>\\palim8087-p87next-fixes-20261203\\build\\mister-48\\result.json",
+      "sha256": "fbed0375fe82a1b6fa6b4efec6d3bf8ad9f906ae4f0c7cf678926e5392de0e89"
+    },
+    "lint": {
+      "path": "<builds>\\palim8087-p87next-fixes-20261203\\build\\lint\\result.json",
+      "sha256": "48fa7a1240e7a3b701a3488141dcaa610765c501f10a58ba471c34e450690128"
+    },
+    "lint_baseline": {
+      "path": "<builds>\\palim8087-p87next-fixes-20261203\\build\\lint-baseline\\result.json",
+      "sha256": "0b133e6e38bce63e0b9e252c463339a42f0d5f54a47a114bce3703be91b8569f"
+    }
+  },
+  "source_git_lf_sha256": {
+    "rtl/palim8087_arithmetic.sv": "5c082aea520f14519f80447264f007ec741155cd25abffd2ee3205f0c699e8f0",
+    "rtl/palim8087_numeric_slice.sv": "5e49ff55cdfb5638a2bb938097998e32ad7a727b4ae3209d312a49ea936b65ea",
+    "sim/numeric_memory_tb.sv": "92b8fb256656e0da99a9d11cc97763aa42bb74ecd0d26313ceaf32e1ac2fc918",
+    "sim/unnormal_add_slice_tb.sv": "7be1c303bf44c994df5a0df37c17ba145ef9a1c899fbf82f3dc9b90342bc5bf4",
+    "verification/arithmetic_reference.py": "02e8ad0b6c7e9c15175c3dfed2aab1ad3a035372ec3007be2c4e1bc820cdd5a0",
+    "tools/check_mister_p87next.py": "6c2f93a07868b2f1ad0ab09a4194fbeba22807b93f578e8bd17fa45ecf001dbe",
+    "tools/probe_mister_p87next.py": "351ccbb6b4c74e76f7344d173556e61a3ac042c776dcf1cefdd7f12c4a8e3401",
+    "tools/check_p87next_memory.py": "c2f4a01a50053876e83cc2b59dc4bc94beb959c4230fa873ee640f75ce1266f2",
+    "tools/replay_fpatan_p87next_prior.py": "67284d9e5a3683ba80ac8a3a2cf994f8d7d4a8648da504b529c4631d022c30eb"
+  }
+}

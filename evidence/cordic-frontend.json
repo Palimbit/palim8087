@@ -1,0 +1,76 @@
+{
+  "schema": "palim8087-cordic-frontend-v1",
+  "kind": "frontend",
+  "passed": true,
+  "vectors": 2143,
+  "vector_sha256": "20f8474941720935bd6e48fb0cf5d8cfd1cce3045cfc2423d1ac5ff7a338f6da",
+  "certificate_sha256": "a747ca595c27d7f8c470c383df1e1ee5fd65ed1819f0ea115e5ddc6bd2bd7908",
+  "sources_sha256": {
+    "rtl/experimental/palim8087_cordic_reduce.sv": "5790a19883c54a3b6b9b34ca79559c260942aa41091fd0bd66b990d9328ec46a",
+    "rtl/experimental/palim8087_tangent_frontend.sv": "44494e63590a99d8cbfe681462b5e7824a9064e8230389d6a3ad5a1651405ca4",
+    "rtl/experimental/palim8087_tangent_seed.sv": "e51224e607e8671f06ec9a1d1aa52fe0b0ed38ec213788f11181cd99bc955719",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "sim/cordic_reduce_tb.sv": "caa3552777d68d8511a208fa817c0a797577e102f74955cd76a2c7f648c4a8a6",
+    "sim/tangent_frontend_tb.sv": "c722529aae296c1c957abee126be72cca8497f50ff204d4eb34fbf3403e2bdc1",
+    "verification/cordic_reduce_reference.py": "dfbff03db525b21aa4ff0155d2ea658434acfb8c4df2e56c5065da153f5c03fd",
+    "verification/tangent_frontend_reference.py": "7176b408a0f56986b66a76730434335290a43688bfc67e8683f54bb5a01d6bd9",
+    "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd",
+    "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+    "verification/constant_reference.py": "a9f62e6c16361c2295528b0c760b0e6bd14ce1ed281c2930fd992377f259f1e1",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "tools/check_cordic_frontend.py": "ca4d46a51ba531ebe61d25a033dbe495cb131df70621f0b12abcb75fe2c40c63",
+    "tools/generate_cordic_constants.py": "bf474b2ae66ebf3b7d8e3b2a93d37f1f425269d7a07896c161386fa61695837f",
+    "docs/cordic-reduction.md": "5605cd67c92ddac26c9c57bdf8ab8fd9e497123a08418f74bbc4d7320cbb9499",
+    "docs/tangent-seed.md": "715cdd3d2aebcf3d3ed1fb4c2e8759a882b68d195cac46f60a615f63b338a1ee",
+    "docs/sources.json": "9cfe18f236c1026c1f95bec45f996cbe9f0a4660aa1b2404c2e37e4123a6d4f6"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "original_hardware": false,
+  "numeric_FPTAN": false,
+  "original_rounding_profile": false,
+  "original_instruction_timing": false,
+  "reconstruction_hardware": false,
+  "board_tested": false,
+  "steps": [
+    {
+      "name": "compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "tangent_frontend_tb",
+        "-o",
+        "<repo>\\build\\cordic-frontend-final-20261029\\test.vvp",
+        "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_cordic_reduce.sv",
+        "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_frontend.sv",
+        "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+        "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\cordic-frontend-final-20261029\\source\\sim\\tangent_frontend_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "dfcb0ca8a7981f8e3056e1aefeb6cee88bce54c95dcfb6c20bae36fe449699d9"
+    },
+    {
+      "name": "simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\cordic-frontend-final-20261029\\test.vvp",
+        "+vectors=<repo>\\build\\cordic-frontend-final-20261029\\vectors.hex",
+        "+count=2143"
+      ],
+      "exit_code": 0,
+      "log_sha256": "28abbf5119b1167c2df0bbc7f69b3b560bf5d38f048c5880e15a44bc1456eed0",
+      "checks": 297632
+    }
+  ],
+  "checks": 297632
+}

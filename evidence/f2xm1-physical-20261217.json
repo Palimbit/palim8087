@@ -1,0 +1,110 @@
+{
+ "schema": "palim8087-f2xm1-physical-evidence-v1",
+ "date": "2026-12-17",
+ "base": "082feb6",
+ "reference": "Intel D8087-2 capture, evidence/pcs86-capture-20261216",
+ "kind": "sequencer simulation and isolated fit; no pin scenarios, no board",
+ "rows": 9913,
+ "passed": {
+  "general/pc0": [
+   1844,
+   1844
+  ],
+  "general/pc2": [
+   1844,
+   1844
+  ],
+  "general/pc3": [
+   4077,
+   4077
+  ],
+  "tiny/pc0": [
+   739,
+   739
+  ],
+  "tiny/pc2": [
+   737,
+   737
+  ],
+  "tiny/pc3": [
+   612,
+   612
+  ],
+  "zero/pc0": [
+   16,
+   16
+  ],
+  "zero/pc2": [
+   16,
+   16
+  ],
+  "zero/pc3": [
+   28,
+   28
+  ]
+ },
+ "failures": [],
+ "e8087_1_3_fld_rows_word_and_flags": {
+  "general/pc0/differs": 1824,
+  "general/pc2/differs": 1824,
+  "general/pc3/same": 4077,
+  "tiny/pc0/same": 214,
+  "tiny/pc2/same": 306,
+  "tiny/pc3/same": 154,
+  "tiny/pc3/differs": 424,
+  "zero/pc3/same": 28,
+  "tiny/pc0/differs": 481,
+  "tiny/pc2/differs": 389,
+  "general/pc0/same": 20,
+  "general/pc2/same": 20,
+  "zero/pc0/same": 16,
+  "zero/pc2/same": 16
+ },
+ "random_vectors": {
+  "unit": [
+   {
+    "seeds": [
+     1,
+     2,
+     3
+    ],
+    "count": 120000,
+    "exponential_share": 0.5,
+    "failures": 0
+   },
+   {
+    "seed": 8087,
+    "count": 20000,
+    "exponential_share": 1.0,
+    "failures": 0
+   },
+   {
+    "seed": 9,
+    "count": 10000,
+    "stall": true,
+    "failures": 0
+   }
+  ],
+  "sequencer_logarithm_cancellation": {
+   "LOG_GENERAL": "PASS",
+   "LOG_ZERO": "PASS"
+  }
+ },
+ "fit": {
+  "device": "5CSEBA6U23I7",
+  "service_mhz": 48,
+  "tool": "Quartus Prime Lite 21.1.0 Build 842",
+  "alms": 15088,
+  "registers": 7564,
+  "m10k": 2,
+  "slack_ns": {
+   "slow_setup": 2.34,
+   "slow_hold": 0.258,
+   "fast_setup": 12.531,
+   "fast_hold": 0.12
+  },
+  "shared_unit_alms": 1009.5,
+  "previous_alms": 17581
+ },
+ "longest_steps": 370
+}

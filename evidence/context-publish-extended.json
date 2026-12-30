@@ -1,0 +1,165 @@
+{
+  "sources_sha256": {
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "sim/sqrt_tb.sv": "dc52a930907c0b020e12d56dadd9553e228b09556a0d0298a7e6283cfd4e00bd",
+    "verification/sqrt_reference.py": "9dddb1f8bb1a5b052f7f959b2ee067d1aa8dc62d09745f008fb467124a84b2e5",
+    "verification/arithmetic_reference.py": "3542c90ddb8e5e499b593d3188693d53c46154614bb2f23f517ad3442568ff64",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/special_reference.py": "cfd0d24e74bf3b3b1ba9007948045502a50f2887dbfa77baaf836265de5fc60f",
+    "tools/check_extended.py": "89aad4d04e32db2d7173c02f78bfc21f2cddcdca4fa06999b55db77488a9581e",
+    "rtl/palim8087_arithmetic.sv": "5ceb5f2a2758ac24a8683f494839f2ad202a80e611f5c16ab20738507d0fb0dd",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_context_transfer.sv": "59328c0e6f1faf3a1dd47e87e368dcdee3d3bb1f856dcaab30ba36711ead673e",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "a0811a49052bc48f63ba19f4ff9b24132090d54a623da5d7b3a5906cdb0ea620",
+    "rtl/palim8087_control_state.sv": "b3eea8c1fb4a5a523376835f0b95b1d32eca74a1434a00bba7182dbad7bc4e8d",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_numeric_slice.sv": "bb8b2dd981b9790461885b703f26070dbc617ac630da32f9d2e1f957faf0e360",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "bccf4c4a5bdd2558fc641a370343092caec7d3fd4b93a70f3e16109945fe5117",
+    "rtl/palim8087_round_integer.sv": "b1b0c5834559f2141828b4f9e0085131d4c618e497e0dec2fac877daf6b5fc28",
+    "rtl/palim8087_scale.sv": "adc72112fade88c0c52425b595da8499be2d8de01991e1ed6c1572fa7a1b10e8",
+    "rtl/palim8087_serial_control_slice.sv": "b927c17a0f4778b01f8e063fc4710d3874d5dd42827ec0cb5833fc65f18a2184",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_store_convert.sv": "81862d0d105d6f33f07ee6d741293fcdf26b4c6c7cbc68e35cc67125e7660b52",
+    "rtl/palim8087_store_decode.sv": "b38f16ab532b4e2b2a8fbeb5bfdcd4d8d142c25ea54819d88714667b1bdc6852",
+    "rtl/palim8087_transfer_decode.sv": "b01f26a4b4b6e0e91c6e2356368bba8664128a0a8c75b7b55232f9f36bc9cda5",
+    "sim/sqrt_slice_tb.sv": "47da95d00902cb265297affd97d250b38b78393d6da4f32fc11ec7b798e68294",
+    "sim/transfer_slice_tb.sv": "07cf4839dec7e619fce3b3d4d3d370fbbab2b88b67136f52436114854f783997",
+    "verification/transfer_reference.py": "59738297ee78e8ecf017ca69058575f041db17e70233803894995b72774e144b",
+    "sim/round_integer_tb.sv": "e905c08c1f80775ca3988ef56b282e9aebed9e6e933b3d74db0421c8cae87b1e",
+    "sim/round_integer_slice_tb.sv": "0abc8480be840ad9e66f9497642ba5f73ccb9fda23f95f7e8264ba1fcd409063",
+    "verification/round_integer_reference.py": "4ef2c5097c261520ca7666afe8e37fa8ae2ca506aac8cab9e8fb63478cadb9cc",
+    "verification/store_reference.py": "a7511cf49c9fb5aa622401204a414730f4744897ace3fe79967a9838685c81fe",
+    "docs/sqrt.md": "45f53200ef6e69383586893b93ead64f094aa875572a2598708e811ab8f6b214",
+    "docs/register-transfers.md": "cd1289babb986667649b94a335710ce4c64910a38ace03e54356262ddeb22caf",
+    "docs/sources.json": "a08430879364e7e1d1e719a5778fffde9a986a52dbb89aa8f750aa3b61591ccc",
+    "docs/round-to-integer.md": "54c19c0362a22c4da440f0e6dcf85d4bb0640ef81fa49dab46741d9374389496",
+    "sim/extract_tb.sv": "8b4d3fed6af08a5919e2e3f4b0f753e2561401419fdfdeecccf2dacabae34ba9",
+    "sim/extract_slice_tb.sv": "5245a4eabd23259bbe74f1ac7367b1fdc33867508c6a7ae3c7ec1e61e7ae7185",
+    "verification/extract_reference.py": "90e3d718227ed952e198a68000c912dd57409ed3dd52866a40bba87c6996ada1",
+    "docs/extract.md": "23f09513e7b907e28eb17d6447dc2730c75c4bb8cfb0a74b7628c62fb2e0f602"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "sqrt_vectors": 3408,
+  "sqrt_vector_sha256": "d7b8aa6ba875d2a60de74b3338a7b84508b6205dd6259c9948cffbdc01f79f11",
+  "transfer_sequences": 5088,
+  "transfer_vector_sha256": "f6b55aa789bc41f9cee34da384dd59cdea4fa7f331fde80fe5c1c462396cb12a",
+  "transfer_decode_sha256": "cf44cf0c39cd59839915725d652e8d1818a4cd16464dbd5cba0dd281d2f304ca",
+  "transfer_encodings": 85,
+  "transfer_load_sha256": "cb683b9103207d10a3b5bd63b77061b66c0bf19fd5d2a6d34e9ebf4ac2f08c40",
+  "round_integer_vectors": 3952,
+  "round_integer_sha256": "030d55a6b6ebbc302fb26fe2cb468a481b1066e99c0f0ded99c589afe47ad503",
+  "extract_vectors": 65662,
+  "extract_sha256": "86f1dfcce7caa2430c0f12e0c5b885620a8889cbab1f26d237d6680ec4686c16",
+  "extract_slice_sequences": 2048,
+  "extract_slice_sha256": "feaeea440e9cb1fd221f0a8bd29fae5a243eee8a3462c6b94f3b98b5d9f0dd3b",
+  "steps": [
+    {
+      "name": "version",
+      "exit_code": 0,
+      "log_sha256": "bf20b19345b419d2dcc3c25cbc90486443fc65bd78046ef96c95532d5d98e8a5"
+    },
+    {
+      "name": "extract-compile",
+      "exit_code": 0,
+      "log_sha256": "b9bc92f26f08e7fba4b98d5bd62191a4ff9be4e460e468746dc1b8f9a6b05082"
+    },
+    {
+      "name": "extract-simulate",
+      "exit_code": 0,
+      "log_sha256": "551667995a89e23e129667fea3daeef463fc70eac236d5f76c4d87caa2c29e34",
+      "checks": 65662
+    },
+    {
+      "name": "extract-slice-compile",
+      "exit_code": 0,
+      "log_sha256": "154a8720b83410fb4e9af941d131bc4b5d1292680e38d2ae5ed94968053be95a"
+    },
+    {
+      "name": "extract-slice-simulate",
+      "exit_code": 0,
+      "log_sha256": "d88cb162dd05e39ac1129edafd5677e4f3e0cc2d38ded4544adcc2e77341d15e",
+      "checks": 76643
+    },
+    {
+      "name": "sqrt-compile",
+      "exit_code": 0,
+      "log_sha256": "e419f9343348ec710c247d62642ed1c0e8109d223117bcfabe468f7d96c4e8ef"
+    },
+    {
+      "name": "sqrt-simulate",
+      "exit_code": 0,
+      "log_sha256": "eadf0901a9fd11320a338b2cbbded9ab401dadb6b0003746b9a808d911f9a45b",
+      "checks": 216249
+    },
+    {
+      "name": "slice-compile",
+      "exit_code": 0,
+      "log_sha256": "154a8720b83410fb4e9af941d131bc4b5d1292680e38d2ae5ed94968053be95a"
+    },
+    {
+      "name": "slice-simulate",
+      "exit_code": 0,
+      "log_sha256": "18045a4c88a8427b14353e314585e6212b65b92338d909395519ea08b57bde56",
+      "checks": 81680
+    },
+    {
+      "name": "transfer-compile",
+      "exit_code": 0,
+      "log_sha256": "f3c06f584b644c37bc6dfb8bf638d03aea72a38997499385bb879fbb2ae75dc6"
+    },
+    {
+      "name": "transfer-simulate",
+      "exit_code": 0,
+      "log_sha256": "ceeec4a785e83ffc7d62f1d64f8c943cfd19887fd5d33d3baff23c103de94e4f",
+      "checks": 688779
+    },
+    {
+      "name": "integer-round-compile",
+      "exit_code": 0,
+      "log_sha256": "e419f9343348ec710c247d62642ed1c0e8109d223117bcfabe468f7d96c4e8ef"
+    },
+    {
+      "name": "integer-round-simulate",
+      "exit_code": 0,
+      "log_sha256": "1c6a52df1f4c190f656ac9f2a9130ff696297ee25eb78e7ab860f53dde89e70a",
+      "checks": 58916
+    },
+    {
+      "name": "integer-round-slice-compile",
+      "exit_code": 0,
+      "log_sha256": "154a8720b83410fb4e9af941d131bc4b5d1292680e38d2ae5ed94968053be95a"
+    },
+    {
+      "name": "integer-round-slice-simulate",
+      "exit_code": 0,
+      "log_sha256": "66673a9148a51b3b2728a4701079f2eb66a920af2d4a64c5a1e5cbd92bbb48a9",
+      "checks": 94874
+    }
+  ],
+  "passed": true,
+  "original_8087_hardware_vectors": false,
+  "original_instruction_timing": false,
+  "board_tested": false,
+  "checks": 1282803,
+  "documentation_changed_after_run": [
+    {
+      "path": "docs/sources.json",
+      "tested_sha256": "a08430879364e7e1d1e719a5778fffde9a986a52dbb89aa8f750aa3b61591ccc",
+      "current_sha256": "22778e09de43ec07af814e643a30b79b4927a1cda1398be3e214dcb3ea2e290a",
+      "reason": "Documentation updated after numerical regression to record new test provenance and excluded restoration domains; all tested RTL/simulator/reference/runner inputs match final code."
+    }
+  ]
+}

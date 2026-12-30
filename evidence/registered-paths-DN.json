@@ -1,0 +1,199 @@
+{
+  "schema": "palim8087-scale-denormal-nan-v1",
+  "passed": true,
+  "base_commit": "0af4913f621de8f7812facac524cb7069dde87ed",
+  "steps": [
+    {
+      "name": "current-denormal-nan",
+      "domain": "denormal-nan",
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "827fc341e199e13421f67193ee909000dc524a693650d72440ea6832403fd564",
+      "compile_log_sha256": "fe6c41b25b0b5c2ac0806b29abcb2c45062764fe8b093782a12dcce5871305f5",
+      "derived_source_sha256": [],
+      "checks": 3458824,
+      "cases": 20992
+    },
+    {
+      "name": "prior-denormal-nan",
+      "domain": "denormal-nan",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "7cdf361a930fec8bfb91ea6d4c6e387179849061836068a1ba8478e6b7fe95e6",
+      "compile_log_sha256": "fe6c41b25b0b5c2ac0806b29abcb2c45062764fe8b093782a12dcce5871305f5",
+      "derived_source_sha256": [
+        "d249f08c9a5976372df26964fc8fcdd824a1eaa6fa0e76e4bc47e1468637acec",
+        "b0cacfb64ab6e381e9d41a010bb8dbaf15885fb07bca819272b1c60a126e73f3"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-pipeline-DN\\denormal_nan_tb.sv:67: documented special pair policy vector 0 state 0"
+    },
+    {
+      "name": "omit-D-priority",
+      "domain": "denormal-nan",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "f8b24f777266c738d7fe9262b64e5190ba7614452e14b79e0b89e69840aa0a35",
+      "compile_log_sha256": "fe6c41b25b0b5c2ac0806b29abcb2c45062764fe8b093782a12dcce5871305f5",
+      "derived_source_sha256": [
+        "6847e09c7a977914468d9434dcb1b36a711c6f72edac1d8f3a63b0f62898b6ea"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-pipeline-DN\\denormal_nan_tb.sv:67: documented special pair policy vector 0 state 0"
+    },
+    {
+      "name": "lose-D-after-mask",
+      "domain": "denormal-nan",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "618b536212a9270d886b78d4afeedb1c8ec83055cafe9296134f4f0ab9b6cd51",
+      "compile_log_sha256": "fe6c41b25b0b5c2ac0806b29abcb2c45062764fe8b093782a12dcce5871305f5",
+      "derived_source_sha256": [
+        "6897cc4fcd9ef3287ac3f2a5c359ae07cac28d40671bb7473b423f04b6560a6f"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-pipeline-DN\\denormal_nan_tb.sv:67: documented special pair policy vector 164 state 0"
+    },
+    {
+      "name": "lose-I-after-D",
+      "domain": "denormal-nan",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "618b536212a9270d886b78d4afeedb1c8ec83055cafe9296134f4f0ab9b6cd51",
+      "compile_log_sha256": "fe6c41b25b0b5c2ac0806b29abcb2c45062764fe8b093782a12dcce5871305f5",
+      "derived_source_sha256": [
+        "394cc0c4182491ef1e0245bdd8d391dfab9643aae67915de0905765717a01113"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-pipeline-DN\\denormal_nan_tb.sv:67: documented special pair policy vector 164 state 0"
+    },
+    {
+      "name": "invent-I-before-D",
+      "domain": "denormal-nan",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "f8b24f777266c738d7fe9262b64e5190ba7614452e14b79e0b89e69840aa0a35",
+      "compile_log_sha256": "fe6c41b25b0b5c2ac0806b29abcb2c45062764fe8b093782a12dcce5871305f5",
+      "derived_source_sha256": [
+        "eafba90b872362d24f0a82b5bef672ee71856b8d652142fd92572ec9850c99e6"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-pipeline-DN\\denormal_nan_tb.sv:67: documented special pair policy vector 0 state 0"
+    },
+    {
+      "name": "drop-NaN-D-orientation",
+      "domain": "denormal-nan",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "f8b24f777266c738d7fe9262b64e5190ba7614452e14b79e0b89e69840aa0a35",
+      "compile_log_sha256": "fe6c41b25b0b5c2ac0806b29abcb2c45062764fe8b093782a12dcce5871305f5",
+      "derived_source_sha256": [
+        "8ee2976490bfd710e926ad40dc44c2befae2de87d1b00cce26230309c2150797"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-pipeline-DN\\denormal_nan_tb.sv:67: documented special pair policy vector 0 state 0"
+    },
+    {
+      "name": "drop-D-NaN-orientation",
+      "domain": "denormal-nan",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "f373ae59e408530a4f903a9c1a2d710fca8f3214d94fb87bead9e817f84efb20",
+      "compile_log_sha256": "fe6c41b25b0b5c2ac0806b29abcb2c45062764fe8b093782a12dcce5871305f5",
+      "derived_source_sha256": [
+        "d5841284f6cad84c74c5bc8b800617a350ad8df67aff931c3eb8ed31b6c2fb4f"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-pipeline-DN\\denormal_nan_tb.sv:67: documented special pair policy vector 1 state 0"
+    },
+    {
+      "name": "admit-J1-exp0",
+      "domain": "denormal-nan",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "b198e6d438d7169859d275695277deb5573737c1a7f3aa534ebb7e637ef1379b",
+      "compile_log_sha256": "fe6c41b25b0b5c2ac0806b29abcb2c45062764fe8b093782a12dcce5871305f5",
+      "derived_source_sha256": [
+        "2533fee242546c504692c54b5479d43dfd563d8c70200c33d7cce58a7557c188"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-pipeline-DN\\denormal_nan_tb.sv:67: documented special pair policy vector 73 state 0"
+    },
+    {
+      "name": "lose-NaN-payload",
+      "domain": "denormal-nan",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "edfab8fd3deeb36f879ef5c062796788c0a1c26866da389cb70dd45d6d9a3d3e",
+      "compile_log_sha256": "fe6c41b25b0b5c2ac0806b29abcb2c45062764fe8b093782a12dcce5871305f5",
+      "derived_source_sha256": [
+        "ff5e85d3ae29d675c6480d1c489f1c232e94c2eaded3c9a2463cefbbb00f19e5"
+      ],
+      "failure": "FATAL: <repo>\\build\\scale-pipeline-DN\\denormal_nan_tb.sv:67: all eight payloads exact vector 246 state 0"
+    }
+  ],
+  "mutations_rejected": 8,
+  "denormal_nan_cancellations": 6,
+  "derived_bench_sha256": "c85583baf16ddc20e69c269a7e77ce909cb77dea3a23cd390a1ab4121610a311",
+  "exact_prior_RTL_rejected": true,
+  "source_git_lf_sha256": {
+    "rtl/palim8087_arithmetic.sv": "b6bf59e9015aa1f275d3b0fb6c69d062068820b3909366cbf9d902cdeda5cc69",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "718eba92b0d8de8d874dbdc5aabebf2c801e112b66a3bd03cab5329b2f8a9956",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_context_header_check.sv": "3614a28f067cfd6638cee1f2ac95812001bc49b09fac3f88c1d87182631005ed",
+    "rtl/palim8087_context_memory_transfer.sv": "0f3c3f9f58d38663023c01b8e85416dba7986905adbbaedbdee8388483486aa8",
+    "rtl/palim8087_context_slice.sv": "89020175c34110d15f5c1f2413a90d223dec452cbb937383c2efca2957a7ba2d",
+    "rtl/palim8087_context_transfer.sv": "da02711aaad7399492eb2c9b27dffc359df8d832eb8c51e6a871455a6ace1550",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_cpu_bus_capture.sv": "d55fa01d8684d2c9a559143e0e7c5a047e1c7b79bbb92e8d8cd87ec475375959",
+    "rtl/palim8087_cpu_first_word.sv": "9b95b73733dd0c0dff71797db4f404a69264c0d6c32189cbdb55cd3699ecbc4f",
+    "rtl/palim8087_cpu_pin_sampler.sv": "7c0540db4ccdedbfddc45c8dcd206e0ae33e64591e1a1fec88d24a6c21cc3aab",
+    "rtl/palim8087_cpu_tracker.sv": "4480aac2ccec4b68eb8fa104fe571a8942029bd454a69162ab49a6d16d5f4092",
+    "rtl/palim8087_cpu_tracking_slice.sv": "b5bd449feefb35201dd2c9740fe9e1cbb6263a97ec109fe55920e290d5f8e7eb",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_grs_add.sv": "90aefa1e6056d9f89ae06dfc7622dd2c44bbdf319323555fdd97f4a599e3d2be",
+    "rtl/palim8087_grs_shift.sv": "8ea0a56c0587868a1603415cca7f0b030ceeab51dd16633df3fa8513878f695e",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_arbiter.sv": "9bfae3102081f35141372d11c73c4407758a4f9101beeeba381656b6e4d51b13",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_memory_word_port.sv": "65c07038e30dea3e1d8625b335f78155d12bde8e08618787d043f45107876f56",
+    "rtl/palim8087_numeric_context_memory_slice.sv": "e9a33afd0bd62e13339e6d8c02c9ef296f589a1e8bfe83a59d814c67bbbf4a2e",
+    "rtl/palim8087_numeric_memory_slice.sv": "ceccfcf3d9d07d85ee317265ee5fcedd6bd433be6fe0ffb54dd65aff41eee1ad",
+    "rtl/palim8087_numeric_slice.sv": "f97655b3fa022ccb6c611ef01079ce94aacb5e174816d055fe68033348b75c5a",
+    "rtl/palim8087_operand_memory_transfer.sv": "2dbf41673e1e6b2126393cf813068f12f8402e905c865bebe68fcf2d67d3e4fa",
+    "rtl/palim8087_pin_burst_bridge.sv": "0a778dd6ac6c4e999e50d7402682817191935eb2f3b8c395a1e71d8fba2a7b03",
+    "rtl/palim8087_pin_odd_bridge.sv": "6abdffd50b35075b65de279a1eb7944cc56f95659c574532a422d563f580aa35",
+    "rtl/palim8087_pin_slice.sv": "93d3cc991def90ab1e75c4d8092b369be4d8664369134ae471b3a2d8ea65f7c8",
+    "rtl/palim8087_pin_word_bridge.sv": "7d901ae0fecc5f63b4aef6cc5e4d6af4d3f31819cc5c50d13432d45519b7ab5c",
+    "rtl/palim8087_pin_word_master.sv": "67e18b52230796c264d4580ee842c0ca04defc92f94a29f24811ed2d81db9085",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "3fbbe14f75575a0e53c96fd60ed2405785ba11a48a7bed4907774d6c98a069b5",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_round_integer.sv": "44f71d5106a5608e9de66544fda62d052e07c00e7a1f73f3e02d2ee973295176",
+    "rtl/palim8087_rqgt.sv": "d7ff0cee6a27e4e48396a37225b2cea2769347d82e4bfad50bee7c29e0659336",
+    "rtl/palim8087_scale.sv": "1318f11894c85d4068fdce8610aae30fff4faedeb21415db3f004d749a9dc918",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "889a72667f69a0cace482823f2c11bd38caf76670577a991fa12fd1631ef8e78",
+    "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+    "rtl/palim8087_temporary64.sv": "3d3e2dd1fe1417bb86a2a56fb1656f83e702b2dea308e34d2e4d005a763d695b",
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "rtl/palim8087_transfer_decode.sv": "acd6313f47eb213f6ac025b26e6c9393abbeeadbf430e1757150151799c8deef",
+    "sim/special_pair_tb.sv": "77b9cede31772cefbb455a831bf2014f1960ad36e62798e625760ef36c921332",
+    "verification/scale_nan_remainder_c2_reference.py": "cffbd55b4193b43b9c391b0475e80e4460611a2a4052d7298cda42f2f4b77389",
+    "verification/scale_denormal_nan_reference.py": "69a01fee8a645714b6de54019088a40cd23a59d14a80a19006a9c99c5f75e6f4",
+    "verification/context_reference.py": "98ee1784535289fb5585c021bfe615c76729604d993198a045c43f486ee6b8a2",
+    "tools/check_scale_denormal_nan.py": "43d09af4c3526aebb604455244cdcda27fddb6a0f824ba96fb729cd18c1f0632"
+  },
+  "fixtures_sha256": {
+    "denormal-nan.hex": "b183413cc613b6913728028b94a6f3b3670d7549502b68e7b9012165e64f6bfe"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "hardware_executed": false,
+  "qualification": "Own behavioral D/NaN table: Intel1981 S69/S73/S80 responses and original-chip research ordering, not an independent chip oracle. Only canonical coherent D/NaN pairs. All8 payloads, CC, flags/IEM, replies before metadata, pauses and six D/NaN cancellations (both operand orders, partial write, before D or I). Exact prior and eight mutations fail. No physical or native timing claim."
+}

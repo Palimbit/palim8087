@@ -1,0 +1,126 @@
+{
+  "sources_sha256": {
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "sim/load_convert_tb.sv": "8ecb932eea5d684fd3a1a7ec289fa292b300fcc25c39fccd14d59d6f9d15b6f9",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "sim/load_decode_tb.sv": "ecb6420e23b304ca898f0b4b07e59620859632cbebb275d25381301686eef487",
+    "rtl/palim8087_numeric_slice.sv": "86c60ba95c0fd77ee460dcbcaad53863e1fe02848b44b6b3364d5fcb2cdc0b58",
+    "sim/numeric_slice_tb.sv": "9765509b132670180bba6e709a68ccf8776e449ccfc54e6ee730b89855e5e207",
+    "rtl/palim8087_arithmetic.sv": "5ceb5f2a2758ac24a8683f494839f2ad202a80e611f5c16ab20738507d0fb0dd",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_store_convert.sv": "81862d0d105d6f33f07ee6d741293fcdf26b4c6c7cbc68e35cc67125e7660b52",
+    "rtl/palim8087_store_decode.sv": "b38f16ab532b4e2b2a8fbeb5bfdcd4d8d142c25ea54819d88714667b1bdc6852",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_transfer_decode.sv": "b01f26a4b4b6e0e91c6e2356368bba8664128a0a8c75b7b55232f9f36bc9cda5",
+    "rtl/palim8087_compare.sv": "6fcd6826b83bc4f6385d13cd492a385b1a6b3c31b331a3c1c3de58a979195daf",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_round_integer.sv": "b1b0c5834559f2141828b4f9e0085131d4c618e497e0dec2fac877daf6b5fc28",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_serial_control_slice.sv": "e1f7af8fb08f502a911dd41d3d34664975aa04d0354b6476012d656b8f718a98",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_state.sv": "ed3cfdf87c224f5b5aeca949a7f0c7c88d9ccf0b3c9c74b36ec7395afaa23db1",
+    "rtl/palim8087_serial_register_file.sv": "6f3971de10947e33b883409c5330cad2405fd0e9e280fefeb006d9bac849863e",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/load-encodings.json": "3fa55d8f2c0daffbe7b2022c501f94e2891017fc72e5ea91896e5a7d0d127466",
+    "tools/check_numeric.py": "4c812407893d6692b044689ad703981866d03dee4e46a65e9a9187fc3fd85698",
+    "docs/numeric-loads.md": "c25596a914614232153fd39102c1940146e5fa6f758e09b262aea3df3ba3f94c",
+    "docs/open-fidelity-questions.md": "e41470018e0bfe2ce0cd79d61f26b54b7a95d346726f33f00c89e25b01a18af1",
+    "docs/sources.json": "15e01495714d5e2de4df3833df53a10f7abbf907eb80d2a055b4e23716faa78f"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "reference_vector_sha256": "207bec8737785aea2af5238f1b78527b878386306310bed4bb34d54a957a7ed4",
+  "conversion_vectors": 95623,
+  "load_decode_vector_sha256": "3a68858f34a85865c3d2bea020e976cf260f873e20f27acf50752892df749ea1",
+  "load_sequence_vector_sha256": "f5bc3564a367db75338f1f692bb5d3345d77bece9c334c94cb9d821dbf31ce28",
+  "decoded_load_byte_pairs": 168,
+  "steps": [
+    {
+      "name": "version",
+      "exit_code": 0,
+      "log_sha256": "bf20b19345b419d2dcc3c25cbc90486443fc65bd78046ef96c95532d5d98e8a5"
+    },
+    {
+      "name": "load-convert-compile",
+      "exit_code": 0,
+      "log_sha256": "8574bd48a8e3c7f439374a01a3da61e412e5cba934734fd735e55178fe1b00f4"
+    },
+    {
+      "name": "load-convert-simulate",
+      "exit_code": 0,
+      "log_sha256": "84db7f39a794e0ab26bdf7c11675634a51a6ea3e786b530f19202287a02a7637",
+      "checks": 1192254,
+      "latency_enabled_edges": {
+        "0": {
+          "min": 0,
+          "max": 20
+        },
+        "1": {
+          "min": 0,
+          "max": 36
+        },
+        "2": {
+          "min": 0,
+          "max": 68
+        },
+        "3": {
+          "min": 0,
+          "max": 0
+        },
+        "4": {
+          "min": 0,
+          "max": 0
+        },
+        "5": {
+          "min": 0,
+          "max": 0
+        },
+        "6": {
+          "min": 1,
+          "max": 82
+        },
+        "7": {
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "name": "load-decode-compile",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "load-decode-simulate",
+      "exit_code": 0,
+      "log_sha256": "0591667ecdc0ffd8b1d5f55fac0fbc3fcf82ff8a2ad9167980b3234f2af38e86",
+      "checks": 65536,
+      "latency_enabled_edges": {}
+    },
+    {
+      "name": "numeric-slice-compile",
+      "exit_code": 0,
+      "log_sha256": "5ff618376de83bffc3e0fe10d5f2c7c9b68a345ade2bb2085cd18c895ec4f30e"
+    },
+    {
+      "name": "numeric-slice-simulate",
+      "exit_code": 0,
+      "log_sha256": "83ba15f6fe5c9379aca987a02ee2ec45efbe8cb3672b9ff7e08b346198dcad6e",
+      "checks": 860,
+      "latency_enabled_edges": {}
+    }
+  ],
+  "passed": true,
+  "original_8087_hardware_vectors": false,
+  "original_instruction_timing": false,
+  "board_tested": false,
+  "checks": 1258650,
+  "schema": "palim8087-portable-verification-v1",
+  "date": "2026-10-28",
+  "local_run": "extract-numeric-checkpoint"
+}

@@ -1,0 +1,536 @@
+{
+  "schema": "palim8087-transcendental-arithmetic-mutations-v1",
+  "passed": true,
+  "mutations": [
+    {
+      "name": "truncate-triple",
+      "source": "rtl/palim8087_transcendental_product.sv",
+      "replaced": "triple<=sum;",
+      "with_text": "triple<={2'd0,sum[63:0]};",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\transcendental-product-final-20261029\\source\\sim\\transcendental_product_tb.sv:17: all 128 product bits vector 8375 state 0",
+      "mutated_source_sha256": "aa13ac2892bee0f67950142db9a3363933fa92ca465c63c53bcab8284c96a403",
+      "log_sha256": "1b9555ba7481cf21d7e8ff9b5877d93700e2802848d95e6975721f124a607e8b",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_product_tb",
+          "-o",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\truncate-triple\\test.vvp",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\truncate-triple\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\transcendental-product-final-20261029\\source\\sim\\transcendental_product_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\truncate-triple\\test.vvp",
+          "+vectors=<repo>\\build\\transcendental-product-final-20261029\\products.hex",
+          "+count=13135"
+        ]
+      ]
+    },
+    {
+      "name": "lose-high-product-carry",
+      "source": "rtl/palim8087_transcendental_product.sv",
+      "replaced": "accumulator<={sum,accumulator[63:2]};",
+      "with_text": "accumulator<={2'd0,sum[63:0],accumulator[63:2]};",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\transcendental-product-final-20261029\\source\\sim\\transcendental_product_tb.sv:17: all 128 product bits vector 7680 state 0",
+      "mutated_source_sha256": "98d4b008c9e04894bb14b25c97fe09fbd8bda7c957d65edde6baddcdc34909e0",
+      "log_sha256": "2e59b7c254cbd95bc45bb3feb32f593e32d055a528f47c75688c7d4f3342c17b",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_product_tb",
+          "-o",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\lose-high-product-carry\\test.vvp",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\lose-high-product-carry\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\transcendental-product-final-20261029\\source\\sim\\transcendental_product_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\lose-high-product-carry\\test.vvp",
+          "+vectors=<repo>\\build\\transcendental-product-final-20261029\\products.hex",
+          "+count=13135"
+        ]
+      ]
+    },
+    {
+      "name": "wrong-radix-digit",
+      "source": "rtl/palim8087_transcendental_product.sv",
+      "replaced": "case(accumulator[1:0])",
+      "with_text": "case(accumulator[3:2])",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\transcendental-product-final-20261029\\source\\sim\\transcendental_product_tb.sv:17: all 128 product bits vector 194 state 0",
+      "mutated_source_sha256": "00d45cbce3e34868195f72982465e800e6fb38b1daa0a3612134871dd4fc3a22",
+      "log_sha256": "f4cd9b1fbd2f9e24b6841a162cbc0b75a52d704f7c27196396146c745d353d43",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_product_tb",
+          "-o",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\wrong-radix-digit\\test.vvp",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\wrong-radix-digit\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\transcendental-product-final-20261029\\source\\sim\\transcendental_product_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\wrong-radix-digit\\test.vvp",
+          "+vectors=<repo>\\build\\transcendental-product-final-20261029\\products.hex",
+          "+count=13135"
+        ]
+      ]
+    },
+    {
+      "name": "omit-final-digit",
+      "source": "rtl/palim8087_transcendental_product.sv",
+      "replaced": "digit_index==31",
+      "with_text": "digit_index==30",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\transcendental-product-final-20261029\\source\\sim\\transcendental_product_tb.sv:17: exact service edge count vector 0 state 0",
+      "mutated_source_sha256": "638227b2e49aff820449c9f80de2822012281f9a35060e66d3dc0991f4961ff4",
+      "log_sha256": "c077d44e2dc7385aa728203a69dcba5017640abea91685baa399a8d48e463ae5",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_product_tb",
+          "-o",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\omit-final-digit\\test.vvp",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\omit-final-digit\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\transcendental-product-final-20261029\\source\\sim\\transcendental_product_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\omit-final-digit\\test.vvp",
+          "+vectors=<repo>\\build\\transcendental-product-final-20261029\\products.hex",
+          "+count=13135"
+        ]
+      ]
+    },
+    {
+      "name": "live-multiplicand",
+      "source": "rtl/palim8087_transcendental_product.sv",
+      "replaced": "2'd1:digit_product={2'd0,multiplicand};",
+      "with_text": "2'd1:digit_product={2'd0,request_a};",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\transcendental-product-final-20261029\\source\\sim\\transcendental_product_tb.sv:17: all 128 product bits vector 1 state 0",
+      "mutated_source_sha256": "3c72cbb8389e87288237899e8fe33b8525b7bda6bab318f48a3b4e233a16a022",
+      "log_sha256": "0340c3d1663b169914b7adde6008d38c45720d88cc18ebd587a62d115cb6140d",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_product_tb",
+          "-o",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\live-multiplicand\\test.vvp",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\live-multiplicand\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\transcendental-product-final-20261029\\source\\sim\\transcendental_product_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\live-multiplicand\\test.vvp",
+          "+vectors=<repo>\\build\\transcendental-product-final-20261029\\products.hex",
+          "+count=13135"
+        ]
+      ]
+    },
+    {
+      "name": "ignore-product-pause",
+      "source": "rtl/palim8087_transcendental_product.sv",
+      "replaced": "else if(working && step_enable)",
+      "with_text": "else if(working)",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\transcendental-product-final-20261029\\source\\sim\\transcendental_product_tb.sv:17: exact service edge count vector 0 state 0",
+      "mutated_source_sha256": "f78c98437526f73e76f2db7426ea3918ce2b355ede6d13f1776d5297a708dcf1",
+      "log_sha256": "8d9b84673f25d34c221e2323ac0625966dda751068be9c99d5f80cb03074161a",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_product_tb",
+          "-o",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\ignore-product-pause\\test.vvp",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\ignore-product-pause\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\transcendental-product-final-20261029\\source\\sim\\transcendental_product_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\ignore-product-pause\\test.vvp",
+          "+vectors=<repo>\\build\\transcendental-product-final-20261029\\products.hex",
+          "+count=13135"
+        ]
+      ]
+    },
+    {
+      "name": "block-paused-drain",
+      "source": "rtl/palim8087_transcendental_product.sv",
+      "replaced": "if(pending && response_ready)",
+      "with_text": "if(pending && response_ready && step_enable)",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\transcendental-product-final-20261029\\source\\sim\\transcendental_product_tb.sv:17: response drains with service paused vector 0 state 0",
+      "mutated_source_sha256": "4dfc5e6f1eb7cf5dccc29b830a37aaa23e186a5c95c0cc1d103b09afcca04343",
+      "log_sha256": "bd70a117ec7e63eb13f192a10135d110c86971a7fd776c2485e757937178c237",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_product_tb",
+          "-o",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\block-paused-drain\\test.vvp",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\block-paused-drain\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\transcendental-product-final-20261029\\source\\sim\\transcendental_product_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\block-paused-drain\\test.vvp",
+          "+vectors=<repo>\\build\\transcendental-product-final-20261029\\products.hex",
+          "+count=13135"
+        ]
+      ]
+    },
+    {
+      "name": "gate-product-reset",
+      "source": "rtl/palim8087_transcendental_product.sv",
+      "replaced": "if(initialize)begin",
+      "with_text": "if(initialize && step_enable)begin",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\transcendental-product-final-20261029\\source\\sim\\transcendental_product_tb.sv:17: canceled operation never completes vector 13135 state 2",
+      "mutated_source_sha256": "9ca386e9f963dcd6dbaa56ea4bade8a2738bc213b73f2f93298888b37417081a",
+      "log_sha256": "72c58c9671d14ea72b2504d59b11c727de5d45b8915157dc9e8730b441a4908a",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_product_tb",
+          "-o",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\gate-product-reset\\test.vvp",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\gate-product-reset\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\transcendental-product-final-20261029\\source\\sim\\transcendental_product_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\gate-product-reset\\test.vvp",
+          "+vectors=<repo>\\build\\transcendental-product-final-20261029\\products.hex",
+          "+count=13135"
+        ]
+      ]
+    },
+    {
+      "name": "omit-subtraction-borrow",
+      "source": "rtl/experimental/palim8087_tangent_seed.sv",
+      "replaced": "-quotient-{67'd0,discarded}",
+      "with_text": "-quotient",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\tangent-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv:35: raw coordinate GRS and separate scales vector 23 state 0",
+      "mutated_source_sha256": "09a18f0dccc7d5b23099e145d14d2cd9ee8510554cd2dee8859203e33b06d5ee",
+      "log_sha256": "f68339621d428e6866f3794530394ea1fcdef1bfeeadaf569c3bf4b8224faa0c",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_seed_tb",
+          "-o",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\omit-subtraction-borrow\\test.vvp",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\omit-subtraction-borrow\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\omit-subtraction-borrow\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-seed-final-20261029\\seed.hex",
+          "+count=4259",
+          "+rounded=<repo>\\build\\tangent-seed-final-20261029\\rounded.hex"
+        ]
+      ]
+    },
+    {
+      "name": "lose-coordinate-sticky",
+      "source": "rtl/experimental/palim8087_tangent_seed.sv",
+      "replaced": "x_floor | {67'd0,discarded}",
+      "with_text": "x_floor",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\tangent-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv:35: raw coordinate GRS and separate scales vector 2754 state 0",
+      "mutated_source_sha256": "3d690fd820eb03a693f3521580cb9f0f4224159f3e162309e0c171acb0daf9df",
+      "log_sha256": "a413b482198ed34b526a7c707ae8120243e29f6f8924b0e849485844fd876fce",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_seed_tb",
+          "-o",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\lose-coordinate-sticky\\test.vvp",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\lose-coordinate-sticky\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\lose-coordinate-sticky\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-seed-final-20261029\\seed.hex",
+          "+count=4259",
+          "+rounded=<repo>\\build\\tangent-seed-final-20261029\\rounded.hex"
+        ]
+      ]
+    },
+    {
+      "name": "wrong-square-scale",
+      "source": "rtl/experimental/palim8087_tangent_seed.sv",
+      "replaced": "8'(18'sd61-(exponent<<<1))",
+      "with_text": "8'(18'sd60-(exponent<<<1))",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\tangent-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv:35: raw coordinate GRS and separate scales vector 2754 state 0",
+      "mutated_source_sha256": "149b16b4fc4a517d769b04ece2c9bed59c0fc95219b3fb64eb5a3490a79febdf",
+      "log_sha256": "a413b482198ed34b526a7c707ae8120243e29f6f8924b0e849485844fd876fce",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_seed_tb",
+          "-o",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\wrong-square-scale\\test.vvp",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\wrong-square-scale\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\wrong-square-scale\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-seed-final-20261029\\seed.hex",
+          "+count=4259",
+          "+rounded=<repo>\\build\\tangent-seed-final-20261029\\rounded.hex"
+        ]
+      ]
+    },
+    {
+      "name": "omit-Y-double-term",
+      "source": "rtl/experimental/palim8087_tangent_seed.sv",
+      "replaced": "triple={2'd0,significand}+{1'b0,significand,1'b0};",
+      "with_text": "triple={2'd0,significand};",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\tangent-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv:35: raw coordinate GRS and separate scales vector 23 state 0",
+      "mutated_source_sha256": "f6b8982433b998bcba2c2e1278151c884fee49f827f6161d16b7c7f01ef90bb1",
+      "log_sha256": "f68339621d428e6866f3794530394ea1fcdef1bfeeadaf569c3bf4b8224faa0c",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_seed_tb",
+          "-o",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\omit-Y-double-term\\test.vvp",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\omit-Y-double-term\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\omit-Y-double-term\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-seed-final-20261029\\seed.hex",
+          "+count=4259",
+          "+rounded=<repo>\\build\\tangent-seed-final-20261029\\rounded.hex"
+        ]
+      ]
+    },
+    {
+      "name": "wrong-Y-exponent",
+      "source": "rtl/experimental/palim8087_tangent_seed.sv",
+      "replaced": "response_y_exponent<=exponent;",
+      "with_text": "response_y_exponent<=exponent-18'sd1;",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\tangent-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv:35: raw coordinate GRS and separate scales vector 23 state 0",
+      "mutated_source_sha256": "adeacbdfdf0ea2ca417e2d529acdb3ff65bc735d2f5bd3d7a69147b61c2ecf53",
+      "log_sha256": "f68339621d428e6866f3794530394ea1fcdef1bfeeadaf569c3bf4b8224faa0c",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_seed_tb",
+          "-o",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\wrong-Y-exponent\\test.vvp",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\wrong-Y-exponent\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\wrong-Y-exponent\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-seed-final-20261029\\seed.hex",
+          "+count=4259",
+          "+rounded=<repo>\\build\\tangent-seed-final-20261029\\rounded.hex"
+        ]
+      ]
+    },
+    {
+      "name": "live-seed-input",
+      "source": "rtl/experimental/palim8087_tangent_seed.sv",
+      "replaced": "triple={2'd0,significand}+{1'b0,significand,1'b0};",
+      "with_text": "triple={2'd0,request_residual[63:0]}+{1'b0,request_residual[63:0],1'b0};",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\tangent-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv:35: raw coordinate GRS and separate scales vector 23 state 0",
+      "mutated_source_sha256": "a9ee3463e3d6e7073bd196f075b443951fff51bada884b4b3765ac0de618b357",
+      "log_sha256": "f68339621d428e6866f3794530394ea1fcdef1bfeeadaf569c3bf4b8224faa0c",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_seed_tb",
+          "-o",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\live-seed-input\\test.vvp",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\live-seed-input\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\live-seed-input\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-seed-final-20261029\\seed.hex",
+          "+count=4259",
+          "+rounded=<repo>\\build\\tangent-seed-final-20261029\\rounded.hex"
+        ]
+      ]
+    },
+    {
+      "name": "child-runs-while-paused",
+      "source": "rtl/experimental/palim8087_tangent_seed.sv",
+      "replaced": ".step_enable(step_enable)",
+      "with_text": ".step_enable(1'b1)",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\tangent-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv:35: bounded seed completion vector 23 state 1",
+      "mutated_source_sha256": "6917fea9595e7aa2f6124484dfac950c7812cfb1a3c26d467233b82077d6e6e7",
+      "log_sha256": "76f1cf064a638ddeb33eaeb29548cb0f558aa7ecba2b976c8df117baf127f14a",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_seed_tb",
+          "-o",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\child-runs-while-paused\\test.vvp",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\child-runs-while-paused\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\child-runs-while-paused\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-seed-final-20261029\\seed.hex",
+          "+count=4259",
+          "+rounded=<repo>\\build\\tangent-seed-final-20261029\\rounded.hex"
+        ]
+      ]
+    },
+    {
+      "name": "lose-child-reply-while-paused",
+      "source": "rtl/experimental/palim8087_tangent_seed.sv",
+      "replaced": ".response_ready(state==WAIT_PRODUCT && step_enable)",
+      "with_text": ".response_ready(state==WAIT_PRODUCT)",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\tangent-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv:35: bounded seed completion vector 33 state 2",
+      "mutated_source_sha256": "bebd4adf43e4a69b45e9a558dde491ae2efbe3f95145d0beef4f0e7127acba6e",
+      "log_sha256": "ba5d5f839fa79dc1f4abb1955fec38e8af5bcb54f70ef4ba7047c3bc358fe9e3",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_seed_tb",
+          "-o",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\lose-child-reply-while-paused\\test.vvp",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\lose-child-reply-while-paused\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\tangent-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-product-mutations-frozen-20261029\\lose-child-reply-while-paused\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-seed-final-20261029\\seed.hex",
+          "+count=4259",
+          "+rounded=<repo>\\build\\tangent-seed-final-20261029\\rounded.hex"
+        ]
+      ]
+    }
+  ],
+  "runner_sha256": "26509b8d2137ef91f833173996ed52873e65797d5faeca6fd589bd8a48051b3e",
+  "baselines": {
+    "product": {
+      "receipt_sha256": "ef1f78ee2dd2034afc75d26f59e09e214e40ae2b96028076cd5d2b0e44b4eb83",
+      "sources_sha256": {
+        "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+        "sim/transcendental_product_tb.sv": "7b15034f8c70febaaf38ddcf253d0c51680ce6d9b9338337c2fe0af12f1fee9e",
+        "verification/transcendental_product_reference.py": "dda48beb695fc4985ab04c3392f39c85d6ead0f2af25b35efbd800b840f7cfe0",
+        "tools/check_transcendental_product.py": "90543d886072b5ad6d813dabfc18a4a653b583f8c660d5d5b6777362081fa8f7",
+        "docs/transcendental-product.md": "e35d0ced8f2799ab5c6e8fc2839402bf1523f2c17f9efedee25bde778e68981b",
+        "docs/sources.json": "39ae4979a620cd1f71f2640a303fc9bc6c3c416f82fd80c5f513dbd0e93d4d8a"
+      }
+    },
+    "seed": {
+      "receipt_sha256": "85386a6ec1557b979694770a20cb900fb99b823a4436eb0ffb224c95743ff4aa",
+      "sources_sha256": {
+        "rtl/experimental/palim8087_tangent_seed.sv": "e5be9c51714dbc749e571e46eb46b4d572677fa9b802565ef5c4b8127d1234ca",
+        "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+        "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+        "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+        "sim/tangent_seed_tb.sv": "abf7e24f850613e8bfbc1dd449c235545b4883776acc6b7ef83775bdaefd6ffe",
+        "verification/tangent_seed_reference.py": "8877a98a311330fb263bb2a9ca8315702558e7f49b7f169f7182a6348e7f9157",
+        "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+        "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+        "tools/check_tangent_seed.py": "8c88c64b9379c19c588bafedc4fb00f9238da2b11b6766454dcadbf7e70a91d7",
+        "docs/tangent-seed.md": "0331df883b015fecf78e4c88be6ea865271de4dc9302cebd09e1add67dfaca7a",
+        "docs/sources.json": "39ae4979a620cd1f71f2640a303fc9bc6c3c416f82fd80c5f513dbd0e93d4d8a"
+      }
+    }
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  }
+}

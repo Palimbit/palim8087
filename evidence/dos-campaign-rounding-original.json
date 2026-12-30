@@ -1,0 +1,1829 @@
+{
+  "schema": "palim8087-rounding-original-dos-v1",
+  "date": "2026-10-29",
+  "base_commit": "10b9ccf379d6b410faf3c269f416430089413dc5",
+  "suite_id": "F5394AF86476636E",
+  "replaces_suite_id": "2C8442E2A28A2EFF",
+  "original_hardware": false,
+  "numerical_pass": false,
+  "clock_identification": false,
+  "dos_command_com_tested": false,
+  "prototype_answers_embedded": false,
+  "source_sha256": {
+    "diagnostics/suite_runner.asm": "bd85ccd910035e9d77629721ad238e3caecf619e65631b8c9f3a12bc1d5d09f8",
+    "verification/probe_suite_cases.py": "8b98c1a80d70d5300f693c2f8ced0e79128a6a2b24382f2518309978b034759f",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "tools/build_8087_suite.py": "bf1b1bb68ce915389c6464143f7b609e296f1ea7c9dc334fe8af7ae2a0f0f0f6",
+    "tools/analyze_8087_suite.py": "1da517f95067054a571e225e30aea076d40bf089dca6acd49b299942f10af5ed",
+    "tools/build_8087_probe.py": "3f74d46885c39d91588644b68b0d1a6a343585ea3aa8a0dbd0f9f192c55ec0ed",
+    "tools/analyze_8087_probe.py": "c2ed3bf966fbc68c324c7d5a1e976ea343dbfbb231a5e80f91e86c3ce920f268",
+    "diagnostics/probe_bcd.asm": "c6315da8614a6f1c92bfa13335b325b28e5b80177d8789fe70eee6a06006b6c9",
+    "verification/store_reference.py": "a34d588085f04e5f4161695b1448860f92df4c599bc89400da3d193a1ee3c02d",
+    "verification/bcd_store_reference.py": "be5ec28bffdb82b0beceab6019b0590efbb835b0ac81c3ee1cb5f7a9a4c3839e",
+    "verification/arithmetic_reference.py": "5eb299ceb96ddcbb5bb7c6844d898042d2a1f047c4656718bbb776da07395de6",
+    "verification/test_probe_analysis.py": "597e8d204bbaf891a5c2a30566bb67994a10a29a1bd403b9e33435231a090cbc",
+    "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+    "verification/constant_reference.py": "a9f62e6c16361c2295528b0c760b0e6bd14ce1ed281c2930fd992377f259f1e1",
+    "verification/suite_dos_harness.py": "32555f4ee09c1b0bdda9136ec1929ff7083cc58c3aafc0f5b94c9f9c3aef4d45",
+    "verification/suite_batch_harness.py": "b4257d9c70ba43e04e63fe9ceb0c961f670b10e5d96dc333c9a11489f553e01f",
+    "tools/check_8087_suite.py": "885844c0839a978b078f795a5be3c9c1de00241a4e594f5073287835483f84ee",
+    "docs/diagnostic-suite.md": "b5da4aca7063eae4b2a3429e977a908da29a8484f5ff133ac7f7504103dcd814",
+    "LICENSE": "b2acff68393bed55796164c1e09f6b234c4a0ca775526dfb8057a32ae207a77c"
+  },
+  "nasm_sha256": "52b00344d54c5e79ec8b501351246acd3efe285e73ae712ad6f976ced53f49a6",
+  "ndisasm_sha256": "5789e415cc0a62b2211dd11c2bbd87225ce300ac45afb8e899f6dc8557bdcbbb",
+  "manifest_sha256": "a2209046c953d1e7721603a5895c81b130c325f715c855f63cf771782ad291b9",
+  "zip_sha256": "b529af567e9c9a208ce5c5e6ac34d0e15e9a240ffcdeeab4213c73986f25c0bd",
+  "zip_bytes": 140979,
+  "dos_bytes": 696016,
+  "fits_720k_data_disk": true,
+  "allocated_720k_bytes": 727040,
+  "module_count": 61,
+  "expected_rows": 14343,
+  "all_prior_cases_preserved": true,
+  "new_case_count": 60,
+  "new_cases": [
+    {
+      "group": "TRN",
+      "name": "FPTAN-exp-64-neighbor-1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF7FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observe original path boundary, both raw coordinates and status; no predicted answer",
+      "id": "3214",
+      "crc16": "57A0",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "12b131997702da39ed578939d761f998319b9573173c93a35be37155fe118034"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-exp-64-neighbor0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observe original path boundary, both raw coordinates and status; no predicted answer",
+      "id": "3215",
+      "crc16": "D8B8",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "28462d2873077bb3b2c3db55a75b145d27a0fb4d93b639068213e5ec53bf166c"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-exp-64-neighbor1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF8000000000000001"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observe original path boundary, both raw coordinates and status; no predicted answer",
+      "id": "3216",
+      "crc16": "B5F6",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "3c3e6c4122ccfa558446ae28066e0b88d79fb8840b1eb52a6dcdf5959778bfa0"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-exp-63-neighbor-1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FC07FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observe original path boundary, both raw coordinates and status; no predicted answer",
+      "id": "3217",
+      "crc16": "AF00",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "7455770d709953dc93a6f61b8cf62f596863a45bdc07b62e59326a8c504d7cc8"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-exp-63-neighbor0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FC08000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observe original path boundary, both raw coordinates and status; no predicted answer",
+      "id": "3218",
+      "crc16": "3318",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "04d144c4370833a40af9527f4aef738fb590fc71b83dca86cd531265718a3634"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-exp-63-neighbor1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FC08000000000000001"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observe original path boundary, both raw coordinates and status; no predicted answer",
+      "id": "3219",
+      "crc16": "E59B",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "3e6b5bd9420a4a3ba6b9daaa328eb3ac6435bfbcda4cfa6db21cdc87d4bbc568"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-exp-17-neighbor-1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEE7FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observe original path boundary, both raw coordinates and status; no predicted answer",
+      "id": "321A",
+      "crc16": "472F",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "668ff073dd1e84ad11fc085b0c67e66a9bdf55ed7c8633ce4f97834f399d2edf"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-exp-17-neighbor0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEE8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observe original path boundary, both raw coordinates and status; no predicted answer",
+      "id": "321B",
+      "crc16": "C837",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "1fe54cdb69237cd971e212ac19e90f564da53bdc15f3b46956a5485619b3cc91"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-exp-17-neighbor1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEE8000000000000001"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observe original path boundary, both raw coordinates and status; no predicted answer",
+      "id": "321C",
+      "crc16": "C2C2",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "73b496d3082e42486b250ab29d4747ef50a4f50e61f93271f921322ebef83d0d"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-exp-16-neighbor-1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEF7FFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observe original path boundary, both raw coordinates and status; no predicted answer",
+      "id": "321D",
+      "crc16": "381B",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "361c2b3a59e471b1154b4291666e86bbbe6e2d280b16a11615f58a0b60b4f0b3"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-exp-16-neighbor0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observe original path boundary, both raw coordinates and status; no predicted answer",
+      "id": "321E",
+      "crc16": "0CCE",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "e0ad11f5f77cebb9b8f84337d79683c7f077b2daef985d86c31c7b0a1a44b5a4"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-exp-16-neighbor1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FEF8000000000000001"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "observe original path boundary, both raw coordinates and status; no predicted answer",
+      "id": "321F",
+      "crc16": "DA4D",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "32c1206e3abac2ef6fd90f725ed74ac52b4f55a012459944fe6a8e5df344c1a7"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-minsig-pc0-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "00FF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3220",
+      "crc16": "E9F1",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "2af02ad8b400c0d381c2ffbf40630926f23c73d59039e95cd15b1238b9f038d2"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-minsig-pc0-rc1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "04FF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3221",
+      "crc16": "CCA0",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "2208bebb4bad7d256247e44a6a4edb9a26d9ceb127c3545e179b52ff91a67116"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-minsig-pc0-rc2",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "08FF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3222",
+      "crc16": "A353",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "abe55a20461a31796da8cf70c25579bef57b37fd8bb6fb0b6e8efb4a2bee8f8f"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-minsig-pc0-rc3",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0CFF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3223",
+      "crc16": "8602",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "a909b6474ae993d792e799b2ca0b2c5f79c0d601eaacd1b14e2a300041b91738"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-minsig-pc2-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "02FF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3224",
+      "crc16": "7E09",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "f9840fb85a848fec21797a1b96a63e234616a1cc43882df66a53304c0fc97752"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-minsig-pc2-rc1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "06FF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3225",
+      "crc16": "5B58",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "7491da65c746d6188d1503b062de36263fc6104043ffe08660cbfe45d8b45943"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-minsig-pc2-rc2",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0AFF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3226",
+      "crc16": "34AB",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "ea55458b7bd75746537ba8faa5a56bcd45af1ad7d281f4b33c3484b49e38412d"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-minsig-pc2-rc3",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0EFF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3227",
+      "crc16": "11FA",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "532b74306b277d301921432d165a06639090619f12f561ed91caff38a0addaad"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-minsig-pc3-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3228",
+      "crc16": "26F5",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "cddc2fd5d6c483cd6ef01f7b5fa9882f3733f667adaa17af981b74920912d027"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-minsig-pc3-rc1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07FF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3229",
+      "crc16": "03A4",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "e1443a54c29151dfc87f54f414c39820a4fdb6ee3d57843e025aad25e19cc875"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-minsig-pc3-rc2",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BFF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "322A",
+      "crc16": "6C57",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "b04aaf3f065761e9c7a9a174a847ad613df9bb40b33ea2795eafc12aa24dc427"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-minsig-pc3-rc3",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FFF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "322B",
+      "crc16": "4906",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "88c3f99bc670b516c959c49065f2c0adc1639c7e2d03f08db91354c5fc1e3734"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-minsig-unmaskedP-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03DF",
+      "timing": false,
+      "note": "P unmasked, IEM remains masked; bounded collector recovery; observe whether pair retires",
+      "id": "322C",
+      "crc16": "21F4",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "dbba698093449ec3ee6225457ab95f3bbb64c2f583c778cc8dd4ab5516434185"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-minsig-unmaskedP-rc1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07DF",
+      "timing": false,
+      "note": "P unmasked, IEM remains masked; bounded collector recovery; observe whether pair retires",
+      "id": "322D",
+      "crc16": "04A5",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "86269519b5d6bb560172995a4b4f71b6a5bdd1b25e58f5fa9a1874b17ca52f2a"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-minsig-unmaskedP-rc2",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BDF",
+      "timing": false,
+      "note": "P unmasked, IEM remains masked; bounded collector recovery; observe whether pair retires",
+      "id": "322E",
+      "crc16": "6B56",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "fd29e1542ccc9c59141dc6f8689ec5431aa9111b2f273e7e621ef21b60c31f50"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-minsig-unmaskedP-rc3",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBF8000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FDF",
+      "timing": false,
+      "note": "P unmasked, IEM remains masked; bounded collector recovery; observe whether pair retires",
+      "id": "322F",
+      "crc16": "4E07",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "3b4ac79920aff8c67a641c156fc2d692ad361cc86a8305656839bb8cca5de8b0"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-maxsig-pc0-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBFFFFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "00FF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3230",
+      "crc16": "1F02",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "db99f50ca04984c9b3b46faa26a799dd4a8cb90a4bb4d7788b53bf748ff2c670"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-maxsig-pc0-rc1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBFFFFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "04FF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3231",
+      "crc16": "3A53",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "dc18ec1f1f501a79214de09a93863f7f46cf9f562f69a2e0ac8e0f52245cf7c0"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-maxsig-pc0-rc2",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBFFFFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "08FF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3232",
+      "crc16": "55A0",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "bd53ad58bede4cc48191e15efada224eafd83d79195047ce77e7726ee0f0cf9f"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-maxsig-pc0-rc3",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBFFFFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0CFF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3233",
+      "crc16": "70F1",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "efb3eeaf9855d35041cd372a77221a27432c2e5e3e44fc03bfa96b00ff01dd53"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-maxsig-pc2-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBFFFFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "02FF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3234",
+      "crc16": "88FA",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "fb23bbee9506e22608e4f24c4286e79b4ce65bee986a45b792a8a89246b33f35"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-maxsig-pc2-rc1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBFFFFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "06FF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3235",
+      "crc16": "ADAB",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "14b14694374a2fd8d1b777718815ab4514deddcb016886a58b106bfe551c7f03"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-maxsig-pc2-rc2",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBFFFFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0AFF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3236",
+      "crc16": "C258",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "b8c802c90c03c678b371199148d57bdb84a08bab469cf03daf61a33ce8baf106"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-maxsig-pc2-rc3",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBFFFFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0EFF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3237",
+      "crc16": "E709",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "f2def0881cd7dd2a1e534d88681e89d1898aaed666566e112ded71775731020a"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-maxsig-pc3-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBFFFFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3238",
+      "crc16": "D006",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "ad9db8a908373967f4377bd56f95ed808ffa75fe22bc8d95cacd2d97ff4ed8c0"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-maxsig-pc3-rc1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBFFFFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07FF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "3239",
+      "crc16": "F557",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "c9764dfe2e60b763d9398996cf34e03a69466367d26ca02e10342183f3e7bfd6"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-maxsig-pc3-rc2",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBFFFFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BFF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "323A",
+      "crc16": "9AA4",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "e22a70e8bcdd231d92bcd7f7c959edcd62c9299d4e3744f3d33d9cb15fcd37fc"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-maxsig-pc3-rc3",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBFFFFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FFF",
+      "timing": false,
+      "note": "test tiny-copy hypothesis and effective PC/RC without a numerical oracle",
+      "id": "323B",
+      "crc16": "BFF5",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "b1862b4df6320b47cf822d6bbc3f032438e6781e2e081cc85e80a8b8748d3c8c"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-maxsig-unmaskedP-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBFFFFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03DF",
+      "timing": false,
+      "note": "P unmasked, IEM remains masked; bounded collector recovery; observe whether pair retires",
+      "id": "323C",
+      "crc16": "D707",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "dbba3b0833af388e60b97ecda0001d089cb9e5ed56434c80e8a85ca840161f2c"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-maxsig-unmaskedP-rc1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBFFFFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07DF",
+      "timing": false,
+      "note": "P unmasked, IEM remains masked; bounded collector recovery; observe whether pair retires",
+      "id": "323D",
+      "crc16": "F256",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "8c253cfdfacb7ba5be7b8ff2f4b2b23aa8260ab9cf2a51ed3957fef3216f2615"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-maxsig-unmaskedP-rc2",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBFFFFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BDF",
+      "timing": false,
+      "note": "P unmasked, IEM remains masked; bounded collector recovery; observe whether pair retires",
+      "id": "323E",
+      "crc16": "9DA5",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "e8b53c7f243f3effb8ef7b1d6016bf4aefe2df88a59af6dcdcb952c5e0a2c5df"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-expminus64-maxsig-unmaskedP-rc3",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FBFFFFFFFFFFFFFFFFF"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FDF",
+      "timing": false,
+      "note": "P unmasked, IEM remains masked; bounded collector recovery; observe whether pair retires",
+      "id": "323F",
+      "crc16": "B8F4",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "957130c2d17662fb390a5df451741854f86ad01ea1d868846b2e39e071a55691"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-stack-empty-IM0-PM0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03DE",
+      "timing": false,
+      "note": "original I/P priority, destination-only overwrite versus pair replacement; raw full saved stack",
+      "id": "3240",
+      "crc16": "E5DE",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "a7bd36ff1a7dee874da248c6d7d1ffe3a1cfaf15a4ffd7dd9c03d76607f6aa15"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-stack-full-IM0-PM0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFD8000000000000000",
+        "4002B000000000000000",
+        "4002C000000000000000",
+        "4002D000000000000000",
+        "4002E000000000000000",
+        "4002F000000000000000",
+        "40038000000000000000",
+        "40038800000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03DE",
+      "timing": false,
+      "note": "original I/P priority, destination-only overwrite versus pair replacement; raw full saved stack",
+      "id": "3241",
+      "crc16": "F3F7",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "e97109e8676eae9ff593ca39f1bfeda91729b194838f1c2234d06f56538cf56b"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-stack-empty-IM0-PM1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FE",
+      "timing": false,
+      "note": "original I/P priority, destination-only overwrite versus pair replacement; raw full saved stack",
+      "id": "3242",
+      "crc16": "E291",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "3553af7f424116c174c9583cd1c032236cd20c84a5c2716acda9bf46d29dfb87"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-stack-full-IM0-PM1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFD8000000000000000",
+        "4002B000000000000000",
+        "4002C000000000000000",
+        "4002D000000000000000",
+        "4002E000000000000000",
+        "4002F000000000000000",
+        "40038000000000000000",
+        "40038800000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FE",
+      "timing": false,
+      "note": "original I/P priority, destination-only overwrite versus pair replacement; raw full saved stack",
+      "id": "3243",
+      "crc16": "3221",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "11c5dd81baef4284b366a0a703eda3c3b8a0a7712d8c9615b96e3bda5c5fde1e"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-stack-empty-IM1-PM0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03DF",
+      "timing": false,
+      "note": "original I/P priority, destination-only overwrite versus pair replacement; raw full saved stack",
+      "id": "3244",
+      "crc16": "5FBA",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "adfb3a24c0b530e8d931deed51005d2673055a1b1f207920a78c99b1e5de717d"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-stack-full-IM1-PM0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFD8000000000000000",
+        "4002B000000000000000",
+        "4002C000000000000000",
+        "4002D000000000000000",
+        "4002E000000000000000",
+        "4002F000000000000000",
+        "40038000000000000000",
+        "40038800000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03DF",
+      "timing": false,
+      "note": "original I/P priority, destination-only overwrite versus pair replacement; raw full saved stack",
+      "id": "3245",
+      "crc16": "48A8",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "c4ff7ecaa2c03c1bbc72b55e6edf022697124de35638d38cf7fc0bb8e0cbd63a"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-stack-empty-IM1-PM1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "original I/P priority, destination-only overwrite versus pair replacement; raw full saved stack",
+      "id": "3246",
+      "crc16": "58F5",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "1607baeaaa743b4612d8c6b8a9db8b9ea3a7f1470999d0f160c28fee19c5a531"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-stack-full-IM1-PM1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "3FFD8000000000000000",
+        "4002B000000000000000",
+        "4002C000000000000000",
+        "4002D000000000000000",
+        "4002E000000000000000",
+        "4002F000000000000000",
+        "40038000000000000000",
+        "40038800000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": false,
+      "note": "original I/P priority, destination-only overwrite versus pair replacement; raw full saved stack",
+      "id": "3247",
+      "crc16": "897E",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "791a6979be7c93ff32d3a3d8b7c04535985af6df0509fd2b1c0f31ee98ae4d30"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-zero-sign0-unmaskedP-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "00000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03DF",
+      "timing": false,
+      "note": "outside manual domain; test reverse-engineered zero hypothesis; no expected bits or flags",
+      "id": "3248",
+      "crc16": "BEF9",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "73436bc9d552dac6402ba806f01d8db14c248c33bf83b9f8e3a0faa2eae82ea3"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-zero-sign0-unmaskedP-rc1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "00000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07DF",
+      "timing": false,
+      "note": "outside manual domain; test reverse-engineered zero hypothesis; no expected bits or flags",
+      "id": "3249",
+      "crc16": "9BA8",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "c1b8437ba0e7f2637d4566b2c442bab3bb3d930077ed78bebc564f58d7ff21da"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-zero-sign0-unmaskedP-rc2",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "00000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BDF",
+      "timing": false,
+      "note": "outside manual domain; test reverse-engineered zero hypothesis; no expected bits or flags",
+      "id": "324A",
+      "crc16": "F45B",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "075744e5eb769f7c98ddd9e19abf869195543bf22c4aa5ecefafca51e13698f0"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-zero-sign0-unmaskedP-rc3",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "00000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FDF",
+      "timing": false,
+      "note": "outside manual domain; test reverse-engineered zero hypothesis; no expected bits or flags",
+      "id": "324B",
+      "crc16": "D10A",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "2541d0efc30da93e2326d9a0033642f8ab4b0bf405cc893ad8ab612631abd9c9"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-zero-sign1-unmaskedP-rc0",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "80000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "03DF",
+      "timing": false,
+      "note": "outside manual domain; test reverse-engineered zero hypothesis; no expected bits or flags",
+      "id": "324C",
+      "crc16": "E218",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "a27a54d8b1b06e9d0aa145695f265d121125285839822b035ff4853de36ea143"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-zero-sign1-unmaskedP-rc1",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "80000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "07DF",
+      "timing": false,
+      "note": "outside manual domain; test reverse-engineered zero hypothesis; no expected bits or flags",
+      "id": "324D",
+      "crc16": "C749",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "aa871cb2c1da7e988021c9946859c8f4db61f82c8c38767e2532fbac93e36be8"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-zero-sign1-unmaskedP-rc2",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "80000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0BDF",
+      "timing": false,
+      "note": "outside manual domain; test reverse-engineered zero hypothesis; no expected bits or flags",
+      "id": "324E",
+      "crc16": "A8BA",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "0dc76b5db7c9e007d7ff4a141c2e0d461b3edd175f27c0a5fac6140865ea33eb"
+    },
+    {
+      "group": "TRN",
+      "name": "FPTAN-zero-sign1-unmaskedP-rc3",
+      "code": [
+        "d9 f2"
+      ],
+      "stack80": [
+        "80000000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 0,
+      "cw": "0FDF",
+      "timing": false,
+      "note": "outside manual domain; test reverse-engineered zero hypothesis; no expected bits or flags",
+      "id": "324F",
+      "crc16": "8DEB",
+      "compiled_code_le": "D9F2",
+      "record_sha256": "7a5659d196f31b9b4ce292eb911a40d341839697dad03d7674bebe9592749d66"
+    }
+  ],
+  "runner_check": {
+    "schema": "palim8087-suite-runner-check-v1",
+    "passed": true,
+    "synthetic_only": true,
+    "pointer_markers_checked": 28,
+    "original_hardware": false,
+    "numerical_oracle": false,
+    "all_fpu_instructions_intercepted": true,
+    "guard_delay_accelerated": true,
+    "batch_executed": false,
+    "batch_subset_model_checks": 67,
+    "unicorn_version": "2.1.4",
+    "unicorn_native_sha256": {
+      "lib\\unicorn.dll": "010d85dce84b8f6ffaec3d5420f1b5f7768f859eb831be574c7da23e656ee8f1"
+    },
+    "manifest_sha256": "a2209046c953d1e7721603a5895c81b130c325f715c855f63cf771782ad291b9",
+    "modules": [
+      {
+        "tag": "CTL00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 2895,
+        "waits_intercepted": 2376,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 39168
+      },
+      {
+        "tag": "REG00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5187,
+        "waits_intercepted": 4464,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "REG01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4163,
+        "waits_intercepted": 3560,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 50736
+      },
+      {
+        "tag": "FMT00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4377,
+        "waits_intercepted": 3654,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 61288
+      },
+      {
+        "tag": "FMT01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 62960
+      },
+      {
+        "tag": "FMT02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 64040
+      },
+      {
+        "tag": "FMT03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 65416
+      },
+      {
+        "tag": "FMT04",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 63912
+      },
+      {
+        "tag": "FMT05",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 65712
+      },
+      {
+        "tag": "FMT06",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 66616
+      },
+      {
+        "tag": "FMT07",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4563,
+        "waits_intercepted": 3840,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 66616
+      },
+      {
+        "tag": "FMT08",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 345,
+        "waits_intercepted": 288,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 5122
+      },
+      {
+        "tag": "ARI00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4200,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4140,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4176,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4164,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI04",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4152,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI05",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4188,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI06",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4140,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI07",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4200,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI08",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4140,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI09",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4176,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI10",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4164,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI11",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4152,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI12",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5715,
+        "waits_intercepted": 4704,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI13",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 7083,
+        "waits_intercepted": 5520,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI14",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 7083,
+        "waits_intercepted": 5520,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI15",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 7083,
+        "waits_intercepted": 5520,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI16",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 7083,
+        "waits_intercepted": 5520,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "ARI17",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 3795,
+        "waits_intercepted": 3024,
+        "pending_exception_polls": 24,
+        "expected_synthetic_timeouts": [],
+        "bytes": 36568
+      },
+      {
+        "tag": "MEM00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "MEM01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "MEM02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "MEM03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 963,
+        "waits_intercepted": 816,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 12280
+      },
+      {
+        "tag": "CMP00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "CMP01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 2483,
+        "waits_intercepted": 2108,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 31508
+      },
+      {
+        "tag": "SPC00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4542,
+        "waits_intercepted": 3819,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4549,
+        "waits_intercepted": 3826,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4542,
+        "waits_intercepted": 3819,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC03",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4549,
+        "waits_intercepted": 3826,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC04",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4549,
+        "waits_intercepted": 3826,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC05",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4801,
+        "waits_intercepted": 4077,
+        "pending_exception_polls": 124,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC06",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4803,
+        "waits_intercepted": 4080,
+        "pending_exception_polls": 164,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC07",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5021,
+        "waits_intercepted": 4298,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC08",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5043,
+        "waits_intercepted": 4320,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC09",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5043,
+        "waits_intercepted": 4320,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC10",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5043,
+        "waits_intercepted": 4320,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC11",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5043,
+        "waits_intercepted": 4320,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC12",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4897,
+        "waits_intercepted": 4174,
+        "pending_exception_polls": 82,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC13",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4835,
+        "waits_intercepted": 4112,
+        "pending_exception_polls": 108,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "SPC14",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 16895,
+        "waits_intercepted": 16292,
+        "pending_exception_polls": 1,
+        "expected_synthetic_timeouts": [],
+        "bytes": 61768
+      },
+      {
+        "tag": "SPC15",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5283,
+        "waits_intercepted": 4560,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 62776
+      },
+      {
+        "tag": "SPC16",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 5283,
+        "waits_intercepted": 4560,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 62776
+      },
+      {
+        "tag": "SPC17",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4732,
+        "waits_intercepted": 4089,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 55990
+      },
+      {
+        "tag": "TRN00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4755,
+        "waits_intercepted": 4032,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "TRN01",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4763,
+        "waits_intercepted": 4040,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 60856
+      },
+      {
+        "tag": "TRN02",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 4279,
+        "waits_intercepted": 3616,
+        "pending_exception_polls": 22,
+        "expected_synthetic_timeouts": [],
+        "bytes": 55796
+      },
+      {
+        "tag": "EXC00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 1261,
+        "waits_intercepted": 1065,
+        "pending_exception_polls": 42,
+        "expected_synthetic_timeouts": [],
+        "bytes": 16760
+      },
+      {
+        "tag": "ENV00",
+        "exit_code": 2,
+        "fpu_instructions_intercepted": 3969,
+        "waits_intercepted": 2465,
+        "pending_exception_polls": 28,
+        "expected_synthetic_timeouts": [
+          "32E3",
+          "32E4",
+          "32E5",
+          "32E6"
+        ],
+        "bytes": 48495
+      },
+      {
+        "tag": "TIM00",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 3411,
+        "waits_intercepted": 3072,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 44664
+      },
+      {
+        "tag": "P87BCD",
+        "exit_code": 0,
+        "fpu_instructions_intercepted": 6971,
+        "waits_intercepted": 5896,
+        "pending_exception_polls": 0,
+        "expected_synthetic_timeouts": [],
+        "bytes": 65450
+      }
+    ],
+    "fault_checks": [
+      {
+        "injection": {
+          "absent": true
+        },
+        "exit_code": 1
+      },
+      {
+        "injection": {
+          "write_error": true
+        },
+        "exit_code": 3
+      },
+      {
+        "injection": {
+          "timeout_case": 5
+        },
+        "exit_code": 2
+      },
+      {
+        "rejected": "CRC"
+      },
+      {
+        "rejected": "duplicate"
+      },
+      {
+        "rejected": "missing"
+      },
+      {
+        "rejected": "suite-ID"
+      },
+      {
+        "rejected": "truncated-save"
+      }
+    ],
+    "rows": 14343
+  },
+  "runner_check_sha256": "cb5071dc71a2a651a9c0ddd9890a925b0dd5ee0d3e784c2c141c3ecd02110ffc",
+  "prior_delivery_sha256": {
+    "P87DOS.zip": "60893015c7ae23d59b2d86143e0ae06154dfc4a786f65fe07254eaaf1447cb80",
+    "manifest.json": "055fdb8da7a16159f19a53bf7f2eec29e7c58e6f30929691698cedc0bf8171bf",
+    "verificacion-sintetica.json": "c8c6d10474dadfcda771c6425966dcd65fc3273414b425e4ce205b159d4244ae",
+    "INSTRUCCIONES.md": "0491cb367fcafadb85014c4cb2014f69ad529ee216d516203e03e3417c8748f3"
+  },
+  "delivery_sha256": {
+    "P87DOS.zip": "b529af567e9c9a208ce5c5e6ac34d0e15e9a240ffcdeeab4213c73986f25c0bd",
+    "manifest.json": "a2209046c953d1e7721603a5895c81b130c325f715c855f63cf771782ad291b9",
+    "verificacion-sintetica.json": "cb5071dc71a2a651a9c0ddd9890a925b0dd5ee0d3e784c2c141c3ecd02110ffc",
+    "INSTRUCCIONES.md": "b5da4aca7063eae4b2a3429e977a908da29a8484f5ff133ac7f7504103dcd814"
+  }
+}

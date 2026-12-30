@@ -1,0 +1,84 @@
+{
+  "schema": "palim8087-published-control-flow-audit-v1",
+  "date": "2026-10-30",
+  "source_id": "granite-8087mc-disassembly-exposure",
+  "source_url": "https://raw.githubusercontent.com/a-mcego/granite/58a1c5a0edba10a63124359a85ad2cb77eee7b35/tools/8087mc/bin/8087mc_out.txt",
+  "source_sha256": "74fc33b8d01e1fc00fdc2f37256fd3383337e5f18dacce34ae86af6deeb0c088",
+  "source_bytes": 101452,
+  "source_lines": 1648,
+  "source_retained": false,
+  "hardware_observations": false,
+  "architectural_numeric_FPTAN_enabled": false,
+  "square": {
+    "start_address": 396,
+    "end_address": 408,
+    "decoded_operation_count": 13,
+    "explicit_call_targets": [],
+    "decoded_condition_selectors": [
+      "0x25",
+      "0x3e"
+    ],
+    "out_of_window_jump_targets": [],
+    "return_count": 1
+  },
+  "FPTAN_body_window": {
+    "start_address": 1039,
+    "end_address": 1136,
+    "decoded_operation_count": 98,
+    "explicit_call_targets": [
+      15
+    ],
+    "decoded_condition_selectors": [
+      "0x1a",
+      "0x20",
+      "0x23",
+      "0x30",
+      "0x32",
+      "0x33",
+      "0x34",
+      "0x35",
+      "0x38",
+      "0x3e"
+    ],
+    "out_of_window_jump_targets": [
+      1022
+    ],
+    "return_count": 0
+  },
+  "precision_adjust": {
+    "start_address": 299,
+    "end_address": 317,
+    "decoded_operation_count": 19,
+    "explicit_call_targets": [],
+    "decoded_condition_selectors": [
+      "0x1c",
+      "0x1d",
+      "0x32",
+      "0x3e"
+    ],
+    "out_of_window_jump_targets": [],
+    "return_count": 4
+  },
+  "square_call_addresses": [
+    954,
+    958,
+    1084,
+    1212,
+    1378,
+    1398,
+    1456
+  ],
+  "square_unqualified_control_addresses": [
+    403,
+    405,
+    406,
+    407
+  ],
+  "limits": [
+    "Direct edges in bounded windows of a published decode, not a full reachability proof or executable microprogram.",
+    "Direct-call absence does not prove PC/RC independence: opaque nanomachine controls and shared exits are unqualified.",
+    "The precision-adjust return uses decoded selector 0x1d; the older tentative condition table labels round-up/down 0x2d. No numeric namespace equivalence is assumed.",
+    "Square selector 0x25 remains unresolved for this use; no guessed tag or PC/RC predicate is implemented."
+  ],
+  "parser_git_lf_sha256": "1fccd468cc9d5d48ccab70fa00f0ae3d01acdbb454180b05b873a6b502eaef7d"
+}

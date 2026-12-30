@@ -1,0 +1,132 @@
+{
+  "schema": "palim8087-fbstp-fractional-software-v1",
+  "passed": false,
+  "native_capture": false,
+  "plan_sha256": "fead21f988145c7dd4ab75a0d24df6b579c0f6ef432ad40553fbffa2fe8eee2f",
+  "sources_sha256": {
+    "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e",
+    "tools/link_omf16.py": "4b0b6aeabb368fdaa1a734b823a52c5edec6bc6782c038651bba4d2c370a7687",
+    "tools/probe_f2xm1_neighborhood.py": "61c077f9accb46600c33eca2231827c16daef8b0450bf371903ad1cdc6851b5f",
+    "tools/probe_f2xm1_reference.py": "a7e0499d3c069ac983d8097f5e30f2ff129c12c97ac365af16412f2a38f83a95",
+    "tools/probe_fbstp_bias.py": "58bc1d4eaf96c5f9e94bce215bf99e5b7aaeb84595c18a048235921527a02340",
+    "tools/probe_fbstp_fractional_profile.py": "fc0c0091241e985032a8da62695205189846dbf5bfbdc543ec8e180dc189d876",
+    "tools/probe_fbstp_midpoints.py": "170e9477d42a0d03f9c76de99d4b28e365d98cf0a7aac319d29eaa2d08f69564",
+    "tools/probe_fptan_precision.py": "15d728d439a534d3643378e10ec1f37c08fde91112f2305acb331fc54159f317",
+    "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+    "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+    "verification/fbstp_fractional_reference.py": "959211499d4557f1c051f32dc7058f9bea5518af10966b10b60c81682bb32a66",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e"
+  },
+  "linked_image_sha256": "b76db2e371ad46e2337ba8f622eb1ce7f13863132c35cc109fe33ae3a75d2ccd",
+  "summary": [
+    {
+      "group": "decimal threshold",
+      "matches": false,
+      "rows": 8
+    },
+    {
+      "group": "decimal threshold",
+      "matches": true,
+      "rows": 3186
+    },
+    {
+      "group": "random magnitude",
+      "matches": true,
+      "rows": 438
+    }
+  ],
+  "capture_sha256": "327d616d9693785179972de07ad08ee6471c9a864a19b000736862f69dfdee7e",
+  "software_rows": 3632,
+  "remaining": [
+    {
+      "angle": "403AA9D7A8FB11FB45E8",
+      "control": "0FFF",
+      "group": "decimal threshold",
+      "predicted": "00764902269293409374",
+      "bcd": "00764902269293409375",
+      "magnitude": 764902269293409375,
+      "sign": 0,
+      "sw": "0000",
+      "tag": "FFFF"
+    },
+    {
+      "angle": "C03AA9D7A8FB11FB45E8",
+      "control": "0FFF",
+      "group": "decimal threshold",
+      "predicted": "80764902269293409374",
+      "bcd": "80764902269293409375",
+      "magnitude": 764902269293409375,
+      "sign": 1,
+      "sw": "0000",
+      "tag": "FFFF"
+    },
+    {
+      "angle": "403ABABF780467A37D28",
+      "control": "03FF",
+      "group": "decimal threshold",
+      "predicted": "00841037885745018834",
+      "bcd": "00841037885745018835",
+      "magnitude": 841037885745018835,
+      "sign": 0,
+      "sw": "0000",
+      "tag": "FFFF"
+    },
+    {
+      "angle": "C03ABABF780467A37D28",
+      "control": "03FF",
+      "group": "decimal threshold",
+      "predicted": "80841037885745018834",
+      "bcd": "80841037885745018835",
+      "magnitude": 841037885745018835,
+      "sign": 1,
+      "sw": "0000",
+      "tag": "FFFF"
+    },
+    {
+      "angle": "403AC7DE4A389371AA38",
+      "control": "06FF",
+      "group": "decimal threshold",
+      "predicted": "00900126891576859299",
+      "bcd": "00900126891576859300",
+      "magnitude": 900126891576859300,
+      "sign": 0,
+      "sw": "0000",
+      "tag": "FFFF"
+    },
+    {
+      "angle": "C03AC7DE4A389371AA38",
+      "control": "06FF",
+      "group": "decimal threshold",
+      "predicted": "80900126891576859299",
+      "bcd": "80900126891576859300",
+      "magnitude": 900126891576859300,
+      "sign": 1,
+      "sw": "0000",
+      "tag": "FFFF"
+    },
+    {
+      "angle": "403AD5310E9DDCBED668",
+      "control": "00FF",
+      "group": "decimal threshold",
+      "predicted": "00960129742194601318",
+      "bcd": "00960129742194601319",
+      "magnitude": 960129742194601319,
+      "sign": 0,
+      "sw": "0000",
+      "tag": "FFFF"
+    },
+    {
+      "angle": "C03AD5310E9DDCBED668",
+      "control": "00FF",
+      "group": "decimal threshold",
+      "predicted": "80960129742194601318",
+      "bcd": "80960129742194601319",
+      "magnitude": 960129742194601319,
+      "sign": 1,
+      "sw": "0000",
+      "tag": "FFFF"
+    }
+  ],
+  "extra_threshold_capture_sha256": "75ad4adab5f6f4e076f306fe80a0a457248d0e9fda9c2ec376e35d29dd16830f",
+  "midpoint_capture_sha256": "f0a9b6fc54ed124a62265d1aa4f18f4824cb654c6848ed9f2ebdb987cf9895c4"
+}

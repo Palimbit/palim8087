@@ -1,0 +1,393 @@
+{
+  "schema": "palim8087-f2xm1-seed-pair-and-words-v1",
+  "passed": true,
+  "RTL_checks": 918366,
+  "pair_vectors_per_profile": 1300,
+  "chain_vectors_per_profile": 927,
+  "profiles": 2,
+  "recorded_input_couplings": 707,
+  "pair_cancel_points": 159,
+  "chain_cancel_points": 197,
+  "detected_faults": {
+    "wrong-A": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\wrong-A.vvp",
+        "+vectors=<repo>\\build\\f2xm1-seed-pair-20261031b\\fixture-0-0.hex",
+        "+count=1300"
+      ],
+      "exit_code": 1,
+      "log_sha256": "dba0b76955c2904e77e1dc74b98f2cf68aabef019844ad3be9bbad5cbdc3a570"
+    },
+    "lost-borrow": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\lost-borrow.vvp",
+        "+vectors=<repo>\\build\\f2xm1-seed-pair-20261031b\\fixture-0-0.hex",
+        "+count=1300"
+      ],
+      "exit_code": 1,
+      "log_sha256": "dba0b76955c2904e77e1dc74b98f2cf68aabef019844ad3be9bbad5cbdc3a570"
+    },
+    "lost-endpoint": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\lost-endpoint.vvp",
+        "+vectors=<repo>\\build\\f2xm1-seed-pair-20261031b\\fixture-0-0.hex",
+        "+count=1300"
+      ],
+      "exit_code": 1,
+      "log_sha256": "1be8456b082a2f375bfbb425b94347ff5f9bd1a8b3aaf9dc5bdc1137d552ffb8"
+    },
+    "wrong-small-limit": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\wrong-small-limit.vvp",
+        "+vectors=<repo>\\build\\f2xm1-seed-pair-20261031b\\fixture-0-0.hex",
+        "+count=1300"
+      ],
+      "exit_code": 1,
+      "log_sha256": "2589098d2df268828e84f3e344f5a0bfbd1a6b43845a17ce1725a8d37922f36b"
+    },
+    "lost-quadratic32": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\lost-quadratic32.vvp",
+        "+vectors=<repo>\\build\\f2xm1-seed-pair-20261031b\\fixture-1-0.hex",
+        "+count=1300"
+      ],
+      "exit_code": 1,
+      "log_sha256": "0ecfd39fba47c46a964338e973b3832779c163a12a3f5fdecf470dc1e00e1cf6"
+    },
+    "live-square-input": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\live-square-input.vvp",
+        "+vectors=<repo>\\build\\f2xm1-seed-pair-20261031b\\fixture-0-0.hex",
+        "+count=1300"
+      ],
+      "exit_code": 1,
+      "log_sha256": "6e1bf4dc0b811f6ac604f6a8e79dc6094fd6e5eff61309f8ffc98a3f76e102c3"
+    },
+    "pair-paused-progress": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\pair-paused-progress.vvp",
+        "+vectors=<repo>\\build\\f2xm1-seed-pair-20261031b\\fixture-0-0.hex",
+        "+count=1300"
+      ],
+      "exit_code": 1,
+      "log_sha256": "7b583b7ecce1b7d5e87f886817cd1b92e30fefc39e36fdb6f8f8773f0d29a1e1"
+    },
+    "pair-uncanceled-child": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\pair-uncanceled-child.vvp",
+        "+vectors=<repo>\\build\\f2xm1-seed-pair-20261031b\\fixture-0-0.hex",
+        "+count=1300"
+      ],
+      "exit_code": 1,
+      "log_sha256": "bf329942609918e576f91a4385d0893bb74fa750b787f5d992ba3dd8b50d6576"
+    },
+    "lost-reduction-mask": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\lost-reduction-mask.vvp",
+        "+vectors=<repo>\\build\\f2xm1-seed-pair-20261031b\\fixture-0-1.hex",
+        "+count=927"
+      ],
+      "exit_code": 1,
+      "log_sha256": "ca3f802e20f6f3d97b3c9428b598d0778bf06632f887b9e034213ce8079a7447"
+    },
+    "wrong-upper-denominator": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\wrong-upper-denominator.vvp",
+        "+vectors=<repo>\\build\\f2xm1-seed-pair-20261031b\\fixture-0-1.hex",
+        "+count=927"
+      ],
+      "exit_code": 1,
+      "log_sha256": "db2a2f497f450e943a509b5c89f74d8bff9c7b950a673c408fdcb30c3ac805cd"
+    },
+    "chain-paused-progress": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\chain-paused-progress.vvp",
+        "+vectors=<repo>\\build\\f2xm1-seed-pair-20261031b\\fixture-0-1.hex",
+        "+count=927"
+      ],
+      "exit_code": 1,
+      "log_sha256": "ca3f802e20f6f3d97b3c9428b598d0778bf06632f887b9e034213ce8079a7447"
+    },
+    "chain-live-first": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\chain-live-first.vvp",
+        "+vectors=<repo>\\build\\f2xm1-seed-pair-20261031b\\fixture-0-1.hex",
+        "+count=927"
+      ],
+      "exit_code": 1,
+      "log_sha256": "e654127ab54b5558d2fbb62d26d3f945a74c2d33dd527b4c8e5cc7ef999d0c3d"
+    },
+    "chain-uncanceled-pair": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\chain-uncanceled-pair.vvp",
+        "+vectors=<repo>\\build\\f2xm1-seed-pair-20261031b\\fixture-0-1.hex",
+        "+count=927"
+      ],
+      "exit_code": 1,
+      "log_sha256": "ce85919d2b462f491dd6d1e28671e94d63157aac87bc8aebdf516c5cc14a070d"
+    }
+  },
+  "steps": {
+    "mode0-chain0-lint": {
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_f2xm1_seed_pair",
+        "-GEXPERIMENTAL_QUADRATIC32=0",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_seed_pair.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_residual_transfer.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\palim8087_round.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ef698be8c55fa20566a536849a3fd977d67bfd40986077d63c225d5d45921326"
+    },
+    "mode0-chain0-compile": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-s",
+        "f2xm1_seed_pair_tb",
+        "-P",
+        "f2xm1_seed_pair_tb.TEST_CHAIN=0",
+        "-P",
+        "f2xm1_seed_pair_tb.QUADRATIC32=0",
+        "-o",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\mode0-chain0.vvp",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_seed_pair.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_residual_transfer.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\sim\\f2xm1_seed_pair_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "74d50f672c0f14d278d10bbae6c49352162661bdab9f1d73a404d57b5048a22d"
+    },
+    "mode0-chain0-simulate": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\mode0-chain0.vvp",
+        "+vectors=<repo>\\build\\f2xm1-seed-pair-20261031b\\fixture-0-0.hex",
+        "+count=1300"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b77cd9075388605c50bfafbc1b89a6a6a217f4898149103bb99f403383415f8f"
+    },
+    "mode0-chain1-lint": {
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_f2xm1_reciprocal_words",
+        "-GEXPERIMENTAL_QUADRATIC32=0",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_seed_pair.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_reciprocal_words.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_residual_transfer.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_reconstruct_words.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_exponential_reduce.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\palim8087_round.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e5a02631006fa15e13d7755afe2ee26acb9ffd2affe69d8e88bf81c26a833df7"
+    },
+    "mode0-chain1-compile": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-s",
+        "f2xm1_seed_pair_tb",
+        "-P",
+        "f2xm1_seed_pair_tb.TEST_CHAIN=1",
+        "-P",
+        "f2xm1_seed_pair_tb.QUADRATIC32=0",
+        "-o",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\mode0-chain1.vvp",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_seed_pair.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_reciprocal_words.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_residual_transfer.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_reconstruct_words.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_exponential_reduce.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\sim\\f2xm1_seed_pair_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "74d50f672c0f14d278d10bbae6c49352162661bdab9f1d73a404d57b5048a22d"
+    },
+    "mode0-chain1-simulate": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\mode0-chain1.vvp",
+        "+vectors=<repo>\\build\\f2xm1-seed-pair-20261031b\\fixture-0-1.hex",
+        "+count=927"
+      ],
+      "exit_code": 0,
+      "log_sha256": "f126393934ac6f545136059c4d70dceb187b55a2b327c77f9b606cb08ff201c0"
+    },
+    "mode1-chain0-lint": {
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_f2xm1_seed_pair",
+        "-GEXPERIMENTAL_QUADRATIC32=1",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_seed_pair.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_residual_transfer.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\palim8087_round.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "19f5544e307b388d4f124907b33143dbf09b7e8c8d987454561ebe9f151044e1"
+    },
+    "mode1-chain0-compile": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-s",
+        "f2xm1_seed_pair_tb",
+        "-P",
+        "f2xm1_seed_pair_tb.TEST_CHAIN=0",
+        "-P",
+        "f2xm1_seed_pair_tb.QUADRATIC32=1",
+        "-o",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\mode1-chain0.vvp",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_seed_pair.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_residual_transfer.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\sim\\f2xm1_seed_pair_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "74d50f672c0f14d278d10bbae6c49352162661bdab9f1d73a404d57b5048a22d"
+    },
+    "mode1-chain0-simulate": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\mode1-chain0.vvp",
+        "+vectors=<repo>\\build\\f2xm1-seed-pair-20261031b\\fixture-1-0.hex",
+        "+count=1300"
+      ],
+      "exit_code": 0,
+      "log_sha256": "b77cd9075388605c50bfafbc1b89a6a6a217f4898149103bb99f403383415f8f"
+    },
+    "mode1-chain1-lint": {
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_f2xm1_reciprocal_words",
+        "-GEXPERIMENTAL_QUADRATIC32=1",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_seed_pair.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_reciprocal_words.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_residual_transfer.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_reconstruct_words.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_exponential_reduce.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\palim8087_round.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "1970cfe7982fcf8c611f86e5769e1f3c7a4ad48caff425d63e44eceb5df2cdc4"
+    },
+    "mode1-chain1-compile": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-s",
+        "f2xm1_seed_pair_tb",
+        "-P",
+        "f2xm1_seed_pair_tb.TEST_CHAIN=1",
+        "-P",
+        "f2xm1_seed_pair_tb.QUADRATIC32=1",
+        "-o",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\mode1-chain1.vvp",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_seed_pair.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_reciprocal_words.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_residual_transfer.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_reconstruct_words.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\experimental\\palim8087_exponential_reduce.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\source\\sim\\f2xm1_seed_pair_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "74d50f672c0f14d278d10bbae6c49352162661bdab9f1d73a404d57b5048a22d"
+    },
+    "mode1-chain1-simulate": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-seed-pair-20261031b\\mode1-chain1.vvp",
+        "+vectors=<repo>\\build\\f2xm1-seed-pair-20261031b\\fixture-1-1.hex",
+        "+count=927"
+      ],
+      "exit_code": 0,
+      "log_sha256": "f126393934ac6f545136059c4d70dceb187b55a2b327c77f9b606cb08ff201c0"
+    }
+  },
+  "source_git_lf_sha256": {
+    "rtl/experimental/palim8087_f2xm1_seed_pair.sv": "a03750f2bdf0e0e7f8e8e9f4c3e88bd33c5c7d7cb0f0c3b68374ae74f94136c2",
+    "rtl/experimental/palim8087_f2xm1_reciprocal_words.sv": "7ff5a9f835d2369bb9ce4ac50d530a582eea22d7d9b7f773f087ade142cbd413",
+    "rtl/experimental/palim8087_f2xm1_residual_transfer.sv": "1d45b3b3087c6b3ad6bcdb20cb024871ba33d3ec5d3d5454e9bd79ac7a7e7d37",
+    "rtl/experimental/palim8087_f2xm1_reconstruct_words.sv": "65b9671272f424af1ce75fff4b6ff68332aab6cf9dec751500605ce43dfe8dd5",
+    "rtl/experimental/palim8087_exponential_reduce.sv": "1d0b606652e2a88ec2c2d61924eb7bd8dc4550e5b247d2084b71ef31c6cdebfc",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "sim/f2xm1_seed_pair_tb.sv": "8d5a3d2eb21f22032d870832e7bcc2cd650adf024b5444466448cc6e05fc6378",
+    "verification/f2xm1_seed_pair_reference.py": "201e39a8ba45858706de983c0a8a8712349492924b5c7130f78734653da787db",
+    "verification/f2xm1_quadratic32_reference.py": "3a676874d4c04e527ac204f33c1c30ee94beb12b4af3c7122e6961e1e658efd6",
+    "verification/f2xm1_reconstruction_words_reference.py": "1a146557b28aaa4efa1275cbfb47778543abec1c14e8c233e8b5cf0f65a8a06b",
+    "verification/exponential_reduce_reference.py": "194a55c07345b21f459716de5bf81574ffc3682352e7524f9bd0cf3e77be9942",
+    "verification/f2xm1_reconstruction_reference.py": "cf6e51617c5b7b9aaa6d33e8b1f4f0f01f5c3b556609394d73261aca8ddcfc9d",
+    "verification/f2xm1_reciprocal_seed_reference.py": "b4607415b7dd5f082872d7e4127563f6109aac629929ecbb025519ea8dfd7ed9",
+    "verification/f2xm1_seed_constraints.py": "c3b9d255b1bf1bc04ef9145a23942a10f1d861144220686cd8bb1ae6045e7282",
+    "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+    "verification/f2xm1_tiny_interval_reference.py": "75647bed6d73c75a4436460e45134c397868bb5b4af134057b5c993728996197",
+    "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "tools/check_f2xm1_seed_pair.py": "0041a91e3f53414abb86f5415f594b9b45fd24c6176e80ace1e16ae511c7a39c"
+  },
+  "input_receipts_sha256": {
+    "<repo>\\evidence\\f2xm1-reference.json": "8ade9b98861af4e04ebda6f287b8ce65424a5e60bb376596361a8fe32915fecc",
+    "<repo>\\evidence\\f2xm1-precision-domain.json": "13086c702ad448a23424b1bd5852e9d9ff8344882bf27181ac47296c44ef8b87",
+    "<repo>\\evidence\\f2xm1-reconstruction-observations.json": "fb944d2d34d7487e81829c2b39e0e2ee9c49bbd269c1ad2b902471974b266a1a",
+    "<repo>\\evidence\\f2xm1-seed-alias-capture.json": "77a1d121bc06e66eef3a34e1f71ae50cb6935771359848d87a6c84584a8c5099",
+    "<repo>\\evidence\\f2xm1-reconstruction-words-followup.json": "5dd7e180711e3d9b5943d4a4a12c1139fc66c3413a98ca3b1df584b53521cd66",
+    "build\\f2xm1-quadratic32-followup-20261031.json": "916199c6840676b40a488eed73139f5eccf0b26b1dfac5ee10ef32efe19f9e6f"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09",
+    "verilator_bin.exe": "8987e8fbc4c0e884e4df18bc716c4bfced2973f84ff124ba63f1a747e8191c10"
+  },
+  "fixtures_sha256": {
+    "fixture-0-0.hex": "f0e407744ab4b4544518dbd10ad83eb34bff6cabdbae231f7fb43592fde8250c",
+    "fixture-0-1.hex": "61de4060407583476adcedfb74544f7ad017de9e003c15275c305139b975abf2",
+    "fixture-1-0.hex": "d1244e3225c794af01eec3505ff501dcff02658dff9035a5bdddfc6b67c0163d",
+    "fixture-1-1.hex": "0f5298d057f4ae74c080aa5a817a1c832fd40cc54cee680f46888eb18c80cd9c"
+  },
+  "native_capture": false,
+  "original_controls_qualified": false,
+  "instruction_F2XM1_enabled": false,
+  "original_instruction_timing": false,
+  "quadratic32_numerical_profile_rejected": true,
+  "qualification": "Complete explicit reducer/transfer/N-D/inverse-word pipeline with two coefficient endpoints. Both control modes are laboratory contracts; floor32 is independently rejected. No final quotient, ISA, native flags/PC, original timing or physically identified constants."
+}

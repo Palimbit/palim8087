@@ -1,0 +1,142 @@
+{
+  "kind": "isolated-virtual-port-fit",
+  "top": "palim8087_fyl2x_power_two",
+  "sources_sha256": {
+    "rtl/experimental/palim8087_fyl2x_power_two.sv": "b926fc373d4c809266162ec004f06969d68253fb62a8545c026cdaa2bd439ec3",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25"
+  },
+  "runner_sha256": "bc3789657c60c5ac4d734e7fd4a00e5d0e0854a4b478a7d00c6e231a160db21f",
+  "tool_sha256": "c675f7d5c08c16c55daafd9dc468316ae0d14710a78acbe2c6c92d60743cafa8",
+  "tool_version": "Quartus Prime Analysis & Synthesis\r\nVersion 21.1.0 Build 842 10/21/2021 SJ Lite Edition\r\nCopyright (C) 2021  Intel Corporation. All rights reserved.",
+  "constraint_service_mhz": 50.0,
+  "external_target_mhz": [
+    8,
+    10
+  ],
+  "external_targets_qualified": false,
+  "cases": [
+    {
+      "device": "5CSEBA6U23I7",
+      "exit_code": 0,
+      "metrics": {
+        "Total registers": 549,
+        "Estimate of Logic utilization (ALMs needed)": 512,
+        "Total block memory bits": 0,
+        "Inferred M9K instances": 0
+      },
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": 10036,
+          "message": "Verilog HDL or VHDL warning at palim8087_fyl2x_power_two.sv(43): object \"unused_product_upper\" assigned a value but never read File: <builds>/palim8087-f2xm1-20261118/build/fit-fyl2x-power-two-50/5CSEBA6U23I7/palim8087_fyl2x_power_two.sv Line: 43"
+        },
+        {
+          "severity": "Warning",
+          "code": 10036,
+          "message": "Verilog HDL or VHDL warning at palim8087_fyl2x_power_two.sv(59): object \"unused_product_tail\" assigned a value but never read File: <builds>/palim8087-f2xm1-20261118/build/fit-fyl2x-power-two-50/5CSEBA6U23I7/palim8087_fyl2x_power_two.sv Line: 59"
+        },
+        {
+          "severity": "Warning",
+          "code": 10027,
+          "message": "Verilog HDL or VHDL warning at the palim8087_round.sv(29): index expression is not wide enough to address all of the elements in the array File: <builds>/palim8087-f2xm1-20261118/build/fit-fyl2x-power-two-50/5CSEBA6U23I7/palim8087_round.sv Line: 29"
+        },
+        {
+          "severity": "Warning",
+          "code": 13024,
+          "message": "Output pins are stuck at VCC or GND"
+        }
+      ],
+      "synthesis_log_sha256": "8275d13c99b2e4087c3b3b4b8dfc068cb88c5d33dcef6776e52465b030d0616f",
+      "report_sha256": "9bd551fb77edd205485495ad4243edecfcacf6d1fcb44b6e986aef6b834254d3",
+      "qsf_sha256": "7e02d65958033885f11ce003244e50edfb6fbdd2fefe1339cb16baae33767739",
+      "qsf_input_file": "probe-input.qsf",
+      "sdc_sha256": "d5f25a42b546a0ae875eab185d20ad680a4acd2c4a5751ff0df546aa49685ab3",
+      "fit_steps": [
+        {
+          "name": "fit",
+          "exit_code": 0,
+          "log_sha256": "e84d679baa71d2b33a5b28816b1cdb4546a02b8f99318e4554e8c9761d3dc8ae"
+        },
+        {
+          "name": "timing",
+          "exit_code": 0,
+          "log_sha256": "ee25657e4ee24866b22a764f1c0fe2ff1e041d067ddbe89da38888f1798a7124"
+        }
+      ],
+      "fit_metrics": {
+        "Total registers": 549,
+        "Total block memory bits": 0,
+        "Logic utilization (in ALMs)": 481,
+        "M10K blocks": 0
+      },
+      "fit_warnings": [
+        {
+          "severity": "Warning",
+          "code": 292013,
+          "message": "Feature LogicLock is only available with a valid subscription license. You can purchase a software subscription to gain full access to this feature."
+        },
+        {
+          "severity": "Warning",
+          "code": 15714,
+          "message": "Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details"
+        },
+        {
+          "severity": "Critical Warning",
+          "code": 169085,
+          "message": "No exact pin location assignment(s) for 1 pins of 1 total pins. For the list of pins please refer to the I/O Assignment Warnings table in the fitter report."
+        }
+      ],
+      "fitted_ram_clock_mode": null,
+      "timing_reports": {
+        "slow_setup": {
+          "model": "Slow 1100mV 100C Model",
+          "report_sha256": "a070a76433a34d94459ac10ed578bb3356d6d8a6c44e3664b399597edde9c6e4"
+        },
+        "slow_hold": {
+          "model": "Slow 1100mV 100C Model",
+          "report_sha256": "5191360650578892f7175e3fe435b3e8385dcd251be57dd4016e613f767aafec"
+        },
+        "fast_setup": {
+          "model": "Fast 1100mV -40C Model",
+          "report_sha256": "40593a2bbc7a8d04d37b7d5547d067b7c4ee38d5899fe3ff26794206880704ec"
+        },
+        "fast_hold": {
+          "model": "Fast 1100mV -40C Model",
+          "report_sha256": "d8b666a325c683ac2e949754cc83dfbe8ffb2821c4f0c0e1cc754a07f20d5dcb"
+        }
+      },
+      "internal_slack_ns": {
+        "slow_setup": 7.117,
+        "slow_hold": 0.266,
+        "fast_setup": 14.348,
+        "fast_hold": 0.128
+      },
+      "internal_timing_passed": true,
+      "fit_report_sha256": "14e7c1f55245ac96d814d0a7586bd5d6c81ebca8cf2fe2510083945fda195e76",
+      "timing_recipe_sha256": "95437b433ee187c3dc2b4d3ac1578e3bbd205542626169fb7c67556b50ae2083",
+      "qsf_final_sha256": "c932bd04cba96756637daa6770700af0b94b9e0f81f36017b73adabb6840c0fd"
+    }
+  ],
+  "passed": true,
+  "fitter": true,
+  "timing_qualified": false,
+  "board_tested": false,
+  "includes_arithmetic": true,
+  "includes_machine_core": false,
+  "includes_load_conversion": false,
+  "includes_load_sequencer": false,
+  "includes_experimental_tangent": false,
+  "numeric_FPTAN": false,
+  "numeric_FYL2X_power_two": true,
+  "includes_CPU_queue_tracking_and_bus": false,
+  "numeric_F2XM1": false,
+  "complete_8087_ISA": false,
+  "tools_sha256": {
+    "quartus_map.exe": "c675f7d5c08c16c55daafd9dc468316ae0d14710a78acbe2c6c92d60743cafa8",
+    "quartus_fit.exe": "83e54f0a1f0d8b1f508d1b1d455cf8c293e267f146a0c66f2258a123b52a17ae",
+    "quartus_sta.exe": "ad08cb8a98e2f3471161f247e335dbcb12e951f9a923735947bb1f74be5bc321"
+  },
+  "experimental_f2xm1_pin_profile": false,
+  "note": "Isolated experimental numerical block; virtual ports and internal timing only."
+}

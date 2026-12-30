@@ -1,0 +1,75 @@
+{
+  "schema": "palim8087-context-memory-transfer-v1",
+  "passed": true,
+  "fixtures": 32,
+  "checks": 1364499,
+  "cases": 1879,
+  "mutants_rejected": 7,
+  "steps": [
+    {
+      "name": "baseline",
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "1288559cb488f8cc0a42ea3210c3ed6fdb281da2b894695f9d908b80f5c6392d"
+    },
+    {
+      "name": "live-base",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "3303453e2f93d5ea470423b65b5a16b3ad92cb72fd2910acc58ac79db3959d17"
+    },
+    {
+      "name": "wrong-word-stride",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "341004d3314b20e1d8c507a467b8ebce1b2cd8a2f3ab2cb0688f9a552bc19ade"
+    },
+    {
+      "name": "early-write-ack",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "6881b598ce9b5a1274f0e0a848c67e85d95a4cbd4ef928c62971d7f705003619"
+    },
+    {
+      "name": "duplicate-word-issue",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "ea037ff1b08b3891214451838ed4d0cb9183ef4ea9817979cd982430a71739c1"
+    },
+    {
+      "name": "ignore-memory-fault",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "4d579c8505a167b9ea329fd633fe16c406121db7ac598067d2f954d48673b436"
+    },
+    {
+      "name": "release-session-early",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "e082b4f4a1c3f47800dd7fca7b84434cce6c3b3da2dc5837210be015abc096f9"
+    },
+    {
+      "name": "wrong-direction",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "786e43863597505f546f18d5d594c7ba789849e03d6e09ff960a4bee339b362f"
+    }
+  ],
+  "source_git_lf_sha256": {
+    "rtl/palim8087_context_memory_transfer.sv": "ffe1278bc1c1d931408650466ebfc6df20a74d01ecc90602db01170037effa9f",
+    "rtl/palim8087_context_transfer.sv": "b45d170b3c5d82dada863f4b360cfdb3b58ed97bde133691937e3c4fe335ff16",
+    "rtl/palim8087_memory_word_port.sv": "65c07038e30dea3e1d8625b335f78155d12bde8e08618787d043f45107876f56",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "sim/context_memory_transfer_tb.sv": "3d975223cbb1481511482535e0246aa1795a588a3e22aca1d7c04194743a9811",
+    "tools/check_context_memory_transfer.py": "4914c6706d8e81de3c7635bf979a188d6476246c050d21313fe7a1e084955e78"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "fixture_sha256": "9be2b1db3a4e4edf53eabb5ac2036a42edd49df769c9e26e378250bdc06ea756",
+  "physical_fixture_sha256": "d99e99ffff67c160a7210088324431e792a5c08a1319df4e067b8ed6dd3e3719",
+  "native_bus_qualified": false,
+  "original_instruction_timing": false,
+  "qualification": "Real context engine and compact register RAM composed with word/byte transport. Memory faults quarantine until INIT; no rollback of external accepted write bytes. No numeric-sequencer wiring, physical bus or original timing qualification."
+}

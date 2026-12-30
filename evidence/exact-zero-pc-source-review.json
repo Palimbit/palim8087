@@ -1,0 +1,49 @@
+{
+  "schema": "palim8087-exact-zero-pc-source-review-v1",
+  "passed": true,
+  "date": "2026-11-05",
+  "source_id": "intel-iapx-august1981-original-consultation",
+  "original_sha256": "3eea6ca77ad4046ae7ade731410793206eebe8ec9a3f8ae75895685d38f4ffe5",
+  "original_bytes": 57011881,
+  "distribution": "restricted",
+  "custody": "Existing immutable original, temporary consultation only.",
+  "renders": [
+    {
+      "page": "S-17",
+      "pdf_page_one_based": 700,
+      "render_sha256": "42c00ac1e77fbbd015ee9b76a1688f392c7a329e80b0b89e8c4bd8e8c047a648",
+      "visually_reviewed": true,
+      "new_render_this_stage": true,
+      "recipe": "pdftoppm -f 700 -l 700 -scale-to 2100 -png -singlefile ORIGINAL OUTPUT"
+    },
+    {
+      "page": "S-18",
+      "pdf_page_one_based": 701,
+      "render_sha256": "8d63da550f1ef2eda52e1cc8ccaebb8227260757499be08684e3ddf928152c91",
+      "visually_reviewed": true,
+      "new_render_this_stage": true,
+      "recipe": "pdftoppm -f 701 -l 701 -scale-to 2100 -png -singlefile ORIGINAL OUTPUT"
+    },
+    {
+      "page": "S-70",
+      "pdf_page_one_based": 753,
+      "render_sha256": "b26d53070ea0301fbe78a78c2913b6f87854a504542da5b9a9aec57dad2507a9",
+      "visually_reviewed": true,
+      "new_render_this_stage": false,
+      "recipe": "retained registered render"
+    },
+    {
+      "page": "S-71",
+      "pdf_page_one_based": 754,
+      "render_sha256": "df40fbf0d1c8efb1191098d1b6e0f5b77bc881cf1d356ce680d83c88e1dea6fd",
+      "visually_reviewed": true,
+      "new_render_this_stage": false,
+      "recipe": "retained registered render"
+    }
+  ],
+  "documented": "Exact representability, right fraction unused bits under reduced PC, dominant operand normalization and zero signs.",
+  "implementation_deduction": "If unnormal raw fraction already lies on the selected PC24/53 grid and mathematical value is normal-range, plus/minus true zero copies exactly, retaining original normalization; no inexact rounding/range rule inferred.",
+  "excluded": "Tiny values, nonzero unused low bits, reserved PC, pseudo-zero and other unnormal arithmetic.",
+  "original_or_render_in_git": false,
+  "hardware_executed": false
+}

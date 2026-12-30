@@ -1,0 +1,2811 @@
+{
+  "schema": "palim8087-pin-control-collisions-v1",
+  "passed": true,
+  "baselines": {
+    "host0-extra0": {
+      "checks": 57465,
+      "cases": 38,
+      "mode_8088": false,
+      "service_edges_per_cpu_clock": 8,
+      "wave_sha256": "249e82fc502a46aba1cadac2c4ab70a5c538e01d2a369d4e4c00518632cd2e7c",
+      "fninit_public_edges": {
+        "cases": [
+          {
+            "scenario": 1,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 164,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 165,
+            "return_half_edge": 170,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 6,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 2,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              276
+            ],
+            "strobe_end_half_edges": [
+              282
+            ],
+            "init_qs_half_edge": 278,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 279,
+            "return_half_edge": 286,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": [
+              4
+            ]
+          },
+          {
+            "scenario": 3,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              392
+            ],
+            "strobe_end_half_edges": [
+              414
+            ],
+            "init_qs_half_edge": 398,
+            "ready_at_init_qs": false,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 399,
+            "return_half_edge": 426,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 28,
+            "strobe_ends_after_qs_half_edges": [
+              16
+            ]
+          },
+          {
+            "scenario": 4,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              520
+            ],
+            "strobe_end_half_edges": [
+              526
+            ],
+            "init_qs_half_edge": 526,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 527,
+            "return_half_edge": 530,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 4,
+            "strobe_ends_after_qs_half_edges": [
+              0
+            ]
+          },
+          {
+            "scenario": 5,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              636,
+              644
+            ],
+            "strobe_end_half_edges": [
+              642,
+              650
+            ],
+            "init_qs_half_edge": 644,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 645,
+            "return_half_edge": 654,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 10,
+            "strobe_ends_after_qs_half_edges": [
+              6
+            ]
+          },
+          {
+            "scenario": 6,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              760
+            ],
+            "strobe_end_half_edges": [
+              766
+            ],
+            "init_qs_half_edge": 774,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 775,
+            "return_half_edge": 790,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 7,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              896
+            ],
+            "strobe_end_half_edges": [
+              902
+            ],
+            "init_qs_half_edge": 906,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 907,
+            "return_half_edge": 922,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 8,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 1034,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1035,
+            "return_half_edge": 1042,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 1,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 1280,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1281,
+            "return_half_edge": 1286,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 6,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 2,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1400
+            ],
+            "strobe_end_half_edges": [
+              1406
+            ],
+            "init_qs_half_edge": 1402,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1403,
+            "return_half_edge": 1410,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": [
+              4
+            ]
+          },
+          {
+            "scenario": 3,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1524
+            ],
+            "strobe_end_half_edges": [
+              1546
+            ],
+            "init_qs_half_edge": 1530,
+            "ready_at_init_qs": false,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1531,
+            "return_half_edge": 1558,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 28,
+            "strobe_ends_after_qs_half_edges": [
+              16
+            ]
+          },
+          {
+            "scenario": 4,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1660
+            ],
+            "strobe_end_half_edges": [
+              1666
+            ],
+            "init_qs_half_edge": 1666,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1667,
+            "return_half_edge": 1670,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 4,
+            "strobe_ends_after_qs_half_edges": [
+              0
+            ]
+          },
+          {
+            "scenario": 5,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1784,
+              1792
+            ],
+            "strobe_end_half_edges": [
+              1790,
+              1798
+            ],
+            "init_qs_half_edge": 1792,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1793,
+            "return_half_edge": 1802,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 10,
+            "strobe_ends_after_qs_half_edges": [
+              6
+            ]
+          },
+          {
+            "scenario": 6,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1916
+            ],
+            "strobe_end_half_edges": [
+              1922
+            ],
+            "init_qs_half_edge": 1930,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1931,
+            "return_half_edge": 1946,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 7,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              2060
+            ],
+            "strobe_end_half_edges": [
+              2066
+            ],
+            "init_qs_half_edge": 2070,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2071,
+            "return_half_edge": 2086,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 8,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 2206,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2207,
+            "return_half_edge": 2214,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 1,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 2512,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2513,
+            "return_half_edge": 2518,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 6,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 2,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              2670
+            ],
+            "strobe_end_half_edges": [
+              2676
+            ],
+            "init_qs_half_edge": 2672,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2673,
+            "return_half_edge": 2680,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": [
+              4
+            ]
+          },
+          {
+            "scenario": 3,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              2832
+            ],
+            "strobe_end_half_edges": [
+              2854
+            ],
+            "init_qs_half_edge": 2838,
+            "ready_at_init_qs": false,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2839,
+            "return_half_edge": 2866,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 28,
+            "strobe_ends_after_qs_half_edges": [
+              16
+            ]
+          },
+          {
+            "scenario": 4,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              3006
+            ],
+            "strobe_end_half_edges": [
+              3012
+            ],
+            "init_qs_half_edge": 3012,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3013,
+            "return_half_edge": 3016,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 4,
+            "strobe_ends_after_qs_half_edges": [
+              0
+            ]
+          },
+          {
+            "scenario": 5,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              3168,
+              3176
+            ],
+            "strobe_end_half_edges": [
+              3174,
+              3182
+            ],
+            "init_qs_half_edge": 3176,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3177,
+            "return_half_edge": 3186,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 10,
+            "strobe_ends_after_qs_half_edges": [
+              6
+            ]
+          },
+          {
+            "scenario": 6,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              3338
+            ],
+            "strobe_end_half_edges": [
+              3344
+            ],
+            "init_qs_half_edge": 3352,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3353,
+            "return_half_edge": 3368,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 7,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              3520
+            ],
+            "strobe_end_half_edges": [
+              3526
+            ],
+            "init_qs_half_edge": 3530,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3531,
+            "return_half_edge": 3546,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 8,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 3686,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3687,
+            "return_half_edge": 3694,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 1,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 4040,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4041,
+            "return_half_edge": 4046,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 6,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 2,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4206
+            ],
+            "strobe_end_half_edges": [
+              4212
+            ],
+            "init_qs_half_edge": 4208,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4209,
+            "return_half_edge": 4216,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": [
+              4
+            ]
+          },
+          {
+            "scenario": 3,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4376
+            ],
+            "strobe_end_half_edges": [
+              4398
+            ],
+            "init_qs_half_edge": 4382,
+            "ready_at_init_qs": false,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4383,
+            "return_half_edge": 4410,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 28,
+            "strobe_ends_after_qs_half_edges": [
+              16
+            ]
+          },
+          {
+            "scenario": 4,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4558
+            ],
+            "strobe_end_half_edges": [
+              4564
+            ],
+            "init_qs_half_edge": 4564,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4565,
+            "return_half_edge": 4568,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 4,
+            "strobe_ends_after_qs_half_edges": [
+              0
+            ]
+          },
+          {
+            "scenario": 5,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4728,
+              4736
+            ],
+            "strobe_end_half_edges": [
+              4734,
+              4742
+            ],
+            "init_qs_half_edge": 4736,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4737,
+            "return_half_edge": 4746,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 10,
+            "strobe_ends_after_qs_half_edges": [
+              6
+            ]
+          },
+          {
+            "scenario": 6,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4906
+            ],
+            "strobe_end_half_edges": [
+              4912
+            ],
+            "init_qs_half_edge": 4920,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4921,
+            "return_half_edge": 4936,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 7,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              5096
+            ],
+            "strobe_end_half_edges": [
+              5102
+            ],
+            "init_qs_half_edge": 5106,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 5107,
+            "return_half_edge": 5122,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 8,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 5270,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 5271,
+            "return_half_edge": 5278,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": []
+          }
+        ],
+        "unit": "CPU half edges; rise and fall counted separately",
+        "qualification": "Own synthetic VCD; public pins plus stimulus window/case markers. QS E3 consumption is not silicon internal acceptance. No native latency bound is asserted."
+      }
+    },
+    "host0-extra2": {
+      "checks": 82335,
+      "cases": 38,
+      "mode_8088": false,
+      "service_edges_per_cpu_clock": 12,
+      "wave_sha256": "dcdfa8cb16b6c7d07a670c45e794c7fe80d9063cf8ecde044a3a4f5c7a65e943",
+      "fninit_public_edges": {
+        "cases": [
+          {
+            "scenario": 1,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 160,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 161,
+            "return_half_edge": 166,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 6,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 2,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              268
+            ],
+            "strobe_end_half_edges": [
+              274
+            ],
+            "init_qs_half_edge": 270,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 271,
+            "return_half_edge": 278,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": [
+              4
+            ]
+          },
+          {
+            "scenario": 3,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              380
+            ],
+            "strobe_end_half_edges": [
+              400
+            ],
+            "init_qs_half_edge": 386,
+            "ready_at_init_qs": false,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 387,
+            "return_half_edge": 412,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 26,
+            "strobe_ends_after_qs_half_edges": [
+              14
+            ]
+          },
+          {
+            "scenario": 4,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              504
+            ],
+            "strobe_end_half_edges": [
+              510
+            ],
+            "init_qs_half_edge": 510,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 511,
+            "return_half_edge": 514,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 4,
+            "strobe_ends_after_qs_half_edges": [
+              0
+            ]
+          },
+          {
+            "scenario": 5,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              616,
+              624
+            ],
+            "strobe_end_half_edges": [
+              622,
+              630
+            ],
+            "init_qs_half_edge": 624,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 625,
+            "return_half_edge": 634,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 10,
+            "strobe_ends_after_qs_half_edges": [
+              6
+            ]
+          },
+          {
+            "scenario": 6,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              736
+            ],
+            "strobe_end_half_edges": [
+              742
+            ],
+            "init_qs_half_edge": 750,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 751,
+            "return_half_edge": 766,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 7,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              868
+            ],
+            "strobe_end_half_edges": [
+              874
+            ],
+            "init_qs_half_edge": 878,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 879,
+            "return_half_edge": 894,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 8,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 1004,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1005,
+            "return_half_edge": 1012,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 1,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 1244,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1245,
+            "return_half_edge": 1250,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 6,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 2,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1360
+            ],
+            "strobe_end_half_edges": [
+              1366
+            ],
+            "init_qs_half_edge": 1362,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1363,
+            "return_half_edge": 1370,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": [
+              4
+            ]
+          },
+          {
+            "scenario": 3,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1480
+            ],
+            "strobe_end_half_edges": [
+              1500
+            ],
+            "init_qs_half_edge": 1486,
+            "ready_at_init_qs": false,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1487,
+            "return_half_edge": 1512,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 26,
+            "strobe_ends_after_qs_half_edges": [
+              14
+            ]
+          },
+          {
+            "scenario": 4,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1612
+            ],
+            "strobe_end_half_edges": [
+              1618
+            ],
+            "init_qs_half_edge": 1618,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1619,
+            "return_half_edge": 1622,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 4,
+            "strobe_ends_after_qs_half_edges": [
+              0
+            ]
+          },
+          {
+            "scenario": 5,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1732,
+              1740
+            ],
+            "strobe_end_half_edges": [
+              1738,
+              1746
+            ],
+            "init_qs_half_edge": 1740,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1741,
+            "return_half_edge": 1750,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 10,
+            "strobe_ends_after_qs_half_edges": [
+              6
+            ]
+          },
+          {
+            "scenario": 6,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1860
+            ],
+            "strobe_end_half_edges": [
+              1866
+            ],
+            "init_qs_half_edge": 1874,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1875,
+            "return_half_edge": 1890,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 7,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              2000
+            ],
+            "strobe_end_half_edges": [
+              2006
+            ],
+            "init_qs_half_edge": 2010,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2011,
+            "return_half_edge": 2026,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 8,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 2144,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2145,
+            "return_half_edge": 2152,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 1,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 2432,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2433,
+            "return_half_edge": 2438,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 6,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 2,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              2580
+            ],
+            "strobe_end_half_edges": [
+              2586
+            ],
+            "init_qs_half_edge": 2582,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2583,
+            "return_half_edge": 2590,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": [
+              4
+            ]
+          },
+          {
+            "scenario": 3,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              2732
+            ],
+            "strobe_end_half_edges": [
+              2752
+            ],
+            "init_qs_half_edge": 2738,
+            "ready_at_init_qs": false,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2739,
+            "return_half_edge": 2764,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 26,
+            "strobe_ends_after_qs_half_edges": [
+              14
+            ]
+          },
+          {
+            "scenario": 4,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              2896
+            ],
+            "strobe_end_half_edges": [
+              2902
+            ],
+            "init_qs_half_edge": 2902,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2903,
+            "return_half_edge": 2906,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 4,
+            "strobe_ends_after_qs_half_edges": [
+              0
+            ]
+          },
+          {
+            "scenario": 5,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              3048,
+              3056
+            ],
+            "strobe_end_half_edges": [
+              3054,
+              3062
+            ],
+            "init_qs_half_edge": 3056,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3057,
+            "return_half_edge": 3066,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 10,
+            "strobe_ends_after_qs_half_edges": [
+              6
+            ]
+          },
+          {
+            "scenario": 6,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              3208
+            ],
+            "strobe_end_half_edges": [
+              3214
+            ],
+            "init_qs_half_edge": 3222,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3223,
+            "return_half_edge": 3238,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 7,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              3380
+            ],
+            "strobe_end_half_edges": [
+              3386
+            ],
+            "init_qs_half_edge": 3390,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3391,
+            "return_half_edge": 3406,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 8,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 3542,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3543,
+            "return_half_edge": 3550,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 1,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 3878,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3879,
+            "return_half_edge": 3884,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 6,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 2,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4034
+            ],
+            "strobe_end_half_edges": [
+              4040
+            ],
+            "init_qs_half_edge": 4036,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4037,
+            "return_half_edge": 4044,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": [
+              4
+            ]
+          },
+          {
+            "scenario": 3,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4194
+            ],
+            "strobe_end_half_edges": [
+              4214
+            ],
+            "init_qs_half_edge": 4200,
+            "ready_at_init_qs": false,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4201,
+            "return_half_edge": 4226,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 26,
+            "strobe_ends_after_qs_half_edges": [
+              14
+            ]
+          },
+          {
+            "scenario": 4,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4366
+            ],
+            "strobe_end_half_edges": [
+              4372
+            ],
+            "init_qs_half_edge": 4372,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4373,
+            "return_half_edge": 4376,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 4,
+            "strobe_ends_after_qs_half_edges": [
+              0
+            ]
+          },
+          {
+            "scenario": 5,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4526,
+              4534
+            ],
+            "strobe_end_half_edges": [
+              4532,
+              4540
+            ],
+            "init_qs_half_edge": 4534,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4535,
+            "return_half_edge": 4544,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 10,
+            "strobe_ends_after_qs_half_edges": [
+              6
+            ]
+          },
+          {
+            "scenario": 6,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4694
+            ],
+            "strobe_end_half_edges": [
+              4700
+            ],
+            "init_qs_half_edge": 4708,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4709,
+            "return_half_edge": 4724,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 7,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4874
+            ],
+            "strobe_end_half_edges": [
+              4880
+            ],
+            "init_qs_half_edge": 4884,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4885,
+            "return_half_edge": 4900,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 8,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 5044,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 5045,
+            "return_half_edge": 5052,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": []
+          }
+        ],
+        "unit": "CPU half edges; rise and fall counted separately",
+        "qualification": "Own synthetic VCD; public pins plus stimulus window/case markers. QS E3 consumption is not silicon internal acceptance. No native latency bound is asserted."
+      }
+    },
+    "host1-extra0": {
+      "checks": 62646,
+      "cases": 38,
+      "mode_8088": true,
+      "service_edges_per_cpu_clock": 8,
+      "wave_sha256": "be38331589ae9e8c9fc07d7d04bc14e632ed4fc8d6e1f1b52ea4564cefb8c70a",
+      "fninit_public_edges": {
+        "cases": [
+          {
+            "scenario": 1,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 204,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 205,
+            "return_half_edge": 210,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 6,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 2,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              324
+            ],
+            "strobe_end_half_edges": [
+              330
+            ],
+            "init_qs_half_edge": 326,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 327,
+            "return_half_edge": 334,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": [
+              4
+            ]
+          },
+          {
+            "scenario": 3,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              448
+            ],
+            "strobe_end_half_edges": [
+              470
+            ],
+            "init_qs_half_edge": 454,
+            "ready_at_init_qs": false,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 455,
+            "return_half_edge": 482,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 28,
+            "strobe_ends_after_qs_half_edges": [
+              16
+            ]
+          },
+          {
+            "scenario": 4,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              584
+            ],
+            "strobe_end_half_edges": [
+              590
+            ],
+            "init_qs_half_edge": 590,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 591,
+            "return_half_edge": 594,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 4,
+            "strobe_ends_after_qs_half_edges": [
+              0
+            ]
+          },
+          {
+            "scenario": 5,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              708,
+              716
+            ],
+            "strobe_end_half_edges": [
+              714,
+              722
+            ],
+            "init_qs_half_edge": 716,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 717,
+            "return_half_edge": 726,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 10,
+            "strobe_ends_after_qs_half_edges": [
+              6
+            ]
+          },
+          {
+            "scenario": 6,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              840
+            ],
+            "strobe_end_half_edges": [
+              846
+            ],
+            "init_qs_half_edge": 854,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 855,
+            "return_half_edge": 870,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 7,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              984
+            ],
+            "strobe_end_half_edges": [
+              990
+            ],
+            "init_qs_half_edge": 994,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 995,
+            "return_half_edge": 1010,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 8,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 1130,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1131,
+            "return_half_edge": 1138,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 1,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 1376,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1377,
+            "return_half_edge": 1382,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 6,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 2,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1496
+            ],
+            "strobe_end_half_edges": [
+              1502
+            ],
+            "init_qs_half_edge": 1498,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1499,
+            "return_half_edge": 1506,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": [
+              4
+            ]
+          },
+          {
+            "scenario": 3,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1620
+            ],
+            "strobe_end_half_edges": [
+              1642
+            ],
+            "init_qs_half_edge": 1626,
+            "ready_at_init_qs": false,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1627,
+            "return_half_edge": 1654,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 28,
+            "strobe_ends_after_qs_half_edges": [
+              16
+            ]
+          },
+          {
+            "scenario": 4,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1756
+            ],
+            "strobe_end_half_edges": [
+              1762
+            ],
+            "init_qs_half_edge": 1762,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1763,
+            "return_half_edge": 1766,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 4,
+            "strobe_ends_after_qs_half_edges": [
+              0
+            ]
+          },
+          {
+            "scenario": 5,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1880,
+              1888
+            ],
+            "strobe_end_half_edges": [
+              1886,
+              1894
+            ],
+            "init_qs_half_edge": 1888,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1889,
+            "return_half_edge": 1898,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 10,
+            "strobe_ends_after_qs_half_edges": [
+              6
+            ]
+          },
+          {
+            "scenario": 6,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              2012
+            ],
+            "strobe_end_half_edges": [
+              2018
+            ],
+            "init_qs_half_edge": 2026,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2027,
+            "return_half_edge": 2042,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 7,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              2156
+            ],
+            "strobe_end_half_edges": [
+              2162
+            ],
+            "init_qs_half_edge": 2166,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2167,
+            "return_half_edge": 2182,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 8,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 2302,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2303,
+            "return_half_edge": 2310,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 1,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 2656,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2657,
+            "return_half_edge": 2662,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 6,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 2,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              2822
+            ],
+            "strobe_end_half_edges": [
+              2828
+            ],
+            "init_qs_half_edge": 2824,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2825,
+            "return_half_edge": 2832,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": [
+              4
+            ]
+          },
+          {
+            "scenario": 3,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              2992
+            ],
+            "strobe_end_half_edges": [
+              3014
+            ],
+            "init_qs_half_edge": 2998,
+            "ready_at_init_qs": false,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2999,
+            "return_half_edge": 3026,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 28,
+            "strobe_ends_after_qs_half_edges": [
+              16
+            ]
+          },
+          {
+            "scenario": 4,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              3174
+            ],
+            "strobe_end_half_edges": [
+              3180
+            ],
+            "init_qs_half_edge": 3180,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3181,
+            "return_half_edge": 3184,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 4,
+            "strobe_ends_after_qs_half_edges": [
+              0
+            ]
+          },
+          {
+            "scenario": 5,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              3344,
+              3352
+            ],
+            "strobe_end_half_edges": [
+              3350,
+              3358
+            ],
+            "init_qs_half_edge": 3352,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3353,
+            "return_half_edge": 3362,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 10,
+            "strobe_ends_after_qs_half_edges": [
+              6
+            ]
+          },
+          {
+            "scenario": 6,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              3522
+            ],
+            "strobe_end_half_edges": [
+              3528
+            ],
+            "init_qs_half_edge": 3536,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3537,
+            "return_half_edge": 3552,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 7,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              3712
+            ],
+            "strobe_end_half_edges": [
+              3718
+            ],
+            "init_qs_half_edge": 3722,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3723,
+            "return_half_edge": 3738,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 8,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 3886,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3887,
+            "return_half_edge": 3894,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 1,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 4240,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4241,
+            "return_half_edge": 4246,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 6,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 2,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4406
+            ],
+            "strobe_end_half_edges": [
+              4412
+            ],
+            "init_qs_half_edge": 4408,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4409,
+            "return_half_edge": 4416,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": [
+              4
+            ]
+          },
+          {
+            "scenario": 3,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4576
+            ],
+            "strobe_end_half_edges": [
+              4598
+            ],
+            "init_qs_half_edge": 4582,
+            "ready_at_init_qs": false,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4583,
+            "return_half_edge": 4610,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 28,
+            "strobe_ends_after_qs_half_edges": [
+              16
+            ]
+          },
+          {
+            "scenario": 4,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4758
+            ],
+            "strobe_end_half_edges": [
+              4764
+            ],
+            "init_qs_half_edge": 4764,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4765,
+            "return_half_edge": 4768,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 4,
+            "strobe_ends_after_qs_half_edges": [
+              0
+            ]
+          },
+          {
+            "scenario": 5,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4928,
+              4936
+            ],
+            "strobe_end_half_edges": [
+              4934,
+              4942
+            ],
+            "init_qs_half_edge": 4936,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4937,
+            "return_half_edge": 4946,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 10,
+            "strobe_ends_after_qs_half_edges": [
+              6
+            ]
+          },
+          {
+            "scenario": 6,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              5106
+            ],
+            "strobe_end_half_edges": [
+              5112
+            ],
+            "init_qs_half_edge": 5120,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 5121,
+            "return_half_edge": 5136,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 7,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              5296
+            ],
+            "strobe_end_half_edges": [
+              5302
+            ],
+            "init_qs_half_edge": 5306,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 5307,
+            "return_half_edge": 5322,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 8,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 5470,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 5471,
+            "return_half_edge": 5478,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": []
+          }
+        ],
+        "unit": "CPU half edges; rise and fall counted separately",
+        "qualification": "Own synthetic VCD; public pins plus stimulus window/case markers. QS E3 consumption is not silicon internal acceptance. No native latency bound is asserted."
+      }
+    },
+    "host1-extra2": {
+      "checks": 90076,
+      "cases": 38,
+      "mode_8088": true,
+      "service_edges_per_cpu_clock": 12,
+      "wave_sha256": "6d6ab59e5ea5e27ab4879d199fcbc6615abcf55523b1dd9dc75067955f261555",
+      "fninit_public_edges": {
+        "cases": [
+          {
+            "scenario": 1,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 200,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 201,
+            "return_half_edge": 206,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 6,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 2,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              316
+            ],
+            "strobe_end_half_edges": [
+              322
+            ],
+            "init_qs_half_edge": 318,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 319,
+            "return_half_edge": 326,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": [
+              4
+            ]
+          },
+          {
+            "scenario": 3,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              436
+            ],
+            "strobe_end_half_edges": [
+              456
+            ],
+            "init_qs_half_edge": 442,
+            "ready_at_init_qs": false,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 443,
+            "return_half_edge": 468,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 26,
+            "strobe_ends_after_qs_half_edges": [
+              14
+            ]
+          },
+          {
+            "scenario": 4,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              568
+            ],
+            "strobe_end_half_edges": [
+              574
+            ],
+            "init_qs_half_edge": 574,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 575,
+            "return_half_edge": 578,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 4,
+            "strobe_ends_after_qs_half_edges": [
+              0
+            ]
+          },
+          {
+            "scenario": 5,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              688,
+              696
+            ],
+            "strobe_end_half_edges": [
+              694,
+              702
+            ],
+            "init_qs_half_edge": 696,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 697,
+            "return_half_edge": 706,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 10,
+            "strobe_ends_after_qs_half_edges": [
+              6
+            ]
+          },
+          {
+            "scenario": 6,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              816
+            ],
+            "strobe_end_half_edges": [
+              822
+            ],
+            "init_qs_half_edge": 830,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 831,
+            "return_half_edge": 846,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 7,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [
+              956
+            ],
+            "strobe_end_half_edges": [
+              962
+            ],
+            "init_qs_half_edge": 966,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 967,
+            "return_half_edge": 982,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 8,
+            "write": false,
+            "odd": false,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 1100,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1101,
+            "return_half_edge": 1108,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 1,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 1340,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1341,
+            "return_half_edge": 1346,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 6,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 2,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1456
+            ],
+            "strobe_end_half_edges": [
+              1462
+            ],
+            "init_qs_half_edge": 1458,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1459,
+            "return_half_edge": 1466,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": [
+              4
+            ]
+          },
+          {
+            "scenario": 3,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1576
+            ],
+            "strobe_end_half_edges": [
+              1596
+            ],
+            "init_qs_half_edge": 1582,
+            "ready_at_init_qs": false,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1583,
+            "return_half_edge": 1608,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 26,
+            "strobe_ends_after_qs_half_edges": [
+              14
+            ]
+          },
+          {
+            "scenario": 4,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1708
+            ],
+            "strobe_end_half_edges": [
+              1714
+            ],
+            "init_qs_half_edge": 1714,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1715,
+            "return_half_edge": 1718,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 4,
+            "strobe_ends_after_qs_half_edges": [
+              0
+            ]
+          },
+          {
+            "scenario": 5,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1828,
+              1836
+            ],
+            "strobe_end_half_edges": [
+              1834,
+              1842
+            ],
+            "init_qs_half_edge": 1836,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1837,
+            "return_half_edge": 1846,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 10,
+            "strobe_ends_after_qs_half_edges": [
+              6
+            ]
+          },
+          {
+            "scenario": 6,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              1956
+            ],
+            "strobe_end_half_edges": [
+              1962
+            ],
+            "init_qs_half_edge": 1970,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 1971,
+            "return_half_edge": 1986,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 7,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [
+              2096
+            ],
+            "strobe_end_half_edges": [
+              2102
+            ],
+            "init_qs_half_edge": 2106,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2107,
+            "return_half_edge": 2122,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 8,
+            "write": false,
+            "odd": true,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 2240,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2241,
+            "return_half_edge": 2248,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 1,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 2576,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2577,
+            "return_half_edge": 2582,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 6,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 2,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              2732
+            ],
+            "strobe_end_half_edges": [
+              2738
+            ],
+            "init_qs_half_edge": 2734,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2735,
+            "return_half_edge": 2742,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": [
+              4
+            ]
+          },
+          {
+            "scenario": 3,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              2892
+            ],
+            "strobe_end_half_edges": [
+              2912
+            ],
+            "init_qs_half_edge": 2898,
+            "ready_at_init_qs": false,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 2899,
+            "return_half_edge": 2924,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 26,
+            "strobe_ends_after_qs_half_edges": [
+              14
+            ]
+          },
+          {
+            "scenario": 4,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              3064
+            ],
+            "strobe_end_half_edges": [
+              3070
+            ],
+            "init_qs_half_edge": 3070,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3071,
+            "return_half_edge": 3074,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 4,
+            "strobe_ends_after_qs_half_edges": [
+              0
+            ]
+          },
+          {
+            "scenario": 5,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              3224,
+              3232
+            ],
+            "strobe_end_half_edges": [
+              3230,
+              3238
+            ],
+            "init_qs_half_edge": 3232,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3233,
+            "return_half_edge": 3242,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 10,
+            "strobe_ends_after_qs_half_edges": [
+              6
+            ]
+          },
+          {
+            "scenario": 6,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              3392
+            ],
+            "strobe_end_half_edges": [
+              3398
+            ],
+            "init_qs_half_edge": 3406,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3407,
+            "return_half_edge": 3422,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 7,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [
+              3572
+            ],
+            "strobe_end_half_edges": [
+              3578
+            ],
+            "init_qs_half_edge": 3582,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3583,
+            "return_half_edge": 3598,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 8,
+            "write": true,
+            "odd": false,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 3742,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 3743,
+            "return_half_edge": 3750,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 1,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 4078,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4079,
+            "return_half_edge": 4084,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 6,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 2,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4234
+            ],
+            "strobe_end_half_edges": [
+              4240
+            ],
+            "init_qs_half_edge": 4236,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4237,
+            "return_half_edge": 4244,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": [
+              4
+            ]
+          },
+          {
+            "scenario": 3,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4394
+            ],
+            "strobe_end_half_edges": [
+              4414
+            ],
+            "init_qs_half_edge": 4400,
+            "ready_at_init_qs": false,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4401,
+            "return_half_edge": 4426,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 26,
+            "strobe_ends_after_qs_half_edges": [
+              14
+            ]
+          },
+          {
+            "scenario": 4,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4566
+            ],
+            "strobe_end_half_edges": [
+              4572
+            ],
+            "init_qs_half_edge": 4572,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4573,
+            "return_half_edge": 4576,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 4,
+            "strobe_ends_after_qs_half_edges": [
+              0
+            ]
+          },
+          {
+            "scenario": 5,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4726,
+              4734
+            ],
+            "strobe_end_half_edges": [
+              4732,
+              4740
+            ],
+            "init_qs_half_edge": 4734,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4735,
+            "return_half_edge": 4744,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 10,
+            "strobe_ends_after_qs_half_edges": [
+              6
+            ]
+          },
+          {
+            "scenario": 6,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              4894
+            ],
+            "strobe_end_half_edges": [
+              4900
+            ],
+            "init_qs_half_edge": 4908,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 4909,
+            "return_half_edge": 4924,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 7,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [
+              5074
+            ],
+            "strobe_end_half_edges": [
+              5080
+            ],
+            "init_qs_half_edge": 5084,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 5085,
+            "return_half_edge": 5100,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 16,
+            "strobe_ends_after_qs_half_edges": []
+          },
+          {
+            "scenario": 8,
+            "write": true,
+            "odd": true,
+            "t1_half_edges": [],
+            "strobe_end_half_edges": [],
+            "init_qs_half_edge": 5244,
+            "ready_at_init_qs": true,
+            "busy_at_init_qs": true,
+            "peer_grant_at_init_qs": false,
+            "busy_clear_half_edge": 5245,
+            "return_half_edge": 5252,
+            "busy_clear_after_qs_half_edges": 1,
+            "return_after_qs_half_edges": 8,
+            "strobe_ends_after_qs_half_edges": []
+          }
+        ],
+        "unit": "CPU half edges; rise and fall counted separately",
+        "qualification": "Own synthetic VCD; public pins plus stimulus window/case markers. QS E3 consumption is not silicon internal acceptance. No native latency bound is asserted."
+      }
+    }
+  },
+  "steps": [
+    {
+      "name": "host0-extra0",
+      "log_sha256": "cefb1a4f370888f850acb16d00f6acb4d6d3778a644c3a2d8f2584aa0f2bb092",
+      "exit_code": 0,
+      "expected_rejection": false
+    },
+    {
+      "name": "host0-extra2",
+      "log_sha256": "623d611d1fe3c8fa560b10c0217ed879219cbf9f1f87dd8d571c2d7250d04171",
+      "exit_code": 0,
+      "expected_rejection": false
+    },
+    {
+      "name": "host1-extra0",
+      "log_sha256": "0b6aec32197ad94909f13b994c705baebc6810b440d29a6df44ad266cf4a6d31",
+      "exit_code": 0,
+      "expected_rejection": false
+    },
+    {
+      "name": "host1-extra2",
+      "log_sha256": "a3e0fbce4f62da6a0c2c16b1a1edde675b931a96ada9d6e6b9e2af8c249299d8",
+      "exit_code": 0,
+      "expected_rejection": false
+    },
+    {
+      "name": "baseline-missing-fetch-busy",
+      "log_sha256": "00eb785946751af5af121ec50cf30e9c33b763806f2c86df1aef436b2dacb339",
+      "exit_code": 1,
+      "expected_rejection": true
+    },
+    {
+      "name": "omit-operand-fetch-busy",
+      "log_sha256": "00eb785946751af5af121ec50cf30e9c33b763806f2c86df1aef436b2dacb339",
+      "exit_code": 1,
+      "expected_rejection": true
+    },
+    {
+      "name": "omit-status-busy",
+      "log_sha256": "00eb785946751af5af121ec50cf30e9c33b763806f2c86df1aef436b2dacb339",
+      "exit_code": 1,
+      "expected_rejection": true
+    },
+    {
+      "name": "WAIT-cancels-transfer",
+      "log_sha256": "becdc7f1a4bdd6b885ae63f626660dfb1015dde54ef5d7f589302bbd8f4094a4",
+      "exit_code": 1,
+      "expected_rejection": true
+    },
+    {
+      "name": "ignore-FNINIT-transport",
+      "log_sha256": "ba2c9c43ac68c3b778c306ba15e555e8b14939a7d1a2a7c096f3a6a8ee621f49",
+      "exit_code": 1,
+      "expected_rejection": true
+    },
+    {
+      "name": "reset-prefetch-on-FNINIT",
+      "log_sha256": "be1b55a7563b1f76bd9d5e8774867ac72c0bcde000663886515c49028fee897e",
+      "exit_code": 1,
+      "expected_rejection": true
+    },
+    {
+      "name": "withdraw-issued-request",
+      "log_sha256": "4e8e5e27f789a2d58ee375c96f333d56a64066b8c223e4870149794c57911528",
+      "exit_code": 1,
+      "expected_rejection": true
+    },
+    {
+      "name": "early-write-byte-ack",
+      "log_sha256": "adf88302af4f6273f55099ab5a0909c0759ea2ef51573775d366af4b0f00e4fe",
+      "exit_code": 1,
+      "expected_rejection": true
+    },
+    {
+      "name": "block-FNINIT-on-old-response",
+      "log_sha256": "30c4dc249bda4c772688d457030cd11ca1decf47f3209628293c2fe879ea0ecd",
+      "exit_code": 1,
+      "expected_rejection": true
+    },
+    {
+      "name": "WAIT-stalls-service",
+      "log_sha256": "84a4ceeb22ae21899c73557b7084905a2ad278b4aa1671d8495364ff848fbdb9",
+      "exit_code": 1,
+      "expected_rejection": true
+    },
+    {
+      "name": "revoke-forwarded-peer-on-cancel",
+      "log_sha256": "49bd73b8a7c85287e9491b891d93c11219b2b03066d0f6de60f50f3887c36b5e",
+      "exit_code": 1,
+      "expected_rejection": true
+    }
+  ],
+  "mutants_rejected": 10,
+  "baseline_regression": {
+    "commit": "1959b2c136b6e75c757d9f7c7a75034505008e68",
+    "frontend_git_sha256": "43db4f193c0cebee2283b7099b57471a5c2d320fb21f2cffee98a1471d0e4200",
+    "expected_failure_detected": true,
+    "log_sha256": "00eb785946751af5af121ec50cf30e9c33b763806f2c86df1aef436b2dacb339",
+    "qualification": "Pinned prior frontend with current unchanged remaining RTL and exact final bench; no native hardware executed."
+  },
+  "source_git_lf_sha256": {
+    "rtl/palim8087_arithmetic.sv": "6de6820a276125e241c25583a3f53d81b2904ee5d5a6803ef87d1a62a2c2f009",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_context_header_check.sv": "3614a28f067cfd6638cee1f2ac95812001bc49b09fac3f88c1d87182631005ed",
+    "rtl/palim8087_context_memory_transfer.sv": "996ff14695685411621b8a519ced469a317189c428e17f75d5c4075f7d106fbd",
+    "rtl/palim8087_context_slice.sv": "5c9b317cf0a36664c578ace5268610eaf3d45ccbd13374804626a831afbfaf32",
+    "rtl/palim8087_context_transfer.sv": "f623ebe16ac0eb917fe1890a731396f9849f364bd7d83aaba0fe2375de0f3d00",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_cpu_bus_capture.sv": "d55fa01d8684d2c9a559143e0e7c5a047e1c7b79bbb92e8d8cd87ec475375959",
+    "rtl/palim8087_cpu_first_word.sv": "9b95b73733dd0c0dff71797db4f404a69264c0d6c32189cbdb55cd3699ecbc4f",
+    "rtl/palim8087_cpu_pin_sampler.sv": "7c0540db4ccdedbfddc45c8dcd206e0ae33e64591e1a1fec88d24a6c21cc3aab",
+    "rtl/palim8087_cpu_tracker.sv": "4480aac2ccec4b68eb8fa104fe571a8942029bd454a69162ab49a6d16d5f4092",
+    "rtl/palim8087_cpu_tracking_slice.sv": "e0a98a30a95937e5bb16e19d720e1d5b52a476c92d9634b9686e309a27f687fc",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_grs_add.sv": "90aefa1e6056d9f89ae06dfc7622dd2c44bbdf319323555fdd97f4a599e3d2be",
+    "rtl/palim8087_grs_shift.sv": "8ea0a56c0587868a1603415cca7f0b030ceeab51dd16633df3fa8513878f695e",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_arbiter.sv": "9bfae3102081f35141372d11c73c4407758a4f9101beeeba381656b6e4d51b13",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_memory_word_port.sv": "65c07038e30dea3e1d8625b335f78155d12bde8e08618787d043f45107876f56",
+    "rtl/palim8087_numeric_context_memory_slice.sv": "160ccbc7c4bf652a4814394b7f81b278ec42d64361c968aa95d3e1b65068135c",
+    "rtl/palim8087_numeric_memory_slice.sv": "25df3743d3da977caf864a699e634f0bab1158b8e62394a850e053321277a890",
+    "rtl/palim8087_numeric_slice.sv": "b83a160441734816187191f7bf3f145ba158d66f2cec4565455605e22ff0a17b",
+    "rtl/palim8087_operand_memory_transfer.sv": "2dbf41673e1e6b2126393cf813068f12f8402e905c865bebe68fcf2d67d3e4fa",
+    "rtl/palim8087_pin_slice.sv": "e8d56ff1f1e33aa739e5fda232ac72288ebc4ece7e8f616bcddb12dcdb65a233",
+    "rtl/palim8087_pin_word_bridge.sv": "7d901ae0fecc5f63b4aef6cc5e4d6af4d3f31819cc5c50d13432d45519b7ab5c",
+    "rtl/palim8087_pin_word_master.sv": "e5e7a743a88b3c8399c3a6ad9e28a4b80e2b7ce3ba6889dd26a0d5eb8e4ecb3f",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "0a38325ff5a8649d627809605f1446d0a54076d367777057341315a93e14f050",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_round_integer.sv": "44f71d5106a5608e9de66544fda62d052e07c00e7a1f73f3e02d2ee973295176",
+    "rtl/palim8087_rqgt.sv": "d7ff0cee6a27e4e48396a37225b2cea2769347d82e4bfad50bee7c29e0659336",
+    "rtl/palim8087_scale.sv": "5bf7a5fcaecb4aed46ed5b8190ad88cf7c78e505a07e859d6384474e012e4fea",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "889a72667f69a0cace482823f2c11bd38caf76670577a991fa12fd1631ef8e78",
+    "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+    "rtl/palim8087_temporary64.sv": "3d3e2dd1fe1417bb86a2a56fb1656f83e702b2dea308e34d2e4d005a763d695b",
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "rtl/palim8087_transfer_decode.sv": "acd6313f47eb213f6ac025b26e6c9393abbeeadbf430e1757150151799c8deef",
+    "sim/pin_control_collision_tb.sv": "b453a012dc7fa7ae8722c71805ad54c213bcba2a4307e778ac635a6456433eea",
+    "tools/check_pin_control_collisions.py": "f3d8d2f33ae0f31dfd134121e2239f82a83a1c96b9e8a25dc78d7f4702643639",
+    "tools/check_fninit_edges.py": "dcec3cdfe7eef5114a528bb41aa77d05689dbed71040489396f6e74ced3813f4",
+    "tools/check_pin_cadence.py": "9569680188a1aad31908fa2235f27b9767e06b9fcc876e6595de1b5828993410"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "qualification": "Own synthetic public pin memory, CPU prefetch/QS and alternate master. WAIT/FNINIT decoded from queued bytes during transfers; no forced internal cancellation. Conservative completion of already announced cycles is project policy, not native FNINIT per-phase abort timing qualification. No real CPU/chip or analog timing."
+}

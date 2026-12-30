@@ -1,0 +1,179 @@
+{
+  "schema": "palim8087-context-instructions-validation-v1",
+  "sources_sha256": {
+    "rtl/palim8087_arithmetic.sv": "5ceb5f2a2758ac24a8683f494839f2ad202a80e611f5c16ab20738507d0fb0dd",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_context_slice.sv": "9f503ecbe4334a06930f68607462695c52c7c2fd39345ff58533d1cd6691b3d3",
+    "rtl/palim8087_context_transfer.sv": "a20d2026fcf63e06380944917014c949193c4912ce57eb5fe06b93dafca5efd6",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_numeric_slice.sv": "bd359ac9bfb6d8ff01e22baf7f3acaa95d199fc31708b245129dc4361f54c8e4",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "3040f5e10fe112a325257329b24cb053bb07d2d0539b573b5e78ce37163a8209",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_round_integer.sv": "b1b0c5834559f2141828b4f9e0085131d4c618e497e0dec2fac877daf6b5fc28",
+    "rtl/palim8087_scale.sv": "a004e01c633ae666f36d1f6d2231693442a9a0e62d7cc3c4490257f7fe9307fb",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "81862d0d105d6f33f07ee6d741293fcdf26b4c6c7cbc68e35cc67125e7660b52",
+    "rtl/palim8087_store_decode.sv": "b38f16ab532b4e2b2a8fbeb5bfdcd4d8d142c25ea54819d88714667b1bdc6852",
+    "rtl/palim8087_transfer_decode.sv": "8ceefe944587bfd2bb734d751a4af5a44df20cbd453ebaad63f2051b47f5d5f0",
+    "sim/pointer_state_tb.sv": "400238a4071bd23f770b12b2aa1c0efcccdaeec126d6cefa448e67d35c072560",
+    "sim/context_decode_tb.sv": "425ad9d15d72a16a444b65d88f9531743e44f035c37f741ec0294baff33b93ad",
+    "sim/context_instruction_tb.sv": "ee3cc6daebe73cc2f6f39bf2d243e81831c71b0b008eff983bfe091c869ee3e4",
+    "verification/context_reference.py": "98ee1784535289fb5585c021bfe615c76729604d993198a045c43f486ee6b8a2",
+    "verification/context-encodings.json": "705975291245d1b49d465e6cd2a9744a5c6c5a153587a0b643d184c8af1e586b",
+    "tools/check_context_instructions.py": "d729cd4e85b35393c03950599b38df29122ff15809a5d33aa9f5b5e36bb73728",
+    "docs/context-transfer.md": "440ea3c2b4378c57f1118b743c2a8eded2a37195a83561fe37db75094d26055d",
+    "docs/pointers-and-context-instructions.md": "95dc2ecbf857ce8889ea7f0d7a7b09a6303e7d667e3152a4ee7bbf0f94e4237c",
+    "docs/sources.json": "0965e7856bb95d780e475e8e54ae83980dffad980f04abb1510a597ec54e6339"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "vectors_sha256": {
+    "context.hex": "0e8a24d86a548742bcd277d39f35c673b9e2f7bb3296b8cebfffaca5916a18c0",
+    "physical.hex": "44dfc99887413bd4d9ac66177ff2ad1d8a52276ed2e4ddc3e55180467e299f77",
+    "decode.hex": "1466f4f7873559f564d79fd63864d314ededd46799f4c725f21e98040c473061"
+  },
+  "recognized_encodings": 96,
+  "context_cases": 256,
+  "original_8087_hardware_vectors": false,
+  "original_instruction_timing": false,
+  "board_tested": false,
+  "passed": true,
+  "steps": [
+    {
+      "name": "version",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-V"
+      ],
+      "exit_code": 0,
+      "log_sha256": "bf20b19345b419d2dcc3c25cbc90486443fc65bd78046ef96c95532d5d98e8a5"
+    },
+    {
+      "name": "pointer_state-compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "pointer_state_tb",
+        "-o",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\pointer_state.vvp",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_pointer_state.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\sim\\pointer_state_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "pointer_state-simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\pointer_state.vvp"
+      ],
+      "exit_code": 0,
+      "log_sha256": "5f6206348aa6368e05c1fe982dec0c14e69582e3c184940069f8e3a6d86c12ae",
+      "checks": 8194
+    },
+    {
+      "name": "context_decode-compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "context_decode_tb",
+        "-o",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\context_decode.vvp",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_context_decode.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\sim\\context_decode_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "context_decode-simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\context_decode.vvp",
+        "+decode=<repo>\\build\\range-special-final-20261029-context_instructions\\decode.hex"
+      ],
+      "exit_code": 0,
+      "log_sha256": "062ef39709cc06dd885663f7e93ac0b326ee61bdcad0b1746a3c4a03bf1106d5",
+      "checks": 65536
+    },
+    {
+      "name": "context_instruction-compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "context_instruction_tb",
+        "-o",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\context_instruction.vvp",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_arithmetic.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_arithmetic_decode.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_arithmetic_special.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_compare.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_compare_decode.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_context_decode.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_context_slice.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_context_transfer.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_control_decode.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_control_slice.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_control_state.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_environment_codec.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_extract.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_load_convert.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_load_decode.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_memory_decode.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_numeric_slice.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_pointer_state.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_register_file.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_remainder.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_round_integer.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_scale.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_serial_control_slice.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_serial_register_file.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_sqrt.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_store_convert.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_store_decode.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\rtl\\palim8087_transfer_decode.sv",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\source\\sim\\context_instruction_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "9ce34c166a9983dbcc36237368a0dace200863b9ae028d382217be957456935a"
+    },
+    {
+      "name": "context_instruction-simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\range-special-final-20261029-context_instructions\\context_instruction.vvp",
+        "+vectors=<repo>\\build\\range-special-final-20261029-context_instructions\\context.hex",
+        "+physical=<repo>\\build\\range-special-final-20261029-context_instructions\\physical.hex"
+      ],
+      "exit_code": 0,
+      "log_sha256": "7d0f7b4ec8b6f2861d1f53ca528cd71e6a4b7279ad75da11c7acd3dc5366057f",
+      "checks": 2230680
+    }
+  ],
+  "checks": 2304410
+}

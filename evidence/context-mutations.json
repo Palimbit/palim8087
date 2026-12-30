@@ -1,0 +1,73 @@
+{
+  "schema": "palim8087-context-mutation-check-v1",
+  "base_commit": "946261c",
+  "original_hardware": false,
+  "numerical_oracle": false,
+  "passed": true,
+  "mutations": [
+    {
+      "name": "ignore-save-top",
+      "replace": "assign register_slot=saved_top+logical_slot;",
+      "with_text": "assign register_slot=logical_slot;",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "c9685a6c647dd3090bc9d931de03f67f90069f1166b2c141b8e70d176beff705",
+      "log_sha256": "bf5e4b6ccd84225b4b85c5c393e28b3e8f85568ecb27912644154c6503f08c2d",
+      "failure": "FATAL: sim\\context_transfer_tb.sv:60: case 32: save byte layout and logical rotation"
+    },
+    {
+      "name": "ignore-incoming-top",
+      "replace": "saved_top<=memory_read_data[13:11];",
+      "with_text": "saved_top<=0;",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "fa5670189759bc50d214aa63fa956c9bf676cc8452fc45bde90b9a28f6ce569f",
+      "log_sha256": "0e168f5ae7b458bb7a1f7d5ddc449a5bf2c4004d17d1a8e13b4f1cf9938fbdb3",
+      "failure": "FATAL: sim\\context_transfer_tb.sv:60: case 32: physical payload exact, including empty tags"
+    },
+    {
+      "name": "early-save-effect",
+      "replace": "memory_write_ready && last_word;",
+      "with_text": "memory_write_ready && word_index==6'd5;",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "c23813c27de9da392041a75f2b3634dc0a1858707416f4aefbdc94f47b9210e6",
+      "log_sha256": "4166d1d8d60126cca5ccc873121e9605d3b2a234766915be129d65bec508d092",
+      "failure": "FATAL: sim\\context_transfer_tb.sv:60: case 0: save side effect only on accepted final word"
+    },
+    {
+      "name": "early-restore",
+      "replace": "payload_index==6'd39) state<=RESTORE;",
+      "with_text": "payload_index==6'd0) state<=RESTORE;",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "867d9faf3f69b6e767bc6ab2086a5daed46ee51e76322d8386e15b18f022be1d",
+      "log_sha256": "0111fa9502e0796f880d0b35fa33b005e597e27fa1c7b48ee9e577d3521ace58",
+      "failure": "FATAL: sim\\context_transfer_tb.sv:60: case 0: all full-state writes, no environment-only writes"
+    },
+    {
+      "name": "ignore-step-enable",
+      "replace": "wire enabled=step_enable && !initialize;",
+      "with_text": "wire enabled=!initialize;",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "826dbda72edba39356a1acbe0e2c86752006c178e5c143c4bebaf98b512d20ba",
+      "log_sha256": "4d092548c76a2eae4bedfa12d50a639e8ca745abeb24ea0cc1d706b9fff24286",
+      "failure": "FATAL: sim\\context_transfer_tb.sv:60: case x: paused idle cannot accept request"
+    }
+  ],
+  "sources_sha256": {
+    "rtl/palim8087_context_transfer.sv": "59328c0e6f1faf3a1dd47e87e368dcdee3d3bb1f856dcaab30ba36711ead673e",
+    "rtl/palim8087_serial_register_file.sv": "6f3971de10947e33b883409c5330cad2405fd0e9e280fefeb006d9bac849863e",
+    "sim/context_transfer_tb.sv": "5f0d13fd40dddf9e1a9c2ea558813cf94abe7615c0e3ded1dea6c00a3b755289"
+  },
+  "vectors_sha256": {
+    "context.hex": "cf8c71096421aeff278d71dcf3f3e76f84953dee7487f2cc896b1c6d2edebe0c",
+    "physical.hex": "5c150e382b106a04681b87fd5a082b1b8ea96b8bf9380cac8ec501a5dde875b1",
+    "codec.hex": "8cb33a4075629a1b127a82019f7a4497b5e14b21192bc2c6e117a96568eac2c7"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  }
+}

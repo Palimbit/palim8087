@@ -1,0 +1,792 @@
+{
+  "schema": "palim8087-grs-rotation-v1",
+  "passed": true,
+  "counts": {
+    "add": 9938,
+    "rotate": 8031,
+    "inverse": 3164
+  },
+  "sources_sha256": {
+    "rtl/palim8087_grs_add.sv": "90aefa1e6056d9f89ae06dfc7622dd2c44bbdf319323555fdd97f4a599e3d2be",
+    "rtl/palim8087_grs_shift.sv": "8ea0a56c0587868a1603415cca7f0b030ceeab51dd16633df3fa8513878f695e",
+    "rtl/experimental/palim8087_cordic_rotate_step.sv": "71ae3bc964f024a0f15b0df0d4b65f6e389c0e56f32ef670ffe8fc1df206c5c8",
+    "rtl/experimental/palim8087_cordic_inverse_grs.sv": "100c440b36dc16c2579a1de42a01ecf3bf7c6573e0cc13df5c514531150b228c",
+    "sim/cordic_inverse_grs_tb.sv": "4da8a0c5e37a3620c3984a8f16fe82a3ae7da9ef9e5f3cae76e44aa00b7c0f02",
+    "verification/cordic_inverse_grs_reference.py": "44933760e883e8ebd32a35c8502ef02c06c50c838607089b6772ea164b04b627",
+    "sim/grs_add_tb.sv": "ad2ba452abd5a1c52746cb6ffbdb6ff90534308db3973630302cf94bad1ce1a2",
+    "sim/cordic_rotate_step_tb.sv": "2a0290af5794172438173d918ebb8522e2d70ac7138f355d9922cea724604869",
+    "verification/grs_add_reference.py": "b8fce81c8a8ad4afe2551c5edd032a97106e37bca7e9bbeda950ba5ba9b578d0",
+    "verification/cordic_rotate_step_reference.py": "e01ca3fcf8e9dd92aacdada59a8b1c8205c32f5328f40a71e5b150870a30e43d",
+    "verification/grs_shift_reference.py": "d35121781d6209754a8e18570590e1a3274a0e2dcf9cff214a16c112918b1844",
+    "verification/tangent_frontend_reference.py": "7176b408a0f56986b66a76730434335290a43688bfc67e8683f54bb5a01d6bd9",
+    "verification/cordic_reduce_reference.py": "dfbff03db525b21aa4ff0155d2ea658434acfb8c4df2e56c5065da153f5c03fd",
+    "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd",
+    "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+    "verification/constant_reference.py": "a9f62e6c16361c2295528b0c760b0e6bd14ce1ed281c2930fd992377f259f1e1",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "tools/check_grs_rotation.py": "5f3100a322aa7efe6e220f7dcdeb22c4b1b76aa328aa39c23ee42003d1112c97"
+  },
+  "source_git_lf_sha256": {
+    "rtl/palim8087_grs_add.sv": "90aefa1e6056d9f89ae06dfc7622dd2c44bbdf319323555fdd97f4a599e3d2be",
+    "rtl/palim8087_grs_shift.sv": "8ea0a56c0587868a1603415cca7f0b030ceeab51dd16633df3fa8513878f695e",
+    "rtl/experimental/palim8087_cordic_rotate_step.sv": "71ae3bc964f024a0f15b0df0d4b65f6e389c0e56f32ef670ffe8fc1df206c5c8",
+    "rtl/experimental/palim8087_cordic_inverse_grs.sv": "100c440b36dc16c2579a1de42a01ecf3bf7c6573e0cc13df5c514531150b228c",
+    "sim/cordic_inverse_grs_tb.sv": "4da8a0c5e37a3620c3984a8f16fe82a3ae7da9ef9e5f3cae76e44aa00b7c0f02",
+    "verification/cordic_inverse_grs_reference.py": "44933760e883e8ebd32a35c8502ef02c06c50c838607089b6772ea164b04b627",
+    "sim/grs_add_tb.sv": "ad2ba452abd5a1c52746cb6ffbdb6ff90534308db3973630302cf94bad1ce1a2",
+    "sim/cordic_rotate_step_tb.sv": "2a0290af5794172438173d918ebb8522e2d70ac7138f355d9922cea724604869",
+    "verification/grs_add_reference.py": "b8fce81c8a8ad4afe2551c5edd032a97106e37bca7e9bbeda950ba5ba9b578d0",
+    "verification/cordic_rotate_step_reference.py": "e01ca3fcf8e9dd92aacdada59a8b1c8205c32f5328f40a71e5b150870a30e43d",
+    "verification/grs_shift_reference.py": "d35121781d6209754a8e18570590e1a3274a0e2dcf9cff214a16c112918b1844",
+    "verification/tangent_frontend_reference.py": "7176b408a0f56986b66a76730434335290a43688bfc67e8683f54bb5a01d6bd9",
+    "verification/cordic_reduce_reference.py": "dfbff03db525b21aa4ff0155d2ea658434acfb8c4df2e56c5065da153f5c03fd",
+    "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd",
+    "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+    "verification/constant_reference.py": "e79aa645f36699096fa103bdae8148265c51cdf89614860dcc7568072c7ea510",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "tools/check_grs_rotation.py": "5f3100a322aa7efe6e220f7dcdeb22c4b1b76aa328aa39c23ee42003d1112c97"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "vector_sha256": {
+    "add": "609a6bc24d30dfe503b1f3af477742212a980b2a00d2feca7499de40b29e1e0a",
+    "rotate": "5174d9f14081ef39682047d7ad023b84c3a8bf649066df3d01ec8babac37f82d",
+    "inverse": "85b8b070ea8d474a8ca114402d86c212990523e4a931c2b1a0a3a78c4089673d"
+  },
+  "certificate_sha256": "4f8f30a12bef174f0f3766d16e94265eadcb554e16f503531e58adb3bf76373d",
+  "inverse_certificate_sha256": "e9d5cf7a39b66bb60ff634c92456f79e9f85fa262b5885cf91eb0a182282b9a2",
+  "original_chip_profile": false,
+  "architectural_FPTAN": false,
+  "original_instruction_timing": false,
+  "board_tested": false,
+  "steps": [
+    {
+      "name": "baseline-add",
+      "kind": "add",
+      "exit_code": 0,
+      "passed": true,
+      "checks": 119642,
+      "log_sha256": "1125ed8da4751bbb79da41831d0812f9d0ed8d3b520ac166a7252fb75bee04b0",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\baseline-add.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\add.hex",
+        "+count=9938"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_add_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\baseline-add.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_rotate_step.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\grs_add_tb.sv"
+      ]
+    },
+    {
+      "name": "baseline-rotate",
+      "kind": "rotate",
+      "exit_code": 0,
+      "passed": true,
+      "checks": 1071858,
+      "log_sha256": "37ebcc22ebf403c98d7f1736c0bed697f8fe51943a0251a905ca2f32531e808a",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\baseline-rotate.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\rotate.hex",
+        "+count=8031"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "cordic_rotate_step_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\baseline-rotate.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_rotate_step.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\cordic_rotate_step_tb.sv"
+      ]
+    },
+    {
+      "name": "baseline-inverse",
+      "kind": "inverse",
+      "exit_code": 0,
+      "passed": true,
+      "checks": 681004,
+      "log_sha256": "77d0bebb58ff9fc21c569703730d83c73519b2484c8fc4ac164bc177a5504d10",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\baseline-inverse.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\inverse.hex",
+        "+count=3164"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "cordic_inverse_grs_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\baseline-inverse.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_rotate_step.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\cordic_inverse_grs_tb.sv"
+      ]
+    },
+    {
+      "name": "both_tails_admitted",
+      "kind": "add",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "cc78dd81b23007b2b40a3cd78a16d947e1cf4b28bfe168b103426691a91efc1a",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\both_tails_admitted.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\add.hex",
+        "+count=9938"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_add_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\both_tails_admitted.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\both_tails_admitted.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_rotate_step.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\grs_add_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "zero_prefix_sign",
+      "kind": "add",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "17992f48e7b9d12d0ec853eb7214c36d06e06fcc03bb9e42962250dc4032e85f",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\zero_prefix_sign.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\add.hex",
+        "+count=9938"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_add_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\zero_prefix_sign.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\zero_prefix_sign.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_rotate_step.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\grs_add_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "tail_borrow_ignored",
+      "kind": "add",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "868685bc5cc00bc0f434ffcf08f2f37d3e4cdda29f22c799d38e101b0fe837ab",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\tail_borrow_ignored.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\add.hex",
+        "+count=9938"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_add_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\tail_borrow_ignored.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\tail_borrow_ignored.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_rotate_step.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\grs_add_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "absolute_ignored",
+      "kind": "add",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "814566f06286f027a001619021c0f7f1879255839bb258404f8489b5f993c81f",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\absolute_ignored.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\add.hex",
+        "+count=9938"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_add_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\absolute_ignored.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\absolute_ignored.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_rotate_step.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\grs_add_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "overflow_ignored",
+      "kind": "add",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "01c962c9b526c49556d3d3e2ab2f05460d923f616f95abf8b4cb805db2188f01",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\overflow_ignored.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\add.hex",
+        "+count=9938"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_add_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\overflow_ignored.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\overflow_ignored.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_rotate_step.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\grs_add_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "live_subtract",
+      "kind": "add",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "28c9d3e2338b93591a071a99cbffc085e42d5f9d1c2df085d9a55b96dc51954f",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\live_subtract.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\add.hex",
+        "+count=9938"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_add_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\live_subtract.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\live_subtract.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_rotate_step.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\grs_add_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "arithmetic_while_paused",
+      "kind": "add",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "c9d91d2879b2f0b439fd399706348a8a3046aaf02d9294a184a4102c37c44de0",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\arithmetic_while_paused.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\add.hex",
+        "+count=9938"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_add_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\arithmetic_while_paused.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\arithmetic_while_paused.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_rotate_step.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\grs_add_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "new_x_used_for_y",
+      "kind": "rotate",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "b3673eff8755c8610c037e0f0caa9c2d33c7d9b795ff5865f7831ee991ad2772",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\new_x_used_for_y.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\rotate.hex",
+        "+count=8031"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "cordic_rotate_step_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\new_x_used_for_y.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\new_x_used_for_y.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\cordic_rotate_step_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "wrong_operation",
+      "kind": "rotate",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "9ba7021e4e7c5d22ebf765ab9de8a133dc10891c0d3dbf63b1861359cceb6f8a",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\wrong_operation.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\rotate.hex",
+        "+count=8031"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "cordic_rotate_step_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\wrong_operation.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\wrong_operation.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\cordic_rotate_step_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "missing_rotation_distance",
+      "kind": "rotate",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "be915e0ed97760fbe1d4c7b0ef55d182d564c5e575d98e038b3692b4874ddcda",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\missing_rotation_distance.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\rotate.hex",
+        "+count=8031"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "cordic_rotate_step_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\missing_rotation_distance.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\missing_rotation_distance.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\cordic_rotate_step_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "distance_wrap",
+      "kind": "rotate",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "a7b63f0b69fefbaecad1b3ce7838c7a01480d68e0b57c7bd02875725845de513",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\distance_wrap.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\rotate.hex",
+        "+count=8031"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "cordic_rotate_step_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\distance_wrap.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\distance_wrap.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\cordic_rotate_step_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "wrong_x_anchor",
+      "kind": "rotate",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "128d5ed4b5315630ac9676140555580eb778e101c3d5ee0a2164c20659e7c89e",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\wrong_x_anchor.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\rotate.hex",
+        "+count=8031"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "cordic_rotate_step_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\wrong_x_anchor.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\wrong_x_anchor.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\cordic_rotate_step_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "drain_shift_while_paused",
+      "kind": "rotate",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "ba521911f223ed45b7b121303265b8df37037a738e8af4c5f86f549063a07147",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\drain_shift_while_paused.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\rotate.hex",
+        "+count=8031"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "cordic_rotate_step_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\drain_shift_while_paused.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\drain_shift_while_paused.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\cordic_rotate_step_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "drain_add_while_paused",
+      "kind": "rotate",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "7a17bdee486e2e0dae2595edfb1c914f36e915c5111dbf7811c7161886a10c03",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\drain_add_while_paused.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\rotate.hex",
+        "+count=8031"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "cordic_rotate_step_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\drain_add_while_paused.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\drain_add_while_paused.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\cordic_rotate_step_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "lose_child_reset",
+      "kind": "rotate",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "5b5b3b39b6b3a54a6cc2e6800ef2c6ed95c0c5428d119fe0a370da04827465dc",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\lose_child_reset.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\rotate.hex",
+        "+count=8031"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "cordic_rotate_step_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\lose_child_reset.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\lose_child_reset.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\cordic_rotate_step_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "controller_while_paused",
+      "kind": "rotate",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "4bd42ee78e3df452ad0b5204cd4de6fcc165ea31732405fcb592d525355c9c6e",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\controller_while_paused.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\rotate.hex",
+        "+count=8031"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "cordic_rotate_step_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\controller_while_paused.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\controller_while_paused.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_inverse_grs.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\cordic_rotate_step_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "inverse_decision_order",
+      "kind": "inverse",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "9489cd94ec983c0cbb0de2fc4ea7c8e3956e1a261a802cc7fd6dbb97e734aa24",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\inverse_decision_order.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\inverse.hex",
+        "+count=3164"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "cordic_inverse_grs_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\inverse_decision_order.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_rotate_step.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\inverse_decision_order.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\cordic_inverse_grs_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "inverse_live_input",
+      "kind": "inverse",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "9489cd94ec983c0cbb0de2fc4ea7c8e3956e1a261a802cc7fd6dbb97e734aa24",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\inverse_live_input.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\inverse.hex",
+        "+count=3164"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "cordic_inverse_grs_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\inverse_live_input.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_rotate_step.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\inverse_live_input.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\cordic_inverse_grs_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "inverse_negative_admitted",
+      "kind": "inverse",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "64516b4b190b3813d1dadbcd80d17b3e8b8101fdba0ddf299abeb868a2aef40e",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\inverse_negative_admitted.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\inverse.hex",
+        "+count=3164"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "cordic_inverse_grs_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\inverse_negative_admitted.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_rotate_step.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\inverse_negative_admitted.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\cordic_inverse_grs_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "inverse_paused_drain",
+      "kind": "inverse",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "4ea0ab8c7e4d0886b0e67ab023b1b657ebcfd1c159a300c80ce8b8f6a034039e",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\inverse_paused_drain.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\inverse.hex",
+        "+count=3164"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "cordic_inverse_grs_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\inverse_paused_drain.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_rotate_step.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\inverse_paused_drain.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\cordic_inverse_grs_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "inverse_loses_reset",
+      "kind": "inverse",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "1965504acedef3c392df664e52351ec68a3df87aaabdb2861e46524032363186",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\inverse_loses_reset.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\inverse.hex",
+        "+count=3164"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "cordic_inverse_grs_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\inverse_loses_reset.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_rotate_step.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\inverse_loses_reset.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\cordic_inverse_grs_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "inverse_while_paused",
+      "kind": "inverse",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "9c7f7e860c274b6596f3feb0a82e09b963b1517eb69e7271cff4e0013dbc077a",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\inverse_while_paused.vvp",
+        "+vectors=<repo>\\build\\grs-inverse-qualified-20261030\\inverse.hex",
+        "+count=3164"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "cordic_inverse_grs_tb",
+        "-o",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\inverse_while_paused.vvp",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_add.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\rtl\\experimental\\palim8087_cordic_rotate_step.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\inverse_while_paused.sv",
+        "<repo>\\build\\grs-inverse-qualified-20261030\\source\\sim\\cordic_inverse_grs_tb.sv"
+      ],
+      "killed": true
+    }
+  ],
+  "checks": 1872504,
+  "mutants_killed": 22
+}

@@ -1,0 +1,118 @@
+{
+  "kind": "isolated-synthesis-only",
+  "top": "palim8087_numeric_slice",
+  "sources_sha256": {
+    "rtl/palim8087_numeric_slice.sv": "f885c2e14eeea6362bce4865f9ff1b895a001b640363ae4cb0fea6fc704142c0",
+    "rtl/palim8087_arithmetic.sv": "6de6820a276125e241c25583a3f53d81b2904ee5d5a6803ef87d1a62a2c2f009",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_context_slice.sv": "9f503ecbe4334a06930f68607462695c52c7c2fd39345ff58533d1cd6691b3d3",
+    "rtl/palim8087_context_transfer.sv": "a20d2026fcf63e06380944917014c949193c4912ce57eb5fe06b93dafca5efd6",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "7d1a3e72ffcea8d291333829b5deeaeaa3ea11a9737e3e92285c0196c98bc390",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_round_integer.sv": "44f71d5106a5608e9de66544fda62d052e07c00e7a1f73f3e02d2ee973295176",
+    "rtl/palim8087_scale.sv": "a9e28e84e99d1759d170a7a626760775c342bd67582c5c3a75ab274cfd75ce56",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "889a72667f69a0cace482823f2c11bd38caf76670577a991fa12fd1631ef8e78",
+    "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_transfer_decode.sv": "8ceefe944587bfd2bb734d751a4af5a44df20cbd453ebaad63f2051b47f5d5f0"
+  },
+  "runner_sha256": "644b5babcc93a95178503ff9bf79e4de4097169f47a3ca06f97d46ac3da0f135",
+  "tool_sha256": "c675f7d5c08c16c55daafd9dc468316ae0d14710a78acbe2c6c92d60743cafa8",
+  "tool_version": "Quartus Prime Analysis & Synthesis\r\nVersion 21.1.0 Build 842 10/21/2021 SJ Lite Edition\r\nCopyright (C) 2021  Intel Corporation. All rights reserved.",
+  "constraint_service_mhz": 48,
+  "cases": [
+    {
+      "device": "EP4CE22F17C8",
+      "exit_code": 0,
+      "metrics": {
+        "Total logic elements": 16430,
+        "Total combinational functions": 16184,
+        "Total registers": 3192,
+        "Total memory bits": 1664,
+        "Embedded Multiplier 9-bit elements": 0,
+        "Inferred M9K instances": 1
+      },
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": 10036,
+          "message": "Verilog HDL or VHDL warning at palim8087_remainder.sv(72): object \"unused_modulus_sign\" assigned a value but never read File: <repo>/build/compact-qualified-map-20261029/EP4CE22F17C8/palim8087_remainder.sv Line: 72"
+        },
+        {
+          "severity": "Warning",
+          "code": 10036,
+          "message": "Verilog HDL or VHDL warning at palim8087_remainder.sv(73): object \"unused_condition_fields\" assigned a value but never read File: <repo>/build/compact-qualified-map-20261029/EP4CE22F17C8/palim8087_remainder.sv Line: 73"
+        },
+        {
+          "severity": "Warning",
+          "code": 10764,
+          "message": "Verilog HDL warning at palim8087_remainder.sv(53): converting signed shift amount to unsigned File: <repo>/build/compact-qualified-map-20261029/EP4CE22F17C8/palim8087_remainder.sv Line: 53"
+        },
+        {
+          "severity": "Warning",
+          "code": 10764,
+          "message": "Verilog HDL warning at palim8087_remainder.sv(74): converting signed shift amount to unsigned File: <repo>/build/compact-qualified-map-20261029/EP4CE22F17C8/palim8087_remainder.sv Line: 74"
+        },
+        {
+          "severity": "Warning",
+          "code": 10027,
+          "message": "Verilog HDL or VHDL warning at the palim8087_round.sv(29): index expression is not wide enough to address all of the elements in the array File: <repo>/build/compact-qualified-map-20261029/EP4CE22F17C8/palim8087_round.sv Line: 29"
+        },
+        {
+          "severity": "Warning",
+          "code": 10036,
+          "message": "Verilog HDL or VHDL warning at palim8087_control_state.sv(42): object \"unused_restore_top\" assigned a value but never read File: <repo>/build/compact-qualified-map-20261029/EP4CE22F17C8/palim8087_control_state.sv Line: 42"
+        },
+        {
+          "severity": "Warning",
+          "code": 276027,
+          "message": "Inferred dual-clock RAM node \"palim8087_context_slice:control|palim8087_serial_control_slice:banks|palim8087_serial_register_file:stack_bank|payload_rtl_0\" from synchronous design logic.  The read-during-write behavior of a dual-clock RAM is undefined and may not match the behavior of the original design."
+        },
+        {
+          "severity": "Warning",
+          "code": 276020,
+          "message": "Inferred RAM node \"palim8087_context_slice:control|palim8087_context_transfer:transfer|staged_payload_rtl_0\" from synchronous design logic.  Pass-through logic has been added to match the read-during-write behavior of the original design."
+        },
+        {
+          "severity": "Warning",
+          "code": 13024,
+          "message": "Output pins are stuck at VCC or GND"
+        }
+      ],
+      "synthesis_log_sha256": "0aecbe40ed0af40a8b9e9f1d318480c04b76d9d7795be79cfd9341b10a5b389f",
+      "report_sha256": "7a68cd49fbc101dc0d6d198882912a10623b4baaa91d804394c639315408044a",
+      "qsf_sha256": "3c3703a46d7d2bad418489a39d318999d532ba2188eebf710c91e120fc3d8f0b",
+      "qsf_input_file": "probe-input.qsf",
+      "sdc_sha256": "483ebd2e8a916ffa42fdf6a5787e69e1991b66dc92bc2742b003c38c58b86409",
+      "qsf_final_sha256": "3c3703a46d7d2bad418489a39d318999d532ba2188eebf710c91e120fc3d8f0b"
+    }
+  ],
+  "passed": true,
+  "fitter": false,
+  "timing_qualified": false,
+  "board_tested": false,
+  "includes_arithmetic": true,
+  "includes_machine_core": false,
+  "includes_load_conversion": true,
+  "includes_load_sequencer": true,
+  "includes_experimental_tangent": false,
+  "numeric_FPTAN": false,
+  "note": "Virtual data ports; E55 is a resource comparison, not a supported board."
+}

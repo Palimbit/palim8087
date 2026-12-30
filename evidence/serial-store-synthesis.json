@@ -1,0 +1,65 @@
+{
+  "kind": "isolated-synthesis-only",
+  "top": "palim8087_serial_register_file",
+  "sources_sha256": {
+    "rtl/palim8087_serial_register_file.sv": "6f3971de10947e33b883409c5330cad2405fd0e9e280fefeb006d9bac849863e"
+  },
+  "runner_sha256": "52a04aeaca967a6ce3efe96c4bdd810ed052a6f52493c2bcf6a982d336766d15",
+  "tool_sha256": "c675f7d5c08c16c55daafd9dc468316ae0d14710a78acbe2c6c92d60743cafa8",
+  "tool_version": "Quartus Prime Analysis & Synthesis\r\nVersion 21.1.0 Build 842 10/21/2021 SJ Lite Edition\r\nCopyright (C) 2021  Intel Corporation. All rights reserved.",
+  "constraint_service_mhz": 48,
+  "cases": [
+    {
+      "device": "EP4CE22F17C8",
+      "exit_code": 0,
+      "metrics": {
+        "Total logic elements": 84,
+        "Total combinational functions": 56,
+        "Total registers": 38,
+        "Total memory bits": 1024,
+        "Inferred M9K instances": 1
+      },
+      "warnings": [
+        {
+          "code": 276027,
+          "message": "Inferred dual-clock RAM node \"payload_rtl_0\" from synchronous design logic.  The read-during-write behavior of a dual-clock RAM is undefined and may not match the behavior of the original design."
+        }
+      ],
+      "synthesis_log_sha256": "9c8f92bcc0b01654308eebca0c44c5638301b0c394e58c64344613efc06ec25e",
+      "report_sha256": "4ea6dccb23530ec562b82514a26fcb47937f3a31a8380fa45a5f2f713f0b9dd4",
+      "qsf_sha256": "653b22d3c65b4bd857a6874c0c90cfb8c3b06f047e7fa6e55b2301f2c12c60b7",
+      "sdc_sha256": "483ebd2e8a916ffa42fdf6a5787e69e1991b66dc92bc2742b003c38c58b86409"
+    },
+    {
+      "device": "EP4CE55F23C8",
+      "exit_code": 0,
+      "metrics": {
+        "Total logic elements": 84,
+        "Total combinational functions": 56,
+        "Total registers": 38,
+        "Total memory bits": 1024,
+        "Inferred M9K instances": 1
+      },
+      "warnings": [
+        {
+          "code": 276027,
+          "message": "Inferred dual-clock RAM node \"payload_rtl_0\" from synchronous design logic.  The read-during-write behavior of a dual-clock RAM is undefined and may not match the behavior of the original design."
+        }
+      ],
+      "synthesis_log_sha256": "a807b9a99e6a9d3f78270fb174f62359fb02d5ba085cf105b0c41da10adf589d",
+      "report_sha256": "f4176fe098849ed48a832cdb40312c169ef7156d122180cc989bc4ac959aab4c",
+      "qsf_sha256": "cc282d437a0ee0a9b900cb618b34d387abac9dc76ddf0d203235fa5cf3f7c8ea",
+      "sdc_sha256": "483ebd2e8a916ffa42fdf6a5787e69e1991b66dc92bc2742b003c38c58b86409"
+    }
+  ],
+  "passed": true,
+  "fitter": false,
+  "timing_qualified": false,
+  "board_tested": false,
+  "includes_arithmetic": false,
+  "includes_machine_core": false,
+  "note": "Virtual data ports; E55 is a resource comparison, not a supported board.",
+  "date": "2026-10-27",
+  "schema": "palim8087-validation-v1",
+  "local_run": "serial-area-r3"
+}

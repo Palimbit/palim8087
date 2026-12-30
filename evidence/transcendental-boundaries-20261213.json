@@ -1,0 +1,223 @@
+{
+  "schema": "palim8087-transcendental-boundaries-evidence-v1",
+  "date": "2026-12-13",
+  "passed": true,
+  "base": "bfee55f2ddd040b232e947bca02bdf895d47c721",
+  "branch": "research/fpatan-pc64-general-20261206",
+  "log": {
+    "documented_normal_domain": "covered under experimental profiles",
+    "sources": [
+      "intel-iapx-users-manual-1981-transcription",
+      "intel-numerics-supplement-1980-visual"
+    ],
+    "diagnostic_observations": 696,
+    "native_special_results_qualified": false
+  },
+  "fptan": {
+    "reference": "Intel E8087 1.3",
+    "observations": 1698,
+    "angles": 600,
+    "new_angles": 281,
+    "new_angle_control_pairs": 1668,
+    "handler_events": 183,
+    "families": {
+      "scale": 711,
+      "rotation": 945,
+      "upper": 42
+    },
+    "archive_matches_rtl_replay_capture": true,
+    "producer_checks": 1054294,
+    "producer_faults": 12,
+    "sequencer_vectors": 19728,
+    "sequencer_checks": 4580682,
+    "sequencer_faults": 7,
+    "lint_profiles": 74,
+    "pin_profiles": 8,
+    "pin_scenarios": 2464,
+    "pin_checks": 11353734,
+    "pin_cycles": 171248,
+    "rqgt_return_external_clocks_after_t4": 1,
+    "unstalled_interval_clocks": 4,
+    "external_mhz": [
+      8,
+      10
+    ],
+    "service_mhz": [
+      48,
+      50
+    ]
+  },
+  "physical_plan": {
+    "path": "evidence/transcendental-boundaries-physical-plan-20261213.json",
+    "sha256": "74b138aab7f585c2636770acf0f4094782eb2c2cb28b318f11549add76fb4323",
+    "new_cases": 485,
+    "already_packaged": 58,
+    "pending_consolidation": 4857
+  },
+  "original_chip_tested": false,
+  "new_board_tested": false,
+  "new_refit": false,
+  "rtl_changed": false,
+  "evidence": {
+    "fptan_capture": {
+      "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-source-final\\result.json",
+      "sha256": "e9a3aa17077f04f9ef8ef908560bc9bd8829349eaa3a9fe4b725b518a9f0aa39",
+      "size": 278398
+    },
+    "fptan_rtl_replay_capture": {
+      "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-final-observations\\result.json",
+      "sha256": "23ff3ae127c17876d62287a075e63f267ad76bc20a7f386f5cc0b559690f61a4",
+      "size": 278398
+    },
+    "fptan_pin_replay_capture": {
+      "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-archived-observations\\result.json",
+      "sha256": "39ad13d9d2fd3bd3f38c4d35db4ab33fb8750d434496f0dd280bbdfd65363057",
+      "size": 278398
+    },
+    "fptan_capture_plan": {
+      "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-source-final\\plan.json",
+      "sha256": "8ac839fd613e558ef779ca4fed94a8f2e85378682e31ad724ada5b5e787891a1",
+      "size": 108112
+    },
+    "producer": {
+      "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-producer\\result.json",
+      "sha256": "dcd30b078d7926ba8b211706c091e196ce1e83e28aca1e708912ee1fd7054a4c",
+      "size": 12279
+    },
+    "sequencer": {
+      "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-sequencer-retry\\result.json",
+      "sha256": "4530d951c2e42a71317e26de2f65cb2d24a6ecf903dedb89ee863d80a09da3d8",
+      "size": 47561
+    },
+    "pins": {
+      "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-pins\\result.json",
+      "sha256": "f226eac989e03cf6ffa2821e328b4db4a9a16cb2e53710959e94d9fa4d77ebde",
+      "size": 19933
+    },
+    "lint": {
+      "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\lint\\result.json",
+      "sha256": "1a669377727dd7972a50b3e1433c6cf6eeee08a3c608b10ad0a2150de1d41c20",
+      "size": 87923
+    },
+    "log_scout": {
+      "path": "<builds>\\palim8087-log-overflow-20261213\\build\\special-scout\\result.json",
+      "sha256": "485af79bf5638e5bd5656c484dacb45d14698d3be2c879d315f0db88e753da5d",
+      "size": 203291
+    }
+  },
+  "pin_evidence": [
+    {
+      "name": "48-8-mode0",
+      "waves": {
+        "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-pins\\48-8-mode0\\waves.vcd.gz",
+        "sha256": "e896bc661b850dcc8b4e073bfdf624feb6886128b1741243a85a502d6d347f07",
+        "size": 3185748
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-pins\\48-8-mode0\\decoded.json",
+        "sha256": "80882a7da92cc3d89658857243bd02fafc3cca1f95af9055c373dec9859cff8d",
+        "size": 4804531
+      }
+    },
+    {
+      "name": "48-8-mode1",
+      "waves": {
+        "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-pins\\48-8-mode1\\waves.vcd.gz",
+        "sha256": "cd0780f2f8b86ec800d3552eaa383e5843108408bbee0be4f2b589da490f7fd1",
+        "size": 5344012
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-pins\\48-8-mode1\\decoded.json",
+        "sha256": "ddd5190db0c5057a1fca6a2cb707e03188bd812c77da8b53f805161cb5b528b8",
+        "size": 9447328
+      }
+    },
+    {
+      "name": "48-10-mode0",
+      "waves": {
+        "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-pins\\48-10-mode0\\waves.vcd.gz",
+        "sha256": "8be558830ab27712a7d42318c61e4ff49dcf05e9c4187eb3372526f269f5596e",
+        "size": 2663091
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-pins\\48-10-mode0\\decoded.json",
+        "sha256": "4096958d05bf5a9dcc4d2d7b917b8d16773f7c3d819ba2ce54833ff307968dce",
+        "size": 4804827
+      }
+    },
+    {
+      "name": "48-10-mode1",
+      "waves": {
+        "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-pins\\48-10-mode1\\waves.vcd.gz",
+        "sha256": "40af9887439dd4fa68c817d8cd9151cb0bb962fb3793fbba99267d72909b677f",
+        "size": 4403644
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-pins\\48-10-mode1\\decoded.json",
+        "sha256": "2fbb3359f9cbafea5c5ed27ee9df867b21e81d06eda75ac94dbc55a97e9810bd",
+        "size": 9448749
+      }
+    },
+    {
+      "name": "50-8-mode0",
+      "waves": {
+        "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-pins\\50-8-mode0\\waves.vcd.gz",
+        "sha256": "ee989988c8d7599ecfe8a87cc7c3a8e573a1bd61f265234de5073b0ba3d1e82e",
+        "size": 3200890
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-pins\\50-8-mode0\\decoded.json",
+        "sha256": "37cda599837a98d8e599eb75f100bb1de1549090b37a2d2416bf4638fd7f3c82",
+        "size": 4804458
+      }
+    },
+    {
+      "name": "50-8-mode1",
+      "waves": {
+        "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-pins\\50-8-mode1\\waves.vcd.gz",
+        "sha256": "8b09ac7e970ac50f92c1215129ec59762ebf990282b7b049e97e3b4e0d2dfa93",
+        "size": 5385654
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-pins\\50-8-mode1\\decoded.json",
+        "sha256": "5afb337c127820fd4d7fe3d0c49ea488bf2746ae077ade14b14a0c07430f4eab",
+        "size": 9447064
+      }
+    },
+    {
+      "name": "50-10-mode0",
+      "waves": {
+        "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-pins\\50-10-mode0\\waves.vcd.gz",
+        "sha256": "430630a535709b1b33e648ec4b23a4d5c694442c3b9941a2621cf15d6363e374",
+        "size": 2635011
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-pins\\50-10-mode0\\decoded.json",
+        "sha256": "3544bb35f729dec54081dbdbd6ee655a0ba49c093313435409af86007feeb3a7",
+        "size": 4804749
+      }
+    },
+    {
+      "name": "50-10-mode1",
+      "waves": {
+        "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-pins\\50-10-mode1\\waves.vcd.gz",
+        "sha256": "bcfbbedac4e3c231e3e19592cc37e4fe23c18e481df4b1aa8f61e6e641afee84",
+        "size": 4360695
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-trans-boundaries-20261213\\build\\fptan-pins\\50-10-mode1\\decoded.json",
+        "sha256": "ee50dd23418f606f30fe2caa3fd82336d68bafe16e7988da46794c550c36d02b",
+        "size": 9448359
+      }
+    }
+  ],
+  "sources_lf_sha256": {
+    "sim/fptan_numeric_slice_tb.sv": "7d405c7c367b1307ccf414defce286e30a1a8a1f7b975632924040d38b6ed723",
+    "tools/check_fptan_numeric_slice.py": "1f04aa7dd2b562fd444e0ca207195c048b61cb84472a2840f754df3f2717b471",
+    "tools/check_fptan_software_profile_rtl.py": "7b21cbbe55e6b61eaf0112c5439308769eacc584a322d0c27579b10a0ce1b2d9",
+    "tools/check_lint.py": "44572339c98f28a7626959e392cf345aec71fd48fafe6a98f91746345bd1fb57",
+    "tools/check_transcendental_pins.py": "30c04efb1078ed9cf25e7ad63168eb8201a1b89a1253f726225b4cc2f8ea6e6c",
+    "tools/plan_transcendental_boundaries_physical.py": "5f2ff47288d5c357942b292dc96395a5504c6001fabf3bdd7fca4405b50aadff",
+    "tools/probe_fptan_boundaries.py": "cad02fce0065c8f56d24adf3b2f0b9356653db031506d64239903c1439a8584e"
+  }
+}

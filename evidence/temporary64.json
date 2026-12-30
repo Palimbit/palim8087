@@ -1,0 +1,419 @@
+{
+  "schema": "palim8087-temporary64-v1",
+  "passed": true,
+  "vectors": 7592,
+  "sources_sha256": {
+    "rtl/palim8087_temporary64.sv": "3d3e2dd1fe1417bb86a2a56fb1656f83e702b2dea308e34d2e4d005a763d695b",
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "sim/temporary64_tb.sv": "e562b5bdc6c774beb8f1464381ab61c480865fa0f258949792bff7a4f6d5514d",
+    "verification/temporary64_reference.py": "74f3167e5ff4efd598b392f2372e93bbb282833f6504322f8b767dc98604db6f",
+    "verification/grs_shift_reference.py": "d35121781d6209754a8e18570590e1a3274a0e2dcf9cff214a16c112918b1844",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "verification/transcendental_pack_reference.py": "cb86653c00e1f90439adee0e437993e51924ae6f4c640a10b08aebbb1dedde17",
+    "tools/check_temporary64.py": "267e921be0fefea605c34ec758fda864a469c966c8c4bb23f9df2bd6b75256eb"
+  },
+  "source_git_lf_sha256": {
+    "rtl/palim8087_temporary64.sv": "3d3e2dd1fe1417bb86a2a56fb1656f83e702b2dea308e34d2e4d005a763d695b",
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "sim/temporary64_tb.sv": "e562b5bdc6c774beb8f1464381ab61c480865fa0f258949792bff7a4f6d5514d",
+    "verification/temporary64_reference.py": "74f3167e5ff4efd598b392f2372e93bbb282833f6504322f8b767dc98604db6f",
+    "verification/grs_shift_reference.py": "d35121781d6209754a8e18570590e1a3274a0e2dcf9cff214a16c112918b1844",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "verification/transcendental_pack_reference.py": "cb86653c00e1f90439adee0e437993e51924ae6f4c640a10b08aebbb1dedde17",
+    "tools/check_temporary64.py": "267e921be0fefea605c34ec758fda864a469c966c8c4bb23f9df2bd6b75256eb"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "vector_sha256": "afbec6c5f7480c76156b432fd285c47b9d36a3e9c6673204c192563979cffc9b",
+  "certificate_sha256": "06034013d48c963f1f7da5a2522a3015283cc890dd77a155e94a2bd8c43caccd",
+  "original_chip_profile": false,
+  "architectural_FPTAN": false,
+  "original_instruction_timing": false,
+  "numeric_flags": false,
+  "board_tested": false,
+  "steps": [
+    {
+      "name": "baseline",
+      "exit_code": 0,
+      "passed": true,
+      "checks": 347781,
+      "log_sha256": "eadefce9d47ee6a81eb5ef9677defd698ae45f9dd7cb643df2cdf486bdd7826c",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\temporary64-qualified-20261030\\baseline.vvp",
+        "+vectors=<repo>\\build\\temporary64-qualified-20261030\\vectors.hex",
+        "+count=7592"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "temporary64_tb",
+        "-o",
+        "<repo>\\build\\temporary64-qualified-20261030\\baseline.vvp",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_temporary64.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\sim\\temporary64_tb.sv"
+      ]
+    },
+    {
+      "name": "closed_tails",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "fc0c6179cf01e0a4201c4c4963f28ae1eed8f8ef8c1cecfddbfd0f8278160b19",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\temporary64-qualified-20261030\\closed_tails.vvp",
+        "+vectors=<repo>\\build\\temporary64-qualified-20261030\\vectors.hex",
+        "+count=7592"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "temporary64_tb",
+        "-o",
+        "<repo>\\build\\temporary64-qualified-20261030\\closed_tails.vvp",
+        "<repo>\\build\\temporary64-qualified-20261030\\closed_tails.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\sim\\temporary64_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "ignore_open_ties",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "b5f039338b78dc069bf066b000e396d156956d2066ca4c31a5c14ee1f9ba4a0c",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\temporary64-qualified-20261030\\ignore_open_ties.vvp",
+        "+vectors=<repo>\\build\\temporary64-qualified-20261030\\vectors.hex",
+        "+count=7592"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "temporary64_tb",
+        "-o",
+        "<repo>\\build\\temporary64-qualified-20261030\\ignore_open_ties.vvp",
+        "<repo>\\build\\temporary64-qualified-20261030\\ignore_open_ties.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\sim\\temporary64_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "ignore_successor",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "fc0c6179cf01e0a4201c4c4963f28ae1eed8f8ef8c1cecfddbfd0f8278160b19",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\temporary64-qualified-20261030\\ignore_successor.vvp",
+        "+vectors=<repo>\\build\\temporary64-qualified-20261030\\vectors.hex",
+        "+count=7592"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "temporary64_tb",
+        "-o",
+        "<repo>\\build\\temporary64-qualified-20261030\\ignore_successor.vvp",
+        "<repo>\\build\\temporary64-qualified-20261030\\ignore_successor.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\sim\\temporary64_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "ignore_predecessor",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "31eccbe7f9ac92da989d288fabed8e6816bec41e0337dfbdb49cd8f6eb995ad2",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\temporary64-qualified-20261030\\ignore_predecessor.vvp",
+        "+vectors=<repo>\\build\\temporary64-qualified-20261030\\vectors.hex",
+        "+count=7592"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "temporary64_tb",
+        "-o",
+        "<repo>\\build\\temporary64-qualified-20261030\\ignore_predecessor.vvp",
+        "<repo>\\build\\temporary64-qualified-20261030\\ignore_predecessor.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\sim\\temporary64_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "wrong_negative_rounding",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "634d6906deaa3542682848dd3069494c50c186cbded0d945ef90e4ad2ca947bc",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\temporary64-qualified-20261030\\wrong_negative_rounding.vvp",
+        "+vectors=<repo>\\build\\temporary64-qualified-20261030\\vectors.hex",
+        "+count=7592"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "temporary64_tb",
+        "-o",
+        "<repo>\\build\\temporary64-qualified-20261030\\wrong_negative_rounding.vvp",
+        "<repo>\\build\\temporary64-qualified-20261030\\wrong_negative_rounding.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\sim\\temporary64_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "wrong_predecessor_binade",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "31eccbe7f9ac92da989d288fabed8e6816bec41e0337dfbdb49cd8f6eb995ad2",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\temporary64-qualified-20261030\\wrong_predecessor_binade.vvp",
+        "+vectors=<repo>\\build\\temporary64-qualified-20261030\\vectors.hex",
+        "+count=7592"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "temporary64_tb",
+        "-o",
+        "<repo>\\build\\temporary64-qualified-20261030\\wrong_predecessor_binade.vvp",
+        "<repo>\\build\\temporary64-qualified-20261030\\wrong_predecessor_binade.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\sim\\temporary64_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "lost_upper_tail",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "f85eb5daceeefb92dfe5c13364d977cd4d2b565d8732d133a3fc1b620e2f5287",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\temporary64-qualified-20261030\\lost_upper_tail.vvp",
+        "+vectors=<repo>\\build\\temporary64-qualified-20261030\\vectors.hex",
+        "+count=7592"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "temporary64_tb",
+        "-o",
+        "<repo>\\build\\temporary64-qualified-20261030\\lost_upper_tail.vvp",
+        "<repo>\\build\\temporary64-qualified-20261030\\lost_upper_tail.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\sim\\temporary64_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "lost_subtract_borrow",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "5141050146f7dc90ef4037aa6cc5f1175b953d93de10fecfab37079ba0a34dfb",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\temporary64-qualified-20261030\\lost_subtract_borrow.vvp",
+        "+vectors=<repo>\\build\\temporary64-qualified-20261030\\vectors.hex",
+        "+count=7592"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "temporary64_tb",
+        "-o",
+        "<repo>\\build\\temporary64-qualified-20261030\\lost_subtract_borrow.vvp",
+        "<repo>\\build\\temporary64-qualified-20261030\\lost_subtract_borrow.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\sim\\temporary64_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "wrong_literal_anchor",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "216d51e7998b7a374d343b4b3140d31aff7b40c5b58bc53227b3a98667e15169",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\temporary64-qualified-20261030\\wrong_literal_anchor.vvp",
+        "+vectors=<repo>\\build\\temporary64-qualified-20261030\\vectors.hex",
+        "+count=7592"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "temporary64_tb",
+        "-o",
+        "<repo>\\build\\temporary64-qualified-20261030\\wrong_literal_anchor.vvp",
+        "<repo>\\build\\temporary64-qualified-20261030\\wrong_literal_anchor.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\sim\\temporary64_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "zero_range_guard",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "8bdb846231de3b36d6af749fefca3cff90f65c77b5f1a6079fbf420d495e834b",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\temporary64-qualified-20261030\\zero_range_guard.vvp",
+        "+vectors=<repo>\\build\\temporary64-qualified-20261030\\vectors.hex",
+        "+count=7592"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "temporary64_tb",
+        "-o",
+        "<repo>\\build\\temporary64-qualified-20261030\\zero_range_guard.vvp",
+        "<repo>\\build\\temporary64-qualified-20261030\\zero_range_guard.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\sim\\temporary64_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "paused_child_drain",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "0aa6c8c08a67e055be3df33dcfe247e1b474cb5de2b8ac711e0127a97fd91109",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\temporary64-qualified-20261030\\paused_child_drain.vvp",
+        "+vectors=<repo>\\build\\temporary64-qualified-20261030\\vectors.hex",
+        "+count=7592"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "temporary64_tb",
+        "-o",
+        "<repo>\\build\\temporary64-qualified-20261030\\paused_child_drain.vvp",
+        "<repo>\\build\\temporary64-qualified-20261030\\paused_child_drain.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\sim\\temporary64_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "parent_while_paused",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "575668accd3a80e55dfc8cbec3f47bf7239d2f288ee8ec504ff104ee21dcd0bc",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\temporary64-qualified-20261030\\parent_while_paused.vvp",
+        "+vectors=<repo>\\build\\temporary64-qualified-20261030\\vectors.hex",
+        "+count=7592"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "temporary64_tb",
+        "-o",
+        "<repo>\\build\\temporary64-qualified-20261030\\parent_while_paused.vvp",
+        "<repo>\\build\\temporary64-qualified-20261030\\parent_while_paused.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\sim\\temporary64_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "lost_child_reset",
+      "exit_code": 1,
+      "passed": false,
+      "checks": 0,
+      "log_sha256": "97d641d59a8ac46e57e33abc59ceb482c8aed5b7768b96cbc059a3137fe4c124",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\temporary64-qualified-20261030\\lost_child_reset.vvp",
+        "+vectors=<repo>\\build\\temporary64-qualified-20261030\\vectors.hex",
+        "+count=7592"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "temporary64_tb",
+        "-o",
+        "<repo>\\build\\temporary64-qualified-20261030\\lost_child_reset.vvp",
+        "<repo>\\build\\temporary64-qualified-20261030\\lost_child_reset.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\temporary64-qualified-20261030\\source\\sim\\temporary64_tb.sv"
+      ],
+      "killed": true
+    }
+  ],
+  "checks": 347781,
+  "mutants_killed": 13
+}

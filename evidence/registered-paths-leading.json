@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "schema": "palim8087-leading-zero-balance-v1",
+  "base_commit": "0a72e44a2fccc551c7aeaf303795f78476092b14",
+  "prior_RTL_sha256": "b6bf59e9015aa1f275d3b0fb6c69d062068820b3909366cbf9d902cdeda5cc69",
+  "function_sha256": "64c69554b7132e7280f0f8a33b3ddeba50f70a417534f1227e29e52e32d4e147",
+  "symbolic_partitions": 64,
+  "symbolic_scope": "Each balanced decision leaf reduces to higher bits zero and selected bit one, except leaf63 admits both LSB and zero. Mathematical symbolic-model coverage of all64-bit inputs; source-shape-bound audit, not independent formal HDL equivalence.",
+  "RTL_vectors": 270401,
+  "steps": [
+    {
+      "name": "current",
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "f7c19bafdb8bd3b4f2358001a9991cfa8d2931ceb7abf91cada4edf18e2824c5",
+      "compile_log_sha256": "09df52ccc4a6501e36dbdcd3418c4c3f9ed4749192ce0189a414bd3c719dbdad"
+    },
+    {
+      "name": "prior",
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "f7c19bafdb8bd3b4f2358001a9991cfa8d2931ceb7abf91cada4edf18e2824c5",
+      "compile_log_sha256": "09df52ccc4a6501e36dbdcd3418c4c3f9ed4749192ce0189a414bd3c719dbdad"
+    },
+    {
+      "name": "zero",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "96ae3418ba03c6890becff4db2f99548451abb4f1d07a6c0c1470ddc03d36b2e",
+      "compile_log_sha256": "09df52ccc4a6501e36dbdcd3418c4c3f9ed4749192ce0189a414bd3c719dbdad"
+    },
+    {
+      "name": "upper16",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "727315f97eb3a555a060aac2f223417abb4def89b48baed9b4b24c1b76387563",
+      "compile_log_sha256": "09df52ccc4a6501e36dbdcd3418c4c3f9ed4749192ce0189a414bd3c719dbdad"
+    },
+    {
+      "name": "last-bit",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "067364942ad8197c2928f2a7c350b6006bb073b952e8a2b3416dd58cbcdc10fe",
+      "compile_log_sha256": "09df52ccc4a6501e36dbdcd3418c4c3f9ed4749192ce0189a414bd3c719dbdad"
+    }
+  ],
+  "mutants_rejected": 3,
+  "source_git_lf_sha256": {
+    "rtl/palim8087_arithmetic.sv": "ec932952fe4e806f40c97bfdd7a9ace5ceca0224a840769684ac802a928dc8e1",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "tools/check_leading_zero_balance.py": "7cd2d260f4fa3153fbacb281002663229c0d03e9c8b24a1b0a301e083a42c281"
+  },
+  "fixtures_sha256": {
+    "leading.hex": "ec82b40fc5218c627d92d9b1a123382dc9053fc6435e01b1064c322afc196c36",
+    "symbolic-partitions.json": "8ef547a335eb5d61f4c69fbd929872fa1963513f1cc2b18bea0e39124b8f635c"
+  },
+  "derived_bench_sha256": "89f91420a5db51089e9c4836f197bc271ac16a942373d203f6e856de0ea75a2c",
+  "hardware_executed": false,
+  "native_timing": false
+}

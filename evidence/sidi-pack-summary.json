@@ -1,0 +1,318 @@
+{
+  "schema": "palim8087-sidi-pack-stage-v1",
+  "date": "2026-10-29",
+  "base_commit": "7d6fa46e636715f38a486bd16df505ba2b8972a1",
+  "functional_validation_passed": true,
+  "fresh_checks": 1362663,
+  "pack_vectors": 60312,
+  "mutations_detected": 10,
+  "receipts": {
+    "pack": {
+      "path": "evidence/sidi-pack-pack.json",
+      "sha256": "928367d577512dfe049b6af1e65adcc03d6fefc3c889ff71a9e58b8352bd9eb7",
+      "original_build_receipt_sha256": "928367d577512dfe049b6af1e65adcc03d6fefc3c889ff71a9e58b8352bd9eb7"
+    },
+    "rounding_regression": {
+      "path": "evidence/sidi-pack-rounding-regression.json",
+      "sha256": "cdc23cec11b5560faf23f9782b62b04b4818430f4cb11147df56b726921f69fc",
+      "original_build_receipt_sha256": "cdc23cec11b5560faf23f9782b62b04b4818430f4cb11147df56b726921f69fc"
+    },
+    "lint": {
+      "path": "evidence/sidi-pack-lint.json",
+      "sha256": "bdf4235ec6f979b096732f5b1975a1ee23579837f43083c5b3a80bd260ca9e84",
+      "original_build_receipt_sha256": "c11ff2d528421e70542b05181d55ef4af0b1efa0630032c07acbfcbee31570d7"
+    },
+    "mutations": {
+      "path": "evidence/sidi-pack-mutations.json",
+      "sha256": "8e1eae57a668760c245622c65f3fe258bddd4bd7143e718d303b8ce3f985a291",
+      "original_build_receipt_sha256": "8e1eae57a668760c245622c65f3fe258bddd4bd7143e718d303b8ce3f985a291"
+    }
+  },
+  "measurements": {
+    "integrated_core": {
+      "path": "evidence/sidi-pack-area-integrated-core.json",
+      "sha256": "ec156e601fd5fa6af978f4671aff6d7e2bf8b557dd2bcee0f8ff065ecfdc3d23",
+      "original_build_receipt_sha256": "832981e3e46395e6ba64db4044660629fdebd5cae0cd1f23d1f51b29477709ca"
+    },
+    "experimental_q128": {
+      "path": "evidence/sidi-pack-area-experimental-q128.json",
+      "sha256": "5590fdc6e3895a67d074b06e7128fe52c22d3e5d27f17c1c0307f4472c58b0a4",
+      "original_build_receipt_sha256": "e382876ff6bd7bfb61f837ff1ec3c0aca11a9f9a70132386eeb2932c01549bfd"
+    },
+    "serial_pack": {
+      "path": "evidence/sidi-pack-area-serial-pack.json",
+      "sha256": "3b0b8d6e94d50f29b0ded68adcf297f2c6e2f7f1e10356b47059ebb70f12d4dd",
+      "original_build_receipt_sha256": "f97d42620b11249eecc39b1cfea79dbc58772f572190e2c11e7dfddd3cd8cdf1"
+    }
+  },
+  "measurement_metrics": {
+    "integrated_core": {
+      "device": "EP4CE22F17C8",
+      "metrics": {
+        "Total logic elements": 22688,
+        "Total combinational functions": 22442,
+        "Total registers": 3192,
+        "Total memory bits": 1664,
+        "Embedded Multiplier 9-bit elements": 0,
+        "Inferred M9K instances": 1
+      },
+      "fit_metrics": {
+        "Total logic elements": 22688,
+        "Total registers": 3192,
+        "Total block memory bits": 1664,
+        "M9Ks": 2,
+        "Embedded Multiplier 9-bit elements": 0
+      },
+      "internal_slack_ns": {},
+      "internal_timing_passed": false,
+      "fit_steps": [
+        {
+          "name": "fit",
+          "exit_code": 3,
+          "log_sha256": "ef9c430d08a445ce874d4904ff1678eec7dc52d511940d1605ed551afb826625"
+        }
+      ]
+    },
+    "experimental_q128": {
+      "device": "EP4CE22F17C8",
+      "metrics": {
+        "Total logic elements": 10959,
+        "Total combinational functions": 10954,
+        "Total registers": 1625,
+        "Total memory bits": 0,
+        "Embedded Multiplier 9-bit elements": 0,
+        "Inferred M9K instances": 0
+      },
+      "fit_metrics": {
+        "Total logic elements": 10968,
+        "Total registers": 1625,
+        "Total block memory bits": 0,
+        "M9Ks": 0,
+        "Embedded Multiplier 9-bit elements": 0
+      },
+      "internal_slack_ns": {
+        "slow_setup": -23.484,
+        "slow_hold": 0.434,
+        "fast_setup": 1.308,
+        "fast_hold": 0.178
+      },
+      "internal_timing_passed": false,
+      "fit_steps": [
+        {
+          "name": "fit",
+          "exit_code": 0,
+          "log_sha256": "9ca9fefeff419f3ac4d528f51a6ce6a50ad032c18483202a750f551e628040c1"
+        },
+        {
+          "name": "timing",
+          "exit_code": 0,
+          "log_sha256": "b680b8071b37909ec4643362732aa6b4f9c4ee6bc51fbd0322b0122b41ed7c06"
+        }
+      ]
+    },
+    "serial_pack": {
+      "device": "EP4CE22F17C8",
+      "metrics": {
+        "Total logic elements": 598,
+        "Total combinational functions": 585,
+        "Total registers": 208,
+        "Total memory bits": 0,
+        "Embedded Multiplier 9-bit elements": 0,
+        "Inferred M9K instances": 0
+      },
+      "fit_metrics": {
+        "Total logic elements": 598,
+        "Total registers": 208,
+        "Total block memory bits": 0,
+        "M9Ks": 0,
+        "Embedded Multiplier 9-bit elements": 0
+      },
+      "internal_slack_ns": {
+        "slow_setup": 1.818,
+        "slow_hold": 0.455,
+        "fast_setup": 12.534,
+        "fast_hold": 0.187
+      },
+      "internal_timing_passed": true,
+      "fit_steps": [
+        {
+          "name": "fit",
+          "exit_code": 0,
+          "log_sha256": "5009026804cec8544bf23a77c5e4ae492ff30941c26b3614e569a5c2a4e70713"
+        },
+        {
+          "name": "timing",
+          "exit_code": 0,
+          "log_sha256": "92145a4e6ef3219442c84de52b5178c7fc217172675fd68bb63373cc3a8d2eac"
+        }
+      ]
+    }
+  },
+  "qsf_provenance": {
+    "experimental_q128": {
+      "recorded_input_sha256": "aa26745619500bd514fde7afa54afd690d227a6ff2ff651cc764ecee9e1c81b8",
+      "input_reconstructed_path": "<repo>\\build\\sidi-tangent-q128-7d6fa46-20261029\\EP4CE22F17C8\\probe-input-reconstructed.qsf",
+      "input_reconstructed_sha256": "aa26745619500bd514fde7afa54afd690d227a6ff2ff651cc764ecee9e1c81b8",
+      "final_qsf_sha256": "708016ad59cb9a863f329f55087ff31ae2bfe989ff09714a397ba74f07d8356f",
+      "recipe": "Remove only the blank line and automatically appended LAST_QUARTUS_VERSION assignment; require exact match to the previously recorded input hash; preserve final QSF unchanged."
+    },
+    "serial_pack": {
+      "recorded_input_sha256": "d5b427cc08fb634299cb880064a4f8d497cbc89491fe8862f10a29f4f72fe420",
+      "input_reconstructed_path": "<repo>\\build\\sidi-transcendental-pack-dev-20261029\\EP4CE22F17C8\\probe-input-reconstructed.qsf",
+      "input_reconstructed_sha256": "d5b427cc08fb634299cb880064a4f8d497cbc89491fe8862f10a29f4f72fe420",
+      "final_qsf_sha256": "f02730fbf27ee644b208f454c33981a04b23e66e1772a67fe2335db1e3ed2141",
+      "recipe": "Remove only the blank line and automatically appended LAST_QUARTUS_VERSION assignment; require exact match to the previously recorded input hash; preserve final QSF unchanged."
+    }
+  },
+  "sidi_integrated_core_fits": false,
+  "complete_candidate": false,
+  "numeric_FPTAN": false,
+  "original_hardware": false,
+  "original_instruction_timing": false,
+  "board_tested": false,
+  "includes_machine_core": false,
+  "source_sha256": {
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "sim/transcendental_pack_tb.sv": "e6f1a2f24a05a00bc2bb31aea8c17681dc52498f0f3835eee4963ac5e4bd8a7c",
+    "verification/transcendental_pack_reference.py": "cb86653c00e1f90439adee0e437993e51924ae6f4c640a10b08aebbb1dedde17",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "tools/check_transcendental_pack.py": "015be4cb0f0429eac6542e28983be94cf0304769ef1d237ff76fd033ba5fc9d2",
+    "docs/transcendental-pack.md": "b62b2369ab6f0043bdb78f321f1d63d3b1df86440a2940f94bb5cc32494c6ef7",
+    "docs/sources.json": "34518f896a03215d4a8ed7f243e3cad3e23612c13f3caab00c7808d4e63e6d6e",
+    "rtl/palim8087_arithmetic.sv": "6de6820a276125e241c25583a3f53d81b2904ee5d5a6803ef87d1a62a2c2f009",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_context_slice.sv": "9f503ecbe4334a06930f68607462695c52c7c2fd39345ff58533d1cd6691b3d3",
+    "rtl/palim8087_context_transfer.sv": "a20d2026fcf63e06380944917014c949193c4912ce57eb5fe06b93dafca5efd6",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_numeric_slice.sv": "495ac886799f40e7cb56996cadaa7f6fa4dbec1d94aab09bababed0316c3e1f0",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "0a8ad3aac27679970df75d323cc062d7f2ac871667fa75f06152b9b273f44bf2",
+    "rtl/palim8087_round_integer.sv": "b1b0c5834559f2141828b4f9e0085131d4c618e497e0dec2fac877daf6b5fc28",
+    "rtl/palim8087_scale.sv": "a004e01c633ae666f36d1f6d2231693442a9a0e62d7cc3c4490257f7fe9307fb",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "889a72667f69a0cace482823f2c11bd38caf76670577a991fa12fd1631ef8e78",
+    "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+    "rtl/palim8087_transfer_decode.sv": "8ceefe944587bfd2bb734d751a4af5a44df20cbd453ebaad63f2051b47f5d5f0",
+    "sim/rounding_grs_tb.sv": "73d5cc50b342f299483bff411e4d4d1b19c06d15fca8fa6948ac0e1be0347797",
+    "sim/tangent_stack_tb.sv": "d3f3482746fc6221ae0790d123c16d446f2e6ade78652bf80371adea2fc69034",
+    "tools/check_rounding_tangent.py": "6637908fda1168b452be9d81851ae327e47c608f5f03e295355823e23a7ed827",
+    "tools/check_rounding_tangent_mutations.py": "3499643e9104771875de0c92d6ab91a6fe1ae92bbe461365e55c5bc7c71b09e4",
+    "docs/rounding-tangent.md": "775684cea554e26b77be1bfa517493c9c90e3501b8794e3b1f07504d360c6772",
+    "rtl/experimental/palim8087_tangent_kernel.sv": "bbda53cad384d5562d714cfc520d282cc49aee63eaa11cfd9b06ae98f341dfc6",
+    "tools/measure_foundation.py": "644b5babcc93a95178503ff9bf79e4de4097169f47a3ca06f97d46ac3da0f135"
+  },
+  "source_git_lf_sha256": {
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "sim/transcendental_pack_tb.sv": "e6f1a2f24a05a00bc2bb31aea8c17681dc52498f0f3835eee4963ac5e4bd8a7c",
+    "verification/transcendental_pack_reference.py": "cb86653c00e1f90439adee0e437993e51924ae6f4c640a10b08aebbb1dedde17",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "tools/check_transcendental_pack.py": "015be4cb0f0429eac6542e28983be94cf0304769ef1d237ff76fd033ba5fc9d2",
+    "docs/transcendental-pack.md": "b62b2369ab6f0043bdb78f321f1d63d3b1df86440a2940f94bb5cc32494c6ef7",
+    "docs/sources.json": "34518f896a03215d4a8ed7f243e3cad3e23612c13f3caab00c7808d4e63e6d6e",
+    "rtl/palim8087_arithmetic.sv": "6de6820a276125e241c25583a3f53d81b2904ee5d5a6803ef87d1a62a2c2f009",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_context_slice.sv": "9f503ecbe4334a06930f68607462695c52c7c2fd39345ff58533d1cd6691b3d3",
+    "rtl/palim8087_context_transfer.sv": "a20d2026fcf63e06380944917014c949193c4912ce57eb5fe06b93dafca5efd6",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_numeric_slice.sv": "b7593cfced219f652a0871efe021bf918cea4f2aebd0a04aa59342b424c81960",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "891c6962edc80185e4a4e301fadf9c3adb24eea2374ce514cf033fe20426c550",
+    "rtl/palim8087_round_integer.sv": "b1b0c5834559f2141828b4f9e0085131d4c618e497e0dec2fac877daf6b5fc28",
+    "rtl/palim8087_scale.sv": "1c4b6b9167bee5753ae79207c2df303d9df8c67504d7b43d1e3a87f7e8726f0e",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "889a72667f69a0cace482823f2c11bd38caf76670577a991fa12fd1631ef8e78",
+    "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+    "rtl/palim8087_transfer_decode.sv": "acd6313f47eb213f6ac025b26e6c9393abbeeadbf430e1757150151799c8deef",
+    "sim/rounding_grs_tb.sv": "73d5cc50b342f299483bff411e4d4d1b19c06d15fca8fa6948ac0e1be0347797",
+    "sim/tangent_stack_tb.sv": "d3f3482746fc6221ae0790d123c16d446f2e6ade78652bf80371adea2fc69034",
+    "tools/check_rounding_tangent.py": "6637908fda1168b452be9d81851ae327e47c608f5f03e295355823e23a7ed827",
+    "tools/check_rounding_tangent_mutations.py": "3499643e9104771875de0c92d6ab91a6fe1ae92bbe461365e55c5bc7c71b09e4",
+    "docs/rounding-tangent.md": "775684cea554e26b77be1bfa517493c9c90e3501b8794e3b1f07504d360c6772",
+    "rtl/experimental/palim8087_tangent_kernel.sv": "bbda53cad384d5562d714cfc520d282cc49aee63eaa11cfd9b06ae98f341dfc6",
+    "tools/measure_foundation.py": "644b5babcc93a95178503ff9bf79e4de4097169f47a3ca06f97d46ac3da0f135"
+  },
+  "source_hash_note": "Exact tested local bytes and LF-normalized Git text recorded separately; measurement runner snapshots identify the actual recipes, including the earlier version before adding the serial-pack top.",
+  "quartus_tools_sha256": {
+    "quartus_map.exe": "c675f7d5c08c16c55daafd9dc468316ae0d14710a78acbe2c6c92d60743cafa8",
+    "quartus_fit.exe": "83e54f0a1f0d8b1f508d1b1d455cf8c293e267f146a0c66f2258a123b52a17ae",
+    "quartus_sta.exe": "ad08cb8a98e2f3471161f247e335dbcb12e951f9a923735947bb1f74be5bc321"
+  },
+  "measurement_runner_current_sha256": "644b5babcc93a95178503ff9bf79e4de4097169f47a3ca06f97d46ac3da0f135",
+  "mutation_runner_sha256": "9f82c069af7a2e3c8e248cd5a69fb0aea153b2b804ec9b842077636e8f45dffb",
+  "parent_architectural_RTL_unchanged": true,
+  "parent_RTL_sha256": {
+    "rtl/palim8087_arithmetic.sv": "6de6820a276125e241c25583a3f53d81b2904ee5d5a6803ef87d1a62a2c2f009",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_numeric_slice.sv": "495ac886799f40e7cb56996cadaa7f6fa4dbec1d94aab09bababed0316c3e1f0",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_store_convert.sv": "889a72667f69a0cace482823f2c11bd38caf76670577a991fa12fd1631ef8e78",
+    "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_transfer_decode.sv": "8ceefe944587bfd2bb734d751a4af5a44df20cbd453ebaad63f2051b47f5d5f0",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_round_integer.sv": "b1b0c5834559f2141828b4f9e0085131d4c618e497e0dec2fac877daf6b5fc28",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_scale.sv": "a004e01c633ae666f36d1f6d2231693442a9a0e62d7cc3c4490257f7fe9307fb",
+    "rtl/palim8087_remainder.sv": "0a8ad3aac27679970df75d323cc062d7f2ac871667fa75f06152b9b273f44bf2",
+    "rtl/palim8087_context_slice.sv": "9f503ecbe4334a06930f68607462695c52c7c2fd39345ff58533d1cd6691b3d3",
+    "rtl/palim8087_context_transfer.sv": "a20d2026fcf63e06380944917014c949193c4912ce57eb5fe06b93dafca5efd6",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/experimental/palim8087_tangent_kernel.sv": "bbda53cad384d5562d714cfc520d282cc49aee63eaa11cfd9b06ae98f341dfc6"
+  },
+  "parent_regression": {
+    "path": "evidence/rounding-original-summary.json",
+    "sha256": "5010ffdc550ad7d28066d39368e5a8cdbfb1803cbbf64ad87577071d589aed27",
+    "checks": 19742737,
+    "rerun": false
+  },
+  "dos_packet_unchanged": {
+    "path": "evidence/dos-campaign-rounding-original.json",
+    "sha256": "8309db5ec1a5b4bc6eae8c30cc31edace134813fe336cb9f025c2d178610affb",
+    "suite_id": "F5394AF86476636E",
+    "expected_rows": 14343
+  },
+  "portable_receipt_encoding": "UTF-8 LF; original build receipt hashes retained separately"
+}

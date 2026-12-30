@@ -1,0 +1,160 @@
+{
+  "schema": "palim8087-cordic-inverse-interval-summary-v1",
+  "date": "2026-10-29",
+  "base_commit": "b78cc8229fd696fcf64e286095bd4add001d6d42",
+  "fresh_checks": 2848407,
+  "vectors": 69347,
+  "mutants_killed": 10,
+  "strict_lint_passed": true,
+  "architectural_RTL_unchanged": true,
+  "ISA_regression_rerun": false,
+  "mathematical_certificate": {
+    "vectors": 1952,
+    "maximum_relative_error": "364289925152571007762077728680927782409147972414735193673598642683782708711992977885806450612194409462364403623808237491967908935649457398565531038632480357385790918481/3341622542203939161577851695971596946640771248798801405750422359554324806026210816362147381633850835758070654468451296634265945487385151656122105770950056240931027018214353757611690573824",
+    "maximum_error_in_2_power_minus64_units": 2.010988055367914,
+    "ambiguous_nearest64_x": 445,
+    "ambiguous_nearest64_y": 620,
+    "ambiguous_nearest64_either": 934,
+    "unambiguous_nearest64_pair": 1018,
+    "ambiguity_examples": [
+      {
+        "angle": "3fef8000000080000000",
+        "x_lower": "3fffbfffffffbfffffff",
+        "x_upper": "3fffbfffffffc0000000",
+        "y_lower": "3fefc0000000c0000000",
+        "y_upper": "3fefc0000000c0000000"
+      },
+      {
+        "angle": "3fef81c8ef14d97e41e8",
+        "x_lower": "3fffbfffffffbe33e156",
+        "x_upper": "3fffbfffffffbe33e157",
+        "y_lower": "3fefc2ad669f463d62dc",
+        "y_upper": "3fefc2ad669f463d62dc"
+      },
+      {
+        "angle": "3fef887d0f543a341bff",
+        "x_lower": "3fffbfffffffb73ae29e",
+        "x_upper": "3fffbfffffffb73ae29f",
+        "y_lower": "3fefccbb96fe574e29fe",
+        "y_upper": "3fefccbb96fe574e29fe"
+      },
+      {
+        "angle": "3fef93365e26f005e035",
+        "x_lower": "3fffbfffffffab588453",
+        "x_upper": "3fffbfffffffab588454",
+        "y_lower": "3fefdcd18d3a6808d050",
+        "y_upper": "3fefdcd18d3a6808d050"
+      },
+      {
+        "angle": "3fefb3d355025494b52c",
+        "x_lower": "3fffbfffffff81aec8a9",
+        "x_upper": "3fffbfffffff81aec8aa",
+        "y_lower": "3ff086de7fc1bf6f87e1",
+        "y_upper": "3ff086de7fc1bf6f87e1"
+      },
+      {
+        "angle": "3fefde67e82d009cca67",
+        "x_lower": "3fffbfffffff3ec79f25",
+        "x_upper": "3fffbfffffff3ec79f26",
+        "y_lower": "3ff0a6cdee21c07597cd",
+        "y_upper": "3ff0a6cdee21c07597cd"
+      },
+      {
+        "angle": "3feffffffffeaaaaaaac",
+        "x_lower": "3fffbfffffff00000002",
+        "x_upper": "3fffbfffffff00000003",
+        "y_lower": "3ff0bfffffff00000001",
+        "y_upper": "3ff0bfffffff00000001"
+      },
+      {
+        "angle": "3feffffffffeaaaaaaad",
+        "x_lower": "3fffbfffffff00000002",
+        "x_upper": "3fffbfffffff00000003",
+        "y_lower": "3ff0bfffffff00000002",
+        "y_upper": "3ff0bfffffff00000002"
+      },
+      {
+        "angle": "3feffffffffeaaaaaab0",
+        "x_lower": "3fffc000000000000000",
+        "x_upper": "3fffc000000000000000",
+        "y_lower": "3ff0c000000000000001",
+        "y_upper": "3ff0c000000000000002"
+      },
+      {
+        "angle": "3ff08000000000000002",
+        "x_lower": "3fffbffffffffffffffc",
+        "x_upper": "3fffbffffffffffffffc",
+        "y_lower": "3ff0c000000100000000",
+        "y_upper": "3ff0c000000100000001"
+      },
+      {
+        "angle": "3ff08000000000000004",
+        "x_lower": "3fffbffffffffffffffc",
+        "x_upper": "3fffbffffffffffffffc",
+        "y_lower": "3ff0c000000100000003",
+        "y_upper": "3ff0c000000100000004"
+      },
+      {
+        "angle": "3ff08000000000000008",
+        "x_lower": "3fffbffffffffffffffc",
+        "x_upper": "3fffbffffffffffffffc",
+        "y_lower": "3ff0c000000100000009",
+        "y_upper": "3ff0c00000010000000a"
+      },
+      {
+        "angle": "3ff08000000000000010",
+        "x_lower": "3fffbffffffffffffffc",
+        "x_upper": "3fffbffffffffffffffc",
+        "y_lower": "3ff0c000000100000015",
+        "y_upper": "3ff0c000000100000016"
+      },
+      {
+        "angle": "3ff08000000000000020",
+        "x_lower": "3fffbffffffffffffffc",
+        "x_upper": "3fffbffffffffffffffc",
+        "y_lower": "3ff0c00000010000002d",
+        "y_upper": "3ff0c00000010000002e"
+      },
+      {
+        "angle": "3ff08000000000000040",
+        "x_lower": "3fffbffffffffffffffc",
+        "x_upper": "3fffbffffffffffffffc",
+        "y_lower": "3ff0c00000010000005d",
+        "y_upper": "3ff0c00000010000005e"
+      },
+      {
+        "angle": "3ff08000000000000080",
+        "x_lower": "3fffbffffffffffffffc",
+        "x_upper": "3fffbffffffffffffffc",
+        "y_lower": "3ff0c0000001000000bd",
+        "y_upper": "3ff0c0000001000000be"
+      }
+    ],
+    "checked_relative_error_objective": "3/2^64 on these vectors only",
+    "common_unit": "2^-180",
+    "width": 192,
+    "original_chip_profile": false,
+    "interval_policy": "closed sticky hull; outward floor/ceil after each inverse rotation",
+    "warning": "Encloses exact rotations of the seed, not unknown original intermediate rounding"
+  },
+  "original_chip_profile": false,
+  "production_datapath": false,
+  "numeric_FPTAN_enabled": false,
+  "original_instruction_timing": false,
+  "synthesis_measured": false,
+  "board_tested": false,
+  "DOS_campaign_unchanged": true,
+  "suite_id": "8F0D8258CF1CD9F6",
+  "delivery_sha256": {
+    "P87DOS.zip": "839626de5993b040356ec7d7784f4c9a82434b06d514a55e0a6cd83cd2ac5967",
+    "manifest.json": "c3b39d0c6ef6b068d4931130c18a5ffd9b2435683cce80f5011fab728ca1f42c",
+    "verificacion-sintetica.json": "1684d63aaff01fe66f10c0242ccf0246e76e591dc2d64f3fdb896d13a95d641f",
+    "INSTRUCCIONES.md": "b5da4aca7063eae4b2a3429e977a908da29a8484f5ff133ac7f7504103dcd814"
+  },
+  "prior_stage_checks_not_summed": 2460057,
+  "evidence_sha256": {
+    "cordic-inverse-interval.json": "d72f08bbdfd9af0aa95597bf4c8980fe0fc247aa0fc9dd5218ee5bd29ca9fa77",
+    "cordic-inverse-interval-certificate.json": "404524496e24d020b893f0b5b5be92d49ede30d721856fd8b6436fdd4f27f4b6",
+    "cordic-inverse-interval-lint.json": "24fe3b5329cefab748703a009d4ed70a11d41d2d32e672bc827198cb2a96aeab"
+  }
+}

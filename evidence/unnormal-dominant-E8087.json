@@ -1,0 +1,254 @@
+{
+  "schema": "palim8087-E8087-unnormal-dominant-v1",
+  "passed": true,
+  "cases": 113,
+  "supported_exact_cases_matched": 24,
+  "excluded_sum_observations": 67,
+  "product_questions": 22,
+  "product_normal_outputs": 2,
+  "observations_sha256": "b4d87dcdcc0a8ee249433c3130d0500bb829efcfd756043baade7e9977f029d6",
+  "all_source_contexts_preserved": true,
+  "linker": {
+    "segment_bases": [
+      {
+        "module": "runtime-1.3:0",
+        "index": 1,
+        "address": 0
+      },
+      {
+        "module": "runtime-1.3:0",
+        "index": 2,
+        "address": 262144
+      },
+      {
+        "module": "runtime-1.3:0",
+        "index": 3,
+        "address": 277312
+      },
+      {
+        "module": "runtime-1.3:0",
+        "index": 4,
+        "address": 277344
+      },
+      {
+        "module": "runtime-1.3:0",
+        "index": 5,
+        "address": 277712
+      },
+      {
+        "module": "runtime-1.3:0",
+        "index": 6,
+        "address": 277728
+      },
+      {
+        "module": "runtime-1.3:0",
+        "index": 7,
+        "address": 277808
+      },
+      {
+        "module": "interface-1.3:2",
+        "index": 1,
+        "address": 0
+      },
+      {
+        "module": "interface-1.3:2",
+        "index": 2,
+        "address": 0
+      },
+      {
+        "module": "interface-1.3:2",
+        "index": 3,
+        "address": 0
+      },
+      {
+        "module": "interface-1.3:3",
+        "index": 1,
+        "address": 0
+      },
+      {
+        "module": "interface-1.3:3",
+        "index": 2,
+        "address": 277824
+      },
+      {
+        "module": "interface-1.3:3",
+        "index": 3,
+        "address": 277872
+      },
+      {
+        "module": "interface-1.3:3",
+        "index": 4,
+        "address": 0
+      }
+    ],
+    "symbols": {
+      "INT20": {
+        "address": 267445,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT21": {
+        "address": 267453,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT22": {
+        "address": 267461,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT23": {
+        "address": 267469,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT24": {
+        "address": 267477,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT25": {
+        "address": 267485,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT26": {
+        "address": 267493,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT27": {
+        "address": 267501,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT28": {
+        "address": 267509,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT29": {
+        "address": 267517,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT30": {
+        "address": 267525,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT31": {
+        "address": 267533,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "M:_WST": {
+        "address": 16434,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_WES": {
+        "address": 60978,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_WCS": {
+        "address": 59186,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_WSS": {
+        "address": 57394,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_WDS": {
+        "address": 55602,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_NST": {
+        "address": 16445,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_NES": {
+        "address": 60989,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_NCS": {
+        "address": 59197,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_NSS": {
+        "address": 57405,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_NDS": {
+        "address": 55613,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_WT": {
+        "address": 245,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "INIT87": {
+        "address": 277880,
+        "frame": 277872,
+        "provider": "interface-1.3:3"
+      }
+    },
+    "patch_count": 759,
+    "patch_kinds": {
+      "0": 0,
+      "1": 689,
+      "2": 70,
+      "3": 0,
+      "4": 0
+    },
+    "overlap_events": {
+      "identical": 360,
+      "different": 0
+    },
+    "layout_start": 262144,
+    "layout_end": 277920,
+    "segment_gap": 0,
+    "policy": "Disjoint paragraph segments; additive fixups per record, then ordered record initialization writes. No complete vendor-linker equivalence claim.",
+    "runtime_version": "1.3",
+    "interface_version": "1.3",
+    "derived_image_sha256": "b76db2e371ad46e2337ba8f622eb1ce7f13863132c35cc109fe33ae3a75d2ccd",
+    "source_objects": [
+      "e8087-1.3",
+      "e8087-interface-1.3"
+    ]
+  },
+  "source_git_lf_sha256": {
+    "tools/check_e8087_unnormal_dominant.py": "466d7536ee2931f37ca1b6c56527b575403c88df2661c80b9460a1248eb66b5f",
+    "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+    "tools/audit_e8087_objects.py": "505fdb85f25db4866b8559118b3aad869f87edbb43f6664e0f7f8b7f68ab2b47",
+    "tools/link_omf16.py": "4b0b6aeabb368fdaa1a734b823a52c5edec6bc6782c038651bba4d2c370a7687",
+    "tools/inspect_omf16.py": "cd41415a62717aca789fab3204d3c2e2b01303362e9dc8c95269912d76642063",
+    "verification/unnormal_dominant_observations.py": "d08ff5aa65235f24692647fb6599d410b20dcd1b098836ce57ba42358752a2bb",
+    "verification/unnormal_dominant_reference.py": "4ddae90c97432d42b871d321107291773156ff679a9534a726f60ccd8d017d79",
+    "verification/arithmetic_reference.py": "2e08e24da023e2f162db0322c4da6af2b1bfde6ea0b52d0d75a6835551967db2",
+    "verification/memory_reference.py": "4af373e76bfc4542007e6eb4f8fe802389c521f851c5732584b0734fcb5c7885",
+    "verification/compare_reference.py": "3a778a181e7d75214612d6997fb7fe81d9191ed96b30a8b4ee1b001ad0a08ef5",
+    "verification/special_reference.py": "e17a6e955c1f1d7b232cb779dece8097a94cfb4aaddc381a0e59c7bae2d635bb",
+    "verification/unnormal_add_reference.py": "60a622e594fce1109917e86fe32126d7eb74f267f2c5af45bc54a086e2665f27",
+    "verification/scale_nan_remainder_c2_reference.py": "cffbd55b4193b43b9c391b0475e80e4460611a2a4052d7298cda42f2f4b77389",
+    "verification/context_reference.py": "98ee1784535289fb5585c021bfe615c76729604d993198a045c43f486ee6b8a2",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e"
+  },
+  "intake_receipt_sha256": "065c303d34df19f09f31d3a9bfd99c27610476f057a6c420f9c90ce815407937",
+  "unicorn_native_sha256": {
+    "lib/unicorn.dll": "010d85dce84b8f6ffaec3d5420f1b5f7768f859eb831be574c7da23e656ee8f1"
+  },
+  "hardware_executed": false,
+  "native_timing": false,
+  "qualification": "Scanned/pinned Intel E8087 software1.3 in integer-only VM. Exact admitted dominant-unnormal raw-PC-grid sums strictly contrasted. Other sums and product responses retained as questions; normalized software product outputs do not qualify original S70 unnormal-product behavior. No product RTL expansion or physical8087 verdict."
+}

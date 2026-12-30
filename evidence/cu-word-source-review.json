@@ -1,0 +1,45 @@
+{
+  "schema": "palim8087-CU-word-source-review-v1",
+  "date": "2026-11-05",
+  "base_commit": "8229417cd6277ae1443e6a1b69412d696c93ece3",
+  "source_id": "intel-iapx-august1981-original-consultation",
+  "public_document_page": "https://bitsavers.trailing-edge.com/components/intel/8086/",
+  "acquisition_url": "https://bitsavers.trailing-edge.com/components/intel/8086/1981_iAPX_86_88_Users_Manual.pdf",
+  "original_sha256": "3eea6ca77ad4046ae7ade731410793206eebe8ec9a3f8ae75895685d38f4ffe5",
+  "original_bytes": 57011881,
+  "custody": "Immutable temporary consultation outside Git",
+  "distribution": "restricted",
+  "derived_renders": {
+    "intel1981-s39.png": {
+      "sha256": "8f0a491379b2482bac86cedb87fffc6e6fe37e3d5c83a85c41e17f96cf3344ee",
+      "pdf_page_1_based": 722,
+      "scale_to": 1800,
+      "visually_reconsulted": true,
+      "recipe": "Reused immutable prior pdftoppm -f N -l N -scale-to MAX -png -singlefile derivative"
+    },
+    "envsave-1981-s40.png": {
+      "sha256": "b922089ee6e055671a2294214e0b653216b7db3532e2a8c98438e90a227a5859",
+      "pdf_page_1_based": 723,
+      "scale_to": 1800,
+      "visually_reconsulted": true,
+      "recipe": "Reused immutable prior pdftoppm -f N -l N -scale-to MAX -png -singlefile derivative"
+    }
+  },
+  "prior_source_review": "evidence/context-control-source-review.json (S-23)",
+  "documented": [
+    "FLDCW loads the operand CW; unmasking recorded flags with IEM cleared can generate INT",
+    "FNSTCW/FNSTSW store current bank words; CU/no-WAIT and WAIT distinctions documented",
+    "Prior S-23 establishes instruction/memory completion synchronization"
+  ],
+  "inferred": [
+    "CU-word frontend activity must cover capture, bus transaction and architectural retirement without holding for diagnostic response consumption"
+  ],
+  "unchanged_model_policy": [
+    "Captured store bank B retained independently of frontend active B; native sampling boundary not newly qualified",
+    "Sticky IR/IEM/WAIT profile unchanged"
+  ],
+  "native_hardware_executed": false,
+  "native_timing_qualified": false,
+  "excluded_source_used": false,
+  "external_code_imported": false
+}

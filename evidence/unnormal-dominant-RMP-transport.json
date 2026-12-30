@@ -1,0 +1,65 @@
+{
+  "schema": "palim8087-FPREM-partial-DOS-transport-v1",
+  "passed": true,
+  "suite_id": "30FB409E9289F8D1",
+  "manifest_sha256": "f8f2bee0ce4e87468c49363aa9d285e44d5c092232245498ca52bf89d19f2a74",
+  "modules": [
+    {
+      "module": "RMP00",
+      "cases": 512,
+      "FPREM_instructions": 2080,
+      "WAITs_before_FPREM": 2080,
+      "binary_sha256": "32dd7c9f4f7815b3e827a72ec251242b41b9ec1c1e9b3ecdc24d2efe3cf6309a",
+      "listing_sha256": "3f380cf05d8ef20c7c119bb26cb4bc08b2ccf9e9cb0278d670edfb62c297e63d",
+      "all_FPU_intercepted": 11299
+    },
+    {
+      "module": "RMP01",
+      "cases": 496,
+      "FPREM_instructions": 6944,
+      "WAITs_before_FPREM": 6944,
+      "binary_sha256": "27d6d50fb882e4edcf027786fb83c656440b45a7a570de4cf80eb9352650f2f6",
+      "listing_sha256": "27aeeaaa7cd96df084491a8e31459999ab66850699d41149b75ef50e8bd071b1",
+      "all_FPU_intercepted": 15875
+    }
+  ],
+  "corruptions_rejected": [
+    {
+      "name": "wrong-context-address",
+      "assertion": "actual94-byte context mismatch",
+      "mutant_binary_sha256": "8acd654573238d213d4912c5ca96a3ea0e67c5885192d7ac7fa66af9351f3fd9"
+    },
+    {
+      "name": "wrong-CX",
+      "assertion": "actual iteration constant mismatch",
+      "mutant_binary_sha256": "6d49c25618eac489b790f3a116a18c04b669cea65003de96269511672c7a10ce"
+    },
+    {
+      "name": "drop-WAIT",
+      "assertion": "WAIT required in every iteration",
+      "mutant_binary_sha256": "75d8714a49b9b0495053dc9972e266322f0b793545ddf8267869e1dec5ac831d"
+    },
+    {
+      "name": "wrong-FPREM",
+      "assertion": "recorded FPREM opcode required",
+      "mutant_binary_sha256": "6dc430e2b920ba10b8c381ec398dfaebee8fe03f8f0aa438c2e6e53ac7a4dc38"
+    },
+    {
+      "name": "wrong-LOOP-target",
+      "assertion": "LOOP must branch to WAIT",
+      "mutant_binary_sha256": "8cef645b103086970503b2773d2e4c9f45a9d4aac24f745d9d1891f3ff75e963"
+    }
+  ],
+  "source_git_lf_sha256": {
+    "tools/check_remainder_partial_transport.py": "fe402f10b3e7f30c3b12bd39de9254373b936b3adbd724930813b4807126f2bc",
+    "verification/suite_dos_harness.py": "32555f4ee09c1b0bdda9136ec1929ff7083cc58c3aafc0f5b94c9f9c3aef4d45"
+  },
+  "unicorn_version": "2.1.4",
+  "unicorn_native_sha256": {
+    "lib/unicorn.dll": "010d85dce84b8f6ffaec3d5420f1b5f7768f859eb831be574c7da23e656ee8f1"
+  },
+  "hardware_executed": false,
+  "numerical_oracle": false,
+  "all_FPU_intercepted": true,
+  "qualification": "Executed8086 integer context copy/MOV-CX/LOOP flow; exact1008 inputs and each WAIT/FPREM/CX/loop target, CW/SW/all8 raw payloads checked. FPU stub never computes a remainder or changes flags. Five compiled COM faults rejected; no native numeric/timing conclusion."
+}

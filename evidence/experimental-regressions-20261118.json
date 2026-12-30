@@ -1,0 +1,63 @@
+{
+  "schema": "palim8087-configured-profile-final-verification-v1",
+  "tested_rtl_revision": "145f795",
+  "passed": true,
+  "native_capture": false,
+  "board_tested": false,
+  "tests": {
+    "f2xm1-current-integrated-pins": {
+      "result_sha256": "a1a67f14c9aed370419a15c0688ba14709afaa72afb00449cade6e152004b7ad",
+      "build_result": "<builds>\\palim8087-f2xm1-20261118\\build\\f2xm1-current-integrated-pins\\result.json",
+      "pin_scenarios": 1664,
+      "pin_checks": 7865102,
+      "physical_cycles": 115648,
+      "returns": 1664
+    },
+    "fbstp-fractional-rtl-integrated": {
+      "result_sha256": "4749a4d8a9ac82b542e6a80c108b5c35250994f57623462c405fd41849820bf4",
+      "build_result": "<builds>\\palim8087-f2xm1-20261118\\build\\fbstp-fractional-rtl-integrated\\result.json",
+      "checks": {
+        "unit": 1420627,
+        "sequencer": 395045
+      },
+      "vectors": {
+        "software_rows": 13997,
+        "accepted_distinct_vectors": 11632,
+        "diagnostic_distinct_vectors": 2355,
+        "retained_software_mismatches": 1985,
+        "unit_vectors": 14099,
+        "sequencer_vectors": 14099
+      }
+    },
+    "fbstp-fractional-pins-integrated": {
+      "result_sha256": "1e48e9cb0844d84e76ae63d0ab79e4efe72f2cd0a8f8fb57e31b786713401f20",
+      "build_result": "<builds>\\palim8087-f2xm1-20261118\\build\\fbstp-fractional-pins-integrated\\result.json",
+      "pin_scenarios": 736,
+      "pin_checks": 3901390,
+      "physical_cycles": 55132,
+      "returns": 1248
+    },
+    "fpatan-gradual-sequencer-final": {
+      "result_sha256": "245962520fa682133edbd98df9cb833990769607913d86e3185c5f7c613f5f68",
+      "build_result": "<builds>\\palim8087-f2xm1-20261118\\build\\fpatan-gradual-sequencer-final\\result.json",
+      "checks": {
+        "profile-0": {
+          "checks": 1824,
+          "vectors": 48
+        },
+        "profile-1": {
+          "checks": 556647,
+          "vectors": 12782
+        }
+      }
+    },
+    "fpatan-gradual-pins-final": {
+      "result_sha256": "c92478caf1153f3c38749752f1f0e3ae133c1ad85a2de06999b0dc8399a68663",
+      "build_result": "<builds>\\palim8087-f2xm1-20261118\\build\\fpatan-gradual-pins-final\\result.json",
+      "pin_scenarios": 2016,
+      "pin_checks": 9256461,
+      "physical_cycles": 140112,
+      "returns": 2016
+    }
+  }
+}

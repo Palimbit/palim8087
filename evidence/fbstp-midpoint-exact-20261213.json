@@ -1,0 +1,247 @@
+{
+  "schema": "palim8087-fbstp-exact-midpoints-evidence-v1",
+  "date": "2026-12-13",
+  "passed": true,
+  "base": "5eb86459bd92245cac8d02ce86799fdc39f640f0",
+  "branch": "research/fpatan-pc64-general-20261206",
+  "scope": {
+    "option": "EXPERIMENTAL_FBSTP_FRACTIONAL",
+    "default_enabled": false,
+    "exponents": [
+      52,
+      59
+    ],
+    "zero_division_remainder": true,
+    "exact_positive_magnitudes": 260963,
+    "exact_signed_operands": 521926
+  },
+  "software": {
+    "capture_counts": {
+      "exact": 544,
+      "invalid": 1,
+      "outside": 48,
+      "retained": 138,
+      "retained-bump": 82,
+      "revision-repeats": 379
+    },
+    "phase_observations": 810,
+    "phase_changes": 26,
+    "nonmonotone_phase_changes": 11,
+    "normalization_alias_pairs": 375,
+    "normalization_alias_discrepancies": 0
+  },
+  "rtl": {
+    "converter_vectors": 14829,
+    "converter_checks": 1496334,
+    "sequencer_vectors": 14829,
+    "sequencer_checks": 412111,
+    "detected_negative_controls": 7,
+    "lint_profiles": 74
+  },
+  "pins": {
+    "profiles": 8,
+    "scenarios": 768,
+    "cycles": 57348,
+    "leases": 1280,
+    "checks": 4103134,
+    "external_mhz": [
+      8,
+      10
+    ],
+    "service_mhz": [
+      48,
+      50
+    ],
+    "rqgt_after_t4": 1,
+    "unstalled_cadence": 4,
+    "checks_no_pop_before_final_ack": true
+  },
+  "fit": {
+    "device": "5CSEBA6U23I7",
+    "service_mhz": 48,
+    "metrics": {
+      "Total registers": 10527,
+      "Total block memory bits": 1664,
+      "Logic utilization (in ALMs)": 21154,
+      "M10K blocks": 2
+    },
+    "slack_ns": {
+      "slow_setup": 1.628,
+      "slow_hold": 0.248,
+      "fast_setup": 12.09,
+      "fast_hold": 0.119
+    },
+    "includes_machine_core": false,
+    "virtual_ports": true
+  },
+  "physical_plan": {
+    "path": "evidence/fbstp-midpoint-exact-physical-plan-20261213.json",
+    "sha256": "8e195a273014072a2285144174b5071f229e695e16e4edcc855df34e78771226",
+    "new_cases": 126,
+    "pending_consolidation": 5103
+  },
+  "original_chip_tested": false,
+  "new_board_tested": false,
+  "full_machine_refit": false,
+  "sources_lf_sha256": {
+    "rtl/experimental/palim8087_fbstp_fractional.sv": "5e5fc37e74c47b30e7b99d744a583bca54841158c502dfc207d6e6d9333c868a",
+    "tools/check_fbstp_fractional.py": "37831353adb4bbaa6b90671f185b2b14ce85f360d3e2c161f23b3c5446abe0cb",
+    "tools/check_fbstp_fractional_pins.py": "6733630b948a4577d2c0e4cceded9ee1dcda6313296482bdcc233781912e7c72",
+    "tools/plan_fbstp_midpoints_physical.py": "e1d7a6fe1e05ccdb56ef86c32a5d795fb40c9fad160b17353f55b445b1477763",
+    "tools/probe_fbstp_exact_midpoints.py": "53622cd3f126faa3588e8f23a24fb7d626b703721062b708e861dbe4503609b9",
+    "tools/probe_fbstp_midpoint_phases.py": "5417c7dd5b84ef8ddb4d4cdfd42982f79583f558a06ac7d7de8495766558eb94"
+  },
+  "evidence": {
+    "exact": {
+      "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\exact-capture\\result.json",
+      "sha256": "c2ad8ceee56658787f3ef46e43cddc1cd5c7f8487ab7ff85cd600a8b2115915f",
+      "size": 286042
+    },
+    "exact_plan": {
+      "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\exact-capture\\plan.json",
+      "sha256": "8d8b329f5f5afdd591d14e3eab6c5d5b66ce64b6797c1f831a52a5d3f21d44c1",
+      "size": 94351
+    },
+    "domain_proof": {
+      "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\exact-domain.json",
+      "sha256": "32d015b1f3bc0e90027aa681fa99f85ffc01e8dec05abf85c2cb4b4008e1b89f",
+      "size": 371
+    },
+    "phase": {
+      "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\phase-final\\result.json",
+      "sha256": "cc8334bf709f38ea8f451f109965a9cbc112042ec389033a51bf7c7d4f014d67",
+      "size": 223451
+    },
+    "phase_plan": {
+      "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\phase-final\\plan.json",
+      "sha256": "60839110b5d90c233922318389a1f3e44d01a6d83ac83f3b55f3b39214f023d9",
+      "size": 136276
+    },
+    "rtl": {
+      "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\rtl-final\\result.json",
+      "sha256": "89b3824ce34e174645da50903e162a3f93c5ec4a4731c6ce33548184a2c1c363",
+      "size": 42792
+    },
+    "pins": {
+      "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\pins-final\\result.json",
+      "sha256": "1cef1e929fc5898d59a255873885d3310771de8c0993475b9dd686825477b172",
+      "size": 18339
+    },
+    "lint": {
+      "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\lint\\result.json",
+      "sha256": "fa00232a9b6de2343da829019b7c564d24f65774273bca460cffa4712647400a",
+      "size": 87775
+    },
+    "fit": {
+      "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\mister-48\\result.json",
+      "sha256": "e670ebdace9b8df1c69f1777fcf8c8efb6c16f274e178b2a78f3f003ce940b2d",
+      "size": 22164
+    }
+  },
+  "pin_evidence": [
+    {
+      "name": "48-8-mode0",
+      "waves": {
+        "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\pins-final\\48-8-mode0\\waves.vcd.gz",
+        "sha256": "fc68775e89e5588f325a9da22ac94c82319861b1108fad7c3ca3c13d759c157b",
+        "size": 1065730
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\pins-final\\48-8-mode0\\decoded.json",
+        "sha256": "f87884811c499489c00d3ecef89ae74f885bc06f7a5d82ff2dde5436748f34df",
+        "size": 1605356
+      }
+    },
+    {
+      "name": "48-8-mode1",
+      "waves": {
+        "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\pins-final\\48-8-mode1\\waves.vcd.gz",
+        "sha256": "c22258fdef8b22009543db698410507d576faf4a131cae9fa250afc18f9a6d9d",
+        "size": 1792599
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\pins-final\\48-8-mode1\\decoded.json",
+        "sha256": "48e31f45ccb8fc0d8776c7de454b71f4ca5d88e746a29cafb62bfd97142496f6",
+        "size": 3138069
+      }
+    },
+    {
+      "name": "48-10-mode0",
+      "waves": {
+        "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\pins-final\\48-10-mode0\\waves.vcd.gz",
+        "sha256": "e383cb3811e5a72faaa350a32136518cb59294bd198268b01f9668c8e5903d6f",
+        "size": 882475
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\pins-final\\48-10-mode0\\decoded.json",
+        "sha256": "c6d8ad94d3d61770d0782ab0b9763a6180f9f19ba630d25c9d668b79dbf6fa4e",
+        "size": 1605500
+      }
+    },
+    {
+      "name": "48-10-mode1",
+      "waves": {
+        "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\pins-final\\48-10-mode1\\waves.vcd.gz",
+        "sha256": "4829fa40958afe9185a38a67d736b6307d365bc6594ec3f70fd9058c077388fb",
+        "size": 1467699
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\pins-final\\48-10-mode1\\decoded.json",
+        "sha256": "70b03465422eb4d88bc610c5fe5d368339c62e6e216ebf89a24b8bf6c2a56380",
+        "size": 3138185
+      }
+    },
+    {
+      "name": "50-8-mode0",
+      "waves": {
+        "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\pins-final\\50-8-mode0\\waves.vcd.gz",
+        "sha256": "0445fa0c65c74beabf16d39a323669f5515ecf0bdb301760f56c6a438376c50f",
+        "size": 1057091
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\pins-final\\50-8-mode0\\decoded.json",
+        "sha256": "d6556a606aeb2e15d24259ed30f33cd4fd7a08dcc955834124e505d017c9b4fd",
+        "size": 1605307
+      }
+    },
+    {
+      "name": "50-8-mode1",
+      "waves": {
+        "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\pins-final\\50-8-mode1\\waves.vcd.gz",
+        "sha256": "53d4342e110943310a8d2aa84d4995380051c5470ec40eceb8ea755a8952f259",
+        "size": 1791739
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\pins-final\\50-8-mode1\\decoded.json",
+        "sha256": "a4f69994662acfb0c9c3daed5329d03d49050c59a4fc9906515987fb18c09304",
+        "size": 3138007
+      }
+    },
+    {
+      "name": "50-10-mode0",
+      "waves": {
+        "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\pins-final\\50-10-mode0\\waves.vcd.gz",
+        "sha256": "d9eae4a209f7c5bd7c498573b096154f429e8c94ce0a49d5e012e6bd37336a04",
+        "size": 877844
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\pins-final\\50-10-mode0\\decoded.json",
+        "sha256": "14141eae9d69aa109ec465eee32c09bf4e468337239c325ca8ab4bef9f5d4c2f",
+        "size": 1605477
+      }
+    },
+    {
+      "name": "50-10-mode1",
+      "waves": {
+        "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\pins-final\\50-10-mode1\\waves.vcd.gz",
+        "sha256": "78b04e10fb195b9edd139d51a7fb561722a9231e28ac06583eaa92a6c6102de8",
+        "size": 1459894
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-fbstp-midpoint-20261213\\build\\pins-final\\50-10-mode1\\decoded.json",
+        "sha256": "acf1b82bb9448043cac83e4ccaa50b687af063cc39cea2b20a8fe3300d94768d",
+        "size": 3138143
+      }
+    }
+  ]
+}

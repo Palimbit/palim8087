@@ -1,0 +1,210 @@
+{
+  "schema": "palim8087-fpatan-pc24-gap33-20261204-v1",
+  "date": "2026-12-04",
+  "base": "36b7b1dd86f251c91ce082b1c9660ba0dc460715",
+  "branch": "research/fpatan-pc24-gap33-20261204",
+  "passed": true,
+  "profile": "EXPERIMENTAL_FPATAN_PC24_MIDDLE",
+  "default_enabled": false,
+  "domain": {
+    "PC": 24,
+    "raw_gap": [
+      33,
+      63
+    ],
+    "positive_normal_operands": true,
+    "normal_result_only": true
+  },
+  "software": {
+    "reference": "E8087 1.3",
+    "counts": {
+      "archive": {
+        "always_even_borrow": 148,
+        "cases": 160,
+        "previous": 148,
+        "residue_only": 148,
+        "square32": 160,
+        "square_cell": 160,
+        "square_math": 160
+      },
+      "fresh": {
+        "always_even_borrow": 2928,
+        "cases": 3307,
+        "previous": 2942,
+        "residue_only": 3083,
+        "square32": 3307,
+        "square_cell": 3307,
+        "square_math": 3307
+      },
+      "seeded": {
+        "cases": 256,
+        "matches": 256
+      }
+    },
+    "archived_discrepancies_resolved": 12,
+    "failures": 0,
+    "rule": "subtract one raw quotient cell when q>0x5a82799 at gap33 before the existing bit-clear; odd cutoff makes exact/32-bit/cell square equivalent for PC24"
+  },
+  "simulation": {
+    "new_gap33_cases_per_C1_setting": 3724,
+    "steps": [
+      {
+        "name": "gap33-active",
+        "cases": 3724,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1121540,
+        "final_commits": 3725,
+        "log_sha256": "46994313907bd305db09b0dbd397687fd1256f42852734fb41b0a6d88af2986a"
+      },
+      {
+        "name": "gap33-c1-disabled",
+        "cases": 3724,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1121540,
+        "final_commits": 3725,
+        "log_sha256": "46994313907bd305db09b0dbd397687fd1256f42852734fb41b0a6d88af2986a"
+      },
+      {
+        "name": "middle-regression",
+        "cases": 8869,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 2670185,
+        "final_commits": 8870,
+        "log_sha256": "030a0bff9786154c84331276bf4cd8c76c7728f15ac3f8e50ed1636cf87faf36"
+      },
+      {
+        "name": "short-regression",
+        "cases": 16181,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 4871097,
+        "final_commits": 16182,
+        "log_sha256": "80a76c58491012bc127309ac2fbc77b4ccdc06b7e473b81a9b519db8839d2c40"
+      },
+      {
+        "name": "middle-disabled-witness",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "final_commits": 0,
+        "log_sha256": "d69b38aabca04d699056b36fa356a7f6c0f36fd19e21ceb09b5497c08d360f14"
+      }
+    ],
+    "previous_middle_regression": 8869,
+    "previous_short_regression": 16181,
+    "historical_FPatan_cases": 38510,
+    "historical_FPatan_checks": 1773907,
+    "pin_profiles": 8,
+    "pin_scenarios": 1024,
+    "physical_bus_cycles_simulated": 71168,
+    "RQGT_T4_plus_one": 1024,
+    "strict_lint_cases": 71,
+    "experimental_lint_passed": true
+  },
+  "fit": {
+    "device": "5CSEBA6U23I7",
+    "service_mhz": 48,
+    "fit_metrics": {
+      "Total registers": 9658,
+      "Total block memory bits": 1664,
+      "Logic utilization (in ALMs)": 17460,
+      "M10K blocks": 2
+    },
+    "slack": {
+      "slow_setup": 1.613,
+      "slow_hold": 0.252,
+      "fast_setup": 12.247,
+      "fast_hold": 0.12
+    },
+    "prior_ALM": 17459,
+    "ALM_delta": 1,
+    "R3_ALM": 17362,
+    "includes_machine_core": false,
+    "final_refit_completed": false
+  },
+  "PCS86_existing_campaign": {
+    "suite_id": "7C727934DB7EA379",
+    "middle_cases": 96,
+    "new_d33_cases": 24,
+    "combined_with_short": 264,
+    "hardware_executed": false
+  },
+  "PC64_research": {
+    "RTL_selected": false,
+    "scout_total": 1562,
+    "prior_best_matches": 1509,
+    "holdout_counts": {
+      "fresh": 1612,
+      "fresh-matches": 1612,
+      "scout": 1562,
+      "scout-matches": 1562,
+      "seeded": 512,
+      "seeded-matches": 512
+    },
+    "rule": "if floor(B*2^31/A)>=0xb504f334 use normal chopped quotient plus one if residue >=3/4; otherwise RNE",
+    "historical_witnesses": 8,
+    "vectoring_archive": 48
+  },
+  "R3_physical_baseline_preserved": true,
+  "new_machine_rbf": false,
+  "original_chip_tested": false,
+  "native_timing_qualified": false,
+  "evidence": {
+    "reference/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc24-gap33-20261204\\build\\reference\\result.json",
+      "sha256": "dbe548c7083d559cafee25deb79a478bfbd6bb21788ea862677caae1c810fbb0"
+    },
+    "sequencer-final/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc24-gap33-20261204\\build\\sequencer-final\\result.json",
+      "sha256": "70739c2d0f75ebb21c40dc15bb0ccba30d1dcf083b03a5303b14b8e43bf4c809"
+    },
+    "historical-fpatan/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc24-gap33-20261204\\build\\historical-fpatan\\result.json",
+      "sha256": "100ef23789d7883f46f5fd80725ef9c35cd56c64b42d693da0a1ca8db31ad923"
+    },
+    "pins/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc24-gap33-20261204\\build\\pins\\result.json",
+      "sha256": "9dfeabc95138dcf760bd177e607a72d9afbb640d549e68b4b8bf241d5fc72900"
+    },
+    "mister-48/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc24-gap33-20261204\\build\\mister-48\\result.json",
+      "sha256": "77e6ef6cc643a619bb8f7a90bd60006895ce118f92b2f7e713bd97a68da53026"
+    },
+    "lint/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc24-gap33-20261204\\build\\lint\\result.json",
+      "sha256": "7de5437a2bf63f2026e908cd2ff96fda5d5e991d3b534683703877529a4bcbb6"
+    },
+    "experimental-lint.log": {
+      "path": "<builds>\\palim8087-fpatan-pc24-gap33-20261204\\build\\experimental-lint.log",
+      "sha256": "14c03e8ceb92f658413f760cb62444134beb793691b5dc2a93891a7006b9d52e"
+    },
+    "pcs86-existing-cases.json": {
+      "path": "<builds>\\palim8087-fpatan-pc24-gap33-20261204\\build\\pcs86-existing-cases.json",
+      "sha256": "cb0710624df8e559f609d5a48ab843d153ebca8ff946999b6d090fba390554f5"
+    },
+    "pc64-scout/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc24-gap33-20261204\\build\\pc64-scout\\result.json",
+      "sha256": "876bd9acee483be66a28a28caf004241e01a3dc79572cb75d7429eb15670ccf9"
+    },
+    "pc64-holdout/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc24-gap33-20261204\\build\\pc64-holdout\\result.json",
+      "sha256": "db84d618433458586e3ad1a48ba3db0c72360cd1f9661e38bcca52ee21fdd48c"
+    }
+  },
+  "source_git_lf_sha256": {
+    "rtl/palim8087_numeric_slice.sv": "235a7d4ebcec0ef5e791a935046ce39c812abec98765da5c9de286871e489dbf",
+    "verification/fpatan_pc24_middle_reference.py": "5bcf4922d9f54dd41bba18f6b8b272a6ba370a91028d25ac84b3401c757bdbf3",
+    "tools/probe_fpatan_pc24_gap33.py": "e215d91d1417dc4da92600fd2b1ca2d81b946825bdab5b3f8bee886c094f11f9",
+    "tools/check_fpatan_pc24_gap33.py": "9e3af981d6ea4bb0037babb1b9dad955d0a2b92e5b036e463a070f267706dac1",
+    "tools/check_round_c1_pins.py": "a8492af0163c4baa6e61c0de700780281be5375ce141882803118c93dd5d4390",
+    "tools/check_fpatan_pc24_middle_pcs86.py": "b4e79f197106ab2715ea49e76ca22e808c8377353fee776626b2374b08afb231",
+    "tools/replay_fpatan_reduced_profiles.py": "b3a8f92da3fd6f20c4ac4c37dd9d194ce178c7730cb912e4d0bbc6cf54093e71",
+    "tools/probe_fpatan_pc64_gap33.py": "4afc5a0453b1f53660bb1413d67b97d83fa39bbd3f7789072bff483437ac9a25",
+    "tools/probe_fpatan_pc64_gap33_holdout.py": "2d5afd0878da26a3b91798831e8838b581e96172ef3ac6e54dc4cab946a5adb2",
+    "verification/fpatan_pc64_gap33_reference.py": "53174a0f357d35e38ae4af305f3c99c2aa71c269297f8e6eed71b453847c4ceb"
+  }
+}

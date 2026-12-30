@@ -1,0 +1,151 @@
+{
+  "schema": "palim8087-published-control-flow-audit-v1",
+  "date": "2026-10-30",
+  "source_id": "granite-8087mc-disassembly-exposure",
+  "source_url": "https://raw.githubusercontent.com/a-mcego/granite/58a1c5a0edba10a63124359a85ad2cb77eee7b35/tools/8087mc/bin/8087mc_out.txt",
+  "source_sha256": "74fc33b8d01e1fc00fdc2f37256fd3383337e5f18dacce34ae86af6deeb0c088",
+  "source_bytes": 101452,
+  "source_lines": 1648,
+  "source_retained": false,
+  "hardware_observations": false,
+  "architectural_numeric_FPTAN_enabled": false,
+  "square": {
+    "start_address": 396,
+    "end_address": 408,
+    "decoded_operation_count": 13,
+    "explicit_call_targets": [],
+    "decoded_condition_selectors": [
+      "0x25",
+      "0x3e"
+    ],
+    "out_of_window_jump_targets": [],
+    "return_count": 1
+  },
+  "FPTAN_body_window": {
+    "start_address": 1039,
+    "end_address": 1136,
+    "decoded_operation_count": 98,
+    "explicit_call_targets": [
+      15
+    ],
+    "decoded_condition_selectors": [
+      "0x1a",
+      "0x20",
+      "0x23",
+      "0x30",
+      "0x32",
+      "0x33",
+      "0x34",
+      "0x35",
+      "0x38",
+      "0x3e"
+    ],
+    "out_of_window_jump_targets": [
+      1022
+    ],
+    "return_count": 0
+  },
+  "precision_adjust": {
+    "start_address": 299,
+    "end_address": 317,
+    "decoded_operation_count": 19,
+    "explicit_call_targets": [],
+    "decoded_condition_selectors": [
+      "0x1c",
+      "0x1d",
+      "0x32",
+      "0x3e"
+    ],
+    "out_of_window_jump_targets": [],
+    "return_count": 4
+  },
+  "multiply_body_window": {
+    "start_address": 359,
+    "end_address": 395,
+    "decoded_operation_count": 37,
+    "explicit_call_targets": [
+      11
+    ],
+    "decoded_condition_selectors": [
+      "0x20",
+      "0x24",
+      "0x2a",
+      "0x33",
+      "0x3e"
+    ],
+    "out_of_window_jump_targets": [],
+    "return_count": 3
+  },
+  "square_call_addresses": [
+    954,
+    958,
+    1084,
+    1212,
+    1378,
+    1398,
+    1456
+  ],
+  "square_unqualified_control_addresses": [
+    403,
+    405,
+    406,
+    407
+  ],
+  "limits": [
+    "Direct edges in bounded windows of a published decode, not a full reachability proof or executable microprogram.",
+    "Direct-call absence does not prove PC/RC independence: opaque nanomachine controls and shared exits are unqualified.",
+    "The precision-adjust return uses decoded selector 0x1d; the older tentative condition table labels round-up/down 0x2d. No numeric namespace equivalence is assumed.",
+    "Square selector 0x25 remains unresolved for this use; no guessed tag or PC/RC predicate is implemented."
+  ],
+  "multiply_square_differences": {
+    "multiply_short_shift": 40,
+    "multiply_short_counter_literal": 11,
+    "square_short_shift": 30,
+    "square_short_counter_literal": 16,
+    "multiply_decoded_feedback_selector": "0x12",
+    "square_decoded_feedback_selector": "0x13",
+    "multiply_explicit_precision_adjust_call": true,
+    "square_explicit_precision_adjust_call": false,
+    "interpretation": "Observed fields only; loop scheduling, condition predicates, rounding mode bits and nanomachine controls remain unqualified."
+  },
+  "square_X_access_fields": {
+    "residual_fraction_copy": {
+      "address": 1080,
+      "source_selector": "0x17",
+      "destination_selector": "0xa"
+    },
+    "square_input_fraction_copy": {
+      "address": 1082,
+      "source_selector": "0xa",
+      "destination_selector": "0xe"
+    },
+    "square_zero_initialization": {
+      "address": 404,
+      "source_selector": "0x6",
+      "destination_selector": "0x13"
+    },
+    "first_shift_fraction_copy": {
+      "address": 1086,
+      "source_selector": "0x15",
+      "destination_selector": "0x10"
+    },
+    "second_shift_fraction_copy": {
+      "address": 1088,
+      "source_selector": "0x15",
+      "destination_selector": "0x6"
+    },
+    "X_fraction_copy": {
+      "address": 1091,
+      "source_selector": "0x10",
+      "destination_selector": "0xe"
+    },
+    "Y_sign_fraction_round_copy": {
+      "address": 1095,
+      "source_selector": "0x13",
+      "destination_selector": "0x17"
+    }
+  },
+  "square_X_access_limits": "Access-selector observations only. Hidden carry/rounding actions and field masks are not qualified; fraction copies are not assumed to perform IEEE rounding.",
+  "parser_git_lf_sha256": "e40bac72d4b5c07310f98444b2433278e528698b4d40b38b4fff45c5f54e44b6",
+  "base_commit": "2117e5a8afdc10370a35474554aff0f946317fd4"
+}

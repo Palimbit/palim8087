@@ -1,0 +1,416 @@
+{
+  "schema": "palim8087-fpatan-pc64-gap31-20261206-v1",
+  "date": "2026-12-06",
+  "base": "41254e1923d9526286d38f3623f7e662c7c54db7",
+  "branch": "research/fpatan-pc64-gap31-20261206",
+  "passed": true,
+  "profile": "EXPERIMENTAL_FPATAN_PC64_GAP31",
+  "default_enabled": false,
+  "domain": {
+    "PC": 64,
+    "raw_gap": 31,
+    "significand_predicate": "B>=A including prior dyadic endpoint",
+    "positive_normal_inputs": true,
+    "normal_result": true
+  },
+  "software": {
+    "reference": "E8087 1.3",
+    "existing_confirmed": 4560,
+    "seeded": 1440,
+    "seeded_groups": 180,
+    "raw_vs_jammed_witnesses": 521,
+    "failures": 0,
+    "cuts": 36
+  },
+  "implementation": {
+    "single_shared_comparator": true,
+    "ROM_entries": 64,
+    "ROM_width": 64,
+    "valid_cuts": 36,
+    "scan_fetch_and_compare_edges": 6,
+    "zero_to_five_cells": true,
+    "dyadic_word_path_preserved": true
+  },
+  "simulation": {
+    "rows": 6003,
+    "steps": [
+      {
+        "name": "gap31-active",
+        "cases": 6003,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1890397,
+        "final_commits": 6004,
+        "log_sha256": "a09866e019b97bb39231debea0abd92be2042ee7d5f89555ea57aa93e7a05017"
+      },
+      {
+        "name": "gap31-c1-disabled",
+        "cases": 6003,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1890397,
+        "final_commits": 6004,
+        "log_sha256": "a09866e019b97bb39231debea0abd92be2042ee7d5f89555ea57aa93e7a05017"
+      },
+      {
+        "name": "table-regression",
+        "cases": 5351,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1621973,
+        "final_commits": 5352,
+        "log_sha256": "c6cd2cf462e1ab509818685d7c1cd56a124eb352c2b85bff6ed50b763d6426a7"
+      },
+      {
+        "name": "sub33-regression",
+        "cases": 8312,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 2502528,
+        "final_commits": 8313,
+        "log_sha256": "79d9ee267e9f65a0d3ec46eeb433f8bdadeb971da57a4c2e054f9a1f03fc57f7"
+      },
+      {
+        "name": "pc64-gap33-regression",
+        "cases": 3743,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1127259,
+        "final_commits": 3744,
+        "log_sha256": "5dc7921118057fdc5694d01b21f88f2065e89a7cdb5ee3a1971512ac5d5635b3"
+      },
+      {
+        "name": "pc24-gap33-regression",
+        "cases": 3724,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 1121540,
+        "final_commits": 3725,
+        "log_sha256": "5ae2e917707d42df00cd35bd4bbfb8046425fa2eb13692a6719704da0d4aa5f2"
+      },
+      {
+        "name": "middle-regression",
+        "cases": 8869,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 2670185,
+        "final_commits": 8870,
+        "log_sha256": "db4063dd38db884d95fae272b5dae8ea0c4ea5028ebbc1200cd0aeba7d247b86"
+      },
+      {
+        "name": "short-regression",
+        "cases": 16181,
+        "expected_negative": false,
+        "exit": 0,
+        "checks": 4871097,
+        "final_commits": 16182,
+        "log_sha256": "e5bca0dcce2fc0cf94aaf87123d8ac4a74dc48ad3036a55ee27579b8b70bf280"
+      },
+      {
+        "name": "gap31-disabled",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "final_commits": 0,
+        "log_sha256": "ec27b14f9d5337a1a29b369d9984fb8190b834ebe1ab3c2805594acab9151a45"
+      },
+      {
+        "name": "gap31-jammed-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "final_commits": 0,
+        "log_sha256": "ebda487e21365bba582abe06ac8ce90c9b61fce48eefcfd5352c6f412932925b"
+      },
+      {
+        "name": "gap31-skip-fifth-negative",
+        "cases": 1,
+        "expected_negative": true,
+        "exit": 1,
+        "checks": 0,
+        "final_commits": 0,
+        "log_sha256": "d8c965bde78b13a226b7fa4a6cae1aa7e4fb81ecc3bd57e5bbf674a38bb46ac1"
+      }
+    ],
+    "historical_FPatan_cases": 38510,
+    "historical_FPatan_checks": 1774355,
+    "ordinary_arithmetic_vectors": 21285,
+    "ordinary_arithmetic_checks": 3471099,
+    "p87next_C1_replay": 139,
+    "p87next_C1_checks": 32653,
+    "cancel_scan": {
+      "1": {
+        "checks": 951,
+        "vectors": 1,
+        "hold_disabled_edges": 5,
+        "scan_count": 0,
+        "driver_sha256": "f24a0df405bccf6250a64fe0ebda63ad99e416d50ab2011730676cdcf7798bb8",
+        "log_sha256": "b9dd3082af52f45a09770097e48fc5077595cdbe62a2d906efee60bd491128b6"
+      },
+      "2": {
+        "checks": 953,
+        "vectors": 1,
+        "hold_disabled_edges": 5,
+        "scan_count": 1,
+        "driver_sha256": "c87f64901fff1c81197a59e356fc10a075c860599668ffeaea4dbb9517fa4d4e",
+        "log_sha256": "11725fc2f9c29e5cb02f90add057e027684eb1b07eb3e088d22f4a012d8bd52b"
+      },
+      "3": {
+        "checks": 955,
+        "vectors": 1,
+        "hold_disabled_edges": 5,
+        "scan_count": 2,
+        "driver_sha256": "7e74c089d1213b2bf450ec1b9958c65ef3bf3998a65c110a5ab84a68d9908a8b",
+        "log_sha256": "0ce08ec33eca04aa0cb330342e7fd0363fdc2f5f28db05e052ef9a7667dc1d67"
+      },
+      "4": {
+        "checks": 957,
+        "vectors": 1,
+        "hold_disabled_edges": 5,
+        "scan_count": 3,
+        "driver_sha256": "dd98f1b9981aae7317393d64f2f8edaa3119bb84fdaf094786235cde9bb65a9e",
+        "log_sha256": "bdd493158c93266849800cde5617286340c6e797861bd30d413b63ee394d3aae"
+      },
+      "5": {
+        "checks": 959,
+        "vectors": 1,
+        "hold_disabled_edges": 5,
+        "scan_count": 4,
+        "driver_sha256": "f2c643496d666f8e29abac8593ce4a62794ac012f30c393b867cff1724f237c9",
+        "log_sha256": "569372b90073d23527478728f3a2565a51564fc98c43152387b3f8ebe6ea3017"
+      },
+      "6": {
+        "checks": 961,
+        "vectors": 1,
+        "hold_disabled_edges": 5,
+        "scan_count": 5,
+        "driver_sha256": "36a5cb5e39f7b35e2b71055c4cf00da69adaf683df28343d8de6d63f367b7c1e",
+        "log_sha256": "682a5c6211c4624cd7969feca530c0cc905f53f3420e3e53c803d66f0191f094"
+      }
+    },
+    "pins": {
+      "groups": 180,
+      "profiles": 8,
+      "scenarios": 2880,
+      "bus_cycles": 200160,
+      "leases": 2880,
+      "returns_T4_plus_1": 2880
+    },
+    "lint_cases": 71,
+    "experimental_lint_passed": true
+  },
+  "fit": {
+    "device": "5CSEBA6U23I7",
+    "service_mhz": 48,
+    "fit_metrics": {
+      "Total registers": 9664,
+      "Total block memory bits": 5760,
+      "Logic utilization (in ALMs)": 17809,
+      "M10K blocks": 4
+    },
+    "slack": {
+      "slow_setup": 1.236,
+      "slow_hold": 0.259,
+      "fast_setup": 12.015,
+      "fast_hold": 0.121
+    },
+    "prior_ALM": 17731,
+    "ALM_delta": 78,
+    "register_delta": 6,
+    "M10K_delta": 2,
+    "R3_ALM": 17362,
+    "includes_machine_core": false,
+    "final_refit_completed": false
+  },
+  "PCS86_existing_campaign": {
+    "suite_id": "7C727934DB7EA379",
+    "cases": 12,
+    "counts": {
+      "APC00": 8,
+      "P-masked": 8,
+      "P-unmasked": 4,
+      "TRN00": 4
+    },
+    "combined_prior_FPatan_profiles": 416,
+    "hardware_executed": false
+  },
+  "PC64_common_residue_research": {
+    "RTL_selected": false,
+    "raw_gap": [
+      16,
+      32
+    ],
+    "normalized_gap": [
+      16,
+      32
+    ],
+    "verified_cuts": 50,
+    "previous_observations": 8949,
+    "fresh_scout": 3096,
+    "fresh_holdout": 3120,
+    "seeded": 960,
+    "finite_width_integer_replay": 16125,
+    "failures": 0,
+    "boundary_exploratory_counts": {
+      "14/0": {
+        "cases": 89,
+        "matches": 0
+      },
+      "14/1": {
+        "cases": 79,
+        "matches": 3
+      },
+      "15/0": {
+        "cases": 89,
+        "matches": 6
+      },
+      "15/1": {
+        "cases": 82,
+        "matches": 82
+      },
+      "16/0": {
+        "cases": 86,
+        "matches": 86
+      },
+      "16/1": {
+        "cases": 82,
+        "matches": 82
+      }
+    },
+    "products": "67x35 bits twice",
+    "division": "104/67 bits, 38 quotient steps"
+  },
+  "R3_physical_baseline_preserved": true,
+  "new_machine_rbf": false,
+  "original_chip_tested": false,
+  "native_timing_qualified": false,
+  "evidence": {
+    "seeded/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\seeded\\result.json",
+      "sha256": "4d1f1b4df88b63cdf13dc6c6623da92f40baedf6bd2307a45e8445c98c426c82"
+    },
+    "sequencer/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\sequencer\\result.json",
+      "sha256": "b1e055cdf6772c6eca1264bc27ab294d5e9e6ec92870d4a64d726002b9b8ae42"
+    },
+    "sequencer/pin-input.json": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\sequencer\\pin-input.json",
+      "sha256": "0b127791c1037991934fa9ebed744fe366142e0474de0f7ddd777f619a8a5825"
+    },
+    "pins/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\pins\\result.json",
+      "sha256": "60d20a31b52b5387f73fd40eba0b6b50cc3bd43dcffeedfe122378062ebb4b18"
+    },
+    "historical-fpatan/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\historical-fpatan\\result.json",
+      "sha256": "365ac3ed46e20a4348bd887e6b77b2d6409cd7ed8420bc477ebabd3dcdafcfb4"
+    },
+    "ordinary-arithmetic/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\ordinary-arithmetic\\result.json",
+      "sha256": "400a159433dc0ae07b20ad37376ce18cd46294fe8e583d245d2fbbca858ecdc8"
+    },
+    "p87next-c1-active/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\p87next-c1-active\\result.json",
+      "sha256": "98d85dd4ac4289d346fd9492a420a915350c1cc06d2a5be9a576928a58e4f9fb"
+    },
+    "cancel-scan/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\cancel-scan\\result.json",
+      "sha256": "757e44dfb95a28e84efa1640acc116d0ecc56a86f58fe8272891ba6ca0b1abb0"
+    },
+    "lint/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\lint\\result.json",
+      "sha256": "302563ee234df1ed3d277d487582ee9572f6461f750870bea4837dcd8053fa84"
+    },
+    "mister-48/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\mister-48\\result.json",
+      "sha256": "8847930f42ce1891089fe1d3fd9d468f32d0b39a220770454abb08e7d83c028b"
+    },
+    "pcs86-existing-cases-final.json": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\pcs86-existing-cases-final.json",
+      "sha256": "2d98afbf7822b816db06c0cf77b157118163387e8957ec8310a84d2d7feba306"
+    },
+    "general-residue/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\general-residue\\result.json",
+      "sha256": "a1293416723f0e701cb5612899da6df4ace8aeec4d17246d415d421e0eef32b0"
+    },
+    "general-holdout-final/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\general-holdout-final\\result.json",
+      "sha256": "3eca943e69573e3ec787896b9b62a9a11d6442562c0c6773721acaeb16c5f831"
+    },
+    "general-integer-final.json": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\general-integer-final.json",
+      "sha256": "6aa48194fb98e14ada58f4185e9236a73f0deb9b726c7991fb899c053f7d8143"
+    },
+    "rotation-boundary/result.json": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\rotation-boundary\\result.json",
+      "sha256": "f009332fa4e4a5b2edad1a4cfcbb0b94691d9e0889fdc391fded2ae50fb03e52"
+    },
+    "experimental-lint.log": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\experimental-lint.log",
+      "sha256": "9dbb1f6c1514df973738a08cefb135d289d355ef0b3ad86661495b42de87729c"
+    },
+    "sequencer/gap31-jammed-negative/palim8087_arithmetic.sv": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\sequencer\\gap31-jammed-negative\\palim8087_arithmetic.sv",
+      "sha256": "af5260965b69cd9e8ec084d4976f0171ce16a0fc3bbe66f950321dd283a7123c"
+    },
+    "sequencer/gap31-skip-fifth-negative/palim8087_numeric_slice.sv": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\sequencer\\gap31-skip-fifth-negative\\palim8087_numeric_slice.sv",
+      "sha256": "0700f2c0c82de44e18f75894aa3d237989441ba29a560325d5dc74282d817cf7"
+    },
+    "mister-48/5CSEBA6U23I7/reports/probe.map.rpt": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\mister-48\\5CSEBA6U23I7\\reports\\probe.map.rpt",
+      "sha256": "4415af6a6790c9026337de9c48e29238add2311684475d56cdcfd0c0981be2ad"
+    },
+    "cancel-scan/driver-1.sv": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\cancel-scan\\driver-1.sv",
+      "sha256": "f24a0df405bccf6250a64fe0ebda63ad99e416d50ab2011730676cdcf7798bb8"
+    },
+    "cancel-scan/driver-2.sv": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\cancel-scan\\driver-2.sv",
+      "sha256": "c87f64901fff1c81197a59e356fc10a075c860599668ffeaea4dbb9517fa4d4e"
+    },
+    "cancel-scan/driver-3.sv": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\cancel-scan\\driver-3.sv",
+      "sha256": "7e74c089d1213b2bf450ec1b9958c65ef3bf3998a65c110a5ab84a68d9908a8b"
+    },
+    "cancel-scan/driver-4.sv": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\cancel-scan\\driver-4.sv",
+      "sha256": "dd98f1b9981aae7317393d64f2f8edaa3119bb84fdaf094786235cde9bb65a9e"
+    },
+    "cancel-scan/driver-5.sv": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\cancel-scan\\driver-5.sv",
+      "sha256": "f2c643496d666f8e29abac8593ce4a62794ac012f30c393b867cff1724f237c9"
+    },
+    "cancel-scan/driver-6.sv": {
+      "path": "<builds>\\palim8087-fpatan-pc64-gap31-20261206\\build\\cancel-scan\\driver-6.sv",
+      "sha256": "36a5cb5e39f7b35e2b71055c4cf00da69adaf683df28343d8de6d63f367b7c1e"
+    },
+    "prior-gap31-table": {
+      "path": "<builds>\\palim8087-fpatan-pc64-table-20261206\\build\\gap31-table\\result.json",
+      "sha256": "09cb277d364ef4c4a71f501a9af223914b1f7eda9f658f08f1ef64d2220e19d1"
+    }
+  },
+  "source_sha256": {
+    "rtl/palim8087_cpu_tracking_slice.sv": "36396ad98837ee00d1804a51bd309369a906b23f0de08b2e8757b742495ec57b",
+    "rtl/palim8087_numeric_memory_slice.sv": "504abd17b2abac764588b5519fbe731e0e57d4f6c172b1ecc8eeb7d1c1f45263",
+    "rtl/palim8087_numeric_slice.sv": "b9e0d42484291b96297dda02e9532f116eed07d3b6a4aa2ed79f6d4a981544ad",
+    "rtl/palim8087_pin_slice.sv": "7268664145a9cf4e2791329b629ab41bae037434e7024f3b1fb0b40646931e53",
+    "sim/fyl2x_numeric_slice_tb.sv": "a94acfe74790ebc15b2e15944bd46c3c7a50624631d52350856963a706b1a44b",
+    "sim/round_c1_tb.sv": "9b7abb284b1160284ce876a0428c9e0f4d0ec99588d2eca9b3076bf7c9137115",
+    "tools/check_fpatan_pc64_gap31.py": "783aba1ecdde9a7b74111c054ba66664dbb569c0437eba113209e1db39adf6eb",
+    "tools/check_fpatan_pc64_gap31_pcs86.py": "6a7729f502cd3ee863f04c45f70b3b128c5ce37c722826326c1e13b7cef7a4ae",
+    "tools/check_fpatan_pc64_general_integer.py": "8a2e455a043fed0303a55b20beb16524613102f3412897ea466c990010db16a2",
+    "tools/check_round_c1_pins.py": "f570a0b2df497d86d1a5d346b009046235fe2362f8e830612c097d974ab14fe2",
+    "tools/measure_current_resources.py": "102ae9cea097a5486180aa5e2527441a5ff99f09f4f7456d36d9d6e3141f9872",
+    "tools/probe_fpatan_pc64_gap31_seeded.py": "35e799fbb4fcc42a366e35e194b323998f2f4c7eb7fb9ac7e07f7c74e40640fb",
+    "tools/probe_fpatan_pc64_general_holdout.py": "323519eefeaf5ef6bc1f41b479d4b40e7b9353e2631c56eef8f9e0c6e7b57fe0",
+    "tools/probe_fpatan_pc64_general_residue.py": "935f13bdc06e6b58b7b86d102383979a6dcee6b01c524441834a4f82d5e96479",
+    "tools/probe_fpatan_pc64_rotation_boundary.py": "e51d1851fe188b5d8ee79a9b12898b1190429fae743601ffda57eaf615c6c810",
+    "tools/replay_fpatan_reduced_profiles.py": "c504c02589d2464a0a6879e5a6ffd92c8ac713296558b5cd7f680868bf890542",
+    "verification/fpatan_pc64_gap31_reference.py": "ef5c31da07dc1d369267856b57388d35e048fa1c8b7d7bdfa6fdf28bba181469",
+    "verification/fpatan_pc64_general_integer_reference.py": "6165a1c81cd7d2a5ed0a2375befcc8253adc97607a394f0af5706f334cc2111c",
+    "verification/fpatan_pc64_general_residue_reference.py": "4fa469087de59baff955b7b837094b9cd3c7e26c7800e6f59627882738409bba"
+  }
+}

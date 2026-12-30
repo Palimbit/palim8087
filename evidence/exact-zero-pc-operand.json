@@ -1,0 +1,202 @@
+{
+  "schema": "palim8087-operand-memory-v1",
+  "passed": true,
+  "packet_fixtures": 1368,
+  "baselines": {
+    "operand_memory_transfer": {
+      "checks": 51640
+    },
+    "memory_arbiter": {
+      "checks": 25348
+    },
+    "numeric_memory": {
+      "checks": 1391246,
+      "commands": 1197
+    }
+  },
+  "mutants_rejected": 13,
+  "steps": [
+    {
+      "name": "operand_memory_transfer",
+      "suite": "operand_memory_transfer",
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "b21128eb1e1966e1e768881021c2171f0fcf7bbb2273713b773d4097f15bbbbe"
+    },
+    {
+      "name": "memory_arbiter",
+      "suite": "memory_arbiter",
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "2f7c95411f3ade6dcb062001f5b0f51f6e0555a7badba91c7f526fb4c2308def"
+    },
+    {
+      "name": "numeric_memory",
+      "suite": "numeric_memory",
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "f2ce44cb56159fcd0fb73acd254bda567be4287643317a116aa0d02dcdd42a9f"
+    },
+    {
+      "name": "packet-live-base",
+      "suite": "operand_memory_transfer",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "b3d0e7000c35f95a0da872d647a0486d0981fa99d184bad2c4f38701a2ba7b8c"
+    },
+    {
+      "name": "packet-wrong-stride",
+      "suite": "operand_memory_transfer",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "cf0876c842e47998a2c39e6acf0f80b5e628ee8fc88256f24311c737a16ff601"
+    },
+    {
+      "name": "packet-early-completion",
+      "suite": "operand_memory_transfer",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "11834ddea39cb5bcf2a43b16ea16dc58ae7e633a1fef44ae6933abc02c0c0114"
+    },
+    {
+      "name": "packet-ignore-error",
+      "suite": "operand_memory_transfer",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "dc18c8fd359ea43bb8ae896352ce98dcfbd24e82f1fa6a6f9820761d8b99b7b2"
+    },
+    {
+      "name": "arbiter-unlock-on-gap",
+      "suite": "memory_arbiter",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "b9dcdbdad006915167dc69a593989b9ac7a8540da5446023be33f2f205ae8921"
+    },
+    {
+      "name": "arbiter-no-fairness",
+      "suite": "memory_arbiter",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "3e2526394c7086d5c5f3b63d7553e137ee73728c85c8d253c74e5e432835d62c"
+    },
+    {
+      "name": "arbiter-leak-ready",
+      "suite": "memory_arbiter",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "e84b0f5941bf0b168b52cabba408db60a652ba3eaee5550a1ee972ee5be32d47"
+    },
+    {
+      "name": "live-command-base",
+      "suite": "numeric_memory",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "672064e92410819e5bc13a80ffa037ded71edaf5a7c95182def2b7d394ce8e9f"
+    },
+    {
+      "name": "missing-post-store-confirmation",
+      "suite": "numeric_memory",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "ac1fb0bc6e674b69781d24bc6c21f9bd5112fa6a9d989644ef93dc50f39e08e4"
+    },
+    {
+      "name": "early-store-ack",
+      "suite": "numeric_memory",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "d7be639c780a141266bcd1e558652f619b866d256ec5ea1c6da79d4507c4fc85"
+    },
+    {
+      "name": "wrong-memory-owner",
+      "suite": "numeric_memory",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "c9eb74479fc06194b13120d517d724b1c949d6937d14e224c6ae6c6781a19624"
+    },
+    {
+      "name": "lost-operand-cancel",
+      "suite": "numeric_memory",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "e03933b0d919c71ccf7710562db4ade76db9405a04ef0d99eb270b9d0243771f"
+    },
+    {
+      "name": "lost-packet-quarantine",
+      "suite": "numeric_memory",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "9dfd0fae5ec6ec2b223b5d94b09024f824e7b98eb975d18f88bf2b8979c38797"
+    }
+  ],
+  "source_git_lf_sha256": {
+    "rtl/palim8087_arithmetic.sv": "359600a30b1a4c9010e2f9125f24253a1ea442782cfedb8d44b1f9547599a36a",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "718eba92b0d8de8d874dbdc5aabebf2c801e112b66a3bd03cab5329b2f8a9956",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_context_header_check.sv": "3614a28f067cfd6638cee1f2ac95812001bc49b09fac3f88c1d87182631005ed",
+    "rtl/palim8087_context_memory_transfer.sv": "0f3c3f9f58d38663023c01b8e85416dba7986905adbbaedbdee8388483486aa8",
+    "rtl/palim8087_context_slice.sv": "89020175c34110d15f5c1f2413a90d223dec452cbb937383c2efca2957a7ba2d",
+    "rtl/palim8087_context_transfer.sv": "da02711aaad7399492eb2c9b27dffc359df8d832eb8c51e6a871455a6ace1550",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_cpu_bus_capture.sv": "d55fa01d8684d2c9a559143e0e7c5a047e1c7b79bbb92e8d8cd87ec475375959",
+    "rtl/palim8087_cpu_first_word.sv": "9b95b73733dd0c0dff71797db4f404a69264c0d6c32189cbdb55cd3699ecbc4f",
+    "rtl/palim8087_cpu_pin_sampler.sv": "7c0540db4ccdedbfddc45c8dcd206e0ae33e64591e1a1fec88d24a6c21cc3aab",
+    "rtl/palim8087_cpu_tracker.sv": "4480aac2ccec4b68eb8fa104fe571a8942029bd454a69162ab49a6d16d5f4092",
+    "rtl/palim8087_cpu_tracking_slice.sv": "b5bd449feefb35201dd2c9740fe9e1cbb6263a97ec109fe55920e290d5f8e7eb",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_grs_add.sv": "90aefa1e6056d9f89ae06dfc7622dd2c44bbdf319323555fdd97f4a599e3d2be",
+    "rtl/palim8087_grs_shift.sv": "8ea0a56c0587868a1603415cca7f0b030ceeab51dd16633df3fa8513878f695e",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_arbiter.sv": "9bfae3102081f35141372d11c73c4407758a4f9101beeeba381656b6e4d51b13",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_memory_word_port.sv": "65c07038e30dea3e1d8625b335f78155d12bde8e08618787d043f45107876f56",
+    "rtl/palim8087_numeric_context_memory_slice.sv": "e9a33afd0bd62e13339e6d8c02c9ef296f589a1e8bfe83a59d814c67bbbf4a2e",
+    "rtl/palim8087_numeric_memory_slice.sv": "ceccfcf3d9d07d85ee317265ee5fcedd6bd433be6fe0ffb54dd65aff41eee1ad",
+    "rtl/palim8087_numeric_slice.sv": "3c49389132b4fc716f0da9a44418a4347ac31b41a4088ae65e5fe3d5c422eb02",
+    "rtl/palim8087_operand_memory_transfer.sv": "2dbf41673e1e6b2126393cf813068f12f8402e905c865bebe68fcf2d67d3e4fa",
+    "rtl/palim8087_pin_burst_bridge.sv": "0a778dd6ac6c4e999e50d7402682817191935eb2f3b8c395a1e71d8fba2a7b03",
+    "rtl/palim8087_pin_odd_bridge.sv": "6abdffd50b35075b65de279a1eb7944cc56f95659c574532a422d563f580aa35",
+    "rtl/palim8087_pin_slice.sv": "93d3cc991def90ab1e75c4d8092b369be4d8664369134ae471b3a2d8ea65f7c8",
+    "rtl/palim8087_pin_word_bridge.sv": "7d901ae0fecc5f63b4aef6cc5e4d6af4d3f31819cc5c50d13432d45519b7ab5c",
+    "rtl/palim8087_pin_word_master.sv": "67e18b52230796c264d4580ee842c0ca04defc92f94a29f24811ed2d81db9085",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "0a38325ff5a8649d627809605f1446d0a54076d367777057341315a93e14f050",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_round_integer.sv": "44f71d5106a5608e9de66544fda62d052e07c00e7a1f73f3e02d2ee973295176",
+    "rtl/palim8087_rqgt.sv": "d7ff0cee6a27e4e48396a37225b2cea2769347d82e4bfad50bee7c29e0659336",
+    "rtl/palim8087_scale.sv": "5bf7a5fcaecb4aed46ed5b8190ad88cf7c78e505a07e859d6384474e012e4fea",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "889a72667f69a0cace482823f2c11bd38caf76670577a991fa12fd1631ef8e78",
+    "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+    "rtl/palim8087_temporary64.sv": "3d3e2dd1fe1417bb86a2a56fb1656f83e702b2dea308e34d2e4d005a763d695b",
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "rtl/palim8087_transfer_decode.sv": "acd6313f47eb213f6ac025b26e6c9393abbeeadbf430e1757150151799c8deef",
+    "sim/operand_memory_transfer_tb.sv": "e9909fd2dea546667b0c89b9fa32cc12f51975f6c0c2bb1e882da0ecf8195fcb",
+    "sim/memory_arbiter_tb.sv": "f074a5d81f3d32898e44e989c4079bbb717c2b0e7fdeda2a622aa24d87edef77",
+    "sim/numeric_memory_tb.sv": "cbbe684c4d60ca6b0074406762b2fde1d8791b90597ad6d192a37e5547348bfa",
+    "verification/context_reference.py": "98ee1784535289fb5585c021bfe615c76729604d993198a045c43f486ee6b8a2",
+    "tools/check_operand_memory.py": "90499619b2bfa7566da0ed49ecf5058513468da228473984501adf9417ae219d"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "fixtures_sha256": {
+    "vectors.hex": "897d603f6c3c0a12c8ea7dfb85c90a7307ccb51922cd79129e21454a84e69f8c",
+    "physical.hex": "3885a0c9a67a2efaae15d01ba70b7ea8a1cc6b09341642f8f2abd70ea67cf6fc",
+    "bases.hex": "7cf12af990db61855d525c5c2b7d360474b319ec3899be7549e83e3477c03c37",
+    "packets.hex": "bf64a67164110d3403b91df31eb740e2452e3abeaaf1e21bc3c2ac93b49f7b3d"
+  },
+  "qualification": "Internal operand assembly and session-locked byte arbitration; original physical CPU bus and timing remain unqualified. Frontend serializes ordinary commands, allowing explicit FNINIT cancellation."
+}

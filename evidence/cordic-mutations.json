@@ -1,0 +1,1198 @@
+{
+  "schema": "palim8087-transcendental-arithmetic-mutations-v1",
+  "passed": true,
+  "mutations": [
+    {
+      "name": "truncate-triple",
+      "source": "rtl/palim8087_transcendental_product.sv",
+      "replaced": "triple<=sum;",
+      "with_text": "triple<={2'd0,sum[63:0]};",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-product-final-20261029\\source\\sim\\transcendental_product_tb.sv:17: all 128 product bits vector 8375 state 0",
+      "mutated_source_sha256": "aa13ac2892bee0f67950142db9a3363933fa92ca465c63c53bcab8284c96a403",
+      "log_sha256": "98582f8ea925824ac2617d1e98b6cc0fa55b1b5bbd44147c9d357a90777a8b7f",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_product_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\truncate-triple\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\truncate-triple\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-product-final-20261029\\source\\sim\\transcendental_product_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\truncate-triple\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-product-final-20261029\\products.hex",
+          "+count=13135"
+        ]
+      ]
+    },
+    {
+      "name": "lose-high-product-carry",
+      "source": "rtl/palim8087_transcendental_product.sv",
+      "replaced": "accumulator<={sum,accumulator[63:2]};",
+      "with_text": "accumulator<={2'd0,sum[63:0],accumulator[63:2]};",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-product-final-20261029\\source\\sim\\transcendental_product_tb.sv:17: all 128 product bits vector 7680 state 0",
+      "mutated_source_sha256": "98d4b008c9e04894bb14b25c97fe09fbd8bda7c957d65edde6baddcdc34909e0",
+      "log_sha256": "180ef37afee0eb0949b1cb8936a33b4865b39f0564b6ab5aa53e060a2f140c16",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_product_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\lose-high-product-carry\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\lose-high-product-carry\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-product-final-20261029\\source\\sim\\transcendental_product_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\lose-high-product-carry\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-product-final-20261029\\products.hex",
+          "+count=13135"
+        ]
+      ]
+    },
+    {
+      "name": "wrong-radix-digit",
+      "source": "rtl/palim8087_transcendental_product.sv",
+      "replaced": "case(accumulator[1:0])",
+      "with_text": "case(accumulator[3:2])",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-product-final-20261029\\source\\sim\\transcendental_product_tb.sv:17: all 128 product bits vector 194 state 0",
+      "mutated_source_sha256": "00d45cbce3e34868195f72982465e800e6fb38b1daa0a3612134871dd4fc3a22",
+      "log_sha256": "e438f0bd813e3b8f9638a84c25c27fe591139bfd15e55acf55453540151d2183",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_product_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\wrong-radix-digit\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\wrong-radix-digit\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-product-final-20261029\\source\\sim\\transcendental_product_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\wrong-radix-digit\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-product-final-20261029\\products.hex",
+          "+count=13135"
+        ]
+      ]
+    },
+    {
+      "name": "omit-final-digit",
+      "source": "rtl/palim8087_transcendental_product.sv",
+      "replaced": "digit_index==31",
+      "with_text": "digit_index==30",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-product-final-20261029\\source\\sim\\transcendental_product_tb.sv:17: exact service edge count vector 0 state 0",
+      "mutated_source_sha256": "638227b2e49aff820449c9f80de2822012281f9a35060e66d3dc0991f4961ff4",
+      "log_sha256": "bd6bd96fefea718adc297804cc4cabf68cc0df576284859d8c547c69265abb35",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_product_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\omit-final-digit\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\omit-final-digit\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-product-final-20261029\\source\\sim\\transcendental_product_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\omit-final-digit\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-product-final-20261029\\products.hex",
+          "+count=13135"
+        ]
+      ]
+    },
+    {
+      "name": "live-multiplicand",
+      "source": "rtl/palim8087_transcendental_product.sv",
+      "replaced": "2'd1:digit_product={2'd0,multiplicand};",
+      "with_text": "2'd1:digit_product={2'd0,request_a};",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-product-final-20261029\\source\\sim\\transcendental_product_tb.sv:17: all 128 product bits vector 1 state 0",
+      "mutated_source_sha256": "3c72cbb8389e87288237899e8fe33b8525b7bda6bab318f48a3b4e233a16a022",
+      "log_sha256": "a19e74294c130d65e55a44e4f43ed621c7b1ebc47b2284945dd87cb167cdade7",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_product_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\live-multiplicand\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\live-multiplicand\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-product-final-20261029\\source\\sim\\transcendental_product_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\live-multiplicand\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-product-final-20261029\\products.hex",
+          "+count=13135"
+        ]
+      ]
+    },
+    {
+      "name": "ignore-product-pause",
+      "source": "rtl/palim8087_transcendental_product.sv",
+      "replaced": "else if(working && step_enable)",
+      "with_text": "else if(working)",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-product-final-20261029\\source\\sim\\transcendental_product_tb.sv:17: exact service edge count vector 0 state 0",
+      "mutated_source_sha256": "f78c98437526f73e76f2db7426ea3918ce2b355ede6d13f1776d5297a708dcf1",
+      "log_sha256": "230bdd1da12fbfea5f9d21c669d23ebf8c765d445bf4af38d48edf03b7f67b44",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_product_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\ignore-product-pause\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\ignore-product-pause\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-product-final-20261029\\source\\sim\\transcendental_product_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\ignore-product-pause\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-product-final-20261029\\products.hex",
+          "+count=13135"
+        ]
+      ]
+    },
+    {
+      "name": "block-paused-drain",
+      "source": "rtl/palim8087_transcendental_product.sv",
+      "replaced": "if(pending && response_ready)",
+      "with_text": "if(pending && response_ready && step_enable)",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-product-final-20261029\\source\\sim\\transcendental_product_tb.sv:17: response drains with service paused vector 0 state 0",
+      "mutated_source_sha256": "4dfc5e6f1eb7cf5dccc29b830a37aaa23e186a5c95c0cc1d103b09afcca04343",
+      "log_sha256": "53f55e37334b03ce0726433913071e793575a2823e318d7f91cbc7efe6ee8b88",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_product_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\block-paused-drain\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\block-paused-drain\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-product-final-20261029\\source\\sim\\transcendental_product_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\block-paused-drain\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-product-final-20261029\\products.hex",
+          "+count=13135"
+        ]
+      ]
+    },
+    {
+      "name": "gate-product-reset",
+      "source": "rtl/palim8087_transcendental_product.sv",
+      "replaced": "if(initialize)begin",
+      "with_text": "if(initialize && step_enable)begin",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-product-final-20261029\\source\\sim\\transcendental_product_tb.sv:17: canceled operation never completes vector 13135 state 2",
+      "mutated_source_sha256": "9ca386e9f963dcd6dbaa56ea4bade8a2738bc213b73f2f93298888b37417081a",
+      "log_sha256": "af2c115dcd5cbd082c0fcab3eff5bef67495358c010e9f05d476466662fd066b",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "transcendental_product_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\gate-product-reset\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\gate-product-reset\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-product-final-20261029\\source\\sim\\transcendental_product_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\gate-product-reset\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-product-final-20261029\\products.hex",
+          "+count=13135"
+        ]
+      ]
+    },
+    {
+      "name": "omit-subtraction-borrow",
+      "source": "rtl/experimental/palim8087_tangent_seed.sv",
+      "replaced": "-quotient-{67'd0,discarded}",
+      "with_text": "-quotient",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv:35: raw coordinate GRS and separate scales vector 18 state 0",
+      "mutated_source_sha256": "61852412a837489ee23f525297d877200e4e8839dd20fe2aa3a2483c8054aae4",
+      "log_sha256": "6ef4e2c5b7b096bbbe26f7061972f609244b50426b07e53d7e4c59340c33ed55",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_seed_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\omit-subtraction-borrow\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\omit-subtraction-borrow\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\omit-subtraction-borrow\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-seed-final-20261029\\seed.hex",
+          "+count=5621",
+          "+rounded=<repo>\\build\\cordic-seed-final-20261029\\rounded.hex"
+        ]
+      ]
+    },
+    {
+      "name": "lose-coordinate-sticky",
+      "source": "rtl/experimental/palim8087_tangent_seed.sv",
+      "replaced": "x_floor | {67'd0,discarded}",
+      "with_text": "x_floor",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv:35: raw coordinate GRS and separate scales vector 4147 state 0",
+      "mutated_source_sha256": "7c6beb71e2b1dc81a9284a492810df7a221de3b026d2bdd8bf758b4bda741619",
+      "log_sha256": "806164f3c91fadac0fa85c779908545ca6ae730cb5abcdcfea7ad5a918d9f306",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_seed_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\lose-coordinate-sticky\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\lose-coordinate-sticky\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\lose-coordinate-sticky\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-seed-final-20261029\\seed.hex",
+          "+count=5621",
+          "+rounded=<repo>\\build\\cordic-seed-final-20261029\\rounded.hex"
+        ]
+      ]
+    },
+    {
+      "name": "wrong-square-scale",
+      "source": "rtl/experimental/palim8087_tangent_seed.sv",
+      "replaced": "8'(18'sd61-(exponent<<<1))",
+      "with_text": "8'(18'sd60-(exponent<<<1))",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv:35: raw coordinate GRS and separate scales vector 4147 state 0",
+      "mutated_source_sha256": "09a0817265ab5f04d0a8b2a7d9ce2fe240be90fb57d81c96bf9881cfa69e73fe",
+      "log_sha256": "806164f3c91fadac0fa85c779908545ca6ae730cb5abcdcfea7ad5a918d9f306",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_seed_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\wrong-square-scale\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\wrong-square-scale\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\wrong-square-scale\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-seed-final-20261029\\seed.hex",
+          "+count=5621",
+          "+rounded=<repo>\\build\\cordic-seed-final-20261029\\rounded.hex"
+        ]
+      ]
+    },
+    {
+      "name": "omit-Y-double-term",
+      "source": "rtl/experimental/palim8087_tangent_seed.sv",
+      "replaced": "triple={2'd0,significand}+{1'b0,significand,1'b0};",
+      "with_text": "triple={2'd0,significand};",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv:35: raw coordinate GRS and separate scales vector 18 state 0",
+      "mutated_source_sha256": "c2364bcd6d91f98281a141cfa9535ae278c2a3acaf3dbd6208111fc557b218c0",
+      "log_sha256": "6ef4e2c5b7b096bbbe26f7061972f609244b50426b07e53d7e4c59340c33ed55",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_seed_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\omit-Y-double-term\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\omit-Y-double-term\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\omit-Y-double-term\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-seed-final-20261029\\seed.hex",
+          "+count=5621",
+          "+rounded=<repo>\\build\\cordic-seed-final-20261029\\rounded.hex"
+        ]
+      ]
+    },
+    {
+      "name": "wrong-Y-exponent",
+      "source": "rtl/experimental/palim8087_tangent_seed.sv",
+      "replaced": "response_y_exponent<=exponent;",
+      "with_text": "response_y_exponent<=exponent-18'sd1;",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv:35: raw coordinate GRS and separate scales vector 18 state 0",
+      "mutated_source_sha256": "372b496aa48add8da7c4dfe3b9e5f46535fb4d27e15134c58a9a2f0272c2b7c2",
+      "log_sha256": "6ef4e2c5b7b096bbbe26f7061972f609244b50426b07e53d7e4c59340c33ed55",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_seed_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\wrong-Y-exponent\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\wrong-Y-exponent\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\wrong-Y-exponent\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-seed-final-20261029\\seed.hex",
+          "+count=5621",
+          "+rounded=<repo>\\build\\cordic-seed-final-20261029\\rounded.hex"
+        ]
+      ]
+    },
+    {
+      "name": "live-seed-input",
+      "source": "rtl/experimental/palim8087_tangent_seed.sv",
+      "replaced": "triple={2'd0,significand}+{1'b0,significand,1'b0};",
+      "with_text": "triple={2'd0,request_residual[63:0]}+{1'b0,request_residual[63:0],1'b0};",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv:35: raw coordinate GRS and separate scales vector 18 state 0",
+      "mutated_source_sha256": "16f0ce90fb635fffb947863a730dbda0df6a3c82a6fa86abde48a8249ce150ff",
+      "log_sha256": "6ef4e2c5b7b096bbbe26f7061972f609244b50426b07e53d7e4c59340c33ed55",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_seed_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\live-seed-input\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\live-seed-input\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\live-seed-input\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-seed-final-20261029\\seed.hex",
+          "+count=5621",
+          "+rounded=<repo>\\build\\cordic-seed-final-20261029\\rounded.hex"
+        ]
+      ]
+    },
+    {
+      "name": "child-runs-while-paused",
+      "source": "rtl/experimental/palim8087_tangent_seed.sv",
+      "replaced": ".step_enable(step_enable)",
+      "with_text": ".step_enable(1'b1)",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv:35: bounded seed completion vector 18 state 1",
+      "mutated_source_sha256": "97eea194f8477905d673a4299f039faddad31301b3b2ffbcafc5fd9ce8999426",
+      "log_sha256": "4ab46525f3d549537d2d952b5c28b9f872a0783672e79a28c351ad48ddf25066",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_seed_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\child-runs-while-paused\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\child-runs-while-paused\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\child-runs-while-paused\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-seed-final-20261029\\seed.hex",
+          "+count=5621",
+          "+rounded=<repo>\\build\\cordic-seed-final-20261029\\rounded.hex"
+        ]
+      ]
+    },
+    {
+      "name": "lose-child-reply-while-paused",
+      "source": "rtl/experimental/palim8087_tangent_seed.sv",
+      "replaced": ".response_ready(state==WAIT_PRODUCT && step_enable)",
+      "with_text": ".response_ready(state==WAIT_PRODUCT)",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv:35: bounded seed completion vector 22 state 2",
+      "mutated_source_sha256": "fe1c2c1d36b63d7d8b9ed893e90d22b4a691d3fd0fafdd44507b43e08622d1bc",
+      "log_sha256": "cd88c9bcdd4a621bca70dfd02e15bb1a00dae09c90608a79cc524d2d6e3f6097",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_seed_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\lose-child-reply-while-paused\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\lose-child-reply-while-paused\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-seed-final-20261029\\source\\sim\\tangent_seed_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\lose-child-reply-while-paused\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-seed-final-20261029\\seed.hex",
+          "+count=5621",
+          "+rounded=<repo>\\build\\cordic-seed-final-20261029\\rounded.hex"
+        ]
+      ]
+    },
+    {
+      "name": "reduce-take-equality",
+      "source": "rtl/experimental/palim8087_cordic_reduce.sv",
+      "replaced": "take=residual>threshold;",
+      "with_text": "take=residual>=threshold;",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv:21: fraction conservation and decisions vector 145 index 15",
+      "mutated_source_sha256": "8c1567a5384ef04c5b7280e33426b9791610c5061fc6e09e73b73ea40dd0587b",
+      "log_sha256": "b87a7c80b76c660adda90b8c690acad03359378bc69d3e10143759740c77f68f",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "cordic_reduce_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-take-equality\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-take-equality\\palim8087_cordic_reduce.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_frontend.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-take-equality\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-reduce-final-20261029\\vectors.hex",
+          "+count=2800"
+        ]
+      ]
+    },
+    {
+      "name": "reduce-omit-rescaling",
+      "source": "rtl/experimental/palim8087_cordic_reduce.sv",
+      "replaced": "residual<=remaining<<1;",
+      "with_text": "residual<=remaining;",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv:21: fraction conservation and decisions vector 1 index 15",
+      "mutated_source_sha256": "760fa96a38a7dd79919da76d43b604e7e56a93f04d5e2f1fbb91bd7c717e9267",
+      "log_sha256": "387d7400d5ad4e1daabbc4616283489242f65510d054b7eba2472cf7725c287e",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "cordic_reduce_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-omit-rescaling\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-omit-rescaling\\palim8087_cordic_reduce.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_frontend.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-omit-rescaling\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-reduce-final-20261029\\vectors.hex",
+          "+count=2800"
+        ]
+      ]
+    },
+    {
+      "name": "reduce-shift-final",
+      "source": "rtl/experimental/palim8087_cordic_reduce.sv",
+      "replaced": "if(index==15)begin residual<=remaining;",
+      "with_text": "if(index==15)begin residual<=remaining<<1;",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv:21: fraction conservation and decisions vector 1 index 15",
+      "mutated_source_sha256": "83c2a357d8b2c1656e52b0b5574d7b80fb0b3d271b2c55dcd64382b3a6ecce38",
+      "log_sha256": "387d7400d5ad4e1daabbc4616283489242f65510d054b7eba2472cf7725c287e",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "cordic_reduce_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-shift-final\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-shift-final\\palim8087_cordic_reduce.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_frontend.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-shift-final\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-reduce-final-20261029\\vectors.hex",
+          "+count=2800"
+        ]
+      ]
+    },
+    {
+      "name": "reduce-reverse-decision-order",
+      "source": "rtl/experimental/palim8087_cordic_reduce.sv",
+      "replaced": "decisions[4'(4'd15-index)]",
+      "with_text": "decisions[index]",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv:21: fraction conservation and decisions vector 54 index 15",
+      "mutated_source_sha256": "9b2fbc1968df589d3f271a69778837ebd7ca8201092e95093e7bfbd421504fff",
+      "log_sha256": "bd000f9d5d8ceb33f00e3db6dc438f1c705b0c52810b49aa96186ea8e263f1c0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "cordic_reduce_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-reverse-decision-order\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-reverse-decision-order\\palim8087_cordic_reduce.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_frontend.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-reverse-decision-order\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-reduce-final-20261029\\vectors.hex",
+          "+count=2800"
+        ]
+      ]
+    },
+    {
+      "name": "reduce-ignore-start-index",
+      "source": "rtl/experimental/palim8087_cordic_reduce.sv",
+      "replaced": "index<=request_first_index;",
+      "with_text": "index<=0;",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv:21: index-dependent service count vector 175 index 15",
+      "mutated_source_sha256": "6e205591c726a7ce5a057985d512c6c7c01701e6f98514b89c1fdf4473d2a9bd",
+      "log_sha256": "2a22b4a2494d2cf0894f349981dda373f0ca02d405f9672d2412af7c09272dfd",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "cordic_reduce_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-ignore-start-index\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-ignore-start-index\\palim8087_cordic_reduce.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_frontend.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-ignore-start-index\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-reduce-final-20261029\\vectors.hex",
+          "+count=2800"
+        ]
+      ]
+    },
+    {
+      "name": "reduce-wrong-table-index",
+      "source": "rtl/experimental/palim8087_cordic_reduce.sv",
+      "replaced": "angle_word(index)",
+      "with_text": "angle_word(4'(index+4'd1))",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv:21: fraction conservation and decisions vector 54 index 15",
+      "mutated_source_sha256": "61a66b8e9738d033fb4d7a4a0ef0153a9ff85951030a84199b2a8c6f0b338517",
+      "log_sha256": "bd000f9d5d8ceb33f00e3db6dc438f1c705b0c52810b49aa96186ea8e263f1c0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "cordic_reduce_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-wrong-table-index\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-wrong-table-index\\palim8087_cordic_reduce.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_frontend.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-wrong-table-index\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-reduce-final-20261029\\vectors.hex",
+          "+count=2800"
+        ]
+      ]
+    },
+    {
+      "name": "reduce-ignore-pause",
+      "source": "rtl/experimental/palim8087_cordic_reduce.sv",
+      "replaced": "else if(active && step_enable)",
+      "with_text": "else if(active)",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv:21: index-dependent service count vector 0 index 15",
+      "mutated_source_sha256": "5d50f2758facc538cab4ffd00c4b7c4e578786adc4b7fc2c44c6802b50aece3c",
+      "log_sha256": "7f322cf698296995d9e127944d8da80becff8447752a8ceef7161a6a3c07a528",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "cordic_reduce_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-ignore-pause\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-ignore-pause\\palim8087_cordic_reduce.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_frontend.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-ignore-pause\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-reduce-final-20261029\\vectors.hex",
+          "+count=2800"
+        ]
+      ]
+    },
+    {
+      "name": "reduce-gate-reset",
+      "source": "rtl/experimental/palim8087_cordic_reduce.sv",
+      "replaced": "if(initialize)begin",
+      "with_text": "if(initialize && step_enable)begin",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv:21: no canceled result vector 2800 index 1",
+      "mutated_source_sha256": "cc1ea080556de2cf7cda5bf15390a4bbec489c7cbefe962be33788607897a4f6",
+      "log_sha256": "6fc690b1953b42708c28ee120147bea9f74e1ca6ec68de7f472a80aae968b39f",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "cordic_reduce_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-gate-reset\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-gate-reset\\palim8087_cordic_reduce.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_frontend.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-gate-reset\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-reduce-final-20261029\\vectors.hex",
+          "+count=2800"
+        ]
+      ]
+    },
+    {
+      "name": "reduce-admit-overflow",
+      "source": "rtl/experimental/palim8087_cordic_reduce.sv",
+      "replaced": "active<=!request_value[67];pending<=request_value[67];",
+      "with_text": "active<=1;pending<=0;",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv:21: index-dependent service count vector 173 index 15",
+      "mutated_source_sha256": "21726e826b8269171159dee77759f004497efe76c9f9f0645417ef160660f778",
+      "log_sha256": "9b2ca236b842e5bf276eb1cd918a70de8f863c2fd2f661b09bad218b83a0771a",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "cordic_reduce_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-admit-overflow\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-admit-overflow\\palim8087_cordic_reduce.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_frontend.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-admit-overflow\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-reduce-final-20261029\\vectors.hex",
+          "+count=2800"
+        ]
+      ]
+    },
+    {
+      "name": "reduce-corrupt-last-constant",
+      "source": "rtl/experimental/palim8087_cordic_reduce.sv",
+      "replaced": "4'd15:angle_word=67'h7fffffff55555556e;",
+      "with_text": "4'd15:angle_word=67'h7fffffff55555556f;",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv:21: fraction conservation and decisions vector 54 index 15",
+      "mutated_source_sha256": "7d3d4a1e9be62fe1d773d3684c6a71f9d66318dafd9cd6e5d7ee7e5d2ec5ff42",
+      "log_sha256": "bd000f9d5d8ceb33f00e3db6dc438f1c705b0c52810b49aa96186ea8e263f1c0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "cordic_reduce_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-corrupt-last-constant\\test.vvp",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-corrupt-last-constant\\palim8087_cordic_reduce.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_frontend.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-reduce-final-20261029\\source\\sim\\cordic_reduce_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\reduce-corrupt-last-constant\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-reduce-final-20261029\\vectors.hex",
+          "+count=2800"
+        ]
+      ]
+    },
+    {
+      "name": "frontend-reinterpret-literal-LSB",
+      "source": "rtl/experimental/palim8087_tangent_frontend.sv",
+      "replaced": "packing_word<=reduced<<1;",
+      "with_text": "packing_word<=reduced;",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-frontend-final-20261029\\source\\sim\\tangent_frontend_tb.sv:24: profile completion and cycles vector 178 state 0",
+      "mutated_source_sha256": "1523ee430e6b0f67b0a170cb9376cd411ed57c5491bd8bd06875d44caa91d25e",
+      "log_sha256": "a4223c209a368236c214e70aed92561e3c03f6dc9f39abeaa35e83f044d784f2",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_frontend_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-reinterpret-literal-LSB\\test.vvp",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_cordic_reduce.sv",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-reinterpret-literal-LSB\\palim8087_tangent_frontend.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\sim\\tangent_frontend_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-reinterpret-literal-LSB\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-frontend-final-20261029\\vectors.hex",
+          "+count=2143"
+        ]
+      ]
+    },
+    {
+      "name": "frontend-wrong-pack-anchor",
+      "source": "rtl/experimental/palim8087_tangent_frontend.sv",
+      "replaced": ".request_exponent(-18'sd17)",
+      "with_text": ".request_exponent(-18'sd16)",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-frontend-final-20261029\\source\\sim\\tangent_frontend_tb.sv:24: profile completion and cycles vector 178 state 0",
+      "mutated_source_sha256": "3ee1b51f2e42ff48ddfcca24ab0f865759ec14b62c25eb0aa3949b8629baeabd",
+      "log_sha256": "208867f411027b29cfd1a2e5d31cc6cfeb61f2c00181d84d8af203ea3923103b",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_frontend_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-wrong-pack-anchor\\test.vvp",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_cordic_reduce.sv",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-wrong-pack-anchor\\palim8087_tangent_frontend.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\sim\\tangent_frontend_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-wrong-pack-anchor\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-frontend-final-20261029\\vectors.hex",
+          "+count=2143"
+        ]
+      ]
+    },
+    {
+      "name": "frontend-wrong-first-index",
+      "source": "rtl/experimental/palim8087_tangent_frontend.sv",
+      "replaced": "first_index<=4'(15'd16382-request_angle[78:64]);",
+      "with_text": "first_index<=4'(15'd16381-request_angle[78:64]);",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-frontend-final-20261029\\source\\sim\\tangent_frontend_tb.sv:24: profile completion and cycles vector 178 state 0",
+      "mutated_source_sha256": "68eed5b0b687db6a73f43c8048c85f1fa69341582ec763cc1874038bad1dfa32",
+      "log_sha256": "5c7feb6443a9bd3dcdfd643fac3eb6b620840f1f139095e0a8187da43add5c18",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_frontend_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-wrong-first-index\\test.vvp",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_cordic_reduce.sv",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-wrong-first-index\\palim8087_tangent_frontend.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\sim\\tangent_frontend_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-wrong-first-index\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-frontend-final-20261029\\vectors.hex",
+          "+count=2143"
+        ]
+      ]
+    },
+    {
+      "name": "frontend-live-input",
+      "source": "rtl/experimental/palim8087_tangent_frontend.sv",
+      "replaced": ".request_value(input_word)",
+      "with_text": ".request_value({1'b0,request_angle[63:0],3'd0})",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-frontend-final-20261029\\source\\sim\\tangent_frontend_tb.sv:24: composed reduction/transfer/seed vector 178 state 0",
+      "mutated_source_sha256": "dfac811e67e28b2640b0df0b4ab3509734f55fa4b4a4bf85c108e0beda36faa9",
+      "log_sha256": "1097317cd1bf9fcf7402e34c3fc626bfd478fcf99acc1eb16da193bef71b24ff",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_frontend_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-live-input\\test.vvp",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_cordic_reduce.sv",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-live-input\\palim8087_tangent_frontend.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\sim\\tangent_frontend_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-live-input\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-frontend-final-20261029\\vectors.hex",
+          "+count=2143"
+        ]
+      ]
+    },
+    {
+      "name": "frontend-lose-paused-reduction",
+      "source": "rtl/experimental/palim8087_tangent_frontend.sv",
+      "replaced": ".response_ready(state==REDUCE_WAIT && step_enable)",
+      "with_text": ".response_ready(state==REDUCE_WAIT)",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-frontend-final-20261029\\source\\sim\\tangent_frontend_tb.sv:24: child replies held while paused vector 182 state 2",
+      "mutated_source_sha256": "8fc325b7525455cc69ded2742590bec8048f16d38ecde74f4f5c522be78170f9",
+      "log_sha256": "a2e9a788507d49898ff92b3ff0c755e9e09aaca5f2cbb4a4ebc8a099925a2428",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_frontend_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-lose-paused-reduction\\test.vvp",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_cordic_reduce.sv",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-lose-paused-reduction\\palim8087_tangent_frontend.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\sim\\tangent_frontend_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-lose-paused-reduction\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-frontend-final-20261029\\vectors.hex",
+          "+count=2143"
+        ]
+      ]
+    },
+    {
+      "name": "frontend-lose-paused-packing",
+      "source": "rtl/experimental/palim8087_tangent_frontend.sv",
+      "replaced": ".response_ready(state==PACK_WAIT && step_enable)",
+      "with_text": ".response_ready(state==PACK_WAIT)",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-frontend-final-20261029\\source\\sim\\tangent_frontend_tb.sv:24: child replies held while paused vector 182 state 4",
+      "mutated_source_sha256": "26c3ccea4965be6a26302a701b72b7f99a6fefe0e58be69150eb2e7278597517",
+      "log_sha256": "46a439da911d38959d121b1f3379efd84f3cdeebb8aaf4f31ee0dc7bfe33deb6",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_frontend_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-lose-paused-packing\\test.vvp",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_cordic_reduce.sv",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-lose-paused-packing\\palim8087_tangent_frontend.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\sim\\tangent_frontend_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-lose-paused-packing\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-frontend-final-20261029\\vectors.hex",
+          "+count=2143"
+        ]
+      ]
+    },
+    {
+      "name": "frontend-lose-paused-seed",
+      "source": "rtl/experimental/palim8087_tangent_frontend.sv",
+      "replaced": ".response_ready(state==SEED_WAIT && step_enable)",
+      "with_text": ".response_ready(state==SEED_WAIT)",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-frontend-final-20261029\\source\\sim\\tangent_frontend_tb.sv:24: child replies held while paused vector 182 state 6",
+      "mutated_source_sha256": "a1bae5c1b256060d3562e3a4e17e0fa0dca6f02d48416c34df99a5a93770f493",
+      "log_sha256": "d4cebe98b665d20db0078f77178245606a4436fd4b14e2866829bae09c7f5946",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_frontend_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-lose-paused-seed\\test.vvp",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_cordic_reduce.sv",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-lose-paused-seed\\palim8087_tangent_frontend.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\sim\\tangent_frontend_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-lose-paused-seed\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-frontend-final-20261029\\vectors.hex",
+          "+count=2143"
+        ]
+      ]
+    },
+    {
+      "name": "frontend-gate-child-reset",
+      "source": "rtl/experimental/palim8087_tangent_frontend.sv",
+      "replaced": ".initialize(initialize),.step_enable(step_enable),.request_valid(state==REDUCE_START)",
+      "with_text": ".initialize(initialize && step_enable),.step_enable(step_enable),.request_valid(state==REDUCE_START)",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\cordic-frontend-final-20261029\\source\\sim\\tangent_frontend_tb.sv:24: no late parent/child result vector 2143 state 0",
+      "mutated_source_sha256": "0514445217271c79d9d5b2438f08b0580b2472f2df2fd3d0318ea5df0accb2a9",
+      "log_sha256": "c6b380abeb17f32bab0032f550c73071e7d0663da45f3afb3a8d34d26e9abad5",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_frontend_tb",
+          "-o",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-gate-child-reset\\test.vvp",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_cordic_reduce.sv",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-gate-child-reset\\palim8087_tangent_frontend.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\experimental\\palim8087_tangent_seed.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_transcendental_product.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\cordic-frontend-final-20261029\\source\\sim\\tangent_frontend_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\cordic-mutations-final-20261029\\frontend-gate-child-reset\\test.vvp",
+          "+vectors=<repo>\\build\\cordic-frontend-final-20261029\\vectors.hex",
+          "+count=2143"
+        ]
+      ]
+    }
+  ],
+  "runner_sha256": "fae6b58457891fab7d3826cb04cc9eaf62ea972833d67bc0305e49f117a910db",
+  "baselines": {
+    "product": {
+      "receipt_sha256": "c3abc7f104b45f127b6eab2f7ad08a50430ec045e3a1a77260e9b329ba5d9462",
+      "sources_sha256": {
+        "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+        "sim/transcendental_product_tb.sv": "7b15034f8c70febaaf38ddcf253d0c51680ce6d9b9338337c2fe0af12f1fee9e",
+        "verification/transcendental_product_reference.py": "dda48beb695fc4985ab04c3392f39c85d6ead0f2af25b35efbd800b840f7cfe0",
+        "tools/check_transcendental_product.py": "90543d886072b5ad6d813dabfc18a4a653b583f8c660d5d5b6777362081fa8f7",
+        "docs/transcendental-product.md": "e35d0ced8f2799ab5c6e8fc2839402bf1523f2c17f9efedee25bde778e68981b",
+        "docs/sources.json": "9cfe18f236c1026c1f95bec45f996cbe9f0a4660aa1b2404c2e37e4123a6d4f6"
+      }
+    },
+    "seed": {
+      "receipt_sha256": "bb263c627723d27a862b9750cebf6b059435b315fd75237184dc811f0a827805",
+      "sources_sha256": {
+        "rtl/experimental/palim8087_tangent_seed.sv": "e51224e607e8671f06ec9a1d1aa52fe0b0ed38ec213788f11181cd99bc955719",
+        "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+        "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+        "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+        "sim/tangent_seed_tb.sv": "abf7e24f850613e8bfbc1dd449c235545b4883776acc6b7ef83775bdaefd6ffe",
+        "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd",
+        "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+        "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+        "tools/check_tangent_seed.py": "8c88c64b9379c19c588bafedc4fb00f9238da2b11b6766454dcadbf7e70a91d7",
+        "docs/tangent-seed.md": "715cdd3d2aebcf3d3ed1fb4c2e8759a882b68d195cac46f60a615f63b338a1ee",
+        "docs/sources.json": "9cfe18f236c1026c1f95bec45f996cbe9f0a4660aa1b2404c2e37e4123a6d4f6"
+      }
+    },
+    "reduce": {
+      "receipt_sha256": "da58f0d0ea126f07c6faae808ae46d83a8ee76d4d7a4b246eb6997c4530ef423",
+      "sources_sha256": {
+        "rtl/experimental/palim8087_cordic_reduce.sv": "5790a19883c54a3b6b9b34ca79559c260942aa41091fd0bd66b990d9328ec46a",
+        "rtl/experimental/palim8087_tangent_frontend.sv": "44494e63590a99d8cbfe681462b5e7824a9064e8230389d6a3ad5a1651405ca4",
+        "rtl/experimental/palim8087_tangent_seed.sv": "e51224e607e8671f06ec9a1d1aa52fe0b0ed38ec213788f11181cd99bc955719",
+        "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+        "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+        "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+        "sim/cordic_reduce_tb.sv": "caa3552777d68d8511a208fa817c0a797577e102f74955cd76a2c7f648c4a8a6",
+        "sim/tangent_frontend_tb.sv": "c722529aae296c1c957abee126be72cca8497f50ff204d4eb34fbf3403e2bdc1",
+        "verification/cordic_reduce_reference.py": "dfbff03db525b21aa4ff0155d2ea658434acfb8c4df2e56c5065da153f5c03fd",
+        "verification/tangent_frontend_reference.py": "7176b408a0f56986b66a76730434335290a43688bfc67e8683f54bb5a01d6bd9",
+        "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd",
+        "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+        "verification/constant_reference.py": "a9f62e6c16361c2295528b0c760b0e6bd14ce1ed281c2930fd992377f259f1e1",
+        "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+        "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+        "tools/check_cordic_frontend.py": "ca4d46a51ba531ebe61d25a033dbe495cb131df70621f0b12abcb75fe2c40c63",
+        "tools/generate_cordic_constants.py": "bf474b2ae66ebf3b7d8e3b2a93d37f1f425269d7a07896c161386fa61695837f",
+        "docs/cordic-reduction.md": "5605cd67c92ddac26c9c57bdf8ab8fd9e497123a08418f74bbc4d7320cbb9499",
+        "docs/tangent-seed.md": "715cdd3d2aebcf3d3ed1fb4c2e8759a882b68d195cac46f60a615f63b338a1ee",
+        "docs/sources.json": "9cfe18f236c1026c1f95bec45f996cbe9f0a4660aa1b2404c2e37e4123a6d4f6"
+      }
+    },
+    "frontend": {
+      "receipt_sha256": "516c2c2a7fa79f585db77e154bf239dc89e266f3872d183702ae09f1b66cffa3",
+      "sources_sha256": {
+        "rtl/experimental/palim8087_cordic_reduce.sv": "5790a19883c54a3b6b9b34ca79559c260942aa41091fd0bd66b990d9328ec46a",
+        "rtl/experimental/palim8087_tangent_frontend.sv": "44494e63590a99d8cbfe681462b5e7824a9064e8230389d6a3ad5a1651405ca4",
+        "rtl/experimental/palim8087_tangent_seed.sv": "e51224e607e8671f06ec9a1d1aa52fe0b0ed38ec213788f11181cd99bc955719",
+        "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+        "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+        "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+        "sim/cordic_reduce_tb.sv": "caa3552777d68d8511a208fa817c0a797577e102f74955cd76a2c7f648c4a8a6",
+        "sim/tangent_frontend_tb.sv": "c722529aae296c1c957abee126be72cca8497f50ff204d4eb34fbf3403e2bdc1",
+        "verification/cordic_reduce_reference.py": "dfbff03db525b21aa4ff0155d2ea658434acfb8c4df2e56c5065da153f5c03fd",
+        "verification/tangent_frontend_reference.py": "7176b408a0f56986b66a76730434335290a43688bfc67e8683f54bb5a01d6bd9",
+        "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd",
+        "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+        "verification/constant_reference.py": "a9f62e6c16361c2295528b0c760b0e6bd14ce1ed281c2930fd992377f259f1e1",
+        "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+        "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+        "tools/check_cordic_frontend.py": "ca4d46a51ba531ebe61d25a033dbe495cb131df70621f0b12abcb75fe2c40c63",
+        "tools/generate_cordic_constants.py": "bf474b2ae66ebf3b7d8e3b2a93d37f1f425269d7a07896c161386fa61695837f",
+        "docs/cordic-reduction.md": "5605cd67c92ddac26c9c57bdf8ab8fd9e497123a08418f74bbc4d7320cbb9499",
+        "docs/tangent-seed.md": "715cdd3d2aebcf3d3ed1fb4c2e8759a882b68d195cac46f60a615f63b338a1ee",
+        "docs/sources.json": "9cfe18f236c1026c1f95bec45f996cbe9f0a4660aa1b2404c2e37e4123a6d4f6"
+      }
+    }
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  }
+}

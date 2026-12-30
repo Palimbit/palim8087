@@ -1,0 +1,173 @@
+{
+  "schema": "palim8087-f2xm1-tiny-envelope-RTL-v1",
+  "passed": true,
+  "software_observations": 3220,
+  "admitted_software": 3105,
+  "ambiguous_software": 115,
+  "own_rejected_domain_vectors": 1256,
+  "vectors": 4476,
+  "RTL_checks": 211992,
+  "detected_faults": {
+    "shift-coefficient": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\shift-coefficient.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\frames.hex",
+        "+count=4476"
+      ],
+      "exit_code": 1,
+      "log_sha256": "0790c63f7dccd8af0db797e73644308b1ae479635e8f95320bece78c00e31423"
+    },
+    "accept-ambiguity": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\accept-ambiguity.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\frames.hex",
+        "+count=4476"
+      ],
+      "exit_code": 1,
+      "log_sha256": "0790c63f7dccd8af0db797e73644308b1ae479635e8f95320bece78c00e31423"
+    },
+    "lose-zero-sign": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\lose-zero-sign.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\frames.hex",
+        "+count=4476"
+      ],
+      "exit_code": 1,
+      "log_sha256": "1f10efff7459ff48767ed513c566b059ff6a377f885550dc76ef27a3f3f561da"
+    },
+    "ignore-rounding": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\ignore-rounding.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\frames.hex",
+        "+count=4476"
+      ],
+      "exit_code": 1,
+      "log_sha256": "f64713dfe92de786e13c09191c90785f595ecb5c8e43b0d8a17cbe065ce0c56b"
+    },
+    "wrong-exponent": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\wrong-exponent.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\frames.hex",
+        "+count=4476"
+      ],
+      "exit_code": 1,
+      "log_sha256": "7e672fa47b68d071365dd60deda01819a8b9bb118ba70d5d484777b688967cc3"
+    },
+    "live-input": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\live-input.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\frames.hex",
+        "+count=4476"
+      ],
+      "exit_code": 1,
+      "log_sha256": "7e672fa47b68d071365dd60deda01819a8b9bb118ba70d5d484777b688967cc3"
+    },
+    "lose-low-product": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\lose-low-product.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\frames.hex",
+        "+count=4476"
+      ],
+      "exit_code": 1,
+      "log_sha256": "7e672fa47b68d071365dd60deda01819a8b9bb118ba70d5d484777b688967cc3"
+    },
+    "uncanceled-child": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\uncanceled-child.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\frames.hex",
+        "+count=4476"
+      ],
+      "exit_code": 1,
+      "log_sha256": "4b46886ad897e3fe5062149f19836538bda1f64985842d5d705ed293bc1dae2d"
+    }
+  },
+  "steps": {
+    "lint": {
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_f2xm1_tiny_envelope",
+        "<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\source\\rtl\\experimental\\palim8087_f2xm1_tiny_envelope.sv",
+        "<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\source\\rtl\\palim8087_round.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "208923450b462806b4e93f81f204adcb69a42d309092b97632e7c57ee412ba28"
+    },
+    "compile": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "f2xm1_tiny_envelope_tb",
+        "-o",
+        "<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\envelope.vvp",
+        "<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\source\\rtl\\experimental\\palim8087_f2xm1_tiny_envelope.sv",
+        "<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\source\\sim\\f2xm1_tiny_envelope_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "1da0dee1750c99a23ab2daa8eabd4254febe64a5a013cdae64cc594addc6d5d8"
+    },
+    "simulate": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\envelope.vvp",
+        "+vectors=<repo>\\build\\f2xm1-tiny-envelope-rtl-20261031\\frames.hex",
+        "+count=4476"
+      ],
+      "exit_code": 0,
+      "log_sha256": "dbc57d548d93179a447b64e5403163f44912f6fe807ece18622e0b0f496560c5"
+    }
+  },
+  "fixture_sha256": "a47d66b95eb2f5242bf4fb31f22b3fca3f805ff73335cee8628fa5c424c63c31",
+  "input_receipts_sha256": {
+    "<repo>\\evidence\\f2xm1-reference.json": "8ade9b98861af4e04ebda6f287b8ce65424a5e60bb376596361a8fe32915fecc",
+    "build\\f2xm1-tiny-followup-20261031.json": "fd3377c192a0ac2fb90d4ddbdcead90722046f4cc92c9d8b8464251825719ab1",
+    "build\\f2xm1-tiny72-followup-20261031.json": "8223b8f962a9243a9583308242889f9a671964737d32afd788519c2ee6647d00",
+    "build\\f2xm1-tiny-envelope-followup-20261031.json": "6923d035bff83c6ab978eb9e42b5f639afd99c113fed326656838fb5506b6d8c"
+  },
+  "source_git_lf_sha256": {
+    "rtl/experimental/palim8087_f2xm1_tiny_envelope.sv": "dd17fbc6c0ec3508aec31ce39026e9ff34ca047339e36c60852756fa87843811",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "sim/f2xm1_tiny_envelope_tb.sv": "92dfdb82af0f0c79be60f9ebd9aebfff9fca3119983f84b552659679fd648ffc",
+    "tools/check_f2xm1_tiny_envelope.py": "7a4fdccdb066959e6d9f7b7d76b146e86867b7bf8ba5676590d149de9efbe0c1",
+    "verification/f2xm1_tiny_interval_reference.py": "75647bed6d73c75a4436460e45134c397868bb5b4af134057b5c993728996197",
+    "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09",
+    "verilator_bin.exe": "8987e8fbc4c0e884e4df18bc716c4bfced2973f84ff124ba63f1a747e8191c10"
+  },
+  "maximum_enabled_service_edges": 36,
+  "native_capture": false,
+  "instruction_F2XM1_enabled": false,
+  "original_controls_qualified": false,
+  "original_instruction_timing": false,
+  "limitation": "Data-only normal-output software envelope, PC3 tiny domain.72-bit endpoints are fitted proxies below mathematical ln2, not native constants or datapath width. Ambiguity rejects, no architectural flags/stack/ISA integration.",
+  "published_input_receipts_sha256": {
+    "evidence/f2xm1-tiny67-rejected.json": "fd3377c192a0ac2fb90d4ddbdcead90722046f4cc92c9d8b8464251825719ab1",
+    "evidence/f2xm1-tiny72-rejected.json": "8223b8f962a9243a9583308242889f9a671964737d32afd788519c2ee6647d00",
+    "evidence/f2xm1-tiny-envelope-followup.json": "6923d035bff83c6ab978eb9e42b5f639afd99c113fed326656838fb5506b6d8c",
+    "evidence/f2xm1-reference.json": "8ade9b98861af4e04ebda6f287b8ce65424a5e60bb376596361a8fe32915fecc"
+  },
+  "reference_environment_verified_at_publication": {
+    "python": "3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]",
+    "unicorn_dll_sha256": "010d85dce84b8f6ffaec3d5420f1b5f7768f859eb831be574c7da23e656ee8f1",
+    "qualification": "Post-capture dependency identity check; no native evidence."
+  }
+}

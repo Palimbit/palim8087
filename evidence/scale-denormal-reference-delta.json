@@ -1,0 +1,645 @@
+{
+  "schema": "palim8087-scale-denormal-nan-delta-v1",
+  "passed": true,
+  "base_commit": "0af4913f621de8f7812facac524cb7069dde87ed",
+  "prior_and_current_fixture_receipts_sha256": [
+    "e178e7150717a190d2730ac93f71691e1f3d723089ad2daaf63cdd7ae34d7a98",
+    "cfbc698cf2c04146614923a870acce6603f55be9ec649956cbe3a93c1f4215f3"
+  ],
+  "primitive_vectors_identical": 77856,
+  "slice_inputs_identical": 12320,
+  "changed_slice_indices": [
+    10064,
+    10065,
+    10066,
+    10067,
+    10068,
+    10069,
+    10070,
+    10071,
+    10072,
+    10073,
+    10074,
+    10075,
+    10076,
+    10077,
+    10078,
+    10079,
+    11584,
+    11585,
+    11586,
+    11587,
+    11588,
+    11589,
+    11590,
+    11591,
+    11592,
+    11593,
+    11594,
+    11595,
+    11596,
+    11597,
+    11598,
+    11599
+  ],
+  "only_delta": "32 previously excluded coherent canonical D/NaN rows now return exact NaN and D+I with D masked",
+  "suite_id": "3B663234FE6D85E5",
+  "manifest_sha256": "785cde07ea4dbc344d4c5b0f6869178f80c4b8c606eadcb9d90e40b7a4f147e1",
+  "existing_input_cases_identical": 7680,
+  "existing_D_NaN_cases": [
+    {
+      "id": "7AB7",
+      "name": "FSCALE-NaN-control32-case120",
+      "context_sha256": "d798a68abf65bd395e277092eb7a8d0c536a60c558f0c25c4daf7a93be612b5b",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7AB8",
+      "name": "FSCALE-NaN-control32-case120-D-unmasked",
+      "context_sha256": "47707806e784d8d4821d6053f14adda48fd40fcdd6d58f4a0eb2a7560b09d065",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7AB9",
+      "name": "FSCALE-NaN-control32-case121",
+      "context_sha256": "54eb02433608f00e20c72b3be2d00e811cb8cabc160166144333ba9e51ae404f",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7ABA",
+      "name": "FSCALE-NaN-control32-case121-D-unmasked",
+      "context_sha256": "d994a1165741356940d92c1e6be3187f0731441ce8471aad5ea109a95f596430",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7B37",
+      "name": "FSCALE-NaN-control33-case120",
+      "context_sha256": "792ec8e0e36aa6f085382eefe8c1557c5e9da42ea666608de18d36f71eaac380",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7B38",
+      "name": "FSCALE-NaN-control33-case120-D-unmasked",
+      "context_sha256": "ed78900880c0cac6c2a360db9b40574a640d4743928e93a10194fc43a50cda61",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7B39",
+      "name": "FSCALE-NaN-control33-case121",
+      "context_sha256": "d4691d98f5c81a01c08a8fcc579f70b40b5690cd80f220954adad393647dcdd7",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7B3A",
+      "name": "FSCALE-NaN-control33-case121-D-unmasked",
+      "context_sha256": "624f0f5e9cbff5dc4ddd485f2f5ee15d202a078ed0a03d818827adfdaf588181",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7BB7",
+      "name": "FSCALE-NaN-control36-case120",
+      "context_sha256": "727aa3ee8a42569c047d767a3b38ac93a4ab5724c4ebe89b8a1e935c1493e1e9",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7BB8",
+      "name": "FSCALE-NaN-control36-case120-D-unmasked",
+      "context_sha256": "fc0a9ffb8ae148caa316aac584025392a078c6bf454555000e5e71958008736a",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7BB9",
+      "name": "FSCALE-NaN-control36-case121",
+      "context_sha256": "019b246291f1d2433a790f63b63bd11b0638fe1f56e5ff88fec401307361acaf",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7BBA",
+      "name": "FSCALE-NaN-control36-case121-D-unmasked",
+      "context_sha256": "ea17b22a2429d6bf84480c7aa50f481d61a0835cb1a6341fe39615d1a893f1db",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7C37",
+      "name": "FSCALE-NaN-control37-case120",
+      "context_sha256": "e1456d269a09919b01ba43bacd39a73aaedbbdabd94dde12ae299db85b1b949c",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7C38",
+      "name": "FSCALE-NaN-control37-case120-D-unmasked",
+      "context_sha256": "98332c55c24b9aaced539ce11243b2ab2e3e6e9d3bf48f213da8911a37831c66",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7C39",
+      "name": "FSCALE-NaN-control37-case121",
+      "context_sha256": "5e61b7ccbc7e7603a5cde0db5ea11be64cca3c9664f84ba18f5ea0a5e88fcf3c",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7C3A",
+      "name": "FSCALE-NaN-control37-case121-D-unmasked",
+      "context_sha256": "9a0b6584fedfcc089b2f053ae8b80899d5b4d4bcc3b3aa0c04cd091ea6027675",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7CB7",
+      "name": "FSCALE-NaN-control38-case120",
+      "context_sha256": "6ed291588b1f5176390f32566f492a1fb00f969d00115d6faa08767a39b6c5d7",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7CB8",
+      "name": "FSCALE-NaN-control38-case120-D-unmasked",
+      "context_sha256": "64be121f6ce9a948bf4bbc33635162cf7d686bad7072590366ba1b8ca87a4e44",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7CB9",
+      "name": "FSCALE-NaN-control38-case121",
+      "context_sha256": "653f44ed5f919755f61d94fbb495c4273f4bf4ce5da2ee5ef8d2d531481c4f80",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7CBA",
+      "name": "FSCALE-NaN-control38-case121-D-unmasked",
+      "context_sha256": "a1db1730dec6c0c2f6866b0d723ef5d6a6ec9e057367942fb25a8961cc3582d5",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7D37",
+      "name": "FSCALE-NaN-control39-case120",
+      "context_sha256": "8c890fcd91c5370f1293d64fda5a839cc183b82813664bef2e9ba480a9df01bd",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7D38",
+      "name": "FSCALE-NaN-control39-case120-D-unmasked",
+      "context_sha256": "d59b118cb58b622676e50bfcb9f85db8868ab37d6211e39c2e1c3712da23f54c",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7D39",
+      "name": "FSCALE-NaN-control39-case121",
+      "context_sha256": "d3c3474a79f8ec8b98b85b5c4e5f1f25eea374eebab7e9c43e6f2193a42b02d0",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7D3A",
+      "name": "FSCALE-NaN-control39-case121-D-unmasked",
+      "context_sha256": "f952344203d0b2d4a77407a5e3e504aefe13386c35c15af76a5cefddd2b59f4b",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7DB7",
+      "name": "FSCALE-NaN-control40-case120",
+      "context_sha256": "b39fb4803b0038ed467a6b2660eae001533a1277107c530c1f26e26bd8d5bc1f",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7DB8",
+      "name": "FSCALE-NaN-control40-case120-D-unmasked",
+      "context_sha256": "61bb8f5a250dab0821552a8b21d0dd6f419e56c09046e06acd1407e940ebeee2",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7DB9",
+      "name": "FSCALE-NaN-control40-case121",
+      "context_sha256": "9670efb334129b5437874e8c344928db1655fe39312db6bcbe107f66809c2181",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7DBA",
+      "name": "FSCALE-NaN-control40-case121-D-unmasked",
+      "context_sha256": "7fe89aae9e7165f7d76af86d2c47bc092b58d06e126f88068f01567dd65170bc",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7E37",
+      "name": "FSCALE-NaN-control41-case120",
+      "context_sha256": "a098010e237197415e2331936331bc77b8b8d6670e0936a30e30d560da167a83",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7E38",
+      "name": "FSCALE-NaN-control41-case120-D-unmasked",
+      "context_sha256": "8503b2ac441390520f3184f7126c1571e6a1ab9938cf25a5c9854a2d4b2b97a1",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7E39",
+      "name": "FSCALE-NaN-control41-case121",
+      "context_sha256": "c84a4cf333d44680c74c6d6e667032b39fa3ff015707bb0a112bfa825d5fc6b6",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7E3A",
+      "name": "FSCALE-NaN-control41-case121-D-unmasked",
+      "context_sha256": "c2da43c3ad5e03d78730d7254869b37c971f57fe72b9b39f0f67c06209fc15ee",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7EB7",
+      "name": "FSCALE-NaN-control44-case120",
+      "context_sha256": "0b57399ca24db1fbd5d534c519d7456dc3e526ba96d71aa7242a1bcc9844e6f2",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7EB8",
+      "name": "FSCALE-NaN-control44-case120-D-unmasked",
+      "context_sha256": "b78b8b4eeb2c9a72f528b5e9d992f6c0a4aaa230429d2d7819ff2ae8bb364741",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7EB9",
+      "name": "FSCALE-NaN-control44-case121",
+      "context_sha256": "612022076b732a9b84cb55ef4f132b44599c6232b202cacfb13b67841032bfac",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7EBA",
+      "name": "FSCALE-NaN-control44-case121-D-unmasked",
+      "context_sha256": "b1228817a98abb5c5e870e72e80ab57e8ae71efe00c3477dfb5c183b687b0ff8",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7F37",
+      "name": "FSCALE-NaN-control45-case120",
+      "context_sha256": "82835e120e6bd1dfd247b2b072866cfb90a7545aa6400b88a94dd2bf6bfeece0",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7F38",
+      "name": "FSCALE-NaN-control45-case120-D-unmasked",
+      "context_sha256": "752beb555a98934ac9b39ee95efd3096d727ad2e5dfc479f058cfe0b709315a6",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7F39",
+      "name": "FSCALE-NaN-control45-case121",
+      "context_sha256": "d00d699de002fe93fc3565de36a0d233113759892207b87fd993f6190a359771",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7F3A",
+      "name": "FSCALE-NaN-control45-case121-D-unmasked",
+      "context_sha256": "627295d16444cb0ca561bdca8526f9748cfe49776ce90cd69761c6784f3f2448",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7FB7",
+      "name": "FSCALE-NaN-control46-case120",
+      "context_sha256": "ef97cdd05accd12569abc6de645c238db5aeaa114a716d14ed878b1b44521e0d",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7FB8",
+      "name": "FSCALE-NaN-control46-case120-D-unmasked",
+      "context_sha256": "ab0cce2bd60ce703a4b91c1e11579e0ab92fc9c13ac121ff1302f06a12a08a62",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7FB9",
+      "name": "FSCALE-NaN-control46-case121",
+      "context_sha256": "7ea9d441870e4996f7b0a2e25148029cad049e25efa7f5e1d643f920a74efc05",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "7FBA",
+      "name": "FSCALE-NaN-control46-case121-D-unmasked",
+      "context_sha256": "d6fec61c3d1cebcaa7fb77ea1e648a32a580437ee2c5047d31ffcef19d5a500d",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8037",
+      "name": "FSCALE-NaN-control47-case120",
+      "context_sha256": "8b287baa060b9c31b5d14db3ba6267257f99317c9ef0b7636e54dd39240d1769",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8038",
+      "name": "FSCALE-NaN-control47-case120-D-unmasked",
+      "context_sha256": "c60bafd32afd6793e2ee09fe0bc270ef67aaf8709f7322b2d33c7685eb8b404c",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8039",
+      "name": "FSCALE-NaN-control47-case121",
+      "context_sha256": "b2961d08d3662158ee4ccac53410a4cfa966b8438e0cae4e26965416f83a085a",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "803A",
+      "name": "FSCALE-NaN-control47-case121-D-unmasked",
+      "context_sha256": "d39b79a162acb476f05e9a5256a81202529df297d1abeb52c15e509b0c7e9bb5",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "80B7",
+      "name": "FSCALE-NaN-control48-case120",
+      "context_sha256": "a9a1b5b624435eea50974f8954264b231cdd9f29cf001e2a77ab4c0b344e4127",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "80B8",
+      "name": "FSCALE-NaN-control48-case120-D-unmasked",
+      "context_sha256": "c36bda25d51c07f733c7292e1082f12ce94b1d61b9a1ec62e475681473bdfcfa",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "80B9",
+      "name": "FSCALE-NaN-control48-case121",
+      "context_sha256": "bb139301a3e3f535fb5e6cfd62239e3810b9b339668a0948e7e549459cedb041",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "80BA",
+      "name": "FSCALE-NaN-control48-case121-D-unmasked",
+      "context_sha256": "49d8610caa95f1a7811758973c61c6a866fb52b8f5b1a7f59017aa783fd393a7",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8137",
+      "name": "FSCALE-NaN-control49-case120",
+      "context_sha256": "f316e6fede06df6ca268e448144e7e4e5529dc9b2213a0e9bb96ca75a126e0ca",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8138",
+      "name": "FSCALE-NaN-control49-case120-D-unmasked",
+      "context_sha256": "45fded888d6bff2210461861cacd9a651fd50c33eff48b0e0e25a3d693d8d385",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8139",
+      "name": "FSCALE-NaN-control49-case121",
+      "context_sha256": "f6a25406f0a8cc32729951a536882fbbb36f6d94e6874d366a34c00e051636a3",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "813A",
+      "name": "FSCALE-NaN-control49-case121-D-unmasked",
+      "context_sha256": "c4d6532799e888f932bc6375bd87925142493abfab23777ceb7defbd4867b5cb",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "81B7",
+      "name": "FSCALE-NaN-control52-case120",
+      "context_sha256": "1f888bf468ee15bdaa43e4aac4ff3213d859769fe30be26afdf176445e4f3d8a",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "81B8",
+      "name": "FSCALE-NaN-control52-case120-D-unmasked",
+      "context_sha256": "86f98c190ad2ad2f0804b8a15e75b3834e6dd3c1b97c0244255dfef93cf28bfe",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "81B9",
+      "name": "FSCALE-NaN-control52-case121",
+      "context_sha256": "1a52afd3703a731c193025af8e75c2cd380412a8e971b55af037ed2748771bdf",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "81BA",
+      "name": "FSCALE-NaN-control52-case121-D-unmasked",
+      "context_sha256": "fe82d1e11d71d8cfe020e832fba3369a9b3e6cafb7e7ac519925d2f58b6c531c",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8237",
+      "name": "FSCALE-NaN-control53-case120",
+      "context_sha256": "55982e84bf26951366af3d0b71384726210b9b20b4c685ead7096989a103d71b",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8238",
+      "name": "FSCALE-NaN-control53-case120-D-unmasked",
+      "context_sha256": "fcf9dfcb18355bca8dd7635e672e4da0768ae3f1f68ca227b46a2aeab4f29a2d",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8239",
+      "name": "FSCALE-NaN-control53-case121",
+      "context_sha256": "e931a9f7c168eab456ff8b5f03fe8b64d8f2bb587f58ee92fa8574f223c1ac79",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "823A",
+      "name": "FSCALE-NaN-control53-case121-D-unmasked",
+      "context_sha256": "72b52294efd8367d8b45a89115d6e02b5e0d26291d0357ecbc0c5f13e69bd6ae",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "82B7",
+      "name": "FSCALE-NaN-control54-case120",
+      "context_sha256": "935bf02f8d02e25d3f8ca8a880249060e4d3e1f0ae09c615a65f557e0426f150",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "82B8",
+      "name": "FSCALE-NaN-control54-case120-D-unmasked",
+      "context_sha256": "345742ddf80794fdb7ac3dcb92f533be5a58b04a1cc2158eb9f9fa8244fcae96",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "82B9",
+      "name": "FSCALE-NaN-control54-case121",
+      "context_sha256": "0ee91354606ca45f6a6909411adf59109d23d1b8a052335dd1b02b9add8332ff",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "82BA",
+      "name": "FSCALE-NaN-control54-case121-D-unmasked",
+      "context_sha256": "ab43a65ed1db14d187bb3bc45164aa7087e8c9a7ab49287035c2979acea41fa4",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8337",
+      "name": "FSCALE-NaN-control55-case120",
+      "context_sha256": "c22da4569609cbc9ae9515bb4723676f83cb8a72bf7e91a904e8e35b6ad0db98",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8338",
+      "name": "FSCALE-NaN-control55-case120-D-unmasked",
+      "context_sha256": "955eb5dc6fbf77292e91821d9629379531ddb5928be24277cb153d47afcfc20d",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8339",
+      "name": "FSCALE-NaN-control55-case121",
+      "context_sha256": "465aad9699b778b809f362aa035eee027464ad1515a3571b793cab69bbb36476",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "833A",
+      "name": "FSCALE-NaN-control55-case121-D-unmasked",
+      "context_sha256": "1f55ee3660b71e266764a6017aa3ae920dd741bd479c2f8e8ca0fb8bcf8e470d",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "83B7",
+      "name": "FSCALE-NaN-control56-case120",
+      "context_sha256": "5091453b6913daf45c8a60b366c849853047ad3a20acce0fee1c3cc47849a737",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "83B8",
+      "name": "FSCALE-NaN-control56-case120-D-unmasked",
+      "context_sha256": "2dc71ab42021a9b4d2caf7e981015581ef4c075d1f4856d4c77d47c1f3f69e79",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "83B9",
+      "name": "FSCALE-NaN-control56-case121",
+      "context_sha256": "7e9f2cb4a40e201c6a4b12a4ab4306a671a4f7b0195c5e83db21ef1058a3c6ed",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "83BA",
+      "name": "FSCALE-NaN-control56-case121-D-unmasked",
+      "context_sha256": "a2a5ccd99462179d6d209c9616ca4413fbf48240f4ff28da002bd63511ea39b2",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8437",
+      "name": "FSCALE-NaN-control57-case120",
+      "context_sha256": "0fe5fb3d411581e272a5ace54eab85fb83bfb2c3eee9800741ce45b98a871f33",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8438",
+      "name": "FSCALE-NaN-control57-case120-D-unmasked",
+      "context_sha256": "9557b500bfb40ef660e7a8016f7460d947a101553ea16f01d118fdf0ff5d4279",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8439",
+      "name": "FSCALE-NaN-control57-case121",
+      "context_sha256": "78e5c7267694e06d9ab2e14365cc1a79373fd4f12220f6560777d7fbd2b970c2",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "843A",
+      "name": "FSCALE-NaN-control57-case121-D-unmasked",
+      "context_sha256": "2dcff0c9f700bc1f7f49ccbf54c38e8473eed2ff377bc5a98001e9acf80d8967",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "84B7",
+      "name": "FSCALE-NaN-control60-case120",
+      "context_sha256": "266de83986bf1bce9aeec10229f06dd91390acc4c42495edb686724eb150c927",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "84B8",
+      "name": "FSCALE-NaN-control60-case120-D-unmasked",
+      "context_sha256": "cc783b708144cc62024c3eb3816c5b919d9b30c1e5900df2a18cd5c723ad108c",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "84B9",
+      "name": "FSCALE-NaN-control60-case121",
+      "context_sha256": "440d6e28b92967fef288cac7ebefe240d59921d8e702e39b7cba12a8e0233076",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "84BA",
+      "name": "FSCALE-NaN-control60-case121-D-unmasked",
+      "context_sha256": "0adb3f5991e289304585a8422f6bba585cc7921609e1dc258612a5a3ad03f7f5",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8537",
+      "name": "FSCALE-NaN-control61-case120",
+      "context_sha256": "96fcc97817bb4afad221a17af0cbbf9f165514ef3b59e7d3b46bab1a15dd0a2d",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8538",
+      "name": "FSCALE-NaN-control61-case120-D-unmasked",
+      "context_sha256": "826f19d18f65e08536857817ecf49935a85c841fccf02a271ad9580e47ff3595",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8539",
+      "name": "FSCALE-NaN-control61-case121",
+      "context_sha256": "7dfce95665c4cae45514a3c07fbfe14eae2635ba8727c77cef721f9639793952",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "853A",
+      "name": "FSCALE-NaN-control61-case121-D-unmasked",
+      "context_sha256": "d25934cecaa649a852e6b0e7813be5002ff9a7ebac23c06b4c38c31241d0507f",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "85B7",
+      "name": "FSCALE-NaN-control62-case120",
+      "context_sha256": "5669e5a09f31331cb7f129296609473f7bdba83636234aaf05a45207476ece5b",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "85B8",
+      "name": "FSCALE-NaN-control62-case120-D-unmasked",
+      "context_sha256": "7230503bff0d6109252792b85e06b062cdfe1a0437bfc98b5a0dfa7fca077db6",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "85B9",
+      "name": "FSCALE-NaN-control62-case121",
+      "context_sha256": "28783e013afc0f247259498412af2eb48ecb3451121c310de316e77fdd1eee38",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "85BA",
+      "name": "FSCALE-NaN-control62-case121-D-unmasked",
+      "context_sha256": "89c006ff5b5518724c2f7696e5f6dd3c1e2f277eab8a50db9e4049dbb02f0b92",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8637",
+      "name": "FSCALE-NaN-control63-case120",
+      "context_sha256": "1774cb5e1bc524623097058fa5b55ca768d1248eedcc1f4053a17eff884b0a8d",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8638",
+      "name": "FSCALE-NaN-control63-case120-D-unmasked",
+      "context_sha256": "368125d85a6929f28a6745d526933bb9874ec0d2b57fef2dbc83b9dbbb23a955",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "8639",
+      "name": "FSCALE-NaN-control63-case121",
+      "context_sha256": "79bfa8970db0d508fe69a04c0e0921a057dfb976c8b0a4cf09cb7167ef7fc165",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    },
+    {
+      "id": "863A",
+      "name": "FSCALE-NaN-control63-case121-D-unmasked",
+      "context_sha256": "01b8dea4445c0198d8798970062d2b1f9f3169153fed9182157ab6dbbfc3eb64",
+      "compiled_code_sha256": "4bd1cd48abe916417080a493c822ce1e3ade6457e3ac8b7652d3c521e4cc321e"
+    }
+  ],
+  "native_export_unchanged": {
+    "DISCO1.zip": "f761b04e2b54781f294eb645e1c252b3bc4812e5a309eed3724d22c71e46806e",
+    "DISCO2.zip": "037f71797e28dc39b8f3c62136ef1d2368346d7c57d2b42f8199b06ba6b993d9",
+    "DISCO3.zip": "b42fa277158db9fbc26637233d32d3fbd8123035686988d0ec29d8cc798bd902",
+    "DISCO4.zip": "8e8afebbc386c92a9d37402a4c47a37a0b5194b40c380831bf615152129a7f08",
+    "LEEME.txt": "baf238c9bc5869d17131b5179036b71d862fbd1bb013f4a2f9a7ed743ba765a5",
+    "P87DOS.zip": "baa856e787508099547ec9df99bd07089ce7f08c98a20076e01b1a077db52677",
+    "SHA256SUMS.txt": "1b1666d50bde677eac501d05b77350c76a4c3a352ebe416c6ce02c48e81febf2"
+  },
+  "source_git_lf_sha256": {
+    "tools/audit_scale_denormal_nan.py": "245f254ff3b1c130621102b9d23d4531f24d9a99e8d69c19292857590c27c2f2",
+    "verification/nan_c2_observations.py": "82951666f5194f6dc1c6cec7fac194c7e77368451ba65022a950ca92735f7824",
+    "verification/scale_nan_remainder_c2_reference.py": "cffbd55b4193b43b9c391b0475e80e4460611a2a4052d7298cda42f2f4b77389",
+    "verification/context_reference.py": "98ee1784535289fb5585c021bfe615c76729604d993198a045c43f486ee6b8a2"
+  },
+  "hardware_executed": false,
+  "native_verdict": "INCONCLUSIVE",
+  "limits": "Existing96 native D/NaN rows are IEM1,IC0,PC24/53/64,allRC,bothI/D masks,bothorders,NAN and smallest positive denormal. Not all RTL payload/sign/IC cases; no original result or timing observed. Existing compiled collector and seven-byte quiet-restore WAIT recipe preserved."
+}

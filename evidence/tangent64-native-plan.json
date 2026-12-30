@@ -1,0 +1,113 @@
+{
+  "schema": "palim8087-tangent64-observation-plan-v1",
+  "suite_id": "8F0D8258CF1CD9F6",
+  "manifest_sha256": "c3b39d0c6ef6b068d4931130c18a5ffd9b2435683cce80f5011fab728ca1f42c",
+  "eligible_cases": 110,
+  "eligible_angles": 52,
+  "selected_angles": 1,
+  "questions": [
+    {
+      "angle80": "3feffffffffeaaaaaaae",
+      "prepared_cases": [
+        {
+          "module": "TRN02",
+          "id": "3200",
+          "crc16": "807A",
+          "name": "FPTAN-atan2minus15-neighbor0-rc0",
+          "cw": "03FF"
+        }
+      ],
+      "newly_distinguished_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "hypotheses": [
+        {
+          "uniform_rc": 0,
+          "x80": "3fffc000000000000000",
+          "y80": "3ff0c000000000000000"
+        },
+        {
+          "uniform_rc": 1,
+          "x80": "3fffbffffffffffffffe",
+          "y80": "3ff0bfffffffffffffff"
+        },
+        {
+          "uniform_rc": 2,
+          "x80": "3fffc000000000000000",
+          "y80": "3ff0c000000000000001"
+        },
+        {
+          "uniform_rc": 3,
+          "x80": "3fffbffffffffffffffe",
+          "y80": "3ff0bfffffffffffffff"
+        }
+      ]
+    }
+  ],
+  "distinguishable_hypothesis_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "indistinguishable_hypothesis_pairs": [
+    [
+      1,
+      3
+    ]
+  ],
+  "original_chip_expected_values": false,
+  "hardware_observations": false,
+  "DOS_campaign_modified": false,
+  "limitation": "Hypotheses only. Uniform RC is not assumed to follow CW RC or PC. Original constants/transfers/flags remain unqualified.",
+  "sources_git_lf_sha256": {
+    "tools/plan_tangent64_observations.py": "a453499727d354ce85c07fd998c631ecf3b0dd0aa22e8a80ea7c54404d193bd7",
+    "verification/tangent64_reference.py": "45183f7ad1a2b7d12377d6b4447549cf9784ea615eab79d04b04403480e61d15",
+    "verification/temporary64_reference.py": "74f3167e5ff4efd598b392f2372e93bbb282833f6504322f8b767dc98604db6f",
+    "verification/grs_shift_reference.py": "d35121781d6209754a8e18570590e1a3274a0e2dcf9cff214a16c112918b1844",
+    "verification/grs_add_reference.py": "b8fce81c8a8ad4afe2551c5edd032a97106e37bca7e9bbeda950ba5ba9b578d0",
+    "verification/tangent_frontend_reference.py": "7176b408a0f56986b66a76730434335290a43688bfc67e8683f54bb5a01d6bd9",
+    "verification/cordic_reduce_reference.py": "dfbff03db525b21aa4ff0155d2ea658434acfb8c4df2e56c5065da153f5c03fd",
+    "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd",
+    "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+    "verification/constant_reference.py": "e79aa645f36699096fa103bdae8148265c51cdf89614860dcc7568072c7ea510",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "verification/transcendental_pack_reference.py": "cb86653c00e1f90439adee0e437993e51924ae6f4c640a10b08aebbb1dedde17"
+  }
+}

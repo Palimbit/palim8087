@@ -1,0 +1,146 @@
+{
+  "schema": "palim8087-square-X-transfer-certificate-v1",
+  "counts": {
+    "reduction_words": 1952,
+    "copies_discarding_low_bits": 946,
+    "zero_fraction_copies": 2,
+    "fraction_alias_checks": 15616,
+    "square_increment_changes_Q": 0
+  },
+  "low_field_borrow_matrix": {
+    "0": {
+      "low_field_pairs": 64,
+      "borrowed_fraction_unit": 36,
+      "no_fraction_borrow": 28
+    },
+    "1": {
+      "low_field_pairs": 64,
+      "borrowed_fraction_unit": 28,
+      "no_fraction_borrow": 36
+    }
+  },
+  "zero_fraction_copy_examples": [
+    {
+      "input80": "3FEFFFFFFFFEAAAAAAAE",
+      "project_residual_word": "00000000000000002"
+    },
+    {
+      "input80": "3FF0FFFFFFFAAAAAAADE",
+      "project_residual_word": "00000000000000004"
+    }
+  ],
+  "existing_observation": {
+    "input80": "3FE18000000000000000",
+    "cases": [
+      {
+        "module": "TRN00",
+        "id": "2F95",
+        "crc16": "0CD2",
+        "cw": "00FF"
+      },
+      {
+        "module": "TRN00",
+        "id": "2FC2",
+        "crc16": "604E",
+        "cw": "04FF"
+      },
+      {
+        "module": "TRN00",
+        "id": "2FEF",
+        "crc16": "1106",
+        "cw": "08FF"
+      },
+      {
+        "module": "TRN00",
+        "id": "301C",
+        "crc16": "7F85",
+        "cw": "0CFF"
+      },
+      {
+        "module": "TRN00",
+        "id": "3049",
+        "crc16": "A9F8",
+        "cw": "02FF"
+      },
+      {
+        "module": "TRN00",
+        "id": "3076",
+        "crc16": "1CDF",
+        "cw": "06FF"
+      },
+      {
+        "module": "TRN01",
+        "id": "30A3",
+        "crc16": "0C0D",
+        "cw": "0AFF"
+      },
+      {
+        "module": "TRN01",
+        "id": "30D0",
+        "crc16": "0A91",
+        "cw": "0EFF"
+      },
+      {
+        "module": "TRN01",
+        "id": "30FD",
+        "crc16": "8BE8",
+        "cw": "03FF"
+      },
+      {
+        "module": "TRN01",
+        "id": "312A",
+        "crc16": "E42B",
+        "cw": "07FF"
+      },
+      {
+        "module": "TRN01",
+        "id": "3157",
+        "crc16": "00D8",
+        "cw": "0BFF"
+      },
+      {
+        "module": "TRN02",
+        "id": "3184",
+        "crc16": "3D13",
+        "cw": "0FFF"
+      }
+    ],
+    "conditional_X_predictions": [
+      {
+        "fraction_borrow": 0,
+        "x80": "3FFFBFFFFFFFFFFFFFFC"
+      },
+      {
+        "fraction_borrow": 1,
+        "x80": "3FFFBFFFFFFFFFFFFFFB"
+      }
+    ],
+    "assumptions": "Input fraction reaches the square unchanged; count is 30; exact product without hidden prefix change; no inverse rotation; displayed X exponent assignment applies. Low-field behavior remains explicit.",
+    "original_chip_expected_values": false
+  },
+  "identities": [
+    "floor(floor(P/2^64)/2^k/2^k)=floor(P/2^(64+2k))",
+    "X=C-Q-1+floor((7+sum_grs-B_grs+carry_in)/8)",
+    "fraction_borrow=(sum_grs+carry_in<=B_grs)"
+  ],
+  "hardware_observations": false,
+  "original_field_masks_qualified": false,
+  "original_controls_qualified": false,
+  "architectural_numeric_FPTAN_enabled": false,
+  "DOS_campaign_modified": false,
+  "limit": "Own mathematical reduction words use generated constants and literal low bits, not certified native GRS. The former normalized-RNE profile remains a separate hypothesis.",
+  "manifest_sha256": "c3b39d0c6ef6b068d4931130c18a5ffd9b2435683cce80f5011fab728ca1f42c",
+  "source_git_lf_sha256": {
+    "tools/certify_square_x_transfers.py": "42287fce3f9de7dc5fa38ff409ae7a7cc16461371a3bb97c2662d5d24400fef5",
+    "verification/square_x_fields_reference.py": "42b1f9d6a1ca42633ea1cd77570b3eb9e7a68cf9673d1ff1ea554e357de43a72",
+    "verification/tangent_frontend_reference.py": "7176b408a0f56986b66a76730434335290a43688bfc67e8683f54bb5a01d6bd9",
+    "verification/cordic_reduce_reference.py": "dfbff03db525b21aa4ff0155d2ea658434acfb8c4df2e56c5065da153f5c03fd",
+    "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+    "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd",
+    "verification/constant_reference.py": "e79aa645f36699096fa103bdae8148265c51cdf89614860dcc7568072c7ea510",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b"
+  },
+  "date": "2026-10-30",
+  "base_commit": "2117e5a8afdc10370a35474554aff0f946317fd4"
+}

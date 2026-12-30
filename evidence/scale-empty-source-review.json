@@ -1,0 +1,43 @@
+{
+  "schema": "palim8087-scale-empty-source-review-v1",
+  "passed": true,
+  "date": "2026-11-06",
+  "source_id": "intel-iapx-august1981-original-consultation",
+  "files": [
+    {
+      "path": "<downloads>\\palim8087-controlrefs-20261104\\intel-iapx-1981.pdf",
+      "bytes": 57011881,
+      "sha256": "3eea6ca77ad4046ae7ade731410793206eebe8ec9a3f8ae75895685d38f4ffe5"
+    },
+    {
+      "path": "<repo>\\build\\scale-empty-source-review\\intel1981-s54.png",
+      "bytes": 262308,
+      "sha256": "272849787d510d713744d3e506739454b7ae3bc010ef9f0c78c78594a0aee30a"
+    },
+    {
+      "path": "<repo>\\build\\scale-empty-source-review\\intel1981-s79.png",
+      "bytes": 281857,
+      "sha256": "8e912343ecf8977a27f19d4ae099c3486b2b312adff7d3336e63718b1043e6a3"
+    },
+    {
+      "path": "<downloads>\\palim8087-controlrefs-20261104\\exact-zero-pc-1981-s18.png",
+      "bytes": 460399,
+      "sha256": "8d63da550f1ef2eda52e1cc8ccaebb8227260757499be08684e3ddf928152c91"
+    }
+  ],
+  "render_tool": {
+    "path": "<tools>/native/poppler/Library/bin/pdftoppm.EXE",
+    "sha256": "dbc52d6438fb9fe6afca0709b0139060e9e89ead3fc25d61fbe2b9b59767dfa0"
+  },
+  "render_recipe": "pdftoppm -f PAGE -l PAGE -scale-to 2100 -png -singlefile ORIGINAL OUTPUT; PAGE737/762, S18 retained prior render",
+  "visual_review": [
+    "S-18 retained render",
+    "S-54 PDF737",
+    "S-79 PDF762 tableS-32"
+  ],
+  "new_canonical_acquisition": false,
+  "source_bytes_imported_into_Git": false,
+  "native_executed": false,
+  "exposure": "Intel stack policy plus reconsulted previously registered Shirriff FSCALE narrative, displayed microcode exposure retained. No copied/translated code or microcode, no linked ROM/repository acquired.",
+  "scope": "EMPTY+VALID/EMPTY only, ZERO priority retained, SPECIAL partner excluded for D/I. No instruction clocks or silicon responses qualified."
+}

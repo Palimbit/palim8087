@@ -1,0 +1,24 @@
+{
+  "schema": "palim8087-quiet-restore-WAIT-policy-v1",
+  "passed": true,
+  "positive_contexts": 11328,
+  "predicate_rejections": [
+    "missing-WAIT",
+    "late-WAIT",
+    "double-WAIT",
+    "B",
+    "IR",
+    "pending-I",
+    "CW-mismatch",
+    "short-image",
+    "unrecognized-group",
+    "wrong-op"
+  ],
+  "scope": "Exactly FRSTOR94 -> WAIT -> FSCALE/FPREM, incoming B/IR clear and every flag masked, matching CW; all other unmasked-body WAIT bans retained.",
+  "source_git_lf_sha256": {
+    "tools/build_8087_suite.py": "57cbfeb17da398a0eb63d41670b2c72160b51a23adbe9002a2ea1195273410d8",
+    "verification/probe_suite_cases.py": "cf428026d31252d07db0d90235e0fd990f896eb6402ca74a576a7e832270566f"
+  },
+  "hardware_executed": false,
+  "qualification": "Own predicate and source wiring audit, not execution of ten invalid full campaigns or native WAIT timing."
+}

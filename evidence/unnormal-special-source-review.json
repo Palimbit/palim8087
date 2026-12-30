@@ -1,0 +1,69 @@
+{
+  "schema": "palim8087-unnormal-special-source-review-v1",
+  "date": "2026-11-05",
+  "base_commit": "4dfdac5551c5b7cc0aae95f51d2407a2211b4a2d",
+  "source_id": "intel-iapx-august1981-original-consultation",
+  "original_bytes": 57011881,
+  "original_sha256": "3eea6ca77ad4046ae7ade731410793206eebe8ec9a3f8ae75895685d38f4ffe5",
+  "distribution": "restricted",
+  "custody": "previously registered immutable temporary consultation",
+  "render_tool_sha256": "c07bec91311a85951f3aa0ee964eb6374184fd3c35701aa0405b39da632ccf30",
+  "renders": [
+    {
+      "page": "S-69",
+      "pdf_page_one_based": 752,
+      "render_sha256": "a3e31510e220e37986dacdf9839d896a9b012ff8ba80147d37502f14e065adf7",
+      "width": 1584,
+      "height": 2100,
+      "visually_reviewed": true,
+      "recipe": "pdftoppm -f 752 -l 752 -scale-to 2100 -png -singlefile ORIGINAL OUTPUT",
+      "new_render_this_stage": true
+    },
+    {
+      "page": "S-70",
+      "pdf_page_one_based": 753,
+      "render_sha256": "b26d53070ea0301fbe78a78c2913b6f87854a504542da5b9a9aec57dad2507a9",
+      "width": 1514,
+      "height": 2000,
+      "visually_reviewed": true,
+      "recipe": "pdftoppm -f 753 -l 753 -scale-to 2000 -png -singlefile ORIGINAL OUTPUT",
+      "new_render_this_stage": false
+    },
+    {
+      "page": "S-71",
+      "pdf_page_one_based": 754,
+      "render_sha256": "df40fbf0d1c8efb1191098d1b6e0f5b77bc881cf1d356ce680d83c88e1dea6fd",
+      "width": 1585,
+      "height": 2100,
+      "visually_reviewed": true,
+      "recipe": "pdftoppm -f 754 -l 754 -scale-to 2100 -png -singlefile ORIGINAL OUTPUT",
+      "new_render_this_stage": false
+    },
+    {
+      "page": "S-72",
+      "pdf_page_one_based": 755,
+      "render_sha256": "36df769da189e4819f389e64f23feb9ced26c0eeecf31088ec10921f6ab52305",
+      "width": 1580,
+      "height": 2100,
+      "visually_reviewed": true,
+      "recipe": "pdftoppm -f 755 -l 755 -scale-to 2100 -png -singlefile ORIGINAL OUTPUT",
+      "new_render_this_stage": true
+    },
+    {
+      "page": "S-73",
+      "pdf_page_one_based": 756,
+      "render_sha256": "3dc50b1bcd6481e767bb974679f6091d2cccf6fab02824172ae7b807bbc529f6",
+      "width": 1585,
+      "height": 2100,
+      "visually_reviewed": true,
+      "recipe": "pdftoppm -f 756 -l 756 -scale-to 2100 -png -singlefile ORIGINAL OUTPUT",
+      "new_render_this_stage": true
+    }
+  ],
+  "documented": "S-24 conversion/D; S-25 invalid unnormal divisor; S-26 zeros/signs; S-27 infinity and X zero/nonzero, Y nonzero.",
+  "implementation_deduction": "Nonzero finite unnormal participates in these bounded infinity/true-zero special rows; no finite rounding introduced.",
+  "excluded": "Pseudo-zero/raw denormal/general unnormal arithmetic; source-D dividend / zero flag accumulation remains outside coverage and has UZD32 probes.",
+  "no_original_or_render_in_git": true,
+  "hardware_executed": false,
+  "excluded_source_consulted": false
+}

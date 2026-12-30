@@ -1,0 +1,81 @@
+{
+  "schema": "palim8087-f2xm1-seed-source-review-v1",
+  "date": "2026-10-31",
+  "primary_source": {
+    "id": "kahan-pseudo-division-1989",
+    "author": "William Kahan",
+    "title": "Pseudo-Division Algorithms for Floating-Point Logarithms and Exponentials",
+    "url": "https://www.arithmazium.org/library/lib/wk_pseudo_division_mar89.pdf",
+    "edition": "Cover dated March22,1989; later section headers March9/11,1989",
+    "sha256": "0def9a54459f3ad79d74a64499636154adf95161a332f7006e2e5a3d183e1c04",
+    "size_bytes": 676055,
+    "pages": 8,
+    "custody": "link-only",
+    "distribution": "unknown",
+    "original_retained": false
+  },
+  "consultation": "SHA/size obtained from RAM-only original; text extraction returned page separators only. All8 Poppler-rendered pages actually inspected; no original PDF retained.",
+  "tool_sha256": "c07bec91311a85951f3aa0ee964eb6374184fd3c35701aa0405b39da632ccf30",
+  "images": [
+    {
+      "name": "kahan-1.png",
+      "sha256": "018bed30244cb54120f72b3d7ea81cc4e78560067a21dddf5e2c4637df0c92f7",
+      "visually_inspected": true,
+      "retained": false
+    },
+    {
+      "name": "kahan-2.png",
+      "sha256": "eee5e805f6b53b95d844ec8dfffc39bd46a05db293818bac8e1b298f6d406f68",
+      "visually_inspected": true,
+      "retained": false
+    },
+    {
+      "name": "kahan-3.png",
+      "sha256": "b60181fb08ea71205d80dffd4b8a1e480599fa2dbdae640721ccb6a49f7207d1",
+      "visually_inspected": true,
+      "retained": false
+    },
+    {
+      "name": "kahan-4.png",
+      "sha256": "f373795e3928be5affd2717f784227396d7e8a6f0efbd97acbb2b29b7b6946a0",
+      "visually_inspected": true,
+      "retained": false
+    },
+    {
+      "name": "kahan-5.png",
+      "sha256": "f62b096e9f5ddd9d414395b77b8f186428bdc3dba19825bae0061396c08d7869",
+      "visually_inspected": true,
+      "retained": false
+    },
+    {
+      "name": "kahan-6.png",
+      "sha256": "dcfb6bb1f85d78db51fa272107b39b488f31f75bbbc806d0df80009bafbac989",
+      "visually_inspected": true,
+      "retained": false
+    },
+    {
+      "name": "kahan-7.png",
+      "sha256": "1c6f8b9b2f9fbab8ad4f120602fb798241d9201b4159886b4ad5e7c6002225e3",
+      "visually_inspected": true,
+      "retained": false
+    },
+    {
+      "name": "kahan-8.png",
+      "sha256": "1aa91c9a7617f41dcf7fd6232f5466f52b8eca1566de244437a67dff85d70fbf",
+      "visually_inspected": true,
+      "retained": false
+    }
+  ],
+  "additional_exposure": [
+    {
+      "url": "https://www.righto.com/2020/05/extracting-rom-constants-from-8087-math.html",
+      "source_id": "shirriff-2020-constants-planning",
+      "consultation": "Search-index qualitative constant names log2(e), ln(2)/3; no hex ROM words, raw assets or linked sample code acquired for this phase."
+    },
+    {
+      "url": "https://retrocomputing.stackexchange.com/questions/32305/why-did-the-8087s-constant-rom-contain-the-value-ln2-3",
+      "consultation": "Search-index question/answer snippets exposed the ln(2)/3 topic and existence of a reconstructed C99 model; answer body/code not opened or adapted. Lead only, not primary hardware evidence."
+    }
+  ],
+  "qualification": "Kahan is a primary authored mathematical note about algorithms of the 8087 family, not a complete original microprogram. Reciprocal Pade identity is algebraically derived from the project seed; constants regenerated from own bounds. No third-party implementation or ROM data imported."
+}

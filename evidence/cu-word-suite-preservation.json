@@ -1,0 +1,1006 @@
+{
+  "schema": "palim8087-cu-word-suite-v1",
+  "base_commit": "8229417cd6277ae1443e6a1b69412d696c93ece3",
+  "suite_id": "0A8A031A1F519B0A",
+  "prior_generic_cases": 21747,
+  "new_generic_cases": 21795,
+  "added_UWT": 48,
+  "expected_rows": 22867,
+  "modules": 53,
+  "prior_metadata_global_ids_compiled_code_CRC_record_hashes_unchanged": true,
+  "prior_BCD_binary_unchanged": true,
+  "verified_prior_manifest_sha256": "7b86b390ffcf1ed5c1ae8b0340844af6b3a4db96950833dd42319a70c584aceb",
+  "baseline_generator_git_sha256": "0d3aedf3373048cccc2d48e5db36584be2521c6ad060e702f6333e35a669d53b",
+  "manifest_sha256": "5a4a64495edc6ad43842fe087d5a901e4893abda03e1363d7c030a835c1d5b0f",
+  "source_sha256": {
+    "diagnostics/suite_runner.asm": "bd85ccd910035e9d77629721ad238e3caecf619e65631b8c9f3a12bc1d5d09f8",
+    "verification/probe_suite_cases.py": "cca0814150d1005201f9f5ede3b041ae1256eb0e6b80ea1a6b85810653b7c424",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "tools/build_8087_suite.py": "4e4ff608bf9617dae185da8a93a4641649d5c55936b368eec3c64062982c6bcb",
+    "tools/analyze_8087_suite.py": "1da517f95067054a571e225e30aea076d40bf089dca6acd49b299942f10af5ed",
+    "tools/build_8087_probe.py": "3f74d46885c39d91588644b68b0d1a6a343585ea3aa8a0dbd0f9f192c55ec0ed",
+    "tools/analyze_8087_probe.py": "c2ed3bf966fbc68c324c7d5a1e976ea343dbfbb231a5e80f91e86c3ce920f268",
+    "diagnostics/probe_bcd.asm": "c6315da8614a6f1c92bfa13335b325b28e5b80177d8789fe70eee6a06006b6c9",
+    "verification/store_reference.py": "a34d588085f04e5f4161695b1448860f92df4c599bc89400da3d193a1ee3c02d",
+    "verification/bcd_store_reference.py": "be5ec28bffdb82b0beceab6019b0590efbb835b0ac81c3ee1cb5f7a9a4c3839e",
+    "verification/arithmetic_reference.py": "5eb299ceb96ddcbb5bb7c6844d898042d2a1f047c4656718bbb776da07395de6",
+    "verification/test_probe_analysis.py": "597e8d204bbaf891a5c2a30566bb67994a10a29a1bd403b9e33435231a090cbc",
+    "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+    "verification/constant_reference.py": "a9f62e6c16361c2295528b0c760b0e6bd14ce1ed281c2930fd992377f259f1e1",
+    "verification/suite_dos_harness.py": "32555f4ee09c1b0bdda9136ec1929ff7083cc58c3aafc0f5b94c9f9c3aef4d45",
+    "verification/suite_batch_harness.py": "b4257d9c70ba43e04e63fe9ceb0c961f670b10e5d96dc333c9a11489f553e01f",
+    "tools/check_8087_suite.py": "1a9f336ec22084807d44849316eb446a834dd4c0b1a01f1e3e109d518b699f5a",
+    "tools/plan_control_observations.py": "ca42dda1442580352d9654149577a6fa0dc6dbdf68214813b29db4e5a8dcb33f",
+    "docs/diagnostic-suite.md": "0977ed23819dd1dea32dd1a175706a7faa19fedefa29118ab0c6afa852229db0",
+    "LICENSE": "b2acff68393bed55796164c1e09f6b234c4a0ca775526dfb8057a32ae207a77c"
+  },
+  "zip_path": "build/cu-word-suite/P87DOS.zip",
+  "zip_sha256": "7bdd3330d8632079445b142f14dc4ead38b751290292163e61dcab2169ecf5f5",
+  "allocated_720k_bytes": 894976,
+  "fits_one_720k_disk": false,
+  "new_cases": [
+    {
+      "group": "UWT",
+      "name": "FLDCW-quiet-WAIT-sample0",
+      "code": [
+        "d92e",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0F",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked CW input then collector WAIT; raw PIT pair and later environment, no minimum BUSY pulse or native cycles assumed",
+      "id": "54F3",
+      "crc16": "3385",
+      "compiled_code_le": "D92E5C05",
+      "record_sha256": "be57bec15c85708e8047302572ea6e00a3fb6094016e60feb983a3bd990ccb84"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTCW-quiet-WAIT-sample0",
+      "code": [
+        "d93e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "54F4",
+      "crc16": "3751",
+      "compiled_code_le": "D93EDC05",
+      "record_sha256": "ccf6aeebfc48bbab8dd8384f77f4815bca7d55e132be870c68a868cf05a065c2"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTSW-quiet-WAIT-sample0",
+      "code": [
+        "dd3e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "54F5",
+      "crc16": "707C",
+      "compiled_code_le": "DD3EDC05",
+      "record_sha256": "c2e9847e418dc2d5c83f52b12db5be3e2f4fda4d842b7d4fdb6ef5b67064a2dc"
+    },
+    {
+      "group": "UWT",
+      "name": "FLDCW-quiet-WAIT-sample1",
+      "code": [
+        "d92e",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0F",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked CW input then collector WAIT; raw PIT pair and later environment, no minimum BUSY pulse or native cycles assumed",
+      "id": "54F6",
+      "crc16": "06CB",
+      "compiled_code_le": "D92E5C05",
+      "record_sha256": "9aed2eeda21163f528d23bc87d19f0cf3b4c96acb94902b884be0d3da98cc6ab"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTCW-quiet-WAIT-sample1",
+      "code": [
+        "d93e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "54F7",
+      "crc16": "B114",
+      "compiled_code_le": "D93EDC05",
+      "record_sha256": "78a870496e4448609a08e55e9c609528b07d6f42352c7b3b01bbcdc53bbf9511"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTSW-quiet-WAIT-sample1",
+      "code": [
+        "dd3e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "54F8",
+      "crc16": "C4F6",
+      "compiled_code_le": "DD3EDC05",
+      "record_sha256": "143b2fb6bbc4139d39ca6e93948214cb6319f7e8a5f51e424ea6c2e27b3ccc1e"
+    },
+    {
+      "group": "UWT",
+      "name": "FLDCW-quiet-WAIT-sample2",
+      "code": [
+        "d92e",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0F",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked CW input then collector WAIT; raw PIT pair and later environment, no minimum BUSY pulse or native cycles assumed",
+      "id": "54F9",
+      "crc16": "5919",
+      "compiled_code_le": "D92E5C05",
+      "record_sha256": "bee46c4f0855f590dc023dc98ae395643b10d164c320254cb5c3fd4f508371e3"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTCW-quiet-WAIT-sample2",
+      "code": [
+        "d93e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "54FA",
+      "crc16": "059E",
+      "compiled_code_le": "D93EDC05",
+      "record_sha256": "c32bce07155e0df03965f3ba86fc1a1f41263f48bf2d94310ace5a6c3e87141b"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTSW-quiet-WAIT-sample2",
+      "code": [
+        "dd3e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "54FB",
+      "crc16": "42B3",
+      "compiled_code_le": "DD3EDC05",
+      "record_sha256": "83a2b4e8024feca0be2246bf2394a935ebdd49a9dffdf6de333381498368cdf7"
+    },
+    {
+      "group": "UWT",
+      "name": "FLDCW-quiet-WAIT-sample3",
+      "code": [
+        "d92e",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0F",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked CW input then collector WAIT; raw PIT pair and later environment, no minimum BUSY pulse or native cycles assumed",
+      "id": "54FC",
+      "crc16": "6C57",
+      "compiled_code_le": "D92E5C05",
+      "record_sha256": "b5313240dfee6ba0729e6b230e2e211b643e7803ee3a312b4ad5c5e012ceac3d"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTCW-quiet-WAIT-sample3",
+      "code": [
+        "d93e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "54FD",
+      "crc16": "94E9",
+      "compiled_code_le": "D93EDC05",
+      "record_sha256": "bd60cdf5851045af7d1e03aab085a76fa7bfff67355cf7d7039d4dd4ea399bc2"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTSW-quiet-WAIT-sample3",
+      "code": [
+        "dd3e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "54FE",
+      "crc16": "D85D",
+      "compiled_code_le": "DD3EDC05",
+      "record_sha256": "5dd02664bec73d99369993d2536a778189117dd126f5c443b5f0d535e6147621"
+    },
+    {
+      "group": "UWT",
+      "name": "FLDCW-quiet-WAIT-sample4",
+      "code": [
+        "d92e",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0F",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked CW input then collector WAIT; raw PIT pair and later environment, no minimum BUSY pulse or native cycles assumed",
+      "id": "54FF",
+      "crc16": "8F72",
+      "compiled_code_le": "D92E5C05",
+      "record_sha256": "0fe1893962758c8dfc840c8526dc110e5ad3811add3026db3ae80e50b60710f8"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTCW-quiet-WAIT-sample4",
+      "code": [
+        "d93e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "5500",
+      "crc16": "397E",
+      "compiled_code_le": "D93EDC05",
+      "record_sha256": "b0570bcd0c36ebe38e7f626e15ece206407bf876094ac4d03ac79e5a5001485a"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTSW-quiet-WAIT-sample4",
+      "code": [
+        "dd3e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "5501",
+      "crc16": "7E53",
+      "compiled_code_le": "DD3EDC05",
+      "record_sha256": "02478e585a3815fb4f0039131a03dce80230e73acee29075a874c110891daa70"
+    },
+    {
+      "group": "UWT",
+      "name": "FLDCW-quiet-WAIT-sample5",
+      "code": [
+        "d92e",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0F",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked CW input then collector WAIT; raw PIT pair and later environment, no minimum BUSY pulse or native cycles assumed",
+      "id": "5502",
+      "crc16": "4B9D",
+      "compiled_code_le": "D92E5C05",
+      "record_sha256": "12be1a0811be565f08c05ce5a078703ed5298e5cd908a7eaea2bcc44d67e23fc"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTCW-quiet-WAIT-sample5",
+      "code": [
+        "d93e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "5503",
+      "crc16": "BF3B",
+      "compiled_code_le": "D93EDC05",
+      "record_sha256": "42357efd72aaec24a5a659b47dcb9a3818a5e2f4a2d3f677e313032a93387454"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTSW-quiet-WAIT-sample5",
+      "code": [
+        "dd3e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "5504",
+      "crc16": "E4BD",
+      "compiled_code_le": "DD3EDC05",
+      "record_sha256": "267a4a3dc4d0b9dfb04fc6fe714ee755a8f4fa0c12357455bc5c92d4aa2018c4"
+    },
+    {
+      "group": "UWT",
+      "name": "FLDCW-quiet-WAIT-sample6",
+      "code": [
+        "d92e",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0F",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked CW input then collector WAIT; raw PIT pair and later environment, no minimum BUSY pulse or native cycles assumed",
+      "id": "5505",
+      "crc16": "330A",
+      "compiled_code_le": "D92E5C05",
+      "record_sha256": "092e80c5127a034b1c4cf298f05b8ceebebdaf21520497523ee6c2bcdb7a7a12"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTCW-quiet-WAIT-sample6",
+      "code": [
+        "d93e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "5506",
+      "crc16": "25D5",
+      "compiled_code_le": "D93EDC05",
+      "record_sha256": "76dd674b9036b50ff8ff2b8792ccf8d5926554ea176746bc43b6138b71db00ce"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTSW-quiet-WAIT-sample6",
+      "code": [
+        "dd3e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "5507",
+      "crc16": "62F8",
+      "compiled_code_le": "DD3EDC05",
+      "record_sha256": "00636ebe42fedcd51edc813f18c9498c5ff6d010df098442086a76624db9c9bc"
+    },
+    {
+      "group": "UWT",
+      "name": "FLDCW-quiet-WAIT-sample7",
+      "code": [
+        "d92e",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0F",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked CW input then collector WAIT; raw PIT pair and later environment, no minimum BUSY pulse or native cycles assumed",
+      "id": "5508",
+      "crc16": "2101",
+      "compiled_code_le": "D92E5C05",
+      "record_sha256": "d343189f644cfb19b5b3ef2a520aacec80443dc446276c70dce7c40138198d6a"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTCW-quiet-WAIT-sample7",
+      "code": [
+        "d93e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "5509",
+      "crc16": "9AC6",
+      "compiled_code_le": "D93EDC05",
+      "record_sha256": "5978dbb9d53e22c983f2b3c38c12dda415ee55b0d6415f92644e997bd7ffc726"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTSW-quiet-WAIT-sample7",
+      "code": [
+        "dd3e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "550A",
+      "crc16": "D672",
+      "compiled_code_le": "DD3EDC05",
+      "record_sha256": "ba5aeb60e5dd6d52e7448b2f5184de9fd61d79bc88330a6a4089265a52bb85a4"
+    },
+    {
+      "group": "UWT",
+      "name": "FLDCW-quiet-WAIT-sample8",
+      "code": [
+        "d92e",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0F",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked CW input then collector WAIT; raw PIT pair and later environment, no minimum BUSY pulse or native cycles assumed",
+      "id": "550B",
+      "crc16": "C224",
+      "compiled_code_le": "D92E5C05",
+      "record_sha256": "f68dd37f3cf191b5763db5df0ed549cddbd846a236a17b4d0bdeeec36d930268"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTCW-quiet-WAIT-sample8",
+      "code": [
+        "d93e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "550C",
+      "crc16": "0028",
+      "compiled_code_le": "D93EDC05",
+      "record_sha256": "3d5944d87bcb1992cdd89bccd139e94ded101670209376bd6e4e3d91c8a992bc"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTSW-quiet-WAIT-sample8",
+      "code": [
+        "dd3e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "550D",
+      "crc16": "4705",
+      "compiled_code_le": "DD3EDC05",
+      "record_sha256": "1c2ad46c41f2485e338f83be1d129ba40804d27c99ee6c59ce80f4d4dc629414"
+    },
+    {
+      "group": "UWT",
+      "name": "FLDCW-quiet-WAIT-sample9",
+      "code": [
+        "d92e",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0F",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked CW input then collector WAIT; raw PIT pair and later environment, no minimum BUSY pulse or native cycles assumed",
+      "id": "550E",
+      "crc16": "F76A",
+      "compiled_code_le": "D92E5C05",
+      "record_sha256": "5e691f1be0215454fc523ed4b003043210520e4bf213f31f23588fd1389f40d4"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTCW-quiet-WAIT-sample9",
+      "code": [
+        "d93e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "550F",
+      "crc16": "866D",
+      "compiled_code_le": "D93EDC05",
+      "record_sha256": "bf15ffe1b429c504ec602472d20a057df90bbab4002633efd5482b678cab4dd4"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTSW-quiet-WAIT-sample9",
+      "code": [
+        "dd3e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "5510",
+      "crc16": "AF47",
+      "compiled_code_le": "DD3EDC05",
+      "record_sha256": "1de6bc0c26e17a7d5eaf9a8680941de81dc249c0c81a5fed744180ee003fdf16"
+    },
+    {
+      "group": "UWT",
+      "name": "FLDCW-quiet-WAIT-sample10",
+      "code": [
+        "d92e",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0F",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked CW input then collector WAIT; raw PIT pair and later environment, no minimum BUSY pulse or native cycles assumed",
+      "id": "5511",
+      "crc16": "E632",
+      "compiled_code_le": "D92E5C05",
+      "record_sha256": "c2774c56f0cfd0e5a9a1b8bc316d7952e299eb62f6b6b2aaddac48ce02159e95"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTCW-quiet-WAIT-sample10",
+      "code": [
+        "d93e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "5512",
+      "crc16": "6E2F",
+      "compiled_code_le": "D93EDC05",
+      "record_sha256": "1d01e84f17bf2f674219d42bea74f8a3365a42e7d7fed9ff535af74d7ed9d9e8"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTSW-quiet-WAIT-sample10",
+      "code": [
+        "dd3e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "5513",
+      "crc16": "2902",
+      "compiled_code_le": "DD3EDC05",
+      "record_sha256": "0b7cedc1c07dcef9aa2c19fa0cbd4dd3341220894ebec4b7012d8e0aba2de6df"
+    },
+    {
+      "group": "UWT",
+      "name": "FLDCW-quiet-WAIT-sample11",
+      "code": [
+        "d92e",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0F",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked CW input then collector WAIT; raw PIT pair and later environment, no minimum BUSY pulse or native cycles assumed",
+      "id": "5514",
+      "crc16": "D37C",
+      "compiled_code_le": "D92E5C05",
+      "record_sha256": "7d07e219d8d69600f029765876abd77d3e681357d617e854977b7442a8465d3d"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTCW-quiet-WAIT-sample11",
+      "code": [
+        "d93e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "5515",
+      "crc16": "FF58",
+      "compiled_code_le": "D93EDC05",
+      "record_sha256": "a4bf373ae12c06780c9efd43bdb82342f35dfef0173fa2fe29ec6358fac96f1e"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTSW-quiet-WAIT-sample11",
+      "code": [
+        "dd3e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "5516",
+      "crc16": "B3EC",
+      "compiled_code_le": "DD3EDC05",
+      "record_sha256": "9647723b89fc91220ec3fb2e7c2ac8c5d4daed4edaa8fc5ead447f1c4f7c6598"
+    },
+    {
+      "group": "UWT",
+      "name": "FLDCW-quiet-WAIT-sample12",
+      "code": [
+        "d92e",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0F",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked CW input then collector WAIT; raw PIT pair and later environment, no minimum BUSY pulse or native cycles assumed",
+      "id": "5517",
+      "crc16": "3059",
+      "compiled_code_le": "D92E5C05",
+      "record_sha256": "3962de3ffe7e7df3c6c1eeab1abed549151c1fdde67c2d609655d7a7f31a6797"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTCW-quiet-WAIT-sample12",
+      "code": [
+        "d93e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "5518",
+      "crc16": "4BD2",
+      "compiled_code_le": "D93EDC05",
+      "record_sha256": "23d3465d7c47533a4779e5d4379fd400cf625908889d07766647f0c3f2cd0a61"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTSW-quiet-WAIT-sample12",
+      "code": [
+        "dd3e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "5519",
+      "crc16": "0CFF",
+      "compiled_code_le": "DD3EDC05",
+      "record_sha256": "f4671958494e9e9d26d2c919304bbfdbbfdb495ab57670e0aa7c62355353dd74"
+    },
+    {
+      "group": "UWT",
+      "name": "FLDCW-quiet-WAIT-sample13",
+      "code": [
+        "d92e",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0F",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked CW input then collector WAIT; raw PIT pair and later environment, no minimum BUSY pulse or native cycles assumed",
+      "id": "551A",
+      "crc16": "2252",
+      "compiled_code_le": "D92E5C05",
+      "record_sha256": "2cd6d07321a2679488ddb70734565d41c80006bd468084b52c5ab268e4d64818"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTCW-quiet-WAIT-sample13",
+      "code": [
+        "d93e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "551B",
+      "crc16": "CD97",
+      "compiled_code_le": "D93EDC05",
+      "record_sha256": "9eb7b9c2483688be84e14f2b4c9ef7e043308b4f31717ca4fbf59bcd2fe5bd7d"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTSW-quiet-WAIT-sample13",
+      "code": [
+        "dd3e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "551C",
+      "crc16": "9611",
+      "compiled_code_le": "DD3EDC05",
+      "record_sha256": "c70b04645bd1d4245844c11a6b0b7a1c9c516cf3c74547135f8737512630aa26"
+    },
+    {
+      "group": "UWT",
+      "name": "FLDCW-quiet-WAIT-sample14",
+      "code": [
+        "d92e",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0F",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked CW input then collector WAIT; raw PIT pair and later environment, no minimum BUSY pulse or native cycles assumed",
+      "id": "551D",
+      "crc16": "5AC5",
+      "compiled_code_le": "D92E5C05",
+      "record_sha256": "8d2748a9bc539f42c95b70cd9b889d7b42770694a313c2bec9b3a221062c0e50"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTCW-quiet-WAIT-sample14",
+      "code": [
+        "d93e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "551E",
+      "crc16": "5779",
+      "compiled_code_le": "D93EDC05",
+      "record_sha256": "ca543e0f3c516bf49c9139f076d584be13e8e0889fddbc7d82a5736a8424f5e5"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTSW-quiet-WAIT-sample14",
+      "code": [
+        "dd3e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "551F",
+      "crc16": "1054",
+      "compiled_code_le": "DD3EDC05",
+      "record_sha256": "7bcb24da30598b7bc5078d8b2fd0a43f7cfdd87e5609bfd3acf29c8e44ab1b6a"
+    },
+    {
+      "group": "UWT",
+      "name": "FLDCW-quiet-WAIT-sample15",
+      "code": [
+        "d92e",
+        "@mem_in+0"
+      ],
+      "stack80": [],
+      "memory_le": "FF0F",
+      "capture": 0,
+      "cw": "03FF",
+      "timing": true,
+      "note": "fully masked CW input then collector WAIT; raw PIT pair and later environment, no minimum BUSY pulse or native cycles assumed",
+      "id": "5520",
+      "crc16": "9B50",
+      "compiled_code_le": "D92E5C05",
+      "record_sha256": "bf514ef4163469fa40004c82e9c402e7c7800e179f7e10bdc6c5e4c872be15a5"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTCW-quiet-WAIT-sample15",
+      "code": [
+        "d93e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "5521",
+      "crc16": "0D32",
+      "compiled_code_le": "D93EDC05",
+      "record_sha256": "a879ebab82b837117971d0045c9095bc3d2c0c0bbc49435ac3328a72af4c5066"
+    },
+    {
+      "group": "UWT",
+      "name": "FNSTSW-quiet-WAIT-sample15",
+      "code": [
+        "dd3e",
+        "@mem_out+0"
+      ],
+      "stack80": [
+        "3FFF8000000000000000",
+        "40008000000000000000"
+      ],
+      "memory_le": "",
+      "capture": 4,
+      "cw": "03FF",
+      "timing": true,
+      "note": "quiet masked CU word store then collector WAIT; raw2-byte value plus guard/PIT, no native B/reserved-bit or timing answer embedded",
+      "id": "5522",
+      "crc16": "4186",
+      "compiled_code_le": "DD3EDC05",
+      "record_sha256": "68b7d151bf3e29da8f3b4d9bb11675580114ad5ccff767c4c41aadc7e73c6784"
+    }
+  ],
+  "hardware_executed": false,
+  "native_timing_qualified": false,
+  "native_B_snapshot_qualified": false
+}

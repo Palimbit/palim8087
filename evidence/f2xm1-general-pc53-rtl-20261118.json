@@ -1,0 +1,71 @@
+{
+  "schema": "palim8087-f2xm1-general-pc53-rtl-v1",
+  "passed": true,
+  "native_capture": false,
+  "board_tested": false,
+  "default_enabled": false,
+  "unit_vectors": 7560,
+  "unit_checks": 1396797,
+  "unit_pc53_arguments": 977,
+  "cancellation_stages": 12,
+  "sequencer_vectors": 22864,
+  "sequencer_pc53_vectors": 1536,
+  "sequencer_checks": 5728560,
+  "caught_faults": 31,
+  "pins_scenarios": 6592,
+  "pins_checks": 30286632,
+  "fits": {
+    "48": {
+      "resources": {
+        "Total registers": 8552,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 14826,
+        "M10K blocks": 2
+      },
+      "corners": {
+        "slow_setup": 1.017,
+        "slow_hold": 0.244,
+        "fast_setup": 11.809,
+        "fast_hold": 0.114
+      },
+      "source": "mister-48"
+    },
+    "50": {
+      "resources": {
+        "Total registers": 8552,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 14900,
+        "M10K blocks": 2
+      },
+      "corners": {
+        "slow_setup": 1.336,
+        "slow_hold": 0.251,
+        "fast_setup": 11.762,
+        "fast_hold": 0.109
+      },
+      "source": "mister-50"
+    }
+  },
+  "results": {
+    "unit": {
+      "path": "<builds>\\palim8087-f2xm1-general-pc53-20261118\\build\\unit\\result.json",
+      "sha256": "989195ba4ca59f9f0bb20c01f46b20703943ff428e96ae01aa909e1cfa7478f0"
+    },
+    "f2-seq": {
+      "path": "<builds>\\palim8087-f2xm1-general-pc53-20261118\\build\\f2-seq\\result.json",
+      "sha256": "e68e74e1e2fe3e2f126d9e16da31d98b1138eabd1500393de899ddbd701eb8de"
+    },
+    "f2-pins": {
+      "path": "<builds>\\palim8087-f2xm1-general-pc53-20261118\\build\\f2-pins\\result.json",
+      "sha256": "cb55408dd7ca39ea25cc53d2ab13a106fdfd36d34a7573a493b1ce6d2be52af4"
+    },
+    "mister-48": {
+      "path": "<builds>\\palim8087-f2xm1-general-pc53-20261118\\build\\mister-48\\result.json",
+      "sha256": "45cafd321d4bce09e01d9be0c829a2207d593ff7d195491c21e59f3b7b4817ac"
+    },
+    "mister-50": {
+      "path": "<builds>\\palim8087-f2xm1-general-pc53-20261118\\build\\mister-50\\result.json",
+      "sha256": "7c7bd404db02832e5e84b0d6a56c0000c7423bfdcdebd193e3137b255b952302"
+    }
+  }
+}

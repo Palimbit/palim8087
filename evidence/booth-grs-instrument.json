@@ -1,0 +1,151 @@
+{
+  "schema": "palim8087-booth-grs-instrument-v1",
+  "passed": true,
+  "counts": {
+    "products": 87423,
+    "partial_invariants": 797564,
+    "explicit_increment_checks": 699384,
+    "short_path_equalities": 2200
+  },
+  "coverage": {
+    "negative_partial": 190315,
+    "sticky_set": 451049,
+    "digit_-1": 135530,
+    "digit_0": 375984,
+    "digit_1": 143286,
+    "digit_2": 142764,
+    "terminal_balance_set": 27153,
+    "exact_GRS_zero": 4607,
+    "RNE_tie_even": 694,
+    "RNE_tie_odd": 630
+  },
+  "deliberate_faults": {
+    "drop-sticky": {
+      "a": "1",
+      "b": "1",
+      "quotient_bits": 4,
+      "expected": "1",
+      "observed": "0"
+    },
+    "sticky-xor": {
+      "a": "1",
+      "b": "3",
+      "quotient_bits": 4,
+      "expected": "1",
+      "observed": "0"
+    },
+    "omit-terminal-balance": {
+      "a": "1",
+      "b": "B",
+      "quotient_bits": 4,
+      "expected": "5",
+      "observed": "-3"
+    },
+    "negative-complement-without-carry": {
+      "a": "0",
+      "b": "3",
+      "quotient_bits": 4,
+      "expected": "0",
+      "observed": "-1"
+    },
+    "logical-negative-shift": {
+      "a": "1",
+      "b": "3",
+      "quotient_bits": 4,
+      "expected": "1",
+      "observed": "200000000000000001"
+    },
+    "sticky-as-integer-carry": {
+      "a": "1",
+      "b": "1",
+      "quotient_bits": 64,
+      "expected": "1",
+      "observed": "3"
+    },
+    "premature-increment": {
+      "a": "1",
+      "b": "2",
+      "quotient_bits": 4,
+      "expected": "1",
+      "observed": "3"
+    }
+  },
+  "short_path_examples": [
+    {
+      "discarded_zero_bits": 30,
+      "multiplicand": "0000000000000000",
+      "multiplier": "0000000000000000",
+      "word": "00000000000000000"
+    },
+    {
+      "discarded_zero_bits": 30,
+      "multiplicand": "0000000040000000",
+      "multiplier": "0000000040000000",
+      "word": "00000000000000001"
+    },
+    {
+      "discarded_zero_bits": 30,
+      "multiplicand": "FFFFFFFFC0000000",
+      "multiplier": "FFFFFFFFC0000000",
+      "word": "7FFFFFFFC00000001"
+    },
+    {
+      "discarded_zero_bits": 30,
+      "multiplicand": "8000000000000000",
+      "multiplier": "8000000000000000",
+      "word": "20000000000000000"
+    },
+    {
+      "discarded_zero_bits": 40,
+      "multiplicand": "AF8A2211CC3816C4",
+      "multiplier": "0000000000000000",
+      "word": "00000000000000000"
+    },
+    {
+      "discarded_zero_bits": 40,
+      "multiplicand": "20C560CA0F21E1DE",
+      "multiplier": "0000010000000000",
+      "word": "0000001062B065079"
+    },
+    {
+      "discarded_zero_bits": 40,
+      "multiplicand": "10FB269E57D672AB",
+      "multiplier": "FFFFFF0000000000",
+      "word": "087D9346AE57EA299"
+    },
+    {
+      "discarded_zero_bits": 40,
+      "multiplicand": "A75CF59C74A4810D",
+      "multiplier": "8000000000000000",
+      "word": "29D73D671D2920434"
+    }
+  ],
+  "original_hardware": false,
+  "RTL_tested": false,
+  "numeric_FPTAN_enabled": false,
+  "original_instruction_timing": false,
+  "original_short_path_predicate_known": false,
+  "original_square_control_words_decoded": false,
+  "limits": [
+    "Mathematical recurrence/invariants, not native-chip data or decoded nanomachine controls.",
+    "Short paths are conditional identities when omitted bits are zero; neither the branch predicate nor loop scheduling is qualified.",
+    "RC/sign are explicit mathematical inputs; no FPTAN CW coupling, IEEE normalization, flags or silicon clock count is inferred."
+  ],
+  "source_git_lf_sha256": {
+    "verification/booth_grs_reference.py": "1de324b29937ca3d4f0f29363c574b9c1faf9324d17b14388f9a7f881a811825",
+    "verification/transcendental_product_reference.py": "dda48beb695fc4985ab04c3392f39c85d6ead0f2af25b35efbd800b840f7cfe0",
+    "tools/check_booth_grs.py": "5b949acda6419f4979b67577d276fb36f4f52a635701be4e6c86729ba0fb5238"
+  },
+  "date": "2026-10-30",
+  "base_commit": "653f9b00753b91f3be79bd449ba0963b6fb7d163",
+  "source_ids": [
+    "intel-patent-us4338675a"
+  ],
+  "DOS_campaign_modified": false,
+  "delivery_unchanged_sha256": {
+    "P87DOS.zip": "839626de5993b040356ec7d7784f4c9a82434b06d514a55e0a6cd83cd2ac5967",
+    "manifest.json": "c3b39d0c6ef6b068d4931130c18a5ffd9b2435683cce80f5011fab728ca1f42c",
+    "verificacion-sintetica.json": "1684d63aaff01fe66f10c0242ccf0246e76e591dc2d64f3fdb896d13a95d641f",
+    "INSTRUCCIONES.md": "b5da4aca7063eae4b2a3429e977a908da29a8484f5ff133ac7f7504103dcd814"
+  }
+}

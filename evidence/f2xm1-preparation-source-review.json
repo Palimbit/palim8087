@@ -1,0 +1,45 @@
+{
+  "schema": "palim8087-f2xm1-preparation-source-review-v1",
+  "date": "2026-11-01",
+  "primary_consultations": [
+    {
+      "source_id": "shirriff-2020-constants-planning",
+      "url": "https://www.righto.com/2020/05/extracting-rom-constants-from-8087-math.html",
+      "sections": [
+        "ROM content discussion",
+        "decimal inventory and footnotes5/11/15"
+      ],
+      "observed_publication": "Author lists3*log2(e), fourteen log constants and64 physical bits for the first twelve non-CORDIC constants. Exponents/meanings are explicitly interpretations, not an F2XM1 microprogram specification.",
+      "use": "Qualitative leads for own scale3/topology experiments; all new coefficient words generated from own rational certificates, no decimal/hex table used as numeric gold."
+    },
+    {
+      "source_id": "shirriff-adder-2026",
+      "url": "https://www.righto.com/2026/06/intel-8087-adder-reverse-engineered.html",
+      "sections": [
+        "associated registers",
+        "footnote7 temporary storage widths"
+      ],
+      "observed_publication": "Author distinguishes64-bit tmpA/tmpB fractions from68-bit tmpC including extra fields.",
+      "use": "Context for coupled transfers; does not establish which sequence, low-bit masks or rounding policy F2XM1 uses."
+    }
+  ],
+  "custody": "Link-only reconsultation through web text. No original document bytes acquired or retained; no original-file SHA asserted.",
+  "distribution": "unknown",
+  "exposed_additional_material": [
+    "Search-index snippets of primary2026 FSCALE/FPTAN microcode articles and year archives; already recorded source family, no code adapted in this phase.",
+    "Search snippet again identified a third-party C99 reconstruction on Retrocomputing question32305. Answer body/code not opened, acquired or adapted; not relied upon as technical authority.",
+    "Search results for Intel supplement and later-FPU instruction descriptions were not used as new original8087 control evidence. No later-FPU implementation used as gold."
+  ],
+  "code_or_ROM_imported": false,
+  "original_assets_retained": false,
+  "native_capture": false,
+  "original_controls_qualified": false,
+  "limitations": "Own negative mathematical/software studies, not recovery of original microcode or a new clean-room claim. Published physical storage widths do not qualify the generated67-bit software-fit coefficients as native constants.",
+  "search_exposure_links_not_used_as_algorithm_sources": [
+    "https://retrocomputing.stackexchange.com/questions/32305/why-did-the-8087s-constant-rom-contain-the-value-ln2-3/32313",
+    "https://www.righto.com/2026/",
+    "https://www.righto.com/2026/09/?m=0",
+    "https://www.righto.com/2026/06/?m=0",
+    "https://www.arithmazium.org/library/lib/wk_reflections_on_8087_sep25.pdf"
+  ]
+}

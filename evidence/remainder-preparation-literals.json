@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "steps": [
+    {
+      "name": "current",
+      "expected_rejection": false,
+      "exit_code": 0,
+      "run_log_sha256": "77c0a71f95532cbacea9a71040e58b72d19d612c6261c280800e322f5514501c",
+      "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "checks": 3872,
+      "requests": 66
+    },
+    {
+      "name": "live-fraction",
+      "expected_rejection": true,
+      "exit_code": 1,
+      "run_log_sha256": "856d11bde5ea27995258e5c26eae9d9b574794224b47c35c96532e7a0d3404b8",
+      "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "lose-U-mask",
+      "expected_rejection": true,
+      "exit_code": 1,
+      "run_log_sha256": "b13f5d0dc72dd2d3f19cd79912cd5d1f3230743c9ff15c1dc63a7304d2e658d1",
+      "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "lose-D-mask",
+      "expected_rejection": true,
+      "exit_code": 1,
+      "run_log_sha256": "aee53162d4ac00428d60bd1cf2a71a0bfda95883e387f6b6a45b11adafc53cf0",
+      "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "lose-CC-history",
+      "expected_rejection": true,
+      "exit_code": 1,
+      "run_log_sha256": "28cc28c403397904314233dcc9a273d7df9984f9fc2bfa3838db604b7c4491c3",
+      "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ignore-pause",
+      "expected_rejection": true,
+      "exit_code": 1,
+      "run_log_sha256": "703f9d7069f5113573b7c9ffd91e83aba9d2427b34d863d0afea177b24d31520",
+      "compile_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "mutants_rejected": 5,
+  "source_sha256": {
+    "rtl/palim8087_remainder.sv": "136b8528eb483f3755ba77f01088acae10ffd21559fc31729f04d5f8ac332ab4",
+    "sim/remainder_preparation_tb.sv": "4c4706d66d478fee1e813f0d52c400691c71d7cd7d89b6e0bdf1235ada534090",
+    "tools/check_remainder_preparation.py": "bc40cb965ecd3e5cdae41ee69aabcf56a0aa26afb2b5d58e316e51e29196b5f6",
+    "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "literal_profiles": 11,
+  "preparation_pause_states": 2,
+  "cancelled_requests": 22,
+  "recovery_requests": 22,
+  "hardware_executed": false,
+  "original_timing_qualified": false,
+  "numerical_oracle": "Own literal normal q2/history, canonical D and unnormal tiny/U, NaN, empty, infinity and signed-zero selected original-policy expectations; independent of current RTL extraction"
+}

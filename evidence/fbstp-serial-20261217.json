@@ -1,0 +1,239 @@
+{
+ "schema": "palim8087-fbstp-serial-evidence-v1",
+ "date": "2026-12-17",
+ "base": "d846a34",
+ "kind": "unit and sequencer simulation, chip capture, isolated fit; no pin scenarios, no board",
+ "chip": {
+  "reference": "Intel D8087-2 capture, evidence/pcs86-capture-20261216",
+  "rows": 126,
+  "passed": {
+   "e52/pc0": [
+    12,
+    12
+   ],
+   "e52/pc1": [
+    2,
+    2
+   ],
+   "e52/pc2": [
+    2,
+    2
+   ],
+   "e52/pc3": [
+    1,
+    1
+   ],
+   "e53/pc0": [
+    7,
+    7
+   ],
+   "e53/pc1": [
+    1,
+    1
+   ],
+   "e53/pc2": [
+    2,
+    2
+   ],
+   "e53/pc3": [
+    2,
+    2
+   ],
+   "e54/pc0": [
+    14,
+    14
+   ],
+   "e54/pc1": [
+    1,
+    1
+   ],
+   "e54/pc2": [
+    1,
+    1
+   ],
+   "e54/pc3": [
+    2,
+    2
+   ],
+   "e55/pc0": [
+    8,
+    12
+   ],
+   "e55/pc1": [
+    1,
+    1
+   ],
+   "e55/pc2": [
+    1,
+    1
+   ],
+   "e55/pc3": [
+    1,
+    1
+   ],
+   "e56/pc0": [
+    9,
+    12
+   ],
+   "e56/pc1": [
+    1,
+    1
+   ],
+   "e56/pc2": [
+    1,
+    1
+   ],
+   "e56/pc3": [
+    1,
+    1
+   ],
+   "e57/pc0": [
+    9,
+    9
+   ],
+   "e57/pc1": [
+    1,
+    1
+   ],
+   "e57/pc2": [
+    1,
+    1
+   ],
+   "e57/pc3": [
+    1,
+    1
+   ],
+   "e58/pc0": [
+    15,
+    15
+   ],
+   "e58/pc1": [
+    1,
+    1
+   ],
+   "e58/pc2": [
+    1,
+    1
+   ],
+   "e58/pc3": [
+    1,
+    1
+   ],
+   "e59/pc0": [
+    16,
+    16
+   ],
+   "e59/pc1": [
+    1,
+    1
+   ],
+   "e59/pc2": [
+    1,
+    1
+   ],
+   "e59/pc3": [
+    1,
+    1
+   ]
+  },
+  "failures": [
+   {
+    "id": "BF8E",
+    "group": "e55",
+    "pc": 0,
+    "reason": "store proposal"
+   },
+   {
+    "id": "BF8F",
+    "group": "e55",
+    "pc": 0,
+    "reason": "store proposal"
+   },
+   {
+    "id": "BF90",
+    "group": "e56",
+    "pc": 0,
+    "reason": "store proposal"
+   },
+   {
+    "id": "BF91",
+    "group": "e56",
+    "pc": 0,
+    "reason": "store proposal"
+   },
+   {
+    "id": "BF92",
+    "group": "e56",
+    "pc": 0,
+    "reason": "store proposal"
+   },
+   {
+    "id": "BFA7",
+    "group": "e55",
+    "pc": 0,
+    "reason": "store proposal"
+   },
+   {
+    "id": "BFA8",
+    "group": "e55",
+    "pc": 0,
+    "reason": "store proposal"
+   }
+  ],
+  "before_passed": 48
+ },
+ "unit": {
+  "vectors": 36320,
+  "outside_coverage": 8,
+  "checks": 4869435,
+  "passed": true
+ },
+ "software": {
+  "vectors": {
+   "software_rows": 14728,
+   "exact_midpoint_controls": 731,
+   "accepted_distinct_vectors": 12224,
+   "diagnostic_distinct_vectors": 2493,
+   "retained_software_mismatches": 2067,
+   "unit_vectors": 14829,
+   "sequencer_vectors": 14829
+  },
+  "checks": {
+   "unit": 2103977,
+   "sequencer": 407125
+  },
+  "detected_faults": [
+   "omit-half-bias",
+   "use-exact-times-ten",
+   "lose-negative-sign",
+   "drop-integer-bits",
+   "one-integer-bit-short",
+   "pop-before-destination"
+  ]
+ },
+ "default_profile": {
+  "store_vectors": 39676,
+  "checks": 1360361,
+  "passed": true
+ },
+ "fit": {
+  "device": "5CSEBA6U23I7",
+  "service_mhz": 48,
+  "alm": 11832,
+  "registers": 6201,
+  "m10k": 2,
+  "slack": {
+   "slow_setup": 1.776,
+   "slow_hold": 0.252,
+   "fast_setup": 12.391,
+   "fast_hold": 0.121
+  },
+  "store_convert_alm": 792.8,
+  "fbstp_converter_alm": 219.0,
+  "previous": {
+   "alm": 12416,
+   "store_convert_alm": 1371.4,
+   "fbstp_converter_alm": 477.1
+  }
+ }
+}

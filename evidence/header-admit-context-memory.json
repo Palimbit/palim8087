@@ -1,0 +1,93 @@
+{
+  "schema": "palim8087-context-memory-transfer-v1",
+  "passed": true,
+  "fixtures": 32,
+  "checks": 1417348,
+  "cases": 1880,
+  "mutants_rejected": 10,
+  "steps": [
+    {
+      "name": "baseline",
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "27a38e7448eab4ef6d74cd9db837f0e378469153656dcce62fa939e4b5f32f04"
+    },
+    {
+      "name": "live-base",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "57a4044aa8070e0fe15bdbc0a2dfe27703bf13cfe35b65b71bfde87fd2d3f226"
+    },
+    {
+      "name": "wrong-word-stride",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "abf25e5e7a749081a4278655c6baddd6ef4e8b5588d20661faa6955258f777ab"
+    },
+    {
+      "name": "early-write-ack",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "c33dff7609d32a4e38bdf108172a77ea4dfce890275c6776318b708674ff3952"
+    },
+    {
+      "name": "duplicate-word-issue",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "8a0882b294de605a5ccce228dacdfb8f72a4e220f114e5e00f500c19db570968"
+    },
+    {
+      "name": "ignore-memory-fault",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "5c9a31937f826f5d9df2b6e1c1cf4870ef633c8c0e1cf98f53b49c13f94d7932"
+    },
+    {
+      "name": "release-session-early",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "643e3506196a1079e92d1bca5170f4baa87a83f4a213b198990f27d8c3fd5557"
+    },
+    {
+      "name": "wrong-direction",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "2ae20fc06af0effc94e7336a76613c140e57ee7682fce0ee1ce19eb43a9f6335"
+    },
+    {
+      "name": "ignore-header-policy",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "26b253ac30782efbb976f39961f4136cb232da685782008d0177b8debbc1a720"
+    },
+    {
+      "name": "ignore-header-ready",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "ac90af2f96166fafe12bb3843fa5b62b0651d5aca473585b2f4beabf3131310c"
+    },
+    {
+      "name": "environment-reads-payload",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "8caeca1d618df876c4e4f269f12c3a57627b712a37180bcd659d25c5bcfc3d90"
+    }
+  ],
+  "source_git_lf_sha256": {
+    "rtl/palim8087_context_memory_transfer.sv": "996ff14695685411621b8a519ced469a317189c428e17f75d5c4075f7d106fbd",
+    "rtl/palim8087_context_transfer.sv": "f623ebe16ac0eb917fe1890a731396f9849f364bd7d83aaba0fe2375de0f3d00",
+    "rtl/palim8087_memory_word_port.sv": "65c07038e30dea3e1d8625b335f78155d12bde8e08618787d043f45107876f56",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "sim/context_memory_transfer_tb.sv": "6ea5b4da2b3ca0be07b7c7b50bad77a516b51a375b695cc24fcef97fbeb86f5b",
+    "tools/check_context_memory_transfer.py": "d9f14fc130dfa14274087c8321f9c7b39b4d3daaf7a9a1785eb09fa7d4a64c9a"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "fixture_sha256": "9be2b1db3a4e4edf53eabb5ac2036a42edd49df769c9e26e378250bdc06ea756",
+  "physical_fixture_sha256": "d99e99ffff67c160a7210088324431e792a5c08a1319df4e067b8ed6dd3e3719",
+  "native_bus_qualified": false,
+  "original_instruction_timing": false,
+  "qualification": "Real context engine and compact register RAM composed with word/byte transport. Memory faults quarantine until INIT; no rollback of external accepted write bytes. No numeric-sequencer wiring, physical bus or original timing qualification."
+}

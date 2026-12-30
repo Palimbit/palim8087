@@ -1,0 +1,43 @@
+{
+  "schema": "palim8087-pin-bus-source-intake-v1",
+  "date": "2026-11-03",
+  "source": {
+    "author": "Intel Corporation",
+    "title": "8087 Math Coprocessor",
+    "edition": "October1989",
+    "revision": "205835-007",
+    "url": "https://www.ardent-tool.com/CPU/docs/Intel/808x/8087/datasheets/205835-007.pdf",
+    "sha256": "cf13deaea2acbfe1dccf6dcca6edf8eace03370c1e7b3770e5eb74cd2592429c",
+    "bytes": 1444607,
+    "custody": "Temporary immutable consultation copy outside Git; not a newly preserved canonical-library asset.",
+    "distribution": "unknown; no original, page image or substantial transcription committed",
+    "pages_visually_reviewed": [
+      "3-90 title/pinout",
+      "3-91/3-92 pin descriptions",
+      "3-104/3-105 master diagrams",
+      "3-106 passive/reset",
+      "3-107 RQGT/BUSY"
+    ],
+    "renderer": "System Poppler pdftoppm,1800px for relevant pages; read-only",
+    "used_for": [
+      "Multiplexed address/data phases, retained8088 upper address, NPX status bits",
+      "RQGT0/1 pulse/exchange/delegation sequence",
+      "Passive QS/status/data timing and READY/master waveform boundaries"
+    ],
+    "limitations": "Digital implementation profile only; no board voltages, CDC aperture, native release/intercycle timing, reset-ready envelope or automatic host identification qualification."
+  },
+  "development_reference": {
+    "repository": "Palimbit/palim8086",
+    "commit": "c8cc71f3067b849f21da8d125c6d726c5b129e4e",
+    "worktree_clean": true,
+    "license": "GPL-3.0-or-later RTL; PC1512 FPGA contributors",
+    "files_sha256": {
+      "LICENSE": "7b663f946dc50f3ecbd3c16689ad5d3b0288942ae7025aa87dbe1215d4996e23",
+      "rtl/cpu/pc1512_8086_maximum.sv": "f8d19fbe5e6498e35fb19b0230d3e027ee8cf707925dd53c52be5eadaaaab40f",
+      "rtl/cpu/pc1512_8288.sv": "10183350e08e7933e89244bf1c6396dad931055a3815b5094e2f0bc3dca76f03"
+    },
+    "consultation": "Read-only pin/status and independent8288 reference behavior. No CPU RTL/tests copied, adapted, executed or modified."
+  },
+  "excluded_source_used": false,
+  "hardware_tested": false
+}

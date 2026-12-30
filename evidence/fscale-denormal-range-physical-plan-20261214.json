@@ -1,0 +1,4806 @@
+{
+  "schema": "palim8087-fscale-denormal-range-physical-plan-v1",
+  "capture_pending": true,
+  "added_to_dos_package": false,
+  "existing_campaign_id": "7C727934DB7EA379",
+  "existing_manifest_sha256": "ceaffa8db4140eb97fc07348808d7986b8fb00c4b6e4eb777dd397bb79a982b0",
+  "previous_plan_sha256": "dec294f667643e30bad435de02f8672f2fed8699992e39676ec9ad4c6f00ab50",
+  "software_reference": "E8087 1.3",
+  "capture_sha256": "fefbcb0bafba5da53332ebf5de81e1c408875bc9afa7f6d77a78130eacb96f38",
+  "existing_recipes": [],
+  "counts": {
+    "U-masked": 48,
+    "U-unmasked": 48,
+    "O-unmasked": 48,
+    "O-masked": 48,
+    "diagnostic": 16
+  },
+  "rows": [
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF00007D00804523551156340020FFFFFFFFFF0100000000000000000000008000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00DF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "-2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000000",
+        "sw": "7932",
+        "tag": 1
+      },
+      "id": "SDR-001",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF10001D8000452355115634002001000000000200000000000000000000008000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "10FF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "factor": "-2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "00000000010000000000",
+        "sw": "1B32",
+        "tag": 2
+      },
+      "id": "SDR-002",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF00002D0008452355115634002001000000000000000080000000000000008005C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00DF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "factor": "-64",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000000",
+        "sw": "2932",
+        "tag": 1
+      },
+      "id": "SDR-003",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF10003F008045235511563400200100000000000000008000000000000000C003C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "10FF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "factor": "-24",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000000",
+        "sw": "3932",
+        "tag": 1
+      },
+      "id": "SDR-004",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF04003D00804523551156340020FFFFFFFFFF010000000000000000000000A000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04DF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "factor": "-5/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "00000000000000000000",
+        "sw": "3922",
+        "tag": 1
+      },
+      "id": "SDR-005",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF14000402004523551156340020E90C7A7229CA0140000000000000000000F804C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "14FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "factor": "-62",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "00000000000000000000",
+        "sw": "0022",
+        "tag": 1
+      },
+      "id": "SDR-006",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF04003B008045235511563400200864147D8DCDC7030080000000000000008000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04DF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "-2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "800000F1F40000000000",
+        "sw": "3B22",
+        "tag": 2
+      },
+      "id": "SDR-007",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF14007F0080452355115634002001000000000000000080000000000000008205C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "14FF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "-65",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "80000000010000000000",
+        "sw": "7B22",
+        "tag": 2
+      },
+      "id": "SDR-008",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF080024000245235511563400200100000000000000000000000000000000B803C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08DF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "factor": "-23",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "00000000010000000000",
+        "sw": "2222",
+        "tag": 2
+      },
+      "id": "SDR-009",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF18004402004523551156340020E0BBE0C9DF4EB47100000000000000000080FFBF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "18FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "-1",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "000038DA280000000000",
+        "sw": "4222",
+        "tag": 2
+      },
+      "id": "SDR-010",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF08000908004523551156340020000000000001000000800000000000000080FFBF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08DF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "-1",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "80000000000000000000",
+        "sw": "0922",
+        "tag": 1
+      },
+      "id": "SDR-011",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF18001020004523551156340020FFFFFFFFFFFF0100008000000000000000A002C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "18FF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "-10",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "80000000000000000000",
+        "sw": "1022",
+        "tag": 1
+      },
+      "id": "SDR-012",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0C006F00084523551156340020FFFFFFFFFFFFFF7F000000000000000000D404C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CDF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "-53",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000000",
+        "sw": "6932",
+        "tag": 1
+      },
+      "id": "SDR-013",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1C005D80004523551156340020010000000001000000000000000000000080FFBF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CFF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "-1",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000000",
+        "sw": "5932",
+        "tag": 1
+      },
+      "id": "SDR-014",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0C003000204523551156340020FFFFFFFFFFFFFF7F00800000000000000080FFBF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CDF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "-1",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "80003FFFFF0000000000",
+        "sw": "3032",
+        "tag": 2
+      },
+      "id": "SDR-015",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1C007F008045235511563400200100000000000000008000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CFF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000000",
+        "sw": "7932",
+        "tag": 1
+      },
+      "id": "SDR-016",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF020024000245235511563400200100000000000000000000000000000000D404C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02DF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "factor": "-53",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000000",
+        "sw": "2032",
+        "tag": 1
+      },
+      "id": "SDR-017",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1200360020452355115634002001000000000000000000000000000000008205C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "12FF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-65",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000000",
+        "sw": "3032",
+        "tag": 1
+      },
+      "id": "SDR-018",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF02002D0008452355115634002001000000000000000080000000000000008000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02DF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "factor": "-2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000000",
+        "sw": "2932",
+        "tag": 1
+      },
+      "id": "SDR-019",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF120026000245235511563400200100000004000000008000000000000000C003C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "12FF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-24",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000800",
+        "sw": "2232",
+        "tag": 2
+      },
+      "id": "SDR-020",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF06003200204523551156340020816B5E9CFB9CCE64000000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06DF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "00000000000000000000",
+        "sw": "3022",
+        "tag": 1
+      },
+      "id": "SDR-021",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF160076002045235511563400200100000000000000000000000000000000A000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "16FF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "-5/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "00000000000000000000",
+        "sw": "7022",
+        "tag": 1
+      },
+      "id": "SDR-022",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF06003B00804523551156340020446470FA5CFE0562008000000000000000FC04C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06DF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "-63",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "80000000000000000800",
+        "sw": "3B22",
+        "tag": 2
+      },
+      "id": "SDR-023",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF16000D08004523551156340020E384C7D720D7B67E00800000000000000080FFBF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "16FF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "factor": "-1",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "80003F5B6B906BE3C800",
+        "sw": "0B22",
+        "tag": 2
+      },
+      "id": "SDR-024",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0A00240002452355115634002001000000000000000000000000000000008205C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0ADF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "factor": "-65",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "00000000000000000800",
+        "sw": "2222",
+        "tag": 2
+      },
+      "id": "SDR-025",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1A007900804523551156340020FFFFFFFFFFFFFF7F0000000000000000008206C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1AFF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "-130",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "00000000000000000800",
+        "sw": "7B22",
+        "tag": 2
+      },
+      "id": "SDR-026",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0A001420004523551156340020010800000000000000800000000000000080FFBF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0ADF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "factor": "-1",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "80000000000000000000",
+        "sw": "1022",
+        "tag": 1
+      },
+      "id": "SDR-027",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1A001020004523551156340020FF0F000000000000008000000000000000A000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1AFF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "-5/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "80000000000000000000",
+        "sw": "1022",
+        "tag": 1
+      },
+      "id": "SDR-028",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0E0064000245235511563400200100000000000000000000000000000000A002C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EDF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "-10",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000000",
+        "sw": "6032",
+        "tag": 1
+      },
+      "id": "SDR-029",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1E003900804523551156340020FFFFFFFFFFFFFF7F000000000000000000D004C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EFF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "-52",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000000",
+        "sw": "3932",
+        "tag": 1
+      },
+      "id": "SDR-030",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0E003000204523551156340020FFFFFFFFFFFFFF7F008000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EDF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000000",
+        "sw": "3032",
+        "tag": 1
+      },
+      "id": "SDR-031",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1E005B800045235511563400200010000000000000008000000000000000A000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EFF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "-5/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000000",
+        "sw": "5932",
+        "tag": 1
+      },
+      "id": "SDR-032",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF03002F00084523551156340020FFFFFFFFFFFFFF7F000000000000000000C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03DF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "factor": "-24576",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000000",
+        "sw": "2932",
+        "tag": 1
+      },
+      "id": "SDR-033",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF13007900804523551156340020FFFFFFFFFFFFFF7F000000000000000000FC04C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "13FF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "-63",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000001",
+        "sw": "7B32",
+        "tag": 2
+      },
+      "id": "SDR-034",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF03004602004523551156340020FFFFFFFFFFFFFF1F008000000000000000F804C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03DF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "-62",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000000",
+        "sw": "4032",
+        "tag": 1
+      },
+      "id": "SDR-035",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF13003F008045235511563400200100000000000000008000000000000000F804C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "13FF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "factor": "-62",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000000",
+        "sw": "3932",
+        "tag": 1
+      },
+      "id": "SDR-036",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF07006F00084523551156340020FFFFFFFFFFFFFF7F000000000000000000B803C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07DF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "-23",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "0000000000FFFFFFFFFF",
+        "sw": "6922",
+        "tag": 2
+      },
+      "id": "SDR-037",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF170076002045235511563400200100000000000000000000000000000000C003C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "17FF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "-24",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "00000000000000000000",
+        "sw": "7022",
+        "tag": 1
+      },
+      "id": "SDR-038",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF07003B00804523551156340020CC66142D09E47A210080000000000000008205C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07DF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "-65",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "80000000000000000001",
+        "sw": "3B22",
+        "tag": 2
+      },
+      "id": "SDR-039",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF17007F008045235511563400200100000000000000008000000000000000D004C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "17FF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "-52",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "80000000000000000001",
+        "sw": "7B22",
+        "tag": 2
+      },
+      "id": "SDR-040",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0B0000020045235511563400200000000000001000000000000000000000D404C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0BDF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "-53",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "00000000000000000001",
+        "sw": "0222",
+        "tag": 2
+      },
+      "id": "SDR-041",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1B0036002045235511563400200100000000000000000000000000000000D004C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1BFF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-52",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "00000000000000000001",
+        "sw": "3222",
+        "tag": 2
+      },
+      "id": "SDR-042",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0B007000204523551156340020FFFFFFFFFFFFFF7F008000000000000000D004C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0BDF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "-52",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "800000000000000007FF",
+        "sw": "7022",
+        "tag": 2
+      },
+      "id": "SDR-043",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1B004D080045235511563400205FBFC4F76B71981A008000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1BFF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "80000000000000000000",
+        "sw": "4922",
+        "tag": 1
+      },
+      "id": "SDR-044",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0F0064000245235511563400200100000000000000000000000000000000F804C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0FDF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "-62",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000000",
+        "sw": "6032",
+        "tag": 1
+      },
+      "id": "SDR-045",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1F0076002045235511563400200100000000000000000000000000000000C003C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FFF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "-24",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "00000000000000000000",
+        "sw": "7032",
+        "tag": 1
+      },
+      "id": "SDR-046",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0F003000204523551156340020FFFFFFFFFFFFFF7F008000000000000000F804C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0FDF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "-62",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000001",
+        "sw": "3032",
+        "tag": 2
+      },
+      "id": "SDR-047",
+      "native_result": null
+    },
+    {
+      "family": "U-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1F007F00804523551156340020010000000000000000800000000000000080FFBF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FFF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "-1",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 50,
+        "result": "80000000000000000000",
+        "sw": "7932",
+        "tag": 1
+      },
+      "id": "SDR-048",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF000000020045235511563400200100000000000000000000000000000000F804C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00CF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "-62",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FC30000000000000001",
+        "sw": "0012",
+        "tag": 0
+      },
+      "id": "SDR-049",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1000122000452355115634002001000000000000000000000000000000008205C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "10EF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "factor": "-65",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FC00000000000000001",
+        "sw": "1012",
+        "tag": 0
+      },
+      "id": "SDR-050",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF000009080045235511563400200100000000000000008000000000000000D004C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00CF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "-52",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFCD0000000000000001",
+        "sw": "0912",
+        "tag": 0
+      },
+      "id": "SDR-051",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF10001B800045235511563400200100000000000000008000000000000000FC04C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "10EF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "-63",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFC20000000000000001",
+        "sw": "1912",
+        "tag": 0
+      },
+      "id": "SDR-052",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF040040020045235511563400200100000000000000000000000000000000A002C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04CF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "-10",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FF70000000000000001",
+        "sw": "4012",
+        "tag": 0
+      },
+      "id": "SDR-053",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF14005D80004523551156340020FFFFFFFFFFFFFF7F000000000000000000C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "14EF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "-24576",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "00017FFFFFFFFFFFFFFF",
+        "sw": "5912",
+        "tag": 0
+      },
+      "id": "SDR-054",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF0400490800452355115634002001000000000000000080000000000000008205C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04CF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "-65",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFC00000000000000001",
+        "sw": "4912",
+        "tag": 0
+      },
+      "id": "SDR-055",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1400420200452355115634002001000000000200000080000000000000008000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "14EF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "-2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFFF0000020000000001",
+        "sw": "4012",
+        "tag": 0
+      },
+      "id": "SDR-056",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF08006F000845235511563400200100000000000040000000000000000000B803C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08CF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "-23",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FEA4000000000000001",
+        "sw": "6912",
+        "tag": 0
+      },
+      "id": "SDR-057",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF180060000245235511563400206E4A507DE81826570000000000000000008000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "18EF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "-2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FFF572618E87D504A6E",
+        "sw": "6012",
+        "tag": 0
+      },
+      "id": "SDR-058",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF08001F80004523551156340020A4454526DEDA8234008000000000000000A000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08CF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "factor": "-5/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFFF3482DADE264545A4",
+        "sw": "1912",
+        "tag": 0
+      },
+      "id": "SDR-059",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF18007400204523551156340020FFFFFFFFFF0100000080000000000000008000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "18EF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "-2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFFF000001FFFFFFFFFF",
+        "sw": "7012",
+        "tag": 0
+      },
+      "id": "SDR-060",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF0C00400200452355115634002001000000000000000000000000000000008205C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CCF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "-65",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FC00000000000000001",
+        "sw": "4012",
+        "tag": 0
+      },
+      "id": "SDR-061",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1C005D80004523551156340020FFFFFFFFFFFFFF7F000000000000000000A002C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CEF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "-10",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FF77FFFFFFFFFFFFFFF",
+        "sw": "5912",
+        "tag": 0
+      },
+      "id": "SDR-062",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF0C0070002045235511563400200100000000020000008000000000000000A000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CCF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "-5/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFFF0000020000000001",
+        "sw": "7012",
+        "tag": 0
+      },
+      "id": "SDR-063",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1C002900084523551156340020F948C8365CBF2E1F008000000000000000C003C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CEF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "-24",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFE91F2EBF5C36C848F9",
+        "sw": "2912",
+        "tag": 0
+      },
+      "id": "SDR-064",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF0200162000452355115634002040C94B068730B43C000000000000000000FC04C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02CF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-63",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FC23CB43087064BC940",
+        "sw": "1012",
+        "tag": 0
+      },
+      "id": "SDR-065",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF120076002045235511563400200000000000000040000000000000000000D004C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "12EF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "-52",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FCD4000000000000000",
+        "sw": "7012",
+        "tag": 0
+      },
+      "id": "SDR-066",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF02001420004523551156340020FFFFFFFFFFFFFF7F008000000000000000C003C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02CF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "factor": "-24",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFE97FFFFFFFFFFFFFFF",
+        "sw": "1012",
+        "tag": 0
+      },
+      "id": "SDR-067",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF12007400204523551156340020FF0F0000000000000080000000000000008000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "12EF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "-2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFFF0000000000000FFF",
+        "sw": "7012",
+        "tag": 0
+      },
+      "id": "SDR-068",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF06001980004523551156340020FFFFFFFF03000000000000000000000000C003C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06CF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "-24",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FE900000003FFFFFFFF",
+        "sw": "1912",
+        "tag": 0
+      },
+      "id": "SDR-069",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF16007900804523551156340020010800000000000000000000000000000080FFBF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "16EF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "-1",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "60000000000000000801",
+        "sw": "7912",
+        "tag": 0
+      },
+      "id": "SDR-070",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF06005F8000452355115634002090A86326A639DB770080000000000000008000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06CF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "-2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFFF77DB39A62663A890",
+        "sw": "5912",
+        "tag": 0
+      },
+      "id": "SDR-071",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF16002900084523551156340020F8C079EE98A00B2A008000000000000000B803C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "16EF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "-23",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFEA2A0BA098EE79C0F8",
+        "sw": "2912",
+        "tag": 0
+      },
+      "id": "SDR-072",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF0A005980004523551156340020FF0F0000000000000000000000000000008000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0ACF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "-2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FFF0000000000000FFF",
+        "sw": "5912",
+        "tag": 0
+      },
+      "id": "SDR-073",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1A006B00084523551156340020FF0F000000000000000000000000000000A000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1AEF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "-5/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FFF0000000000000FFF",
+        "sw": "6912",
+        "tag": 0
+      },
+      "id": "SDR-074",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF0A001F800045235511563400203A10A5C43A327B690080000000000000008000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0ACF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "factor": "-2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFFF697B323AC4A5103A",
+        "sw": "1912",
+        "tag": 0
+      },
+      "id": "SDR-075",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1A001B80004523551156340020010000000000000000800000000000000080FFBF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1AEF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "-1",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "E0000000000000000001",
+        "sw": "1912",
+        "tag": 0
+      },
+      "id": "SDR-076",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF0E005620004523551156340020008D759E23A7133200000000000000000080FFBF12CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0ECF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "-1",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "60003213A7239E758D00",
+        "sw": "5012",
+        "tag": 0
+      },
+      "id": "SDR-077",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1E002000024523551156340020FED88588C03D301C0000000000000000008000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EEF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "-2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FFF1C303DC08885D8FE",
+        "sw": "2012",
+        "tag": 0
+      },
+      "id": "SDR-078",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF0E002200024523551156340020FFFF0F0000000000008000000000000000A002C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0ECF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "factor": "-10",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFF700000000000FFFFF",
+        "sw": "2012",
+        "tag": 0
+      },
+      "id": "SDR-079",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1E006600024523551156340020FFFFFFFFFFFFFF7F0080000000000000008205C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EEF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "-65",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFC07FFFFFFFFFFFFFFF",
+        "sw": "6012",
+        "tag": 0
+      },
+      "id": "SDR-080",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF030016200045235511563400202C81D0945DA743230000000000000000008205C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03CF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-65",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FC02343A75D94D0812C",
+        "sw": "1012",
+        "tag": 0
+      },
+      "id": "SDR-081",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF13006000024523551156340020747FE06AA739F86C000000000000000000C003C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "13EF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "-24",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FE96CF839A76AE07F74",
+        "sw": "6012",
+        "tag": 0
+      },
+      "id": "SDR-082",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF03006D000845235511563400200000000000000020008000000000000000F804C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03CF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "-62",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFC32000000000000000",
+        "sw": "6912",
+        "tag": 0
+      },
+      "id": "SDR-083",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF13001B800045235511563400200100000000000000008000000000000000D404C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "13EF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "-53",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFCC0000000000000001",
+        "sw": "1912",
+        "tag": 0
+      },
+      "id": "SDR-084",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF0700562000452355115634002081E5A98E96883672000000000000000000A002C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07CF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "-10",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FF7723688968EA9E581",
+        "sw": "5012",
+        "tag": 0
+      },
+      "id": "SDR-085",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF17002B0008452355115634002002000000000000000000000000000000008000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "17EF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "-2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FFF0000000000000002",
+        "sw": "2912",
+        "tag": 0
+      },
+      "id": "SDR-086",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF0700490800452355115634002001000000000000000080000000000000008205C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07CF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "-65",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFC00000000000000001",
+        "sw": "4912",
+        "tag": 0
+      },
+      "id": "SDR-087",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF17005B800045235511563400200100000000000000008000000000000000D004C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "17EF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "-52",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFCD0000000000000001",
+        "sw": "5912",
+        "tag": 0
+      },
+      "id": "SDR-088",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF0B005980004523551156340020FFFF7F0000000000000000000000000000C003C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0BCF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "-24",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FE900000000007FFFFF",
+        "sw": "5912",
+        "tag": 0
+      },
+      "id": "SDR-089",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1B006000024523551156340020671732B29D2120430000000000000000008000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1BEF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "-2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FFF4320219DB2321767",
+        "sw": "6012",
+        "tag": 0
+      },
+      "id": "SDR-090",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF0B001F8000452355115634002091399FA2B514EC7A0080000000000000008206C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0BCF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "factor": "-130",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DF7F7AEC14B5A29F3991",
+        "sw": "1912",
+        "tag": 0
+      },
+      "id": "SDR-091",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1B002600024523551156340020FFFFFFFFFFFFFF7F008000000000000000D004C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1BEF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-52",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DFCD7FFFFFFFFFFFFFFF",
+        "sw": "2012",
+        "tag": 0
+      },
+      "id": "SDR-092",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF0F0040020045235511563400200100000000000000000000000000000000A000C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0FCF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "-5/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FFF0000000000000001",
+        "sw": "4012",
+        "tag": 0
+      },
+      "id": "SDR-093",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1F0079008045235511563400200100400000000000000000000000000000B803C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FEF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "-23",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "5FEA0000000000400001",
+        "sw": "7912",
+        "tag": 0
+      },
+      "id": "SDR-094",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF0F005420004523551156340020FFFFFFFFFFFFFF7F0080000000000000008206C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0FCF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "-130",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DF7F7FFFFFFFFFFFFFFF",
+        "sw": "5012",
+        "tag": 0
+      },
+      "id": "SDR-095",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1F006600024523551156340020FFFFFFFFFFFFFF7F0080000000000000008206C012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FEF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "-130",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 18,
+        "result": "DF7F7FFFFFFFFFFFFFFF",
+        "sw": "6012",
+        "tag": 0
+      },
+      "id": "SDR-096",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D70000162000452355115634002063FF53DD60EBA0710000000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00D7",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "1FFF71A0EB60DD53FF63",
+        "sw": "100A",
+        "tag": 0
+      },
+      "id": "SDR-097",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F710001D80004523551156340020FFFFFFFFFFFFFF7F0000000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "10F7",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "20007FFFFFFFFFFFFFFF",
+        "sw": "190A",
+        "tag": 0
+      },
+      "id": "SDR-098",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D70000090800452355115634002001000000000000000080000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00D7",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "A0000000000000000001",
+        "sw": "090A",
+        "tag": 0
+      },
+      "id": "SDR-099",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F71000690008452355115634002089DFDB84BFE5A0000080000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "10F7",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "A00000A0E5BF84DBDF89",
+        "sw": "690A",
+        "tag": 0
+      },
+      "id": "SDR-100",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF000072002045235511563400206B7B07E2C9D4954E0000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00DF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "7FFF8000000000000000",
+        "sw": "702A",
+        "tag": 2
+      },
+      "id": "SDR-101",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF10004402004523551156340020DC8279D1C146DF1F0000000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "10FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "7FFF8000000000000000",
+        "sw": "402A",
+        "tag": 2
+      },
+      "id": "SDR-102",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF00007000204523551156340020FFFFFFFFFFFFFF7F0080000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "00DF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "FFFF8000000000000000",
+        "sw": "702A",
+        "tag": 2
+      },
+      "id": "SDR-103",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF10003F0080452355115634002001000000000000000080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "10FF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "FFFF8000000000000000",
+        "sw": "392A",
+        "tag": 2
+      },
+      "id": "SDR-104",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D704004B08004523551156340020FFFFFFFFFFFFFF7F0000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04D7",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "1FFF7FFFFFFFFFFFFFFF",
+        "sw": "490A",
+        "tag": 0
+      },
+      "id": "SDR-105",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F714002000024523551156340020378AB8F25E0BB02C0000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "14F7",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "1FFF2CB00B5EF2B88A37",
+        "sw": "200A",
+        "tag": 0
+      },
+      "id": "SDR-106",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D704005F80004523551156340020BB0B54BC3687505E0080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04D7",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "9FFF5E508736BC540BBB",
+        "sw": "590A",
+        "tag": 0
+      },
+      "id": "SDR-107",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F714006600024523551156340020FFFFFFFFFFFFFF7F0080000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "14F7",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "A0007FFFFFFFFFFFFFFF",
+        "sw": "600A",
+        "tag": 0
+      },
+      "id": "SDR-108",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0400320020452355115634002029672EF38151603F0000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04DF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "7FFE3F605181F32E6729",
+        "sw": "3022",
+        "tag": 0
+      },
+      "id": "SDR-109",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF140004020045235511563400200B43EFF5F24822370000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "14FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "7FFE372248F2F5EF430B",
+        "sw": "0022",
+        "tag": 0
+      },
+      "id": "SDR-110",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF04003000204523551156340020FFFFFFFFFFFFFF7F0080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04DF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "FFFF8000000000000000",
+        "sw": "3022",
+        "tag": 2
+      },
+      "id": "SDR-111",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF14007F0080452355115634002001000000000000000080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "14FF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "FFFF8000000000000000",
+        "sw": "7922",
+        "tag": 2
+      },
+      "id": "SDR-112",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D70800000200452355115634002001000000000000000000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08D7",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "1FFF0000000000000001",
+        "sw": "000A",
+        "tag": 0
+      },
+      "id": "SDR-113",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F71800122000452355115634002001000000000000000000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "18F7",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "1FFF0000000000000001",
+        "sw": "100A",
+        "tag": 0
+      },
+      "id": "SDR-114",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D708001420004523551156340020FFFFFFFFFFFFFF7F0080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08D7",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "9FFF7FFFFFFFFFFFFFFF",
+        "sw": "100A",
+        "tag": 0
+      },
+      "id": "SDR-115",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F718002600024523551156340020FFFFFFFFFFFFFF7F0080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "18F7",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "9FFF7FFFFFFFFFFFFFFF",
+        "sw": "200A",
+        "tag": 0
+      },
+      "id": "SDR-116",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0800240002452355115634002001000000000000000000000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08DF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "7FFF8000000000000000",
+        "sw": "2022",
+        "tag": 2
+      },
+      "id": "SDR-117",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF18004402004523551156340020DA8AC884DEBC3A0D0000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "18FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "7FFF8000000000000000",
+        "sw": "4022",
+        "tag": 2
+      },
+      "id": "SDR-118",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF08007000204523551156340020FFFFFFFFFFFFFF7F0080000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "08DF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "FFFE7FFFFFFFFFFFFFFF",
+        "sw": "7022",
+        "tag": 0
+      },
+      "id": "SDR-119",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF18004202004523551156340020FFFFFFFFFFFFFF7F0080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "18FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "FFFE7FFFFFFFFFFFFFFF",
+        "sw": "4022",
+        "tag": 0
+      },
+      "id": "SDR-120",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D70C00400200452355115634002001000000000000000000000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CD7",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "20000000000000000001",
+        "sw": "400A",
+        "tag": 0
+      },
+      "id": "SDR-121",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F71C005D80004523551156340020FFFFFFFFFFFFFF7F0000000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CF7",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "1FFF7FFFFFFFFFFFFFFF",
+        "sw": "590A",
+        "tag": 0
+      },
+      "id": "SDR-122",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D70C005F80004523551156340020A3A662E20B4410360080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CD7",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "9FFF3610440BE262A6A3",
+        "sw": "590A",
+        "tag": 0
+      },
+      "id": "SDR-123",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F71C006600024523551156340020FFFFFFFFFFFFFF7F0080000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CF7",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "A0007FFFFFFFFFFFFFFF",
+        "sw": "600A",
+        "tag": 0
+      },
+      "id": "SDR-124",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0C006F00084523551156340020FFFFFFFFFFFFFF7F0000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CDF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "7FFF8000000000000000",
+        "sw": "692A",
+        "tag": 2
+      },
+      "id": "SDR-125",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1C003900804523551156340020FFFFFFFFFFFFFF7F0000000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CFF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 1,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "7FFF8000000000000000",
+        "sw": "392A",
+        "tag": 2
+      },
+      "id": "SDR-126",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0C003B00804523551156340020C9E0F3AFDAE2D9560080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CDF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "FFFF8000000000000000",
+        "sw": "392A",
+        "tag": 2
+      },
+      "id": "SDR-127",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1C000D080045235511563400201A9B7E244120A6100080000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CFF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "FFFF8000000000000000",
+        "sw": "092A",
+        "tag": 2
+      },
+      "id": "SDR-128",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D70200000200452355115634002001000000000000000000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02D7",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "1FFF0000000000000001",
+        "sw": "000A",
+        "tag": 0
+      },
+      "id": "SDR-129",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F712006000024523551156340020B4986EAB087E242B0000000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "12F7",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "1FFF2B247E08AB6E98B4",
+        "sw": "600A",
+        "tag": 0
+      },
+      "id": "SDR-130",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D702001420004523551156340020FFFFFFFFFFFFFF7F0080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02D7",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "9FFF7FFFFFFFFFFFFFFF",
+        "sw": "100A",
+        "tag": 0
+      },
+      "id": "SDR-131",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F712002600024523551156340020FFFFFFFFFFFFFF7F0080000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "12F7",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "A0007FFFFFFFFFFFFFFF",
+        "sw": "200A",
+        "tag": 0
+      },
+      "id": "SDR-132",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF02007200204523551156340020F50548D54BBCE3470000000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02DF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "7FFF8000000000000000",
+        "sw": "702A",
+        "tag": 2
+      },
+      "id": "SDR-133",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1200440200452355115634002020B71010AAB66C5F0000000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "12FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "7FFF8000000000000000",
+        "sw": "402A",
+        "tag": 2
+      },
+      "id": "SDR-134",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF02002D0008452355115634002001000000000000000080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "02DF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "FFFF8000000000000000",
+        "sw": "292A",
+        "tag": 2
+      },
+      "id": "SDR-135",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF12004D0800452355115634002086471B88BA5D5E210080000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "12FF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "FFFF8000000000000000",
+        "sw": "492A",
+        "tag": 2
+      },
+      "id": "SDR-136",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D706005620004523551156340020F8ECAA0E5313DA000000000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06D7",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "1FFF00DA13530EAAECF8",
+        "sw": "500A",
+        "tag": 0
+      },
+      "id": "SDR-137",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F716005D80004523551156340020FFFFFFFFFFFFFF7F0000000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "16F7",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "1FFF7FFFFFFFFFFFFFFF",
+        "sw": "590A",
+        "tag": 0
+      },
+      "id": "SDR-138",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D70600490800452355115634002001000000000000000080000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06D7",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "A0000000000000000001",
+        "sw": "490A",
+        "tag": 0
+      },
+      "id": "SDR-139",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F716005B8000452355115634002001000000000000000080000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "16F7",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "9FFF0000000000000001",
+        "sw": "590A",
+        "tag": 0
+      },
+      "id": "SDR-140",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF060032002045235511563400203F5FE5ED92DF19150000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06DF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "7FFE1519DF92EDE55F3F",
+        "sw": "3022",
+        "tag": 0
+      },
+      "id": "SDR-141",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF16000402004523551156340020AC314969CF4797740000000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "16FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "7FFE749747CF694931AC",
+        "sw": "0022",
+        "tag": 0
+      },
+      "id": "SDR-142",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF06003B00804523551156340020D983A00DBB3104280080000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06DF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "FFFF8000000000000000",
+        "sw": "3922",
+        "tag": 2
+      },
+      "id": "SDR-143",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF16000D0800452355115634002044B22FBDC45D553F0080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "16FF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "FFFF8000000000000000",
+        "sw": "0922",
+        "tag": 2
+      },
+      "id": "SDR-144",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D70A0016200045235511563400203B9AB75D98B3BA190000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0AD7",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "1FFF19BAB3985DB79A3B",
+        "sw": "100A",
+        "tag": 0
+      },
+      "id": "SDR-145",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F71A001D80004523551156340020FFFFFFFFFFFFFF7F0000000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1AF7",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "20007FFFFFFFFFFFFFFF",
+        "sw": "190A",
+        "tag": 0
+      },
+      "id": "SDR-146",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D70A001F80004523551156340020B133AED97E7E556E0080000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0AD7",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "A0006E557E7ED9AE33B1",
+        "sw": "190A",
+        "tag": 0
+      },
+      "id": "SDR-147",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F71A006900084523551156340020F98CE565B6B116710080000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1AF7",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "9FFF7116B1B665E58CF9",
+        "sw": "690A",
+        "tag": 0
+      },
+      "id": "SDR-148",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0A00720020452355115634002052D2EEF59BADAB120000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0ADF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "7FFF8000000000000000",
+        "sw": "7022",
+        "tag": 2
+      },
+      "id": "SDR-149",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1A00360020452355115634002001000000000000000000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1AFF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "7FFF8000000000000000",
+        "sw": "3022",
+        "tag": 2
+      },
+      "id": "SDR-150",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0A002D0008452355115634002001000000000000000080000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0ADF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "FFFE0000000000000001",
+        "sw": "2922",
+        "tag": 0
+      },
+      "id": "SDR-151",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1A004D08004523551156340020DD8738899936600E0080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1AFF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "FFFE0E603699893887DD",
+        "sw": "4922",
+        "tag": 0
+      },
+      "id": "SDR-152",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D70E004B08004523551156340020FFFFFFFFFFFFFF7F0000000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0ED7",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "20007FFFFFFFFFFFFFFF",
+        "sw": "490A",
+        "tag": 0
+      },
+      "id": "SDR-153",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F71E005D80004523551156340020FFFFFFFFFFFFFF7F0000000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EF7",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "20007FFFFFFFFFFFFFFF",
+        "sw": "590A",
+        "tag": 0
+      },
+      "id": "SDR-154",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D70E00490800452355115634002001000000000000000080000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0ED7",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "A0000000000000000001",
+        "sw": "490A",
+        "tag": 0
+      },
+      "id": "SDR-155",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F71E006600024523551156340020FFFFFFFFFFFFFF7F0080000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EF7",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "9FFF7FFFFFFFFFFFFFFF",
+        "sw": "600A",
+        "tag": 0
+      },
+      "id": "SDR-156",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0E006F00084523551156340020FFFFFFFFFFFFFF7F0000000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EDF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "7FFF8000000000000000",
+        "sw": "692A",
+        "tag": 2
+      },
+      "id": "SDR-157",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1E00760020452355115634002001000000000000000000000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EFF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "7FFF8000000000000000",
+        "sw": "702A",
+        "tag": 2
+      },
+      "id": "SDR-158",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0E003B00804523551156340020151FB9D43DB38E680080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0EDF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "FFFF8000000000000000",
+        "sw": "392A",
+        "tag": 2
+      },
+      "id": "SDR-159",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1E000D08004523551156340020E57BF62F5F2BAA050080000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EFF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "FFFF8000000000000000",
+        "sw": "092A",
+        "tag": 2
+      },
+      "id": "SDR-160",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D70300000200452355115634002001000000000000000000000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03D7",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "1FFF0000000000000001",
+        "sw": "000A",
+        "tag": 0
+      },
+      "id": "SDR-161",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F713001D80004523551156340020FFFFFFFFFFFFFF7F0000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "13F7",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "1FFF7FFFFFFFFFFFFFFF",
+        "sw": "190A",
+        "tag": 0
+      },
+      "id": "SDR-162",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D703001F80004523551156340020E6FEBED0C52801100080000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03D7",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "9FFF100128C5D0BEFEE6",
+        "sw": "190A",
+        "tag": 0
+      },
+      "id": "SDR-163",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F71300690008452355115634002028AF6CBA12A78A770080000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "13F7",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "A000778AA712BA6CAF28",
+        "sw": "690A",
+        "tag": 0
+      },
+      "id": "SDR-164",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0300240002452355115634002001000000000000000000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03DF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "7FFF8000000000000000",
+        "sw": "202A",
+        "tag": 2
+      },
+      "id": "SDR-165",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF130044020045235511563400205C8D57F9647EFA470000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "13FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "7FFF8000000000000000",
+        "sw": "402A",
+        "tag": 2
+      },
+      "id": "SDR-166",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF03002D0008452355115634002001000000000000000080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "03DF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "FFFF8000000000000000",
+        "sw": "292A",
+        "tag": 2
+      },
+      "id": "SDR-167",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF13003F0080452355115634002001000000000000000080000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "13FF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "FFFF8000000000000000",
+        "sw": "392A",
+        "tag": 2
+      },
+      "id": "SDR-168",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D707004B08004523551156340020FFFFFFFFFFFFFF7F0000000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07D7",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "20007FFFFFFFFFFFFFFF",
+        "sw": "490A",
+        "tag": 0
+      },
+      "id": "SDR-169",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F717005D80004523551156340020FFFFFFFFFFFFFF7F0000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "17F7",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "1FFF7FFFFFFFFFFFFFFF",
+        "sw": "590A",
+        "tag": 0
+      },
+      "id": "SDR-170",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D70700490800452355115634002001000000000000000080000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07D7",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "9FFF0000000000000001",
+        "sw": "490A",
+        "tag": 0
+      },
+      "id": "SDR-171",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F717005B8000452355115634002001000000000000000080000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "17F7",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "A0000000000000000001",
+        "sw": "590A",
+        "tag": 0
+      },
+      "id": "SDR-172",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF07006F00084523551156340020FFFFFFFFFFFFFF7F0000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07DF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "7FFE7FFFFFFFFFFFFFFF",
+        "sw": "6922",
+        "tag": 0
+      },
+      "id": "SDR-173",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF17000402004523551156340020EA787CC0BF7A932E0000000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "17FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "7FFE2E937ABFC07C78EA",
+        "sw": "0022",
+        "tag": 0
+      },
+      "id": "SDR-174",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF07006D0008452355115634002001000000000000000080000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07DF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "FFFF8000000000000000",
+        "sw": "6922",
+        "tag": 2
+      },
+      "id": "SDR-175",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF17000202004523551156340020FFFFFFFFFFFFFF7F0080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "17FF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 2,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "FFFF8000000000000000",
+        "sw": "0022",
+        "tag": 2
+      },
+      "id": "SDR-176",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D70B00000200452355115634002001000000000000000000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0BD7",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "1FFF0000000000000001",
+        "sw": "000A",
+        "tag": 0
+      },
+      "id": "SDR-177",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F71B0060000245235511563400208DAC816C9DC04B540000000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1BF7",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "2000544BC09D6C81AC8D",
+        "sw": "600A",
+        "tag": 0
+      },
+      "id": "SDR-178",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D70B001F800045235511563400204629090CF59C3B770080000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0BD7",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "A000773B9CF50C092946",
+        "sw": "190A",
+        "tag": 0
+      },
+      "id": "SDR-179",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F71B002600024523551156340020FFFFFFFFFFFFFF7F0080000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1BF7",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "A0007FFFFFFFFFFFFFFF",
+        "sw": "200A",
+        "tag": 0
+      },
+      "id": "SDR-180",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0B00240002452355115634002001000000000000000000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0BDF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "7FFF8000000000000000",
+        "sw": "2022",
+        "tag": 2
+      },
+      "id": "SDR-181",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1B007900804523551156340020FFFFFFFFFFFFFF7F0000000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1BFF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "7FFF8000000000000000",
+        "sw": "7922",
+        "tag": 2
+      },
+      "id": "SDR-182",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0B007000204523551156340020FFFFFFFFFFFFFF7F0080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0BDF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "FFFE7FFFFFFFFFFFFFFF",
+        "sw": "7022",
+        "tag": 0
+      },
+      "id": "SDR-183",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1B003F0080452355115634002001000000000000000080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1BFF",
+      "top": 7,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 7,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 34,
+        "result": "FFFE0000000000000001",
+        "sw": "3922",
+        "tag": 0
+      },
+      "id": "SDR-184",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D70F00562000452355115634002066ECB7DEE9BBDC530000000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0FD7",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "1FFF53DCBBE9DEB7EC66",
+        "sw": "500A",
+        "tag": 0
+      },
+      "id": "SDR-185",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F71F00522000452355115634002001000000000000000000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FF7",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "1FFF0000000000000001",
+        "sw": "500A",
+        "tag": 0
+      },
+      "id": "SDR-186",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "D70F005420004523551156340020FFFFFFFFFFFFFF7F0080000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0FD7",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "A0007FFFFFFFFFFFFFFF",
+        "sw": "500A",
+        "tag": 0
+      },
+      "id": "SDR-187",
+      "native_result": null
+    },
+    {
+      "family": "O-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "F71F006600024523551156340020FFFFFFFFFFFFFF7F0080000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FF7",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 10,
+        "result": "9FFF7FFFFFFFFFFFFFFF",
+        "sw": "600A",
+        "tag": 0
+      },
+      "id": "SDR-188",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0F006F00084523551156340020FFFFFFFFFFFFFF7F0000000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0FDF",
+      "top": 5,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "7FFF8000000000000000",
+        "sw": "692A",
+        "tag": 2
+      },
+      "id": "SDR-189",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1F0004020045235511563400201479ED1A066CE23B0000000000000000FCFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FFF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 4,
+      "factor": "32766",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "7FFF8000000000000000",
+        "sw": "002A",
+        "tag": 2
+      },
+      "id": "SDR-190",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "DF0F003000204523551156340020FFFFFFFFFFFFFF7F0080000000000000FDFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0FDF",
+      "top": 6,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "65533/2",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "FFFF8000000000000000",
+        "sw": "302A",
+        "tag": 2
+      },
+      "id": "SDR-191",
+      "native_result": null
+    },
+    {
+      "family": "O-masked",
+      "opcode_le": "D9FD",
+      "memory_le": "FF1F000D08004523551156340020A129D89CF861935D0080000000000000FEFF0D4012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1FFF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 5,
+      "factor": "32767",
+      "capture_bytes": 94,
+      "diagnostic_only": false,
+      "software": {
+        "flags": 42,
+        "result": "FFFF8000000000000000",
+        "sw": "092A",
+        "tag": 2
+      },
+      "id": "SDR-192",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF14005D80004523551156340020FFFFFFFFFFFFFF7F000000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "14EF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 13,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "diagnostic_only": true,
+      "software": {
+        "flags": 18,
+        "result": "E0017FFFFFFFFFFFFFFF",
+        "sw": "5912",
+        "tag": 0
+      },
+      "id": "SDR-193",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF140052200045235511563400200100000000000000000000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "14EF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "diagnostic_only": true,
+      "software": {
+        "flags": 18,
+        "result": "E0010000000000000001",
+        "sw": "5012",
+        "tag": 0
+      },
+      "id": "SDR-194",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1E0052200045235511563400200100000000000000000000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EEF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "diagnostic_only": true,
+      "software": {
+        "flags": 18,
+        "result": "E0010000000000000001",
+        "sw": "5012",
+        "tag": 0
+      },
+      "id": "SDR-195",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1E002000024523551156340020F20C15039F402628000000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EEF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "diagnostic_only": true,
+      "software": {
+        "flags": 18,
+        "result": "E0012826409F03150CF2",
+        "sw": "2012",
+        "tag": 0
+      },
+      "id": "SDR-196",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF14005B800045235511563400200100000000000000008000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "14EF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "diagnostic_only": true,
+      "software": {
+        "flags": 18,
+        "result": "E0010000000000000001",
+        "sw": "5912",
+        "tag": 0
+      },
+      "id": "SDR-197",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1E005B800045235511563400200100000000000000008000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1EEF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "diagnostic_only": true,
+      "software": {
+        "flags": 18,
+        "result": "E0010000000000000001",
+        "sw": "5912",
+        "tag": 0
+      },
+      "id": "SDR-198",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF04005420004523551156340020FFFFFFFFFFFFFF7F008000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04CF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 12,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "diagnostic_only": true,
+      "software": {
+        "flags": 18,
+        "result": "E0017FFFFFFFFFFFFFFF",
+        "sw": "5012",
+        "tag": 0
+      },
+      "id": "SDR-199",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF16005B800045235511563400200100000000000000008000000000000000800EC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "16EF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 11,
+      "factor": "-32768",
+      "capture_bytes": 94,
+      "diagnostic_only": true,
+      "software": {
+        "flags": 18,
+        "result": "E0010000000000000001",
+        "sw": "5912",
+        "tag": 0
+      },
+      "id": "SDR-200",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF14002000024523551156340020E73B5A6F537D1558000000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "14EF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 0,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "diagnostic_only": true,
+      "software": {
+        "flags": 18,
+        "result": "000058157D536F5A3BE7",
+        "sw": "2012",
+        "tag": 0
+      },
+      "id": "SDR-201",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1C0052200045235511563400200100000000000000000000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1CEF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 10,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "diagnostic_only": true,
+      "software": {
+        "flags": 18,
+        "result": "00000000000000000001",
+        "sw": "5012",
+        "tag": 0
+      },
+      "id": "SDR-202",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF060040020045235511563400200100000000000000000000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "06CF",
+      "top": 0,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 8,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "diagnostic_only": true,
+      "software": {
+        "flags": 18,
+        "result": "00000000000000000001",
+        "sw": "4012",
+        "tag": 0
+      },
+      "id": "SDR-203",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF0C0056200045235511563400204D810F5EE9825877000000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "0CCF",
+      "top": 2,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 14,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "diagnostic_only": true,
+      "software": {
+        "flags": 18,
+        "result": "0000775882E95E0F814D",
+        "sw": "5012",
+        "tag": 0
+      },
+      "id": "SDR-204",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF040049080045235511563400200100000000000000008000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "04CF",
+      "top": 1,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 9,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "diagnostic_only": true,
+      "software": {
+        "flags": 18,
+        "result": "80000000000000000001",
+        "sw": "4912",
+        "tag": 0
+      },
+      "id": "SDR-205",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF12002600024523551156340020FFFFFFFFFFFFFF7F008000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "12EF",
+      "top": 4,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 6,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "diagnostic_only": true,
+      "software": {
+        "flags": 18,
+        "result": "80007FFFFFFFFFFFFFFF",
+        "sw": "2012",
+        "tag": 0
+      },
+      "id": "SDR-206",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "EF1A001B800045235511563400200100000000000000008000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "1AEF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 3,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "diagnostic_only": true,
+      "software": {
+        "flags": 18,
+        "result": "80000000000000000001",
+        "sw": "1912",
+        "tag": 0
+      },
+      "id": "SDR-207",
+      "native_result": null
+    },
+    {
+      "family": "U-unmasked",
+      "opcode_le": "D9FD",
+      "memory_le": "CF07005F8000452355115634002060A4AA9C94175075008000000000000002C00DC012CF8A4602000080FF3F9B36D06903000080FF3F249E158D04000080FF3FAD055BB005000080FF3F366DA0D306000080FF3FBFD4E5F607000080FF3F",
+      "cw": "07CF",
+      "top": 3,
+      "tags": [
+        2,
+        0
+      ],
+      "prior_cc": 15,
+      "factor": "-24577",
+      "capture_bytes": 94,
+      "diagnostic_only": true,
+      "software": {
+        "flags": 18,
+        "result": "8000755017949CAAA460",
+        "sw": "5912",
+        "tag": 0
+      },
+      "id": "SDR-208",
+      "native_result": null
+    }
+  ],
+  "sequence": "Use the quiet FRSTOR/FNSAVE control and isolated interrupt handling from the finite-denormal plan. Capture full 94 bytes after FSCALE. The original masked and unmasked exits need a native capture.",
+  "status_for_comparison": "Compare output data, full tag word, TOP and exception bits. Retain the raw CC snapshot for diagnosis."
+}

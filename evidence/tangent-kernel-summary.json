@@ -1,0 +1,51 @@
+{
+  "schema": "palim8087-tangent-stage-v1",
+  "date": "2026-10-29",
+  "base_commit": "018271f",
+  "experimental": true,
+  "architectural_FPTAN": false,
+  "original_67_bit_profile": false,
+  "original_hardware": false,
+  "original_instruction_timing": false,
+  "board_tested": false,
+  "resource_measured": false,
+  "numerical_checks": 340438,
+  "decoder_regression_checks": 2585892,
+  "mutations_detected": 11,
+  "receipts": {
+    "kernel": {
+      "path": "evidence/tangent-kernel-kernel.json",
+      "sha256": "2e8bfceb163caf15b04ca6bc96713ede7b610b8dbf779f0d6d2d271ede025664",
+      "original_build_receipt_sha256": "2e8bfceb163caf15b04ca6bc96713ede7b610b8dbf779f0d6d2d271ede025664"
+    },
+    "lint": {
+      "path": "evidence/tangent-kernel-lint.json",
+      "sha256": "f87ba172b275c7ae22a76264cab8f18f5599d23188c28d894576eda6fe6e56ed",
+      "original_build_receipt_sha256": "ea6bf40499d77a848086e6ba8258930ff9ec9ee742b95c5a01f30debfe70c678"
+    },
+    "extended": {
+      "path": "evidence/tangent-kernel-extended.json",
+      "sha256": "ff53359fa564e23c6c55d051b15fed964394e5e0710a86285f0f4678bfe4baaf",
+      "original_build_receipt_sha256": "ff53359fa564e23c6c55d051b15fed964394e5e0710a86285f0f4678bfe4baaf"
+    },
+    "mutations": {
+      "path": "evidence/tangent-kernel-mutations.json",
+      "sha256": "02d371daeb1c0c9ce45c9cd7078796be18e628c207ddd45eac0a9711ab3ac46d",
+      "original_build_receipt_sha256": "02d371daeb1c0c9ce45c9cd7078796be18e628c207ddd45eac0a9711ab3ac46d"
+    }
+  },
+  "mathematical_certificate": {
+    "path": "evidence/tangent-kernel-mathematical-certificate.json",
+    "sha256": "23dfd2826d6806d7a79fa6957910769085a34d6e367ae94bdace546c6d321cbf",
+    "original_build_receipt_sha256": "23dfd2826d6806d7a79fa6957910769085a34d6e367ae94bdace546c6d321cbf"
+  },
+  "parent_architectural_RTL_unchanged": true,
+  "parent_architectural_regression": {
+    "commit": "018271f",
+    "checks": 18350600,
+    "rerun": false,
+    "path": "evidence/mixed-unnormal-bcd-summary.json",
+    "sha256": "06dffb27646887a392e5e5e87ee662bbdc2ea11fb671eddc614e65e106b9ad32"
+  },
+  "portable_receipt_encoding": "UTF-8 LF, original build receipt hashes retained separately"
+}

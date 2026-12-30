@@ -1,0 +1,32 @@
+{
+  "schema": "palim8087-f2xm1-seed-tail-source-review-v1",
+  "date": "2026-11-02",
+  "new_original_assets_retained": false,
+  "third_party_code_imported": false,
+  "native_controls_qualified": false,
+  "sources": [
+    {
+      "id": "intel-patent-us4338675a",
+      "consulted_url": "https://patents.google.com/patent/USRE33629E",
+      "scope": "Reissue description E: Rounding Methodology, especially quotient/remainder paragraph and fraction bus. Original patent entry retained.",
+      "finding": "Generic division assembles quotient then two additional quotient bits; nonzero remainder supplies sticky. Supports independent GRS contract checks, not F2XM1 helper placement, internal scales or native control selection."
+    },
+    {
+      "id": "shirriff-adder-2026",
+      "consulted_url": "https://www.righto.com/2026/06/intel-8087-adder-reverse-engineered.html",
+      "scope": "Structure, size and surrounding-circuitry article text/notes; no linked ROM or implementation acquisition.",
+      "finding": "Fraction width, GRS, overflow and signed/doubled adder capacity are distinct. Does not assign normalized68 significant precision to F2XM1 or decode J14 return."
+    },
+    {
+      "id": "shirriff-2020-constants-planning",
+      "consulted_url": "https://www.righto.com/2020/05/extracting-rom-constants-from-8087-math.html",
+      "scope": "Main article and physical-width note; displayed abbreviated constant descriptions exposed again. No raw ROM, sample code or linked constant table acquired.",
+      "finding": "Physical constant inventory does not establish F2XM1 iteration count or the current own generated16-factor profile. No new constant bits selected."
+    }
+  ],
+  "search_queries": [
+    "site:righto.com 8087 F2XM1 exponential rounding",
+    "site:github.com/a-mcego/granite 8087 J14 round"
+  ],
+  "limits": "Search results also exposed previously recorded control/FSCALE/FPTAN snippets. No newly found instruction-specific complete round-control specification; no new Granite listing or decoder read. No claim of an unexposed clean-room process. Links are development references, not new native captures."
+}

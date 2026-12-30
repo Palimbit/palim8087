@@ -1,0 +1,264 @@
+{
+  "kind": "isolated-virtual-port-fit",
+  "top": "palim8087_pin_slice",
+  "sources_sha256": {
+    "rtl/palim8087_pin_slice.sv": "93d3cc991def90ab1e75c4d8092b369be4d8664369134ae471b3a2d8ea65f7c8",
+    "rtl/palim8087_arithmetic.sv": "5a42a1a858f852c2c55856701b1225f8e6d5c8c92083f5d17efd94ecda3608b4",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "718eba92b0d8de8d874dbdc5aabebf2c801e112b66a3bd03cab5329b2f8a9956",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_context_header_check.sv": "3614a28f067cfd6638cee1f2ac95812001bc49b09fac3f88c1d87182631005ed",
+    "rtl/palim8087_context_memory_transfer.sv": "0f3c3f9f58d38663023c01b8e85416dba7986905adbbaedbdee8388483486aa8",
+    "rtl/palim8087_context_slice.sv": "89020175c34110d15f5c1f2413a90d223dec452cbb937383c2efca2957a7ba2d",
+    "rtl/palim8087_context_transfer.sv": "da02711aaad7399492eb2c9b27dffc359df8d832eb8c51e6a871455a6ace1550",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_cpu_bus_capture.sv": "d55fa01d8684d2c9a559143e0e7c5a047e1c7b79bbb92e8d8cd87ec475375959",
+    "rtl/palim8087_cpu_first_word.sv": "9b95b73733dd0c0dff71797db4f404a69264c0d6c32189cbdb55cd3699ecbc4f",
+    "rtl/palim8087_cpu_pin_sampler.sv": "7c0540db4ccdedbfddc45c8dcd206e0ae33e64591e1a1fec88d24a6c21cc3aab",
+    "rtl/palim8087_cpu_tracker.sv": "4480aac2ccec4b68eb8fa104fe571a8942029bd454a69162ab49a6d16d5f4092",
+    "rtl/palim8087_cpu_tracking_slice.sv": "b5bd449feefb35201dd2c9740fe9e1cbb6263a97ec109fe55920e290d5f8e7eb",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_grs_add.sv": "90aefa1e6056d9f89ae06dfc7622dd2c44bbdf319323555fdd97f4a599e3d2be",
+    "rtl/palim8087_grs_shift.sv": "8ea0a56c0587868a1603415cca7f0b030ceeab51dd16633df3fa8513878f695e",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_arbiter.sv": "9bfae3102081f35141372d11c73c4407758a4f9101beeeba381656b6e4d51b13",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_memory_word_port.sv": "65c07038e30dea3e1d8625b335f78155d12bde8e08618787d043f45107876f56",
+    "rtl/palim8087_numeric_context_memory_slice.sv": "e9a33afd0bd62e13339e6d8c02c9ef296f589a1e8bfe83a59d814c67bbbf4a2e",
+    "rtl/palim8087_numeric_memory_slice.sv": "ceccfcf3d9d07d85ee317265ee5fcedd6bd433be6fe0ffb54dd65aff41eee1ad",
+    "rtl/palim8087_numeric_slice.sv": "f97655b3fa022ccb6c611ef01079ce94aacb5e174816d055fe68033348b75c5a",
+    "rtl/palim8087_operand_memory_transfer.sv": "2dbf41673e1e6b2126393cf813068f12f8402e905c865bebe68fcf2d67d3e4fa",
+    "rtl/palim8087_pin_burst_bridge.sv": "0a778dd6ac6c4e999e50d7402682817191935eb2f3b8c395a1e71d8fba2a7b03",
+    "rtl/palim8087_pin_odd_bridge.sv": "6abdffd50b35075b65de279a1eb7944cc56f95659c574532a422d563f580aa35",
+    "rtl/palim8087_pin_word_bridge.sv": "7d901ae0fecc5f63b4aef6cc5e4d6af4d3f31819cc5c50d13432d45519b7ab5c",
+    "rtl/palim8087_pin_word_master.sv": "67e18b52230796c264d4580ee842c0ca04defc92f94a29f24811ed2d81db9085",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "3fbbe14f75575a0e53c96fd60ed2405785ba11a48a7bed4907774d6c98a069b5",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_round_integer.sv": "44f71d5106a5608e9de66544fda62d052e07c00e7a1f73f3e02d2ee973295176",
+    "rtl/palim8087_rqgt.sv": "d7ff0cee6a27e4e48396a37225b2cea2769347d82e4bfad50bee7c29e0659336",
+    "rtl/palim8087_scale.sv": "1318f11894c85d4068fdce8610aae30fff4faedeb21415db3f004d749a9dc918",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "889a72667f69a0cace482823f2c11bd38caf76670577a991fa12fd1631ef8e78",
+    "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+    "rtl/palim8087_temporary64.sv": "3d3e2dd1fe1417bb86a2a56fb1656f83e702b2dea308e34d2e4d005a763d695b",
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "rtl/palim8087_transfer_decode.sv": "8ceefe944587bfd2bb734d751a4af5a44df20cbd453ebaad63f2051b47f5d5f0"
+  },
+  "runner_sha256": "1fcc2b7b7ed41b1a61638668e1f1a09f28d968deaf087297262917f1a785aa45",
+  "tool_sha256": "c675f7d5c08c16c55daafd9dc468316ae0d14710a78acbe2c6c92d60743cafa8",
+  "tool_version": "Quartus Prime Analysis & Synthesis\r\nVersion 21.1.0 Build 842 10/21/2021 SJ Lite Edition\r\nCopyright (C) 2021  Intel Corporation. All rights reserved.",
+  "constraint_service_mhz": 48.0,
+  "external_target_mhz": [
+    8,
+    10
+  ],
+  "external_targets_qualified": false,
+  "cases": [
+    {
+      "device": "5CSEBA6U23I7",
+      "exit_code": 0,
+      "metrics": {
+        "Total registers": 5180,
+        "Estimate of Logic utilization (ALMs needed)": 9277,
+        "Total block memory bits": 1664,
+        "Inferred M9K instances": 0
+      },
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": 10036,
+          "message": "Verilog HDL or VHDL warning at palim8087_pin_slice.sv(120): object \"unused_other_granted\" assigned a value but never read File: <builds>/palim8087-operand-prep-20261117/build/mister-prepared-48/5CSEBA6U23I7/palim8087_pin_slice.sv Line: 120"
+        },
+        {
+          "severity": "Warning",
+          "code": 10036,
+          "message": "Verilog HDL or VHDL warning at palim8087_numeric_memory_slice.sv(138): object \"unused_preview_fields\" assigned a value but never read File: <builds>/palim8087-operand-prep-20261117/build/mister-prepared-48/5CSEBA6U23I7/palim8087_numeric_memory_slice.sv Line: 138"
+        },
+        {
+          "severity": "Warning",
+          "code": 10036,
+          "message": "Verilog HDL or VHDL warning at palim8087_numeric_memory_slice.sv(287): object \"unused_packet_rejected\" assigned a value but never read File: <builds>/palim8087-operand-prep-20261117/build/mister-prepared-48/5CSEBA6U23I7/palim8087_numeric_memory_slice.sv Line: 287"
+        },
+        {
+          "severity": "Warning",
+          "code": 10036,
+          "message": "Verilog HDL or VHDL warning at palim8087_context_header_check.sv(10): object \"unused_fields\" assigned a value but never read File: <builds>/palim8087-operand-prep-20261117/build/mister-prepared-48/5CSEBA6U23I7/palim8087_context_header_check.sv Line: 10"
+        },
+        {
+          "severity": "Warning",
+          "code": 10036,
+          "message": "Verilog HDL or VHDL warning at palim8087_remainder.sv(77): object \"unused_modulus_sign\" assigned a value but never read File: <builds>/palim8087-operand-prep-20261117/build/mister-prepared-48/5CSEBA6U23I7/palim8087_remainder.sv Line: 77"
+        },
+        {
+          "severity": "Warning",
+          "code": 10036,
+          "message": "Verilog HDL or VHDL warning at palim8087_remainder.sv(78): object \"unused_condition_fields\" assigned a value but never read File: <builds>/palim8087-operand-prep-20261117/build/mister-prepared-48/5CSEBA6U23I7/palim8087_remainder.sv Line: 78"
+        },
+        {
+          "severity": "Warning",
+          "code": 10764,
+          "message": "Verilog HDL warning at palim8087_remainder.sv(58): converting signed shift amount to unsigned File: <builds>/palim8087-operand-prep-20261117/build/mister-prepared-48/5CSEBA6U23I7/palim8087_remainder.sv Line: 58"
+        },
+        {
+          "severity": "Warning",
+          "code": 10764,
+          "message": "Verilog HDL warning at palim8087_remainder.sv(79): converting signed shift amount to unsigned File: <builds>/palim8087-operand-prep-20261117/build/mister-prepared-48/5CSEBA6U23I7/palim8087_remainder.sv Line: 79"
+        },
+        {
+          "severity": "Warning",
+          "code": 10027,
+          "message": "Verilog HDL or VHDL warning at the palim8087_round.sv(29): index expression is not wide enough to address all of the elements in the array File: <builds>/palim8087-operand-prep-20261117/build/mister-prepared-48/5CSEBA6U23I7/palim8087_round.sv Line: 29"
+        },
+        {
+          "severity": "Warning",
+          "code": 10036,
+          "message": "Verilog HDL or VHDL warning at palim8087_context_slice.sv(118): object \"unused_word_inputs\" assigned a value but never read File: <builds>/palim8087-operand-prep-20261117/build/mister-prepared-48/5CSEBA6U23I7/palim8087_context_slice.sv Line: 118"
+        },
+        {
+          "severity": "Warning",
+          "code": 10036,
+          "message": "Verilog HDL or VHDL warning at palim8087_control_state.sv(42): object \"unused_restore_top\" assigned a value but never read File: <builds>/palim8087-operand-prep-20261117/build/mister-prepared-48/5CSEBA6U23I7/palim8087_control_state.sv Line: 42"
+        },
+        {
+          "severity": "Warning",
+          "code": 10036,
+          "message": "Verilog HDL or VHDL warning at palim8087_pin_odd_bridge.sv(42): object \"unused_after_high\" assigned a value but never read File: <builds>/palim8087-operand-prep-20261117/build/mister-prepared-48/5CSEBA6U23I7/palim8087_pin_odd_bridge.sv Line: 42"
+        },
+        {
+          "severity": "Warning",
+          "code": 10036,
+          "message": "Verilog HDL or VHDL warning at palim8087_pin_odd_bridge.sv(43): object \"unused_preview_high\" assigned a value but never read File: <builds>/palim8087-operand-prep-20261117/build/mister-prepared-48/5CSEBA6U23I7/palim8087_pin_odd_bridge.sv Line: 43"
+        },
+        {
+          "severity": "Warning",
+          "code": 276020,
+          "message": "Inferred RAM node \"palim8087_cpu_tracking_slice:tracked|palim8087_numeric_memory_slice:core|palim8087_numeric_slice:core|palim8087_context_slice:control|palim8087_context_memory_transfer:byte_backend.transfer|palim8087_context_transfer:engine|staged_payload_rtl_0\" from synchronous design logic.  Pass-through logic has been added to match the read-during-write behavior of the original design."
+        },
+        {
+          "severity": "Warning",
+          "code": 272007,
+          "message": "Device family Cyclone V does not have M9K blocks -- using available memory blocks"
+        },
+        {
+          "severity": "Warning",
+          "code": 287001,
+          "message": "Assertion warning: Device family Cyclone V does not have M9K blocks -- using available memory blocks File: <builds>/palim8087-operand-prep-20261117/build/mister-prepared-48/5CSEBA6U23I7/db/altsyncram_7sr1.tdf Line: 515"
+        },
+        {
+          "severity": "Warning",
+          "code": 13024,
+          "message": "Output pins are stuck at VCC or GND"
+        }
+      ],
+      "synthesis_log_sha256": "f6166d4a3eb4bba7392e4acf3bf6ff59766605200545e845c071aa18ab51aa96",
+      "report_sha256": "d5fb65494c4b122ea94f6b78e0b462623f7f93ee59d4ec137bbddebe01aa403e",
+      "qsf_sha256": "d38801a9c32051f68df6b95d22326b6121eb2a815a3cbd54aed5c76e33b46928",
+      "qsf_input_file": "probe-input.qsf",
+      "sdc_sha256": "77e3093d5d7881c6c296c58cb02a49c0abb5fe7400a366ab9751bf9d20a7be50",
+      "fit_steps": [
+        {
+          "name": "fit",
+          "exit_code": 0,
+          "log_sha256": "db7489d32e127149949960a8ab50ce8b57ca010efe02d2da444a4bb211b39c4f"
+        },
+        {
+          "name": "timing",
+          "exit_code": 0,
+          "log_sha256": "98821c4b5472ee597349fd970b4426f647c651bb24e741c3d6e5abb9b6626bfc"
+        }
+      ],
+      "fit_metrics": {
+        "Total registers": 5180,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 9394,
+        "M10K blocks": 2
+      },
+      "fit_warnings": [
+        {
+          "severity": "Warning",
+          "code": 292013,
+          "message": "Feature LogicLock is only available with a valid subscription license. You can purchase a software subscription to gain full access to this feature."
+        },
+        {
+          "severity": "Warning",
+          "code": 15714,
+          "message": "Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details"
+        },
+        {
+          "severity": "Critical Warning",
+          "code": 169085,
+          "message": "No exact pin location assignment(s) for 1 pins of 1 total pins. For the list of pins please refer to the I/O Assignment Warnings table in the fitter report."
+        },
+        {
+          "severity": "Warning",
+          "code": 114001,
+          "message": "Time value \"20.833333333 ns\" truncated to \"20.833 ns\""
+        },
+        {
+          "severity": "Warning",
+          "code": 114001,
+          "message": "Time value \"20.833333333 ns\" truncated to \"20.833 ns\""
+        }
+      ],
+      "fitted_ram_clock_mode": null,
+      "timing_reports": {
+        "slow_setup": {
+          "model": "Slow 1100mV 100C Model",
+          "report_sha256": "d3dba6bae1ed3b5fcf8b383c747ce1059d2efebc49195f79293cc74b7092f32c"
+        },
+        "slow_hold": {
+          "model": "Slow 1100mV 100C Model",
+          "report_sha256": "9bf810edd061447f7494205d069e053fd72b0202b7ed57a8f20f375bdda86841"
+        },
+        "fast_setup": {
+          "model": "Fast 1100mV -40C Model",
+          "report_sha256": "07821c76837122fddaac6cb75a24076876677dc8a5fb456f09282521afccc1d0"
+        },
+        "fast_hold": {
+          "model": "Fast 1100mV -40C Model",
+          "report_sha256": "136fc14a67a07ae4f5f98b572ce60940214202823eed491e70173d2883e6b503"
+        }
+      },
+      "internal_slack_ns": {
+        "slow_setup": 0.493,
+        "slow_hold": 0.249,
+        "fast_setup": 11.935,
+        "fast_hold": 0.118
+      },
+      "internal_timing_passed": true,
+      "fit_report_sha256": "20974216dfcab88c2339716e26a4f71c87d4ff1e023858dd0fa55e07a97b502d",
+      "timing_recipe_sha256": "95437b433ee187c3dc2b4d3ac1578e3bbd205542626169fb7c67556b50ae2083",
+      "qsf_final_sha256": "ca1eecc392ee086b557e27bdd5de91c88254779b6a0e967fbb8fa0dfeb9feea6"
+    }
+  ],
+  "passed": true,
+  "fitter": true,
+  "timing_qualified": false,
+  "board_tested": false,
+  "includes_arithmetic": true,
+  "includes_machine_core": false,
+  "includes_load_conversion": true,
+  "includes_load_sequencer": true,
+  "includes_experimental_tangent": false,
+  "numeric_FPTAN": false,
+  "includes_CPU_queue_tracking_and_bus": true,
+  "numeric_F2XM1": false,
+  "complete_8087_ISA": false,
+  "tools_sha256": {
+    "quartus_map.exe": "c675f7d5c08c16c55daafd9dc468316ae0d14710a78acbe2c6c92d60743cafa8",
+    "quartus_fit.exe": "83e54f0a1f0d8b1f508d1b1d455cf8c293e267f146a0c66f2258a123b52a17ae",
+    "quartus_sta.exe": "ad08cb8a98e2f3471161f247e335dbcb12e951f9a923735947bb1f74be5bc321"
+  },
+  "note": "Standalone current implemented8087 including digital pins/CPU observation/memory arbitration for pin_slice; no host CPU/peripherals or complete ISA. Virtual data ports, no board or physical I/O timing; Device-specific ALM/LE and RAM units must remain separate; Cyclone V device is the MiSTer DE10-Nano target. Internal fit only, not full board integration or native 8/10 MHz scheduling."
+}

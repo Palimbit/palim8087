@@ -1,0 +1,136 @@
+{
+  "schema": "palim8087-rqgt-timing-v1",
+  "passed": true,
+  "baselines": {
+    "host0-extra0": {
+      "checks": 6596,
+      "cases": 20,
+      "mode_8088": false,
+      "service_edges_per_cpu_clock": 8,
+      "public_events": 264,
+      "wave_sha256": "5025c81aa7fdfe9b1209016a95f99623a86fb719af8649042b8870a229d965de",
+      "decoded_sha256": "1cfc8048a6e7aae7b9dd44fd2257096ede68e9479c75861b3a4decf4ef5332ed"
+    },
+    "host0-extra2": {
+      "checks": 9660,
+      "cases": 20,
+      "mode_8088": false,
+      "service_edges_per_cpu_clock": 12,
+      "public_events": 264,
+      "wave_sha256": "48d54f075e778259209a931df016169d89c923c91c5c477c2ff0d12e7699aab1",
+      "decoded_sha256": "119a183095f545295f6e43e04921119c3776d8968e96de2fa1feec2ca49a0e76"
+    },
+    "host1-extra0": {
+      "checks": 6728,
+      "cases": 20,
+      "mode_8088": true,
+      "service_edges_per_cpu_clock": 8,
+      "public_events": 276,
+      "wave_sha256": "c066d6cd4462c44e8fe40dc81ccb40118cb444a4b94625eb0d5aecd3cbbcdfdb",
+      "decoded_sha256": "fd2404e971c5ae76ada00671f236df668b94eb8d39d6dc89f8a623f67b1ee951"
+    },
+    "host1-extra2": {
+      "checks": 9856,
+      "cases": 20,
+      "mode_8088": true,
+      "service_edges_per_cpu_clock": 12,
+      "public_events": 276,
+      "wave_sha256": "1d60044b9bf45b5a19f5c0d2bcc8d932a9d1e2bab8347992fa40aa021fd9c674",
+      "decoded_sha256": "2f3ea716d46c6e50543adf9239c15a10f802963cd8792dab8520c598448433bb"
+    }
+  },
+  "mutants_rejected": 9,
+  "steps": [
+    {
+      "name": "host0-extra0",
+      "expected_rejection": false,
+      "exit_code": 0,
+      "log_sha256": "e329cc836fb83c0bb64aca23f44ddc00d8109e8b0d4f9c34673291b7f5f01737"
+    },
+    {
+      "name": "host0-extra2",
+      "expected_rejection": false,
+      "exit_code": 0,
+      "log_sha256": "5c9a2fe688801056cdac641a5efc096ad6ac70f3dca67f4f11acce7607825cc2"
+    },
+    {
+      "name": "host1-extra0",
+      "expected_rejection": false,
+      "exit_code": 0,
+      "log_sha256": "8498efa8b14fc1e525816b0a261a6d2120055eb0079c53d6b76c3a1251f306cc"
+    },
+    {
+      "name": "host1-extra2",
+      "expected_rejection": false,
+      "exit_code": 0,
+      "log_sha256": "380eee28c7a7b7bd2de9453a0c57638a2fd8b7492da9d9048ec215ef6928c96e"
+    },
+    {
+      "name": "extra-acquisition-clock",
+      "expected_rejection": true,
+      "exit_code": 1,
+      "log_sha256": "c57a13179242f221310df4c1b821037e4be59497f4d241df2430509a84777e57"
+    },
+    {
+      "name": "early-acquisition",
+      "expected_rejection": true,
+      "exit_code": 1,
+      "log_sha256": "6981eeb2afac231a959eee0c0111ead49a89063f01202833418e5deac0acb62a"
+    },
+    {
+      "name": "extra-reclaim-clock",
+      "expected_rejection": true,
+      "exit_code": 1,
+      "log_sha256": "5948acbb4629f63c78117dc5c1f6343ce080e3e94a275c436f551e6dad9cb8b7"
+    },
+    {
+      "name": "three-clock-relay",
+      "expected_rejection": true,
+      "exit_code": 1,
+      "log_sha256": "49b34d48656d9db7586e6a830f6a846fb3e930d22946ef7ff97b89925eec0b92"
+    },
+    {
+      "name": "early-relayed-grant",
+      "expected_rejection": true,
+      "exit_code": 1,
+      "log_sha256": "db3b20a3f329f2deebd8723efaca98422985c28318364be671f9b64947564d6f"
+    },
+    {
+      "name": "late-CPU-observation",
+      "expected_rejection": true,
+      "exit_code": 1,
+      "log_sha256": "ce1941a3149fcd40ef09b13db04adee800b7d4bcaacdcf179b7cac09fe8c2969"
+    },
+    {
+      "name": "early-CPU-observation",
+      "expected_rejection": true,
+      "exit_code": 1,
+      "log_sha256": "1fa5ae16b9d0441e22abbd8de6f1de865bad7601003cc6fe31f078ded92802ef"
+    },
+    {
+      "name": "early-terminal-release",
+      "expected_rejection": true,
+      "exit_code": 1,
+      "log_sha256": "862ccdb5c970eb544f4640d37a80cfb2a32fd2396cfd7f8d754a7fbc6688a3a7"
+    },
+    {
+      "name": "ignore-downstream-before-announcement",
+      "expected_rejection": true,
+      "exit_code": 1,
+      "log_sha256": "ec3c8e14356ed727b700d4d62824cb0152089d2de2dd6277e49bef50c3527d62"
+    }
+  ],
+  "source_git_lf_sha256": {
+    "rtl/palim8087_rqgt.sv": "d7ff0cee6a27e4e48396a37225b2cea2769347d82e4bfad50bee7c29e0659336",
+    "rtl/palim8087_pin_word_master.sv": "e5e7a743a88b3c8399c3a6ad9e28a4b80e2b7ce3ba6889dd26a0d5eb8e4ecb3f",
+    "rtl/palim8087_cpu_pin_sampler.sv": "7c0540db4ccdedbfddc45c8dcd206e0ae33e64591e1a1fec88d24a6c21cc3aab",
+    "sim/rqgt_timing_tb.sv": "5c5d96e17bae2d784be3a0cabbf668f64a4ecc734e2c44d1b0fcdad3448ae9d3",
+    "tools/check_rqgt_timing.py": "a05869ecad1530d0587b6401f1be6caf98e234047c888cd5ac4933737ceddf01",
+    "tools/check_pin_cadence.py": "9569680188a1aad31908fa2235f27b9767e06b9fcc876e6595de1b5828993410"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "qualification": "Own synthetic clock-aligned CPU/alternate-master peers and public bus/observation checks. Intel205835-007 pp3-91/92,3-107 define pulse widths and relay delays; input-to-output delays measured from external assertion falls. First T1 one clock after grant input ends, request/grant/release relay1/2/1. Normal/cancelled in-flight return one clock after last T4; zero-transfer return2 from accepted grant is a project recovery policy without native FNINIT qualification. First CPU cycle after return observed without padding. No real CPU/chip, analog apertures or full collision/reset qualification."
+}

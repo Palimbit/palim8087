@@ -1,0 +1,43 @@
+{
+  "source_id": "intel-iapx-august1981-original-consultation",
+  "public_document_page": "https://bitsavers.trailing-edge.com/components/intel/8086/",
+  "acquisition_url": "https://bitsavers.trailing-edge.com/components/intel/8086/1981_iAPX_86_88_Users_Manual.pdf",
+  "original_sha256": "3eea6ca77ad4046ae7ade731410793206eebe8ec9a3f8ae75895685d38f4ffe5",
+  "original_bytes": 57011881,
+  "custody": "Immutable temporary consultation outside Git",
+  "distribution": "restricted",
+  "schema": "palim8087-restore-source-review-v1",
+  "date": "2026-11-05",
+  "base_commit": "25f632784b3ea6f1eb2511b8a1ba6e2312c2647e",
+  "derived_renders": {
+    "envsave-1981-s40.png": {
+      "sha256": "b922089ee6e055671a2294214e0b653216b7db3532e2a8c98438e90a227a5859",
+      "pdf_page_1_based": 723,
+      "visually_reconsulted": true,
+      "recipe": "Reused immutable prior pdftoppm derivative"
+    },
+    "envsave-1981-s41.png": {
+      "sha256": "6e8883debd607efb52ea896e123c09facc21ef80927f1b73052c978d73336b70",
+      "pdf_page_1_based": 724,
+      "visually_reconsulted": true,
+      "recipe": "Reused immutable prior pdftoppm derivative"
+    }
+  },
+  "documented": [
+    "FLDENV reloads14-byte environment; FRSTOR reloads94-byte saved state and reacts at conclusion",
+    "Incoming flags/masks can cause exception request; IEM role retained from prior original review",
+    "Figures S-18/S-19 specify fields/pointers and logical ST(0)..ST(7) image order"
+  ],
+  "inferred": [
+    "Project publishes metadata/IR and pointers together after complete accepted data and full-restore RAM responses; this is an internal commit contract, not an original chip edge"
+  ],
+  "unchanged_model_policy": [
+    "Quiet/canonical pending supported; active-only/IR-only/SW6/reserved/stale/remasked headers remain bounded exclusions, not certified native rejections",
+    "No RTL or acknowledgement logic changed"
+  ],
+  "limits": "No native active/remasked restore, IRQ/pin edge or original instruction latency conclusion. Limited additional primary-source search supplies no adopted new waveform or erratum; later x87 excluded as original8087 oracle.",
+  "native_hardware_executed": false,
+  "native_timing_qualified": false,
+  "external_code_imported": false,
+  "excluded_source_used": false
+}

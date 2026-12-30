@@ -1,0 +1,56 @@
+{
+  "schema": "palim8087-transcendental-pack-v1",
+  "passed": true,
+  "original_hardware": false,
+  "numeric_FPTAN": false,
+  "original_instruction_timing": false,
+  "board_tested": false,
+  "vectors": 60312,
+  "vector_sha256": "3b2fa42246dcb883939c60025f0c907231a103d5a56408c45683360a6d07032b",
+  "sources_sha256": {
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "sim/transcendental_pack_tb.sv": "e6f1a2f24a05a00bc2bb31aea8c17681dc52498f0f3835eee4963ac5e4bd8a7c",
+    "verification/transcendental_pack_reference.py": "cb86653c00e1f90439adee0e437993e51924ae6f4c640a10b08aebbb1dedde17",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "tools/check_transcendental_pack.py": "015be4cb0f0429eac6542e28983be94cf0304769ef1d237ff76fd033ba5fc9d2",
+    "docs/transcendental-pack.md": "b62b2369ab6f0043bdb78f321f1d63d3b1df86440a2940f94bb5cc32494c6ef7",
+    "docs/sources.json": "34518f896a03215d4a8ed7f243e3cad3e23612c13f3caab00c7808d4e63e6d6e"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "steps": [
+    {
+      "name": "compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "transcendental_pack_tb",
+        "-o",
+        "<repo>\\build\\transcendental-pack-final-20261029\\pack.vvp",
+        "<repo>\\build\\transcendental-pack-final-20261029\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\transcendental-pack-final-20261029\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\transcendental-pack-final-20261029\\source\\sim\\transcendental_pack_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "86a5964087bc32dc23564fc6d0e662ee26d8a013be4f134ec71847f0056dbe55"
+    },
+    {
+      "name": "simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\transcendental-pack-final-20261029\\pack.vvp",
+        "+vectors=<repo>\\build\\transcendental-pack-final-20261029\\packing.hex",
+        "+count=60312"
+      ],
+      "exit_code": 0,
+      "log_sha256": "01ac78a7028787bba5fbb370c5fcab14b59271fdd8d1db6061fc9c93e48f83d2",
+      "checks": 310964
+    }
+  ],
+  "checks": 310964
+}

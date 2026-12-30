@@ -1,0 +1,358 @@
+{
+  "schema": "palim8087-tangent-mutations-v1",
+  "passed": true,
+  "original_hardware": false,
+  "original_67_bit_profile": false,
+  "architectural_FPTAN": false,
+  "mutations": [
+    {
+      "name": "reverse-reduction-test",
+      "replace": "if(residual>angle_constant)begin",
+      "with_text": "if(residual<angle_constant)begin",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "e2b3011e0af31694a43b430e9742db1ec6fa4b2a18a065a6e26f99cf698e7e82",
+      "log_sha256": "6cf9b4b287e775df2f3ff7a8f03bf75d300b8359fd106d0a8727050dd56f7eda",
+      "failure": "FATAL: <repo>\\build\\tangent-kernel-mutations-20261029\\reverse-reduction-test\\tangent_kernel_tb.sv:28: exact mathematical-profile coordinate encodings vector 21 check 1022 state 0 x=3ffeb410de05d33dd815 y=3fff8bef21fa2cc227eb",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_kernel_tb",
+          "-o",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\reverse-reduction-test\\test.vvp",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\reverse-reduction-test\\palim8087_tangent_kernel.sv",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\reverse-reduction-test\\tangent_kernel_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\reverse-reduction-test\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-kernel-final-20261029\\tangent.hex",
+          "+count=1180",
+          "+packing=<repo>\\build\\tangent-kernel-final-20261029\\packing.hex",
+          "+packing_count=590"
+        ]
+      ]
+    },
+    {
+      "name": "reverse-quotient-bits",
+      "replace": "response_pseudoquotient[4'(5'd16-index)]<=1",
+      "with_text": "response_pseudoquotient[4'(index-5'd1)]<=1",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "df50ee1f99e8c826f9e4a74ece747b797fdaeb7b4cec4292ad4f50c6b826bff1",
+      "log_sha256": "1f52ded0e030ed5032845a24db0957e6258b12a3c0c64787b72ce681bd1d20be",
+      "failure": "FATAL: <repo>\\build\\tangent-kernel-mutations-20261029\\reverse-quotient-bits\\tangent_kernel_tb.sv:28: exact mathematical-profile coordinate encodings vector 174 check 46289 state 0 x=3fff8000000000000000 y=3ffe8000000000000000",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_kernel_tb",
+          "-o",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\reverse-quotient-bits\\test.vvp",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\reverse-quotient-bits\\palim8087_tangent_kernel.sv",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\reverse-quotient-bits\\tangent_kernel_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\reverse-quotient-bits\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-kernel-final-20261029\\tangent.hex",
+          "+count=1180",
+          "+packing=<repo>\\build\\tangent-kernel-final-20261029\\packing.hex",
+          "+packing_count=590"
+        ]
+      ]
+    },
+    {
+      "name": "square-stale-final-residue",
+      "replace": "multiplier<=residual>angle_constant ? residual-angle_constant : residual;",
+      "with_text": "multiplier<=residual;",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "c5f5262e351c23881c2cb3de6a759ba82715dfe8a7d1e59386e8acf05e12773e",
+      "log_sha256": "c6bf7f4e7c5855a43955fc788d682bcde280541cb0cbc23db379cc077b665016",
+      "failure": "FATAL: <repo>\\build\\tangent-kernel-mutations-20261029\\square-stale-final-residue\\tangent_kernel_tb.sv:28: exact mathematical-profile coordinate encodings vector 180 check 48059 state 0 x=3ffefffffffffc6e21d6 y=3fef81c8ef15042b13e0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_kernel_tb",
+          "-o",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\square-stale-final-residue\\test.vvp",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\square-stale-final-residue\\palim8087_tangent_kernel.sv",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\square-stale-final-residue\\tangent_kernel_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\square-stale-final-residue\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-kernel-final-20261029\\tangent.hex",
+          "+count=1180",
+          "+packing=<repo>\\build\\tangent-kernel-final-20261029\\packing.hex",
+          "+packing_count=590"
+        ]
+      ]
+    },
+    {
+      "name": "divide-one-bit-short",
+      "replace": "if(iteration==127)begin\n                            coordinate_x",
+      "with_text": "if(iteration==126)begin\n                            coordinate_x",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "d0b7007abb6ee33215c9086cb0e642b315d7eed985ed2b9f6a7b908530b289d5",
+      "log_sha256": "55f71e5346d05ca85af0b425ba12b4e950a8c85f4250a71e636aac367af04343",
+      "failure": "FATAL: <repo>\\build\\tangent-kernel-mutations-20261029\\divide-one-bit-short\\tangent_kernel_tb.sv:28: exact mathematical-profile coordinate encodings vector 21 check 1021 state 0 x=3fff8000000000000000 y=3fde8000000000000000",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_kernel_tb",
+          "-o",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\divide-one-bit-short\\test.vvp",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\divide-one-bit-short\\palim8087_tangent_kernel.sv",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\divide-one-bit-short\\tangent_kernel_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\divide-one-bit-short\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-kernel-final-20261029\\tangent.hex",
+          "+count=1180",
+          "+packing=<repo>\\build\\tangent-kernel-final-20261029\\packing.hex",
+          "+packing_count=590"
+        ]
+      ]
+    },
+    {
+      "name": "rotation-uses-new-X",
+      "replace": "{1'b0,(coordinate_x>>index)}",
+      "with_text": "{1'b0,((coordinate_x-subtract_y)>>index)}",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "d8031128a51c37b7febdfb750458c8622fefff8cc4e5b0e7f4a3daf676e00913",
+      "log_sha256": "c2ce390dbb6da727eee8fb2421425e8c013fd2b0cf63681182751d7870e749be",
+      "failure": "FATAL: <repo>\\build\\tangent-kernel-mutations-20261029\\rotation-uses-new-X\\tangent_kernel_tb.sv:28: exact mathematical-profile coordinate encodings vector 178 check 47469 state 0 x=3fff8000000000000000 y=3fef800000002aaaaaaa",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_kernel_tb",
+          "-o",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\rotation-uses-new-X\\test.vvp",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\rotation-uses-new-X\\palim8087_tangent_kernel.sv",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\rotation-uses-new-X\\tangent_kernel_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\rotation-uses-new-X\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-kernel-final-20261029\\tangent.hex",
+          "+count=1180",
+          "+packing=<repo>\\build\\tangent-kernel-final-20261029\\packing.hex",
+          "+packing_count=590"
+        ]
+      ]
+    },
+    {
+      "name": "omit-rational-correction",
+      "replace": "{2'd3,128'd0}-{2'd0,product_next[255:128]}",
+      "with_text": "{2'd3,128'd0}",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "d3f80e7bc0548bc3d23a31e79a39fc07fd1dfca1f1a62604c96d17ef25a9e5e7",
+      "log_sha256": "12bbaf67b67a44fa1ca59f00ed719f2bf8f0849ab60a4b496f58d2d2dbe75f28",
+      "failure": "FATAL: <repo>\\build\\tangent-kernel-mutations-20261029\\omit-rational-correction\\tangent_kernel_tb.sv:28: exact mathematical-profile coordinate encodings vector 31 check 3987 state 0 x=3fff8000000000000000 y=3fdfcc9f983297ed4502",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_kernel_tb",
+          "-o",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\omit-rational-correction\\test.vvp",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\omit-rational-correction\\palim8087_tangent_kernel.sv",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\omit-rational-correction\\tangent_kernel_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\omit-rational-correction\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-kernel-final-20261029\\tangent.hex",
+          "+count=1180",
+          "+packing=<repo>\\build\\tangent-kernel-final-20261029\\packing.hex",
+          "+packing_count=590"
+        ]
+      ]
+    },
+    {
+      "name": "extend-tiny-copy",
+      "replace": "request_angle[78:64]<15'd16351",
+      "with_text": "request_angle[78:64]<15'd16352",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "7a6a74f6f080d75d22b0263699097964a82f5ac48d40c878f0a0be132db81f5d",
+      "log_sha256": "0a27925a41d73025454e1f5b25bbbe6566fdbe1cd9c6ba98bfe477b0e00a0c6f",
+      "failure": "FATAL: <repo>\\build\\tangent-kernel-mutations-20261029\\extend-tiny-copy\\tangent_kernel_tb.sv:28: exact mathematical-profile coordinate encodings vector 31 check 808 state 0 x=3fff8000000000000000 y=3fdfcc9f983297ed4502",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_kernel_tb",
+          "-o",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\extend-tiny-copy\\test.vvp",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\extend-tiny-copy\\palim8087_tangent_kernel.sv",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\extend-tiny-copy\\tangent_kernel_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\extend-tiny-copy\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-kernel-final-20261029\\tangent.hex",
+          "+count=1180",
+          "+packing=<repo>\\build\\tangent-kernel-final-20261029\\packing.hex",
+          "+packing_count=590"
+        ]
+      ]
+    },
+    {
+      "name": "force-unit-X",
+      "replace": "response_x<=encode_nearest(coordinate_x)",
+      "with_text": "response_x<=80'h3fff8000000000000000",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "b11b8d1cab1cc6eeb56d771f5107f4ecfa54bee56f85d25a0afb083abff5d9a2",
+      "log_sha256": "07d420b350902876b9eff22f915425f707ed345c249c5e268dc09839068f113f",
+      "failure": "FATAL: <repo>\\build\\tangent-kernel-mutations-20261029\\force-unit-X\\tangent_kernel_tb.sv:28: exact mathematical-profile coordinate encodings vector 180 check 48059 state 0 x=3fff8000000000000000 y=3fef81c8ef150428f428",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_kernel_tb",
+          "-o",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\force-unit-X\\test.vvp",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\force-unit-X\\palim8087_tangent_kernel.sv",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\force-unit-X\\tangent_kernel_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\force-unit-X\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-kernel-final-20261029\\tangent.hex",
+          "+count=1180",
+          "+packing=<repo>\\build\\tangent-kernel-final-20261029\\packing.hex",
+          "+packing_count=590"
+        ]
+      ]
+    },
+    {
+      "name": "round-tie-up",
+      "replace": "low>half || (low==half && retained[0])",
+      "with_text": "low>=half",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "98d19babedefb435d1750e9c20067ca7d48103c2f9ccdc2a3d77d5c040938c6b",
+      "log_sha256": "f893ebbe4877bb9e692b05fb831be0b2eded08587d7b45914dc1bb5c7edb2fa4",
+      "failure": "FATAL: <repo>\\build\\tangent-kernel-mutations-20261029\\round-tie-up\\tangent_kernel_tb.sv:28: independent packing ties, sticky, carry and normalization vector 6 check 7 state 0 x=xxxxxxxxxxxxxxxxxxxx y=xxxxxxxxxxxxxxxxxxxx",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_kernel_tb",
+          "-o",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\round-tie-up\\test.vvp",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\round-tie-up\\palim8087_tangent_kernel.sv",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\round-tie-up\\tangent_kernel_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\round-tie-up\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-kernel-final-20261029\\tangent.hex",
+          "+count=1180",
+          "+packing=<repo>\\build\\tangent-kernel-final-20261029\\packing.hex",
+          "+packing_count=590"
+        ]
+      ]
+    },
+    {
+      "name": "ignore-work-pause",
+      "replace": "else if(step_enable && working)begin",
+      "with_text": "else if(working)begin",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "5eaf8bd09ef357b1ffc4fb5bf7ef18eb950124ad9d722220b3ef1fb819b1d447",
+      "log_sha256": "dc659e9bc96b42c3fdadde3cc1354713a795834b9dc4ea03ad34a83567677ee3",
+      "failure": "FATAL: <repo>\\build\\tangent-kernel-mutations-20261029\\ignore-work-pause\\tangent_kernel_tb.sv:28: enabled service-edge count vector 34 check 4875 state 0 x=3fff8000000000000000 y=3fdfeb498738733c1e1e",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_kernel_tb",
+          "-o",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\ignore-work-pause\\test.vvp",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\ignore-work-pause\\palim8087_tangent_kernel.sv",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\ignore-work-pause\\tangent_kernel_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\ignore-work-pause\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-kernel-final-20261029\\tangent.hex",
+          "+count=1180",
+          "+packing=<repo>\\build\\tangent-kernel-final-20261029\\packing.hex",
+          "+packing_count=590"
+        ]
+      ]
+    },
+    {
+      "name": "accept-replay-while-held",
+      "replace": "(!pending || response_ready)",
+      "with_text": "1'b1",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "58d97dc2202040eafc0004be679352ad6aacca0099b11e8bd660564b341defab",
+      "log_sha256": "826487a1b140eae8906b6b85a72b2f13b718b889acd848f51b260a1cfc08ad4c",
+      "failure": "FATAL: <repo>\\build\\tangent-kernel-mutations-20261029\\accept-replay-while-held\\tangent_kernel_tb.sv:28: held reply rejects replay vector 0 check 596 state 0 x=00000000000000000000 y=00000000000000000000",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_kernel_tb",
+          "-o",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\accept-replay-while-held\\test.vvp",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\accept-replay-while-held\\palim8087_tangent_kernel.sv",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\accept-replay-while-held\\tangent_kernel_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\tangent-kernel-mutations-20261029\\accept-replay-while-held\\test.vvp",
+          "+vectors=<repo>\\build\\tangent-kernel-final-20261029\\tangent.hex",
+          "+count=1180",
+          "+packing=<repo>\\build\\tangent-kernel-final-20261029\\packing.hex",
+          "+packing_count=590"
+        ]
+      ]
+    }
+  ],
+  "sources_sha256": {
+    "rtl/experimental/palim8087_tangent_kernel.sv": "bbda53cad384d5562d714cfc520d282cc49aee63eaa11cfd9b06ae98f341dfc6",
+    "sim/tangent_kernel_tb.sv": "2066754095281b9d46561c1495103fdce1569200f4e6f7c952ae7659e6a3abc0",
+    "verification/tangent_reference.py": "b59bc75ed61510deae72b44a48d5284bd24e30adb4fd5e988a9eb77bac86f41b",
+    "verification/constant_reference.py": "a9f62e6c16361c2295528b0c760b0e6bd14ce1ed281c2930fd992377f259f1e1",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "tools/check_tangent_kernel.py": "954b334bbca60d5528367ac81b732784827f5d93093baa6591dcf52a98caac84",
+    "tools/check_tangent_mutations.py": "8c774c8f211a5994320dc73171ddd5c88f79d1f2a4d2982f6b9779f74a779a13",
+    "docs/tangent-kernel.md": "d7d1f8c877aea84cf130e843d1464c37c2b4dcd9a85ea16c611a68c26c3e16cc",
+    "docs/sources.json": "0efb0b8114dc374cb58d666d9a2036397759d37fd57c764b05d308f56ed45472"
+  },
+  "baseline_sha256": "2e8bfceb163caf15b04ca6bc96713ede7b610b8dbf779f0d6d2d271ede025664",
+  "runner_sha256": "8c774c8f211a5994320dc73171ddd5c88f79d1f2a4d2982f6b9779f74a779a13",
+  "vector_sha256": "70fcd74ed9757cee285361a7672d4b0ea07a64fbb5a5415268dc2429e2d75c1e",
+  "packing_sha256": "af233742ebfe9d36088867b4898bd93e565bf3f4edcef730ac6036b982dae3e8",
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  }
+}

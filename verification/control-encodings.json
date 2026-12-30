@@ -1,0 +1,23 @@
+{
+  "schema": "palim8087-control-encodings-v1",
+  "source_id": "intel-iapx-users-manual-1981-transcription",
+  "scope": "Initial control and stack subset only, not a complete legal/illegal opcode map",
+  "exact": {
+    "dbe3": [1, "FNINIT"],
+    "dbe2": [2, "FNCLEX"],
+    "dbe0": [3, "FNENI"],
+    "dbe1": [4, "FNDISI"],
+    "d9d0": [8, "FNOP"],
+    "d9f7": [9, "FINCSTP"],
+    "d9f6": [10, "FDECSTP"]
+  },
+  "memory_groups": [
+    {"opcode": "d9", "reg": 5, "operation": 5, "mnemonic": "FLDCW", "access": "read", "bytes": 2},
+    {"opcode": "d9", "reg": 7, "operation": 6, "mnemonic": "FNSTCW", "access": "write", "bytes": 2},
+    {"opcode": "dd", "reg": 7, "operation": 7, "mnemonic": "FNSTSW", "access": "write", "bytes": 2}
+  ],
+  "register_ranges": [
+    {"first": "ddc0", "last": "ddc7", "operation": 11, "mnemonic": "FFREE ST(i)"}
+  ],
+  "explicit_outside_subset": ["dbe4", "dfe0", "d9d1", "d9ff", "d9fb", "d9fe", "dae9"]
+}

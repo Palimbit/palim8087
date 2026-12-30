@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "source_id": "intel-iapx-august1981-original-consultation",
+  "files": [
+    {
+      "path": "<downloads>/palim8087-controlrefs-20261104/intel-iapx-1981.pdf",
+      "bytes": 57011881,
+      "sha256": "3eea6ca77ad4046ae7ade731410793206eebe8ec9a3f8ae75895685d38f4ffe5"
+    },
+    {
+      "path": "<downloads>/palim8087-controlrefs-20261104/unnormal-1981-s70.png",
+      "bytes": 290863,
+      "sha256": "b26d53070ea0301fbe78a78c2913b6f87854a504542da5b9a9aec57dad2507a9"
+    },
+    {
+      "path": "<downloads>/palim8087-controlrefs-20261104/unnormal-special-1981-s72.png",
+      "bytes": 358954,
+      "sha256": "36df769da189e4819f389e64f23feb9ced26c0eeecf31088ec10921f6ab52305"
+    },
+    {
+      "path": "<downloads>/palim8087-controlrefs-20261104/unnormal-special-1981-s73.png",
+      "bytes": 309790,
+      "sha256": "3dc50b1bcd6481e767bb974679f6091d2cccf6fab02824172ae7b807bbc529f6"
+    },
+    {
+      "path": "<repo>/build/scale-infinity-source-review/intel1981-s78.png",
+      "bytes": 145788,
+      "sha256": "61979a18bf81955d94c047466e57139343da697520fe77b3b7a587ecab5e1b6f"
+    },
+    {
+      "path": "<repo>/build/scale-infinity-source-review/intel1981-s23.png",
+      "bytes": 454208,
+      "sha256": "55fe22315140c06b99305d5ffc98b4dff1d5f156ce973b4b54a08b32721f06ce"
+    },
+    {
+      "path": "<repo>/build/scale-empty-source-review/intel1981-s79.png",
+      "bytes": 281857,
+      "sha256": "8e912343ecf8977a27f19d4ae099c3486b2b312adff7d3336e63718b1043e6a3"
+    }
+  ],
+  "render_tool": {
+    "path": "<tools>/native/poppler/Library/bin/pdftoppm.EXE",
+    "sha256": "dbc52d6438fb9fe6afca0709b0139060e9e89ead3fc25d61fbe2b9b59767dfa0"
+  },
+  "recipe": "pdftoppm -f PAGE -l PAGE -scale-to 2000 -png -singlefile ORIGINAL OUTPUT;761/S78,706/S23; other renders retained.",
+  "visually_reviewed": "S70/72/73/78/23, prior S79 retained.",
+  "new_canonical_acquisition": false,
+  "hardware_executed": false,
+  "no_external_code_or_microcode_consulted": true,
+  "limits": "Canonical infinity/NaN scope, no FSCALE unnormal inference; setup WAIT only for quiet restore; no timing/hardware claim."
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "palim8087-f2xm1-numerator-cells-v1",
+  "passed": true,
+  "checks": 2740,
+  "seed_inputs": 1370,
+  "profiles": [
+    {
+      "family": "normalized_increment",
+      "rejected": true,
+      "lower": "34676007659194714503/36893488147419103232",
+      "upper": "197368168627002929/36893488147419103232",
+      "lower_closed": false,
+      "upper_closed": false,
+      "lower_witness": {
+        "angle": "3FEFB76E1A8BD724F571",
+        "result": "3FEEFE4A3F695200C6EF",
+        "lower": "34676007659194714503/36893488147419103232",
+        "upper": "247578603760622435053/36893488147419103232",
+        "closed": false
+      },
+      "upper_witness": {
+        "angle": "3FEF87464CC017BC4DDC",
+        "result": "3FEEBB880EC26A7ABD77",
+        "lower": "-212705651511057912717/36893488147419103232",
+        "upper": "197368168627002929/36893488147419103232",
+        "closed": false
+      }
+    },
+    {
+      "family": "multiplicative_bias",
+      "rejected": true,
+      "lower": "142761781211435268123108217960158595111/142761781211435268121789291799800446976",
+      "upper": "2876972750293503392035357206196237590065/2876972750293503392035159838027610587136",
+      "lower_closed": false,
+      "upper_closed": false,
+      "lower_witness": {
+        "angle": "3FEF8640A60F25F96D92",
+        "result": "3FEEBA1D53FF9292AF45",
+        "lower": "142761781211435268123108217960158595111/142761781211435268121789291799800446976",
+        "upper": "142761781211435268133753369393654403717/142761781211435268121789291799800446976",
+        "closed": false
+      },
+      "upper_witness": {
+        "angle": "3FEF87464CC017BC4DDC",
+        "result": "3FEEBB880EC26A7ABD77",
+        "lower": "958990916764501130607484728838850891473/958990916764501130678386612675870195712",
+        "upper": "2876972750293503392035357206196237590065/2876972750293503392035159838027610587136",
+        "closed": false
+      }
+    }
+  ],
+  "B_lower": 136387292215494993704,
+  "B_upper": 136387292215494993705,
+  "native_capture": false,
+  "original_controls_qualified": false,
+  "source_git_lf_sha256": {
+    "tools/check_f2xm1_numerator_cells.py": "37050b0391e58d1de8848e74fa7783148f692d625e05cebe54721d4b5ff0c180",
+    "verification/f2xm1_reconstruction_words_reference.py": "1a146557b28aaa4efa1275cbfb47778543abec1c14e8c233e8b5cf0f65a8a06b",
+    "verification/f2xm1_reconstruction_reference.py": "cf6e51617c5b7b9aaa6d33e8b1f4f0f01f5c3b556609394d73261aca8ddcfc9d",
+    "verification/f2xm1_reciprocal_seed_reference.py": "b4607415b7dd5f082872d7e4127563f6109aac629929ecbb025519ea8dfd7ed9",
+    "verification/f2xm1_seed_constraints.py": "c3b9d255b1bf1bc04ef9145a23942a10f1d861144220686cd8bb1ae6045e7282",
+    "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+    "verification/f2xm1_tiny_interval_reference.py": "75647bed6d73c75a4436460e45134c397868bb5b4af134057b5c993728996197",
+    "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b"
+  },
+  "input_receipts_sha256": {
+    "<repo>\\evidence\\f2xm1-reference.json": "8ade9b98861af4e04ebda6f287b8ce65424a5e60bb376596361a8fe32915fecc",
+    "<repo>\\evidence\\f2xm1-precision-domain.json": "13086c702ad448a23424b1bd5852e9d9ff8344882bf27181ac47296c44ef8b87",
+    "<repo>\\evidence\\f2xm1-reconstruction-observations.json": "fb944d2d34d7487e81829c2b39e0e2ee9c49bbd269c1ad2b902471974b266a1a",
+    "<repo>\\evidence\\f2xm1-seed-followup.json": "30cd5459bc7ce36e7ea0b3f97c641d15cd5fdb1cde3700d926f9ba9db6ba7f49",
+    "<repo>\\evidence\\f2xm1-seed-alias-capture.json": "77a1d121bc06e66eef3a34e1f71ae50cb6935771359848d87a6c84584a8c5099",
+    "<repo>\\evidence\\f2xm1-reconstruction-words-followup.json": "5dd7e180711e3d9b5943d4a4a12c1139fc66c3413a98ca3b1df584b53521cd66",
+    "<repo>\\evidence\\f2xm1-quadratic32-followup.json": "916199c6840676b40a488eed73139f5eccf0b26b1dfac5ee10ef32efe19f9e6f"
+  },
+  "qualification": "Necessary outer all-real bias intervals with fixed A, exact quadratic, ceil67 D and B in generated neighbor interval; N=x+delta*2^(exponent_x-66) or N=alpha*x before RNE64 quotient. Does not exclude joint A/N changes, conditional transfers or other algorithms. Nonempty outer interval would require independent validation."
+}

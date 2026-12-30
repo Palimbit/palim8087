@@ -1,0 +1,113 @@
+{
+  "sources_sha256": {
+    "rtl/palim8087_load_convert.sv": "d6e993bb2fed1a05853b10894b572ef78db404aa668fbac52e77a4f112f0a854",
+    "sim/load_convert_tb.sv": "178a46394188e8ecf95c032b4cca0c17d8342c34cef59589a94f905468fc387a",
+    "rtl/palim8087_load_decode.sv": "2cbbfa57f658701bf10b849d02900cc5e4bc25fc84608311dfa1663ba9b5789f",
+    "sim/load_decode_tb.sv": "ecb6420e23b304ca898f0b4b07e59620859632cbebb275d25381301686eef487",
+    "rtl/palim8087_numeric_slice.sv": "e611c9aeeb8f415e0f1879695509b23de4814cbac6f2cea70997a30979430505",
+    "sim/numeric_slice_tb.sv": "fb7a77ca88717ec34b6bcba4c1b0310ab80000d475b07cb4b7cdea665aca73c6",
+    "rtl/palim8087_serial_control_slice.sv": "e1f7af8fb08f502a911dd41d3d34664975aa04d0354b6476012d656b8f718a98",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_state.sv": "ed3cfdf87c224f5b5aeca949a7f0c7c88d9ccf0b3c9c74b36ec7395afaa23db1",
+    "rtl/palim8087_serial_register_file.sv": "6f3971de10947e33b883409c5330cad2405fd0e9e280fefeb006d9bac849863e",
+    "verification/load_reference.py": "2eaae3989df49a225f18b0e02c2ab3ef2092159f0a068b81e29bad324f610313",
+    "verification/load-encodings.json": "ade6dbdd6b6bab792716c6113012e845bc8650de6f554008c9ba4abe25f2cf0d",
+    "tools/check_numeric.py": "5b8e2caf8d8d61556fca23ace8e4763703605789fff68bb49a138fcc07042858",
+    "docs/numeric-loads.md": "c25596a914614232153fd39102c1940146e5fa6f758e09b262aea3df3ba3f94c",
+    "docs/open-fidelity-questions.md": "45b61b8358f7668e40b1339e119d23ecbc6ae9cd6216cfb494fa6b924f97e22b",
+    "docs/sources.json": "270a6607043f075d08ed80e79b6d69d21e85b91e39f12b5a22cb43fa224f0bd5"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "reference_vector_sha256": "cb4e64e864b946175c582d8a0e828bf87876d8c0f52b10559bcc14d6d788a2ea",
+  "conversion_vectors": 93235,
+  "load_decode_vector_sha256": "70c72c3f2136dfd3675c0ecf6ed9dd9a0f51c1f173a2302e7b596a2af7b552d3",
+  "load_sequence_vector_sha256": "f5bc3564a367db75338f1f692bb5d3345d77bece9c334c94cb9d821dbf31ce28",
+  "decoded_load_byte_pairs": 120,
+  "steps": [
+    {
+      "name": "version",
+      "exit_code": 0,
+      "log_sha256": "bf20b19345b419d2dcc3c25cbc90486443fc65bd78046ef96c95532d5d98e8a5"
+    },
+    {
+      "name": "load-convert-compile",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "load-convert-simulate",
+      "exit_code": 0,
+      "log_sha256": "a898da5b563481e14488c1c8d4727dd00f19c7d09986d5687ebc234bb366e89c",
+      "checks": 1116671,
+      "latency_enabled_edges": {
+        "0": {
+          "min": 0,
+          "max": 20
+        },
+        "1": {
+          "min": 0,
+          "max": 36
+        },
+        "2": {
+          "min": 0,
+          "max": 68
+        },
+        "3": {
+          "min": 0,
+          "max": 0
+        },
+        "4": {
+          "min": 0,
+          "max": 0
+        },
+        "5": {
+          "min": 0,
+          "max": 0
+        },
+        "6": {
+          "min": 0,
+          "max": 0
+        },
+        "7": {
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "name": "load-decode-compile",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "load-decode-simulate",
+      "exit_code": 0,
+      "log_sha256": "aed25e6633b7d151c0763fca5aa0d26854d2c2e3a17646edbadbfde5ef1121d9",
+      "checks": 65536,
+      "latency_enabled_edges": {}
+    },
+    {
+      "name": "numeric-slice-compile",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-slice-simulate",
+      "exit_code": 0,
+      "log_sha256": "425dc72748748fb6bb17e976abd0821b3e57e13c5dbff4f2d12e7bc36f60de6a",
+      "checks": 741,
+      "latency_enabled_edges": {}
+    }
+  ],
+  "passed": true,
+  "original_8087_hardware_vectors": false,
+  "original_instruction_timing": false,
+  "board_tested": false,
+  "checks": 1182948,
+  "date": "2026-10-27",
+  "schema": "palim8087-validation-v1",
+  "local_run": "numeric-final"
+}

@@ -1,0 +1,301 @@
+{
+  "schema": "palim8087-fyl2xp1-zero-argument-v1",
+  "passed": true,
+  "source_git_lf_sha256": {
+    "rtl/palim8087_numeric_slice.sv": "316f04ec5ffe76e6811078bcc46ae115da2d7045135f2ba8fa1b6a0323b22ba8",
+    "rtl/experimental/palim8087_fyl2x_power_two.sv": "15ca67c48b48a17b2aebbb801787ffe5d3a3caa623d5f4a7e5ccdd3d1ce08d99",
+    "sim/fyl2x_numeric_slice_tb.sv": "1bb61347fc0debfc96f220cb44bc754aab58fc6bbcd10e39e7d8a0bfa7a22656",
+    "sim/pin_transcendental_cases.svh": "99f869e65a205993b0b7dd734b6e9de3e19318902b3d486c2ea1739863d48430",
+    "tools/check_fyl2x_slice.py": "d9ab4aa192c1583c645cf883fc0752a36f6354844beff4ccb3f049b36f5bd4cc",
+    "tools/check_transcendental_pins.py": "d2d4056f9d4c987ee14d85d68a8e9d6723e29bf00c4ff1c63c8a1b7bbd966cc0"
+  },
+  "native_capture": false,
+  "native_instruction_timing": false,
+  "board_tested": false,
+  "default_enabled": false,
+  "source_control": {
+    "listing": {
+      "uri": "https://raw.githubusercontent.com/a-mcego/granite/58a1c5a0edba10a63124359a85ad2cb77eee7b35/tools/8087mc/bin/8087mc_out.txt",
+      "bytes": 101452,
+      "sha256": "74fc33b8d01e1fc00fdc2f37256fd3383337e5f18dacce34ae86af6deeb0c088",
+      "retained": false
+    },
+    "consulted_addresses": {
+      "fyl2xp1": [
+        1259,
+        1287
+      ],
+      "zero_and_product": [
+        1446,
+        1460
+      ],
+      "divide": [
+        410
+      ]
+    },
+    "findings": {
+      "argument_zero_branch": true,
+      "shared_path_pop": 1,
+      "zero_or_normal_class_copies_a_temporary": true,
+      "generic_product_path_bypassed": true,
+      "explicit_precision_exception_in_zero_route": false,
+      "shared_control_at_divide_entry": true,
+      "opaque_sign_control_semantics_resolved": false
+    },
+    "report_sha256": "0287a62e89be6a1d5966f9e1b97ccf2c4d146bf9d65633ac6f3f5ddd7559576f"
+  },
+  "software": {
+    "cases": 2496,
+    "counts": {
+      "zero-Y": 192,
+      "positive-result": 1248,
+      "normal-Y": 2304,
+      "negative-result": 1248
+    },
+    "plan_sha256": "af42aa9b629772eb4dafc8ec52d97bbfc38ebdcb2e8c024d2659be8147b9a6b8",
+    "linked_image_sha256": "b76db2e371ad46e2337ba8f622eb1ce7f13863132c35cc109fe33ae3a75d2ccd",
+    "report_sha256": "b02480a54d4e2a42bb8470e1881c66dc7f311919b86184b6c2eeaffffce3db23"
+  },
+  "sequencer": {
+    "checks": {
+      "profile-0": {
+        "checks": 1818,
+        "vectors": 48
+      },
+      "profile-1": {
+        "checks": 205363,
+        "vectors": 4616
+      }
+    },
+    "fixture_sha256": "2c0eec7050401a6cf7821fdb183f8826afb9c4f74238e18697b0274aae19f271",
+    "report_sha256": "55d1dfc213e141b72be6bf75aabb0839c4059a7544d35412d9322bb589669f72"
+  },
+  "earlier_producer_regression": {
+    "vectors": 1505,
+    "checks": 55577,
+    "report_sha256": "e86488035da077440c11c078452fb8633d8f216630935ce6312da184d0e41320"
+  },
+  "pins": {
+    "total_scenarios": 2880,
+    "total_cycles": 200160,
+    "profiles": [
+      {
+        "service_mhz": 48,
+        "external_mhz": 8,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 360,
+        "checks": 1327409,
+        "detailed_bus_sha256": "b7dfbfc3bb18bf7800e37f8fdfc22adbb461b8b98afd3327fa831d2c30dda22d",
+        "wave_archive_sha256": "17e5a14b1d5d51e1ebad9ab975767404105c13f4c739382aa9c1f0f148a6652a",
+        "physical_cycles": 16920,
+        "RQGT_return_after_T4": {
+          "1": 360
+        },
+        "unstalled_intercycle_clocks": {
+          "4": 180
+        }
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 8,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 360,
+        "checks": 2196965,
+        "detailed_bus_sha256": "f2f3842b326694f9db113665c7e5aa67212dd15b19ee37a57ff89287bff567fd",
+        "wave_archive_sha256": "4c53e07ef6829efb2ac67ad720535f665bc78443aef3faed8513adf671369721",
+        "physical_cycles": 33120,
+        "RQGT_return_after_T4": {
+          "1": 360
+        },
+        "unstalled_intercycle_clocks": {
+          "4": 364
+        }
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 10,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 360,
+        "checks": 1114081,
+        "detailed_bus_sha256": "b5582decd23483ec4a517199e50bc8835b36164c305eed82903dd32cb988dff0",
+        "wave_archive_sha256": "c3e6c4db26a96145b5ff2182e9e31bd3f07836f91ffc6d39bb6c8e6f159c8575",
+        "physical_cycles": 16920,
+        "RQGT_return_after_T4": {
+          "1": 360
+        },
+        "unstalled_intercycle_clocks": {
+          "4": 423
+        }
+      },
+      {
+        "service_mhz": 48,
+        "external_mhz": 10,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 360,
+        "checks": 1814881,
+        "detailed_bus_sha256": "7e137d698efa93b7c483591970234a996d3b481d77739a77c8100fa39ed98525",
+        "wave_archive_sha256": "e0cb1924a6d3b490fe5ba9abf7170b7191686250291d40e47dac45f04e76ad25",
+        "physical_cycles": 33120,
+        "RQGT_return_after_T4": {
+          "1": 360
+        },
+        "unstalled_intercycle_clocks": {
+          "4": 822
+        }
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 8,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 360,
+        "checks": 1373578,
+        "detailed_bus_sha256": "1aa70e0cb1803a8bc7b40de0e5856ba70873c4e97b823b1e7b99cfaac4fab3d5",
+        "wave_archive_sha256": "c482481c3ce036eee420b2a851811b1fe906e9579a331ea8baf3e1f77a433890",
+        "physical_cycles": 16920,
+        "RQGT_return_after_T4": {
+          "1": 360
+        },
+        "unstalled_intercycle_clocks": {
+          "4": 154
+        }
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 8,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 360,
+        "checks": 2277427,
+        "detailed_bus_sha256": "69105c39ab06f6a8a8cc5b3f542cbf798f99f748cee9d2eb100ecbcc0425c344",
+        "wave_archive_sha256": "c3d1ed77bdf55eb6908b57a0716fc22739dfd1fd30f683482e959d2dd83669e6",
+        "physical_cycles": 33120,
+        "RQGT_return_after_T4": {
+          "1": 360
+        },
+        "unstalled_intercycle_clocks": {
+          "4": 278
+        }
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 10,
+        "mode_8088": 0,
+        "start_phase": 0,
+        "scenarios": 360,
+        "checks": 1149233,
+        "detailed_bus_sha256": "9b22b8670963ea4c6c9a15c01a0005dabcc32e7a9abfc60f857d12ee9acff8bb",
+        "wave_archive_sha256": "db502e148468f43ba71d0b28d0620bbf663c6f3a0acfdf328a9a7dd043b8f231",
+        "physical_cycles": 16920,
+        "RQGT_return_after_T4": {
+          "1": 360
+        },
+        "unstalled_intercycle_clocks": {
+          "4": 353
+        }
+      },
+      {
+        "service_mhz": 50,
+        "external_mhz": 10,
+        "mode_8088": 1,
+        "start_phase": 0,
+        "scenarios": 360,
+        "checks": 1877043,
+        "detailed_bus_sha256": "37345ddb8e5244712a28c25dbfbdb2c66c34e21f8f67926661c6b4ca2d94fab5",
+        "wave_archive_sha256": "d3d65c08b8093b6a3a8e77766785a632fc72f7adb849c445ceb01d30d0c9391a",
+        "physical_cycles": 33120,
+        "RQGT_return_after_T4": {
+          "1": 360
+        },
+        "unstalled_intercycle_clocks": {
+          "4": 732
+        }
+      }
+    ],
+    "report_sha256": "9530b2e8e13cb23ecfd6218e28953cba23f27c900428ce139db20d2e6491d09e"
+  },
+  "fit": {
+    "ordinary-48": {
+      "internal_mhz": 48.0,
+      "device": "5CSEBA6U23I7",
+      "fitter": {
+        "Total registers": 5442,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 9384,
+        "M10K blocks": 2
+      },
+      "slack_ns": {
+        "slow_setup": 2.058,
+        "slow_hold": 0.253,
+        "fast_setup": 12.448,
+        "fast_hold": 0.12
+      },
+      "report_sha256": "796d87c5e7e3d7a6a6ee6077c5e0e5ae96f001583a10287eff7dcf881c6498c3",
+      "fit_report_sha256": "a7cd5feacb5683a3cf911e5dedc0847aa85ffb1f191b9f0f04562db2e8ba6b5e"
+    },
+    "ordinary-50": {
+      "internal_mhz": 50.0,
+      "device": "5CSEBA6U23I7",
+      "fitter": {
+        "Total registers": 5442,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 9358,
+        "M10K blocks": 2
+      },
+      "slack_ns": {
+        "slow_setup": 1.558,
+        "slow_hold": 0.246,
+        "fast_setup": 11.856,
+        "fast_hold": 0.117
+      },
+      "report_sha256": "40c2c4c470e744ca89dc076ca58ce68bf27fb842d50fabcecf057e0caa9bcbae",
+      "fit_report_sha256": "ad9a634d66001e7ff79d64c021bc5ed1d2ac0d2147e7c468bda16caddc096e94"
+    },
+    "mister-48": {
+      "internal_mhz": 48.0,
+      "device": "5CSEBA6U23I7",
+      "fitter": {
+        "Total registers": 8551,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 14859,
+        "M10K blocks": 2
+      },
+      "slack_ns": {
+        "slow_setup": 1.492,
+        "slow_hold": 0.243,
+        "fast_setup": 12.309,
+        "fast_hold": 0.113
+      },
+      "report_sha256": "3c990d3ee1dd54201791a60f723cc0693cc3f8258c1b02f6f1bb970d5c99ee46",
+      "fit_report_sha256": "4ff11c992761008e93c3c395e1cdb1031f354e245bfdc98ae7054606c1b79d62"
+    },
+    "mister-50": {
+      "internal_mhz": 50.0,
+      "device": "5CSEBA6U23I7",
+      "fitter": {
+        "Total registers": 8551,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 14842,
+        "M10K blocks": 2
+      },
+      "slack_ns": {
+        "slow_setup": 0.547,
+        "slow_hold": 0.256,
+        "fast_setup": 11.554,
+        "fast_hold": 0.119
+      },
+      "report_sha256": "f4a25e40d66f9491876864d02270555b2a3167d35129dfcff249fe307c9a5afb",
+      "fit_report_sha256": "7decae2e73b50733448de5ad394c7f5e466af9c2721d6fac6fcc7bf6e11c9e8c"
+    }
+  },
+  "dos": {
+    "suite_id": "CEA7EF10DF07EF15",
+    "total_rows": 48267,
+    "receipt_sha256": "c43c11ccb8da9190e95088166585b49138d5fbe294f524719dc373dc7d40459f"
+  },
+  "raw_results": "<builds>\\palim8087-fyl2xp1-zero-input-20261118\\build"
+}

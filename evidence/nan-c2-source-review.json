@@ -1,0 +1,26 @@
+{
+  "schema": "palim8087-nan-c2-source-review-v1",
+  "passed": true,
+  "date": "2026-11-06",
+  "source_id": "intel-iapx-august1981-original-consultation",
+  "files": [
+    {
+      "path": "<downloads>/palim8087-controlrefs-20261104/intel-iapx-1981.pdf",
+      "bytes": 57011881,
+      "sha256": "3eea6ca77ad4046ae7ade731410793206eebe8ec9a3f8ae75895685d38f4ffe5"
+    },
+    {
+      "path": "<repo>/build/scale-empty-source-review/intel1981-s79.png",
+      "bytes": 281857,
+      "sha256": "8e912343ecf8977a27f19d4ae099c3486b2b312adff7d3336e63718b1043e6a3"
+    }
+  ],
+  "visual_review": "Retained S-79/PDF762 original-derived render, tableS-32. General NaN response and FPREM-specific complete remainder. Prior S-18 before-exception consultation retained; no new rendering/acquisition.",
+  "documented": "Masked NaN larger absolute payload and masked FPREM indefinite plus complete C2 for infinite dividend/unnormal-denormal modulus.",
+  "implementation_deduction": "Narrow canonical NaN/normal finite domain and same-sign/equal or different-magnitude NaNs; ZERO/EMPTY priority retained, opposite-sign equal ties/D/pseudo/infinity partners excluded. I without mask suppresses publication.",
+  "new_canonical_acquisition": false,
+  "source_bytes_imported_into_Git": false,
+  "hardware_executed": false,
+  "original_timing_qualified": false,
+  "no_new_external_code_or_microcode_consulted": true
+}

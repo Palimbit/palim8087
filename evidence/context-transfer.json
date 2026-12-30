@@ -1,0 +1,61 @@
+{
+  "schema": "palim8087-context-validation-v1",
+  "sources_sha256": {
+    "rtl/palim8087_context_transfer.sv": "59328c0e6f1faf3a1dd47e87e368dcdee3d3bb1f856dcaab30ba36711ead673e",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_serial_register_file.sv": "6f3971de10947e33b883409c5330cad2405fd0e9e280fefeb006d9bac849863e",
+    "sim/context_transfer_tb.sv": "5f0d13fd40dddf9e1a9c2ea558813cf94abe7615c0e3ded1dea6c00a3b755289",
+    "sim/environment_codec_tb.sv": "e1db43380f2441b66c1a7688b8f002ff62b313abf4e4925ce3fbf5792622bfba",
+    "verification/context_reference.py": "98ee1784535289fb5585c021bfe615c76729604d993198a045c43f486ee6b8a2",
+    "tools/check_context.py": "9cbf66af2daba493a48444cb79827af6607b2235d46be34b2f2d2258f704e7ea",
+    "docs/context-transfer.md": "13292f65db80abd3a49a6f032ad255404f670ec980114f65f70e033b34f1b8a3",
+    "docs/sources.json": "a08430879364e7e1d1e719a5778fffde9a986a52dbb89aa8f750aa3b61591ccc"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "vectors_sha256": {
+    "context.hex": "cf8c71096421aeff278d71dcf3f3e76f84953dee7487f2cc896b1c6d2edebe0c",
+    "physical.hex": "5c150e382b106a04681b87fd5a082b1b8ea96b8bf9380cac8ec501a5dde875b1",
+    "codec.hex": "8cb33a4075629a1b127a82019f7a4497b5e14b21192bc2c6e117a96568eac2c7"
+  },
+  "context_cases": 256,
+  "codec_cases": 4210,
+  "steps": [
+    {
+      "name": "version",
+      "exit_code": 0,
+      "log_sha256": "bf20b19345b419d2dcc3c25cbc90486443fc65bd78046ef96c95532d5d98e8a5"
+    },
+    {
+      "name": "environment_codec-compile",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "environment_codec-simulate",
+      "exit_code": 0,
+      "log_sha256": "8a9a97361f4dd2e82149fa2a41012bb043fc1bd86f47aff7071c8ae3d2d5d409",
+      "checks": 8420
+    },
+    {
+      "name": "context_transfer-compile",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "context_transfer-simulate",
+      "exit_code": 0,
+      "log_sha256": "bc982e5c81e6a38a1caa2ff42bef7d0699dd4ff78b235ffebca867e34a8cd38e",
+      "checks": 368953
+    }
+  ],
+  "passed": true,
+  "original_8087_hardware_vectors": false,
+  "instruction_integration": false,
+  "synthesized": false,
+  "timing_qualified": false,
+  "board_tested": false,
+  "checks": 377373
+}

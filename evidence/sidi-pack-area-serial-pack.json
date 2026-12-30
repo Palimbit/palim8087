@@ -1,0 +1,122 @@
+{
+  "kind": "isolated-virtual-port-fit",
+  "top": "palim8087_transcendental_pack",
+  "sources_sha256": {
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f"
+  },
+  "runner_sha256": "e7d99f4c0176619a2c7f55cb274df7aa7be3b8ddd553e12003ba1a5684be7618",
+  "tool_sha256": "c675f7d5c08c16c55daafd9dc468316ae0d14710a78acbe2c6c92d60743cafa8",
+  "tool_version": "Quartus Prime Analysis & Synthesis\r\nVersion 21.1.0 Build 842 10/21/2021 SJ Lite Edition\r\nCopyright (C) 2021  Intel Corporation. All rights reserved.",
+  "constraint_service_mhz": 48,
+  "cases": [
+    {
+      "device": "EP4CE22F17C8",
+      "exit_code": 0,
+      "metrics": {
+        "Total logic elements": 598,
+        "Total combinational functions": 585,
+        "Total registers": 208,
+        "Total memory bits": 0,
+        "Embedded Multiplier 9-bit elements": 0,
+        "Inferred M9K instances": 0
+      },
+      "warnings": [
+        {
+          "severity": "Warning",
+          "code": 10027,
+          "message": "Verilog HDL or VHDL warning at the palim8087_round.sv(29): index expression is not wide enough to address all of the elements in the array File: <repo>/build/sidi-transcendental-pack-dev-20261029/EP4CE22F17C8/palim8087_round.sv Line: 29"
+        }
+      ],
+      "synthesis_log_sha256": "d74fadb2e6ef325b9e360fce707bf3d8e96a54f8b25408ce9ee50a45b99eece6",
+      "report_sha256": "4d1a2c83bd9820ca8279bee5f69600459e18c0708b255d0e72c01e9fb85dc6db",
+      "qsf_sha256": "d5b427cc08fb634299cb880064a4f8d497cbc89491fe8862f10a29f4f72fe420",
+      "sdc_sha256": "483ebd2e8a916ffa42fdf6a5787e69e1991b66dc92bc2742b003c38c58b86409",
+      "fit_steps": [
+        {
+          "name": "fit",
+          "exit_code": 0,
+          "log_sha256": "5009026804cec8544bf23a77c5e4ae492ff30941c26b3614e569a5c2a4e70713"
+        },
+        {
+          "name": "timing",
+          "exit_code": 0,
+          "log_sha256": "92145a4e6ef3219442c84de52b5178c7fc217172675fd68bb63373cc3a8d2eac"
+        }
+      ],
+      "fit_metrics": {
+        "Total logic elements": 598,
+        "Total registers": 208,
+        "Total block memory bits": 0,
+        "M9Ks": 0,
+        "Embedded Multiplier 9-bit elements": 0
+      },
+      "fit_warnings": [
+        {
+          "severity": "Warning",
+          "code": 292013,
+          "message": "Feature LogicLock is only available with a valid subscription license. You can purchase a software subscription to gain full access to this feature."
+        },
+        {
+          "severity": "Warning",
+          "code": 15714,
+          "message": "Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details"
+        },
+        {
+          "severity": "Critical Warning",
+          "code": 169085,
+          "message": "No exact pin location assignment(s) for 1 pins of 1 total pins. For the list of pins please refer to the I/O Assignment Warnings table in the fitter report."
+        },
+        {
+          "severity": "Warning",
+          "code": 114001,
+          "message": "Time value \"20.833333 ns\" truncated to \"20.833 ns\""
+        },
+        {
+          "severity": "Warning",
+          "code": 114001,
+          "message": "Time value \"20.833333 ns\" truncated to \"20.833 ns\""
+        }
+      ],
+      "fitted_ram_clock_mode": null,
+      "timing_reports": {
+        "slow_setup": {
+          "model": "Slow 1200mV 85C Model",
+          "report_sha256": "2fd133cbe96ada2cfa47003a18ca8f30c4497bf9720ff8a33065f24ad0d28627"
+        },
+        "slow_hold": {
+          "model": "Slow 1200mV 85C Model",
+          "report_sha256": "816115c31e4c410aa48d0d45ea63b308943fbe72ac65a5fa4f4bd62b483dc924"
+        },
+        "fast_setup": {
+          "model": "Fast 1200mV 0C Model",
+          "report_sha256": "1e8d5ed57d4efe221e2a28bb63e24b002b06a6789882936fb2462b7f15e40fc4"
+        },
+        "fast_hold": {
+          "model": "Fast 1200mV 0C Model",
+          "report_sha256": "ba6ff4a4781bc1b8bf6c5256b9ec7f2993bd08345ae7285261ae7510ac591d40"
+        }
+      },
+      "internal_slack_ns": {
+        "slow_setup": 1.818,
+        "slow_hold": 0.455,
+        "fast_setup": 12.534,
+        "fast_hold": 0.187
+      },
+      "internal_timing_passed": true,
+      "fit_report_sha256": "c20476191c2ca2f8c32d268abf105c5a40152ad2c7bf196007f9b37b5e991eac",
+      "timing_recipe_sha256": "95437b433ee187c3dc2b4d3ac1578e3bbd205542626169fb7c67556b50ae2083"
+    }
+  ],
+  "passed": true,
+  "fitter": true,
+  "timing_qualified": false,
+  "board_tested": false,
+  "includes_arithmetic": false,
+  "includes_machine_core": false,
+  "includes_load_conversion": false,
+  "includes_load_sequencer": false,
+  "includes_experimental_tangent": false,
+  "numeric_FPTAN": false,
+  "note": "Virtual data ports; E55 is a resource comparison, not a supported board."
+}

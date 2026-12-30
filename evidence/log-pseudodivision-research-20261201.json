@@ -1,0 +1,196 @@
+{
+  "schema": "palim8087-log-pseudodivision-research-evidence-v1",
+  "tested_base": "5fb4731676157340dab919d9003418ce4c7c2a18",
+  "tested_date": "2026-12-01",
+  "native_capture": false,
+  "rtl_changed": false,
+  "selected_rtl_model": false,
+  "reference": "E8087 1.3",
+  "exponent_scout": [
+    -15,
+    -3
+  ],
+  "unchanged_rtl_exponent_guard": [
+    -78,
+    -16
+  ],
+  "historical_source_ids": [
+    "nave-intel-transcendentals-1983",
+    "kahan-pseudo-division-1989"
+  ],
+  "results": {
+    "ordinary_beyond_guard": [
+      430,
+      2184
+    ],
+    "ordinary_at_minus15": [
+      89,
+      168
+    ],
+    "first_pseudodivision": [
+      2127,
+      2184
+    ],
+    "first_holdout": [
+      595,
+      864
+    ],
+    "second_holdout": {
+      "count": 936,
+      "matches": {
+        "anchored": 688,
+        "bounded": 305,
+        "pseudodivision": 672
+      }
+    },
+    "pc64_coefficient_cells": 2,
+    "pc64_scaled_residue": {
+      "hypotheses": 756,
+      "compatible_both": 10,
+      "best_seen_on_second_holdout": {
+        "compatible": [
+          "BFF0A50291FF5534C001",
+          "3FF1D8EEB8CE73658001"
+        ],
+        "matches": 270,
+        "settings": [
+          68,
+          "shift",
+          "odd",
+          "f2xm1",
+          67,
+          false
+        ]
+      }
+    },
+    "pc64_residue_holdout": {
+      "count": 312,
+      "matches": {
+        "prior": 211,
+        "scaled-jam": 173,
+        "shift-jam": 175
+      }
+    },
+    "upper_guard_holdout": {
+      "exponent": -16,
+      "e8087_vectors": 216,
+      "sequencer_vectors": 216,
+      "conflicts": 0,
+      "checks": 9907
+    }
+  },
+  "evidence": {
+    "scout": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\larger-offsets.json",
+      "sha256": "697b127b6a0ace46b71bb71981633eb56de1f3f03b37f9b7aa839d8a94d52e77"
+    },
+    "pseudodivision": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\pseudodivision-hypotheses.json",
+      "sha256": "7bf4f27965c6cb1b50deaba3f65f882333b1e13c5c08d3ce771f5ec9df27ff36"
+    },
+    "counterexamples": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\pseudodivision-counterexamples.json",
+      "sha256": "944c20dd9822d37bf9bc48fd517be33c15ea816bbb592107a8e2318809323e4c"
+    },
+    "holdout": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\pseudodivision-holdout.json",
+      "sha256": "0eb20a89bd3025fa335f8782469ad76aecff96d1beb9718a048fcfb92b109740"
+    },
+    "accumulation": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\pseudodivision-accumulation.json",
+      "sha256": "522a5ec907c950d6e2ad42b91795a1123069d32f1b1e4f6728dadc6bff5e1e6c"
+    },
+    "quotient_anchor": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\pseudodivision-quotient-anchor.json",
+      "sha256": "b0505f153545d55098c9f4af1a106ec02f4157cf402c0afc104be7eb5abcb77a"
+    },
+    "anchor_holdout": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\pseudodivision-anchor-holdout.json",
+      "sha256": "1c90ab4b9e3d64c95360f7f260c0544bbf77d3d5671082eb644f309b2baada57"
+    },
+    "second_holdout": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\pseudodivision-second-holdout.json",
+      "sha256": "e179e4c136a7bb4018943c450d56b50f17e383e1b7ed5ceccb4b5053ecb146d7"
+    },
+    "coefficient_cells": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\pseudodivision-coefficient-cells.json",
+      "sha256": "8efaefe05eacf1d8235190faa33a33d40488e83655a05aec9825e6e458738962"
+    },
+    "cell_compatibility": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\pseudodivision-cell-compatibility.json",
+      "sha256": "75c6fb502f894d259ca3315f518d555dab6c460152920f091376380ee8401bc6"
+    },
+    "scaled_residue": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\pseudodivision-scaled-residue.json",
+      "sha256": "2538ca42231ce5fca068788991e905d8814e40825e0f56f8978b60de749257e5"
+    },
+    "residue_holdout": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\pseudodivision-residue-holdout.json",
+      "sha256": "b23f699ea1a897942c53eea952305606285436b48367ed900a6dff3b04dda960"
+    },
+    "scout_recipe": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\scout-larger-offsets.py",
+      "sha256": "390a2297dc6654aedb49b9a9a1047722c29e3712e9c2dc34a447f35d3cb572b8"
+    },
+    "pseudodivision_recipe": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\compare-log-pseudodivision.py",
+      "sha256": "27d78b47b71cc48547e38420a532e1be6c1e2dfd3311b4e798bb3098fa3f7f5c"
+    },
+    "holdout_recipe": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\check-pseudodivision-holdout.py",
+      "sha256": "17f4b4e08c703bd2c727ec6ead860abd6eec715849e47f8660c199b95d55e881"
+    },
+    "accumulation_recipe": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\check-pseudodivision-accumulation.py",
+      "sha256": "da1da0fbd546cbbdb762ecb48d997f716d6520be7a5696368321eaf1c18115a5"
+    },
+    "quotient_anchor_recipe": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\check-pseudodivision-quotient-anchor.py",
+      "sha256": "11f55709200021729a1754ee30889a569c83c5f7556df05d267ac2d9dccc1435"
+    },
+    "anchor_holdout_recipe": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\check-pseudodivision-anchor-holdout.py",
+      "sha256": "3897ac7544c7b1a52f12e1678035aa0a2b453e77956784247276c53e3ec57799"
+    },
+    "second_holdout_recipe": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\check-pseudodivision-second-holdout.py",
+      "sha256": "83acd57d08a0ef3eaab9f2cea27632b504d8234b5f40ae2b68735fb5962e3704"
+    },
+    "coefficient_cells_recipe": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\probe-pseudodivision-coefficient-cells.py",
+      "sha256": "a02b1fa2950e0874762453e47d52f4399baa6764939b300fed0d91c30ae112cc"
+    },
+    "cell_compatibility_recipe": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\check-pseudodivision-cell-compatibility.py",
+      "sha256": "6dad86deadc9cbf4fe072cb25d3190e0447e74e799657146337624c87771b538"
+    },
+    "scaled_residue_recipe": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\check-pseudodivision-scaled-residue.py",
+      "sha256": "f944521f4394d6d73c8230677ca2e1aa575034f522850d6a9748759d815fe615"
+    },
+    "residue_holdout_recipe": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\check-pseudodivision-residue-holdout.py",
+      "sha256": "0b644ef42343a7fe0821cc79c26d046125d7976f62a2ed7bd597d47696972cb1"
+    },
+    "upper_guard_reference": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\pseudodivision-upper-guard-holdout.json",
+      "sha256": "716213231d1589e35ddc0fc2067dc94fe57bccb23aeba9c04c358d6a0aaa2707"
+    },
+    "upper_guard_recipe": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\check-pseudodivision-upper-guard.py",
+      "sha256": "4bbb78f477d452aae22bd0e2ab120f71ac7e9ffcefa81edc83a6872f2d9aaea3"
+    },
+    "upper_guard_rtl": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\pseudodivision-upper-guard-rtl.json",
+      "sha256": "0c0a43b61b8a5e122f626253027fa7e9ea91cdda87bbc8bc060ad8b3655268b2"
+    },
+    "upper_guard_rtl_recipe": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\run-pseudodivision-upper-guard-rtl.py",
+      "sha256": "0210964bbc38c986674b9bc6169b09758731159e6b92b7a1df4ed1199fd20659"
+    },
+    "upper_guard_rtl_log": {
+      "path": "<builds>\\palim8087-log-precision-exception-20261201\\build\\pseudodivision-upper-guard-rtl.log",
+      "sha256": "06cb510c8d691a023c64378df3238e31a2f8ee05c81a063d6c1caa7bbfe05e51"
+    }
+  }
+}

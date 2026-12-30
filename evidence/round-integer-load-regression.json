@@ -1,0 +1,122 @@
+{
+  "sources_sha256": {
+    "rtl/palim8087_load_convert.sv": "8ef554f396ed06de5352c11349e905156f73f10b0947e40b3106c5005835a1f5",
+    "sim/load_convert_tb.sv": "6ab7f5723fd9235fc6fac6706c3bb78b24164e13dc609ab3f142d7a592f74496",
+    "rtl/palim8087_load_decode.sv": "2680178beb06bd8995c0c1aa1e0d30315fe445a869b5b617a178bab80c3e65e6",
+    "sim/load_decode_tb.sv": "ecb6420e23b304ca898f0b4b07e59620859632cbebb275d25381301686eef487",
+    "rtl/palim8087_numeric_slice.sv": "31b7f26d818308db27394266d7d1d8699a0e309dbf8fb592257aae594b20d392",
+    "sim/numeric_slice_tb.sv": "bfdc1d9bf1c99c5cdee9f450c800363c684e2ed27270808861f890f366579b86",
+    "rtl/palim8087_arithmetic.sv": "5ceb5f2a2758ac24a8683f494839f2ad202a80e611f5c16ab20738507d0fb0dd",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_store_convert.sv": "81862d0d105d6f33f07ee6d741293fcdf26b4c6c7cbc68e35cc67125e7660b52",
+    "rtl/palim8087_store_decode.sv": "b38f16ab532b4e2b2a8fbeb5bfdcd4d8d142c25ea54819d88714667b1bdc6852",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_transfer_decode.sv": "d73a33f2172d199535bfaecd5a801fb95a7c7fcb4c94c05ed7e354b690a9b338",
+    "rtl/palim8087_round_integer.sv": "b1b0c5834559f2141828b4f9e0085131d4c618e497e0dec2fac877daf6b5fc28",
+    "rtl/palim8087_serial_control_slice.sv": "e1f7af8fb08f502a911dd41d3d34664975aa04d0354b6476012d656b8f718a98",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_state.sv": "ed3cfdf87c224f5b5aeca949a7f0c7c88d9ccf0b3c9c74b36ec7395afaa23db1",
+    "rtl/palim8087_serial_register_file.sv": "6f3971de10947e33b883409c5330cad2405fd0e9e280fefeb006d9bac849863e",
+    "verification/load_reference.py": "84bda4791d5d19ee8125d0bd925f4522946cd4d7baa4d784828b55ec9e35f151",
+    "verification/load-encodings.json": "cbde3322d23f7625c80278bfe09c4bd2b33a440e4fc9561736c9b2d79fd5c467",
+    "tools/check_numeric.py": "6f280766fcb64773f3d27f9644e2ffca43ee1eb7be3a732637c92cec4b5000b3",
+    "docs/numeric-loads.md": "c25596a914614232153fd39102c1940146e5fa6f758e09b262aea3df3ba3f94c",
+    "docs/open-fidelity-questions.md": "e41470018e0bfe2ce0cd79d61f26b54b7a95d346726f33f00c89e25b01a18af1",
+    "docs/sources.json": "b3c26d2f525ba65956eb52ea7e36767bb905219dd6a66425b0659ff7e60c39a8"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "reference_vector_sha256": "d58cb95b55dcd5c0cca7a8653e86aa9d950243db468f7e687df72da40fdd4b00",
+  "conversion_vectors": 93360,
+  "load_decode_vector_sha256": "3af5672d41e03355b63b2524b6f3a3b9425bc2dce5df1ed40117d96c5fcd9d61",
+  "load_sequence_vector_sha256": "f5bc3564a367db75338f1f692bb5d3345d77bece9c334c94cb9d821dbf31ce28",
+  "decoded_load_byte_pairs": 144,
+  "steps": [
+    {
+      "name": "version",
+      "exit_code": 0,
+      "log_sha256": "bf20b19345b419d2dcc3c25cbc90486443fc65bd78046ef96c95532d5d98e8a5"
+    },
+    {
+      "name": "load-convert-compile",
+      "exit_code": 0,
+      "log_sha256": "8fb3ee6d83990ab1bd60cf8d7d87603337ad89542f692ffa1a4e45dec3ed4de5"
+    },
+    {
+      "name": "load-convert-simulate",
+      "exit_code": 0,
+      "log_sha256": "11434cad47e608a7554ff110b05002fef281d2f16b31d221fa503946789bac85",
+      "checks": 1117689,
+      "latency_enabled_edges": {
+        "0": {
+          "min": 0,
+          "max": 20
+        },
+        "1": {
+          "min": 0,
+          "max": 36
+        },
+        "2": {
+          "min": 0,
+          "max": 68
+        },
+        "3": {
+          "min": 0,
+          "max": 0
+        },
+        "4": {
+          "min": 0,
+          "max": 0
+        },
+        "5": {
+          "min": 0,
+          "max": 0
+        },
+        "6": {
+          "min": 0,
+          "max": 0
+        },
+        "7": {
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "name": "load-decode-compile",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "load-decode-simulate",
+      "exit_code": 0,
+      "log_sha256": "b94a10b60c6bc635db2fccb064e4d6cc882bb99b38d6d0583f829844e46a5f9a",
+      "checks": 65536,
+      "latency_enabled_edges": {}
+    },
+    {
+      "name": "numeric-slice-compile",
+      "exit_code": 0,
+      "log_sha256": "85c0b1edb5a54f663c4354b0c3617b4f3737ae10d33504206fe2bd05f5062b91"
+    },
+    {
+      "name": "numeric-slice-simulate",
+      "exit_code": 0,
+      "log_sha256": "9a940ad7d63ad116c132dbc1b4f698bc4fb9a71c13f57d47b6368102cde82d0f",
+      "checks": 816,
+      "latency_enabled_edges": {}
+    }
+  ],
+  "passed": true,
+  "original_8087_hardware_vectors": false,
+  "original_instruction_timing": false,
+  "board_tested": false,
+  "checks": 1184041,
+  "date": "2026-10-28",
+  "schema": "palim8087-validation-v1",
+  "local_run": "round-integer-load-regression"
+}

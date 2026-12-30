@@ -1,0 +1,203 @@
+{
+  "schema": "palim8087-restore-controls-v1",
+  "base_commit": "25f632784b3ea6f1eb2511b8a1ba6e2312c2647e",
+  "passed": true,
+  "RTL_changed": false,
+  "steps": [
+    {
+      "name": "word",
+      "kind": "word",
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "57355950cdc3a8ec9424feeb44e61d37971dd314de4a45e952b07802280c90a2",
+      "checks": 9319612,
+      "case_counts": [
+        29852,
+        1076
+      ]
+    },
+    {
+      "name": "bytes",
+      "kind": "bytes",
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "45e24b4f58bf6138dfd33feed7a2b747a38e0844c4f7b93eb9aa942c60dc2a6b",
+      "checks": 4308051,
+      "case_counts": [
+        160,
+        960,
+        640,
+        136
+      ]
+    },
+    {
+      "name": "header",
+      "kind": "header",
+      "exit_code": 0,
+      "expected_rejection": false,
+      "log_sha256": "c9bdbd89ca04a8edc7b473204a466ccb08da567ee76e9397e2d66dc4b6943cf6",
+      "checks": 458752,
+      "case_counts": []
+    },
+    {
+      "name": "keep-old-IR",
+      "kind": "word",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "a11cb8df7215210b1d443c8a132e2d3a085607f69838ff6d8afc2678e8624fb6",
+      "failure": "FATAL: <repo>\\build\\restore-controls-final\\source\\sim\\context_instruction_tb.sv:79: case 0 state 26: pending publication shares final restore edge"
+    },
+    {
+      "name": "use-old-masks",
+      "kind": "word",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "ed07a66eed27bc0a4742bc55be8676fa30f3d3f731d1af974005b643317be9b6",
+      "failure": "FATAL: <repo>\\build\\restore-controls-final\\source\\sim\\context_instruction_tb.sv:79: case 0 state 0: independent old context established"
+    },
+    {
+      "name": "merge-old-flags",
+      "kind": "word",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "8e3dc39b1732b5161fbea5f6fcd56ba0907f7ee350295ab6ffd131d1fb39e261",
+      "failure": "FATAL: <repo>\\build\\restore-controls-final\\source\\sim\\context_instruction_tb.sv:79: case 0 state 0: restored architectural image"
+    },
+    {
+      "name": "lose-restored-IEM",
+      "kind": "word",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "0cadf99d8b9af59c33c592af9ff7bd1fc3869386a80249dfb2fe047413cfd642",
+      "failure": "FATAL: <repo>\\build\\restore-controls-final\\source\\sim\\context_instruction_tb.sv:79: case 0 state 0: independent old context established"
+    },
+    {
+      "name": "publish-at-header",
+      "kind": "word",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "faf82fedb96b41b0a8dbfe67225eccd8b4a25fb831c4d37a4b02cb31ce5d04a4",
+      "failure": "FATAL: <repo>\\build\\restore-controls-final\\source\\sim\\context_instruction_tb.sv:79: case 0 state 26: no early metadata/pending publication during load"
+    },
+    {
+      "name": "wrong-payload-TOP",
+      "kind": "word",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "60f37acf3f6ac574629ff0f24001fcb2fdf07be6f82f5fea5591c6606e6127fa",
+      "failure": "FATAL: <repo>\\build\\restore-controls-final\\source\\sim\\context_instruction_tb.sv:79: case 32 state 0: physical payload exact"
+    },
+    {
+      "name": "ignore-byte-READY",
+      "kind": "bytes",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "086181e115e8158d75b7922c7ab6f10054407f5ec18bee4ca5245d050a431f5b",
+      "failure": "FATAL: <repo>\\build\\restore-controls-final\\source\\sim\\numeric_memory_tb.sv:63: v=0 state=26 byte=1 fault=-1: context command base retained separately from saved numeric pointer"
+    },
+    {
+      "name": "ignore-byte-fault",
+      "kind": "bytes",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "0d536ce92a6ccc424a71fe7b0da57d9b426e37076d51aec127be8d4d43737aa2",
+      "failure": "FATAL: <repo>\\build\\restore-controls-final\\source\\sim\\numeric_memory_tb.sv:63: v=0 state=26 byte=1 fault=0: context command base retained separately from saved numeric pointer"
+    },
+    {
+      "name": "ignore-context-cancel",
+      "kind": "bytes",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "c0e125cf426c6fdc336b9646072db63e3345883c4bed7ea1474895f2385d8038",
+      "failure": "FATAL: <repo>\\build\\restore-controls-final\\source\\sim\\numeric_memory_tb.sv:63: v=0 state=0 byte=1 fault=0: FNINIT clears context quarantine"
+    },
+    {
+      "name": "allow-reserved-header",
+      "kind": "header",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "c3aae292ec09ac98f3277957538726433c79de58afd2ce786b2a4bb6adc2a92e",
+      "failure": "FATAL: <repo>\\build\\restore-controls-final\\source\\sim\\header_check_tb.sv:10: mode 0 flags 0 mask 0 reserved 0001"
+    },
+    {
+      "name": "allow-remasked-header",
+      "kind": "header",
+      "exit_code": 1,
+      "expected_rejection": true,
+      "log_sha256": "f540dc39eff35c592b9923c04eac8adff7d51bf36cbc3fca3e1041b58f6aa3eb",
+      "failure": "FATAL: <repo>\\build\\restore-controls-final\\source\\sim\\header_check_tb.sv:10: mode 6 flags 0 mask 0 reserved 0000"
+    }
+  ],
+  "mutants_rejected": 11,
+  "source_git_lf_sha256": {
+    "rtl/palim8087_arithmetic.sv": "6de6820a276125e241c25583a3f53d81b2904ee5d5a6803ef87d1a62a2c2f009",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_context_header_check.sv": "3614a28f067cfd6638cee1f2ac95812001bc49b09fac3f88c1d87182631005ed",
+    "rtl/palim8087_context_memory_transfer.sv": "0f3c3f9f58d38663023c01b8e85416dba7986905adbbaedbdee8388483486aa8",
+    "rtl/palim8087_context_slice.sv": "89020175c34110d15f5c1f2413a90d223dec452cbb937383c2efca2957a7ba2d",
+    "rtl/palim8087_context_transfer.sv": "da02711aaad7399492eb2c9b27dffc359df8d832eb8c51e6a871455a6ace1550",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_cpu_bus_capture.sv": "d55fa01d8684d2c9a559143e0e7c5a047e1c7b79bbb92e8d8cd87ec475375959",
+    "rtl/palim8087_cpu_first_word.sv": "9b95b73733dd0c0dff71797db4f404a69264c0d6c32189cbdb55cd3699ecbc4f",
+    "rtl/palim8087_cpu_pin_sampler.sv": "7c0540db4ccdedbfddc45c8dcd206e0ae33e64591e1a1fec88d24a6c21cc3aab",
+    "rtl/palim8087_cpu_tracker.sv": "4480aac2ccec4b68eb8fa104fe571a8942029bd454a69162ab49a6d16d5f4092",
+    "rtl/palim8087_cpu_tracking_slice.sv": "b5bd449feefb35201dd2c9740fe9e1cbb6263a97ec109fe55920e290d5f8e7eb",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_grs_add.sv": "90aefa1e6056d9f89ae06dfc7622dd2c44bbdf319323555fdd97f4a599e3d2be",
+    "rtl/palim8087_grs_shift.sv": "8ea0a56c0587868a1603415cca7f0b030ceeab51dd16633df3fa8513878f695e",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_arbiter.sv": "9bfae3102081f35141372d11c73c4407758a4f9101beeeba381656b6e4d51b13",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_memory_word_port.sv": "65c07038e30dea3e1d8625b335f78155d12bde8e08618787d043f45107876f56",
+    "rtl/palim8087_numeric_context_memory_slice.sv": "e9a33afd0bd62e13339e6d8c02c9ef296f589a1e8bfe83a59d814c67bbbf4a2e",
+    "rtl/palim8087_numeric_memory_slice.sv": "ccecaa3adf53a7731220b65e5f43b372cb166c17490b666530860de7cce26646",
+    "rtl/palim8087_numeric_slice.sv": "e67df8b66d48c446aef0ae28cde87288f9094a6a5b263cbc14a57ee1e32b5368",
+    "rtl/palim8087_operand_memory_transfer.sv": "2dbf41673e1e6b2126393cf813068f12f8402e905c865bebe68fcf2d67d3e4fa",
+    "rtl/palim8087_pin_burst_bridge.sv": "0a778dd6ac6c4e999e50d7402682817191935eb2f3b8c395a1e71d8fba2a7b03",
+    "rtl/palim8087_pin_odd_bridge.sv": "6abdffd50b35075b65de279a1eb7944cc56f95659c574532a422d563f580aa35",
+    "rtl/palim8087_pin_slice.sv": "93d3cc991def90ab1e75c4d8092b369be4d8664369134ae471b3a2d8ea65f7c8",
+    "rtl/palim8087_pin_word_bridge.sv": "7d901ae0fecc5f63b4aef6cc5e4d6af4d3f31819cc5c50d13432d45519b7ab5c",
+    "rtl/palim8087_pin_word_master.sv": "67e18b52230796c264d4580ee842c0ca04defc92f94a29f24811ed2d81db9085",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "0a38325ff5a8649d627809605f1446d0a54076d367777057341315a93e14f050",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_round_integer.sv": "44f71d5106a5608e9de66544fda62d052e07c00e7a1f73f3e02d2ee973295176",
+    "rtl/palim8087_rqgt.sv": "d7ff0cee6a27e4e48396a37225b2cea2769347d82e4bfad50bee7c29e0659336",
+    "rtl/palim8087_scale.sv": "5bf7a5fcaecb4aed46ed5b8190ad88cf7c78e505a07e859d6384474e012e4fea",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "889a72667f69a0cace482823f2c11bd38caf76670577a991fa12fd1631ef8e78",
+    "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+    "rtl/palim8087_temporary64.sv": "3d3e2dd1fe1417bb86a2a56fb1656f83e702b2dea308e34d2e4d005a763d695b",
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "rtl/palim8087_transfer_decode.sv": "acd6313f47eb213f6ac025b26e6c9393abbeeadbf430e1757150151799c8deef",
+    "sim/context_instruction_tb.sv": "2194dfa44e67d5beb7ad3cf17203e61f8eae92af322c416963e17221c1eb4d43",
+    "sim/numeric_memory_tb.sv": "997507179096699525ef9d6cb329da82888cbafd5db57f5e249334fd18c73794",
+    "sim/header_check_tb.sv": "5bd5d4e913e3316966fbc6384380f75bd3b211982cc67b52c9dbe98ed8a78758",
+    "verification/context_reference.py": "98ee1784535289fb5585c021bfe615c76729604d993198a045c43f486ee6b8a2",
+    "tools/check_restore_controls.py": "6a03f1755e3130fd2c106c1292ff1fe3869384824cb7a2e71a8211a852fe4b0c"
+  },
+  "fixture_sha256": {
+    "bases.hex": "8a994770af6337843467860e2e3b641a7fa87abcf1e0dd5dc6fc86dcf44435a1",
+    "physical-bytes.hex": "c04310d5be4c59349bbe4ca3ee8ca7257d5513d9adc1547a4b5e912ca3e26079",
+    "physical.hex": "44dfc99887413bd4d9ac66177ff2ad1d8a52276ed2e4ddc3e55180467e299f77",
+    "vectors-bytes.hex": "756d9e9b8454e9931bec0d618e9bb14da4d9575597ec9f1ced80b435e63db7b1",
+    "vectors.hex": "0e8a24d86a548742bcd277d39f35c673b9e2f7bb3296b8cebfffaca5916a18c0"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "qualification": "Own decoded word/byte restore profiles with prior quiet/pending states, complete flag/mask/IEM matrix, atomic pointer/metadata publication, RAM preservation/full logical payload order, faults/cancel and bounded unsupported-header rejection. Original active/remasked IR semantics and native latency/pin edges remain unqualified; no admission or acknowledgement RTL changed."
+}

@@ -1,0 +1,613 @@
+{
+  "schema": "palim8087-rounding-tangent-mutations-v1",
+  "passed": true,
+  "sources_sha256": {
+    "rtl/palim8087_arithmetic.sv": "6de6820a276125e241c25583a3f53d81b2904ee5d5a6803ef87d1a62a2c2f009",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "37830182a2d3d7f8ba18cd71dfe085564d99be814c75964dcd61d8f18094f8bf",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_context_slice.sv": "9f503ecbe4334a06930f68607462695c52c7c2fd39345ff58533d1cd6691b3d3",
+    "rtl/palim8087_context_transfer.sv": "a20d2026fcf63e06380944917014c949193c4912ce57eb5fe06b93dafca5efd6",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_numeric_slice.sv": "495ac886799f40e7cb56996cadaa7f6fa4dbec1d94aab09bababed0316c3e1f0",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "0a8ad3aac27679970df75d323cc062d7f2ac871667fa75f06152b9b273f44bf2",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_round_integer.sv": "b1b0c5834559f2141828b4f9e0085131d4c618e497e0dec2fac877daf6b5fc28",
+    "rtl/palim8087_scale.sv": "a004e01c633ae666f36d1f6d2231693442a9a0e62d7cc3c4490257f7fe9307fb",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "889a72667f69a0cace482823f2c11bd38caf76670577a991fa12fd1631ef8e78",
+    "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+    "rtl/palim8087_transfer_decode.sv": "8ceefe944587bfd2bb734d751a4af5a44df20cbd453ebaad63f2051b47f5d5f0",
+    "sim/rounding_grs_tb.sv": "73d5cc50b342f299483bff411e4d4d1b19c06d15fca8fa6948ac0e1be0347797",
+    "sim/tangent_stack_tb.sv": "d3f3482746fc6221ae0790d123c16d446f2e6ade78652bf80371adea2fc69034",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "tools/check_rounding_tangent.py": "6637908fda1168b452be9d81851ae327e47c608f5f03e295355823e23a7ed827",
+    "tools/check_rounding_tangent_mutations.py": "3499643e9104771875de0c92d6ab91a6fe1ae92bbe461365e55c5bc7c71b09e4",
+    "docs/rounding-tangent.md": "775684cea554e26b77be1bfa517493c9c90e3501b8794e3b1f07504d360c6772",
+    "docs/sources.json": "a3cae553a4d189d59822705bf82aac9beef210ca2b8d94c1de9dc08210a4b096"
+  },
+  "baseline_sha256": "1e561bc57c3c1f7d500c66c17d3d2c4f50a8ed3e883ba36f88748bc53a8f3b58",
+  "runner_sha256": "3499643e9104771875de0c92d6ab91a6fe1ae92bbe461365e55c5bc7c71b09e4",
+  "vector_sha256": "511fe9a8516c8d2eb79bf3a7cf0e950fd4e117b627b9b5baad15464dd538079b",
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "mutations": [
+    {
+      "name": "sticky-does-not-break-tie",
+      "source": "rtl/palim8087_round.sv",
+      "replaced": "discarded_mask >> 1",
+      "with_text": "(discarded_mask >> 1) & ~67'd1",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\rounding_grs_tb.sv:28: rounding vector 393 PC 0 RC 0 sign 0 GRS 40000040000000001",
+      "mutated_source_sha256": "7ada4a9194b72478c8c13181ecef594e3cccf495d047a227cf263b0134040512",
+      "log_sha256": "4782a521a7751462f5e5b0c0f6c80ddcbdf841ff4ec81edeb8b06f409695fe15",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "rounding_grs_tb",
+          "-o",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\sticky-does-not-break-tie\\test.vvp",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\sticky-does-not-break-tie\\palim8087_round.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\rounding_grs_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\sticky-does-not-break-tie\\test.vvp",
+          "+vectors=<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\rounding.hex",
+          "+count=107008"
+        ]
+      ]
+    },
+    {
+      "name": "ties-always-up",
+      "source": "rtl/palim8087_round.sv",
+      "replaced": "guard_bit && (below_guard || retained[0])",
+      "with_text": "guard_bit",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\rounding_grs_tb.sv:28: rounding vector 392 PC 0 RC 0 sign 0 GRS 40000040000000000",
+      "mutated_source_sha256": "c4e781d846f55e829f72bd748855accef93fd043d2d241aaeaed4313d440c1e0",
+      "log_sha256": "e6d81e8ba5ff484c0c9ebf49bc30f79078343d2cae59ffc0e022359aff820aed",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "rounding_grs_tb",
+          "-o",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\ties-always-up\\test.vvp",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\ties-always-up\\palim8087_round.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\rounding_grs_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\ties-always-up\\test.vvp",
+          "+vectors=<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\rounding.hex",
+          "+count=107008"
+        ]
+      ]
+    },
+    {
+      "name": "ignore-round-bit",
+      "source": "rtl/palim8087_round.sv",
+      "replaced": "below_guard=|(significand_grs & (discarded_mask >> 1));",
+      "with_text": "below_guard=significand_grs[0];",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\rounding_grs_tb.sv:28: rounding vector 394 PC 0 RC 0 sign 0 GRS 40000040000000002",
+      "mutated_source_sha256": "937ebb9eba0ba3dc259d059feefe3a4a639190ebe1d74c00e97030896b25f843",
+      "log_sha256": "3ee351c692d74c3db9986f93f77b891950530c052dd22297bcf56f5d9c0010e6",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "rounding_grs_tb",
+          "-o",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\ignore-round-bit\\test.vvp",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\ignore-round-bit\\palim8087_round.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\rounding_grs_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\ignore-round-bit\\test.vvp",
+          "+vectors=<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\rounding.hex",
+          "+count=107008"
+        ]
+      ]
+    },
+    {
+      "name": "down-ignores-sign",
+      "source": "rtl/palim8087_round.sv",
+      "replaced": "magnitude_increased=sign && inexact",
+      "with_text": "magnitude_increased=!sign && inexact",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\rounding_grs_tb.sv:28: rounding vector 3345 PC 0 RC 1 sign 0 GRS 40000000000000001",
+      "mutated_source_sha256": "e7d7c79fff26d89f69863451958c60ae4db0339b6aa55d25034bc52ab4aec8cf",
+      "log_sha256": "176344cae1bda3e3d4bd1e2b84587546e7d19229cd41894bc509142d4ef4ee70",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "rounding_grs_tb",
+          "-o",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\down-ignores-sign\\test.vvp",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\down-ignores-sign\\palim8087_round.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\rounding_grs_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\down-ignores-sign\\test.vvp",
+          "+vectors=<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\rounding.hex",
+          "+count=107008"
+        ]
+      ]
+    },
+    {
+      "name": "lose-rounding-carry",
+      "source": "rtl/palim8087_round.sv",
+      "replaced": "carry=rounded[64]",
+      "with_text": "carry=0",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\rounding_grs_tb.sv:28: rounding vector 2936 PC 0 RC 0 sign 0 GRS 7fffffc0000000000",
+      "mutated_source_sha256": "137b0a93eb3b8bbe508dfffcdd4ba39ff383baf9bafaf9633884af868a0ef259",
+      "log_sha256": "d8f00f21a6c142df29625a0ad01e43a1c5761daed0357d404e44e6ba6aeacce1",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "rounding_grs_tb",
+          "-o",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\lose-rounding-carry\\test.vvp",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\lose-rounding-carry\\palim8087_round.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\rounding_grs_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\lose-rounding-carry\\test.vvp",
+          "+vectors=<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\rounding.hex",
+          "+count=107008"
+        ]
+      ]
+    },
+    {
+      "name": "wrong-53-bit-boundary",
+      "source": "rtl/palim8087_round.sv",
+      "replaced": "trailing=6'd11",
+      "with_text": "trailing=6'd10",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\rounding_grs_tb.sv:28: rounding vector 26833 PC 2 RC 0 sign 0 GRS 40000000000001001",
+      "mutated_source_sha256": "f61c5a2faa78d386a3acc91d94410e57dda9bdca6b75d9b6c2e783a7de04049b",
+      "log_sha256": "898999bf8b376de9b59e39321a8a24d80d3cf2c6b4dfb8ced821fcb4770da558",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "rounding_grs_tb",
+          "-o",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\wrong-53-bit-boundary\\test.vvp",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\wrong-53-bit-boundary\\palim8087_round.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\rounding_grs_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\wrong-53-bit-boundary\\test.vvp",
+          "+vectors=<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\rounding.hex",
+          "+count=107008"
+        ]
+      ]
+    },
+    {
+      "name": "wrong-24-bit-boundary",
+      "source": "rtl/palim8087_round.sv",
+      "replaced": "trailing=6'd40",
+      "with_text": "trailing=6'd39",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\rounding_grs_tb.sv:28: rounding vector 377 PC 0 RC 0 sign 0 GRS 40000020000000001",
+      "mutated_source_sha256": "fdfa6e9802244022e598b2e223c861dbe603ec181b6fb874e1cf9d8964838f47",
+      "log_sha256": "cb3eed13ccc2bc228061ce6fce99e52a559873d90ef6248c2376e14e2775b227",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "rounding_grs_tb",
+          "-o",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\wrong-24-bit-boundary\\test.vvp",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\wrong-24-bit-boundary\\palim8087_round.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\rounding_grs_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\wrong-24-bit-boundary\\test.vvp",
+          "+vectors=<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\rounding.hex",
+          "+count=107008"
+        ]
+      ]
+    },
+    {
+      "name": "enable-reserved-PC",
+      "source": "rtl/palim8087_round.sv",
+      "replaced": "unsupported=precision_control==2'b01",
+      "with_text": "unsupported=1'b0",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\rounding_grs_tb.sv:23: PC qualification vector 80256",
+      "mutated_source_sha256": "90e5ce25080074d8fa4fbfa5fc428fba44d9165996ee6ff99407c68e19a6f9ab",
+      "log_sha256": "7de90ecfbcee06d618b32b4fd7706c5ec2db32954c9a0d898ff0c95c6d0164cd",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "rounding_grs_tb",
+          "-o",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\enable-reserved-PC\\test.vvp",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\enable-reserved-PC\\palim8087_round.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\rounding_grs_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\enable-reserved-PC\\test.vvp",
+          "+vectors=<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\rounding.hex",
+          "+count=107008"
+        ]
+      ]
+    },
+    {
+      "name": "admit-masked-empty-pair",
+      "source": "rtl/palim8087_numeric_slice.sv",
+      "replaced": "(!control_word[0] || (overflow && top_tag!=3))",
+      "with_text": "(!control_word[0] || overflow)",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\tangent_stack_tb.sv:51: qualified admission only vector 136 state 0",
+      "mutated_source_sha256": "066440996ef3c68dd623aefd62643bd9d0ba447ea19f647ef8850c974b998f73",
+      "log_sha256": "7c2d5889180dd48609a3be7d232b1e64b81e26ef95de9aede227e18d6f537eb9",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_stack_tb",
+          "-o",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\admit-masked-empty-pair\\test.vvp",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_arithmetic.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_arithmetic_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_arithmetic_special.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_compare.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_compare_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_context_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_context_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_context_transfer.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_control_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_control_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_control_state.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_environment_codec.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_extract.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_load_convert.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_load_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_memory_decode.sv",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\admit-masked-empty-pair\\palim8087_numeric_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_pointer_state.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_register_file.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_remainder.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_round_integer.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_scale.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_serial_control_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_serial_register_file.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_sqrt.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_store_convert.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_store_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_transfer_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\tangent_stack_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\admit-masked-empty-pair\\test.vvp"
+        ]
+      ]
+    },
+    {
+      "name": "overwrite-source-on-overflow",
+      "source": "rtl/palim8087_numeric_slice.sv",
+      "replaced": "original_top<=stack_top;source_slot<=stack_top;destination<=proposed_top;",
+      "with_text": "original_top<=stack_top;source_slot<=stack_top;destination<=stack_top;",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\tangent_stack_tb.sv:51: one masked-overflow push vector 152 state 0",
+      "mutated_source_sha256": "ba7d6f11551954bb56a323730aea07723857966599b6e66346e6bda36ddd673e",
+      "log_sha256": "f61c5d71b3567c4029fd5785222591bbefd21642c48615b1f1736ae825a7fd33",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_stack_tb",
+          "-o",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\overwrite-source-on-overflow\\test.vvp",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_arithmetic.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_arithmetic_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_arithmetic_special.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_compare.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_compare_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_context_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_context_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_context_transfer.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_control_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_control_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_control_state.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_environment_codec.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_extract.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_load_convert.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_load_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_memory_decode.sv",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\overwrite-source-on-overflow\\palim8087_numeric_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_pointer_state.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_register_file.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_remainder.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_round_integer.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_scale.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_serial_control_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_serial_register_file.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_sqrt.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_store_convert.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_store_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_transfer_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\tangent_stack_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\overwrite-source-on-overflow\\test.vvp"
+        ]
+      ]
+    },
+    {
+      "name": "lose-stack-I",
+      "source": "rtl/palim8087_numeric_slice.sv",
+      "replaced": "completion_reported<=0;completion_tag<=2;completion_exceptions<=1;",
+      "with_text": "completion_reported<=0;completion_tag<=2;completion_exceptions<=0;",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\tangent_stack_tb.sv:51: held reply cannot replay vector 0 state 0",
+      "mutated_source_sha256": "409509b1fbf2d1dca60650ad198e2bddc9d43667a6d223fc9086bffad3c5a3e4",
+      "log_sha256": "160edb894ab8673851dc89c98b55dc61a1d0a7dd345dcf6ac47870cbecdb71a0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_stack_tb",
+          "-o",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\lose-stack-I\\test.vvp",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_arithmetic.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_arithmetic_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_arithmetic_special.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_compare.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_compare_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_context_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_context_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_context_transfer.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_control_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_control_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_control_state.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_environment_codec.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_extract.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_load_convert.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_load_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_memory_decode.sv",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\lose-stack-I\\palim8087_numeric_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_pointer_state.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_register_file.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_remainder.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_round_integer.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_scale.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_serial_control_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_serial_register_file.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_sqrt.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_store_convert.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_store_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_transfer_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\tangent_stack_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\lose-stack-I\\test.vvp"
+        ]
+      ]
+    },
+    {
+      "name": "invent-P-before-stack-I",
+      "source": "rtl/palim8087_numeric_slice.sv",
+      "replaced": "completion_reported<=0;completion_tag<=2;completion_exceptions<=1;",
+      "with_text": "completion_reported<=0;completion_tag<=2;completion_exceptions<=33;",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\tangent_stack_tb.sv:51: held reply cannot replay vector 0 state 0",
+      "mutated_source_sha256": "2af9dbdff93f43e3c8d6551a377c7ddab11d9f79cb8db8982e17a786b4fbbb34",
+      "log_sha256": "160edb894ab8673851dc89c98b55dc61a1d0a7dd345dcf6ac47870cbecdb71a0",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_stack_tb",
+          "-o",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\invent-P-before-stack-I\\test.vvp",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_arithmetic.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_arithmetic_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_arithmetic_special.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_compare.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_compare_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_context_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_context_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_context_transfer.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_control_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_control_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_control_state.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_environment_codec.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_extract.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_load_convert.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_load_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_memory_decode.sv",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\invent-P-before-stack-I\\palim8087_numeric_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_pointer_state.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_register_file.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_remainder.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_round_integer.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_scale.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_serial_control_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_serial_register_file.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_sqrt.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_store_convert.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_store_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_transfer_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\tangent_stack_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\invent-P-before-stack-I\\test.vvp"
+        ]
+      ]
+    },
+    {
+      "name": "publish-unmasked-before-I",
+      "source": "rtl/palim8087_numeric_slice.sv",
+      "replaced": "commit_payload<=control_word[0];indefinite_result<=1;",
+      "with_text": "commit_payload<=1;indefinite_result<=1;",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\tangent_stack_tb.sv:51: no stack publication on before-I or unsupported pair vector 0 state 0",
+      "mutated_source_sha256": "8f136e430a2158e74a2990922ce93b87d1e6b50fb70677178f81d6d5fd3636d0",
+      "log_sha256": "cfe076f66030db2529bec8520856fdd5113214a90d46a04386a2335ed1e6308e",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_stack_tb",
+          "-o",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\publish-unmasked-before-I\\test.vvp",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_arithmetic.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_arithmetic_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_arithmetic_special.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_compare.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_compare_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_context_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_context_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_context_transfer.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_control_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_control_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_control_state.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_environment_codec.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_extract.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_load_convert.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_load_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_memory_decode.sv",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\publish-unmasked-before-I\\palim8087_numeric_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_pointer_state.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_register_file.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_remainder.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_round_integer.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_scale.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_serial_control_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_serial_register_file.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_sqrt.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_store_convert.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_store_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_transfer_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\tangent_stack_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\publish-unmasked-before-I\\test.vvp"
+        ]
+      ]
+    },
+    {
+      "name": "omit-masked-overflow-push",
+      "source": "rtl/palim8087_numeric_slice.sv",
+      "replaced": "push_after<=1;pop_after<=0;exchange_more<=0;saved_transfer<=0;",
+      "with_text": "push_after<=0;pop_after<=0;exchange_more<=0;saved_transfer<=0;",
+      "killed": true,
+      "exit_code": 1,
+      "failure": "FATAL: <repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\tangent_stack_tb.sv:51: one masked-overflow push vector 152 state 0",
+      "mutated_source_sha256": "ec0a4968f6cc38b8c5e7269373c39c85dafa09ffa4fdfc689503429984905ed4",
+      "log_sha256": "f61c5d71b3567c4029fd5785222591bbefd21642c48615b1f1736ae825a7fd33",
+      "commands": [
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+          "-g2012",
+          "-s",
+          "tangent_stack_tb",
+          "-o",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\omit-masked-overflow-push\\test.vvp",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_arithmetic.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_arithmetic_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_arithmetic_special.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_compare.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_compare_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_context_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_context_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_context_transfer.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_control_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_control_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_control_state.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_environment_codec.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_extract.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_load_convert.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_load_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_memory_decode.sv",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\omit-masked-overflow-push\\palim8087_numeric_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_pointer_state.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_register_file.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_remainder.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_round.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_round_integer.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_scale.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_serial_control_slice.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_serial_register_file.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_sqrt.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_store_convert.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_store_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\rtl\\palim8087_transfer_decode.sv",
+          "<repo>\\build\\rounding-original-rounding-tangent-frozen-20261029\\source\\sim\\tangent_stack_tb.sv"
+        ],
+        [
+          "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+          "<repo>\\build\\rounding-original-mutations-frozen-20261029\\omit-masked-overflow-push\\test.vvp"
+        ]
+      ]
+    }
+  ]
+}

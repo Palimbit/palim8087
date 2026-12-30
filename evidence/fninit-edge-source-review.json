@@ -1,0 +1,64 @@
+{
+  "schema": "palim8087-fninit-edge-source-review-v1",
+  "date": "2026-11-04",
+  "ap113": {
+    "source_id": "intel-ap113-1981",
+    "url": "https://www.ardent-tool.com/CPU/docs/Intel/808x/8087/appnotes/AP-113.pdf",
+    "sha256": "bba87553c4ca98161acf6b9f2592b36a950f61d0e645565d992790922ca53fee",
+    "bytes": 3974675,
+    "custody": "Immutable temporary consultation outside Git",
+    "distribution": "unknown",
+    "local_original": "<downloads>\\palim8087-fninit-20261104\\AP-113.pdf",
+    "printed_pages_visually_reviewed": [
+      "title",
+      "11",
+      "13",
+      "20",
+      "25"
+    ],
+    "derived_render_sha256": {
+      "ap113-p11.png": "0702ebb1093c7b6c5b2050e8b13d16b344656bbbf7843f8ae915b547a01d7e7b",
+      "ap113-p13.png": "a2055db8c322b6d90357493110bbe8157e99dc8a036d71004dfeadbb33ede64a",
+      "ap113-p20.png": "0dd7d78ab465566c1a27fb81016b6e357d54f74863b401241c27ea98ad8a6ae0",
+      "ap113-p25.png": "d9d643555f6c554002b5964cb6d82e9942d6d1777a14ad52d70c5108e1dcc2c2",
+      "ap113-title.png": "70881c9796f8539e236643d34282fcc2ef0628d129f4a6605270f481ed7e29f5"
+    }
+  },
+  "existing_datasheet": {
+    "source_id": "intel-8087-datasheet-205835-007",
+    "printed_page": "3-100, Figure9",
+    "consultation": "Reused immutable prior consultation PDF, visual rendering only",
+    "render_sha256": "6f43ad5dc2905a4d148cff2887a1c6a4da2f448704f92eecc287d6048ad7ab36"
+  },
+  "additional_link_only": [
+    "intel-patent-us4270167a",
+    "intel-patent-us4338675a",
+    "shirriff-8087-decoding-2026"
+  ],
+  "findings_document": "docs/fninit-abort-investigation.md",
+  "negative_finding_scope": "Reviewed sections and searches only; absence of a found FNINIT waveform is not proof that none exists.",
+  "native_abort_edge_determined": false,
+  "rtl_abort_policy_changed": false,
+  "unresolved": [
+    "native FNINIT READY/strobe/return edges",
+    "odd8086 whole-operand packing discrepancy",
+    "AP-113 FNDISI/BUSY conflict with selected IEM profile"
+  ],
+  "failed_retrievals": [
+    {
+      "url": "https://www.bitsavers.org/components/intel/appNotes/AP-113_Getting_Started_With_the_Numeric_Data_Processor_Feb81.pdf",
+      "result": "403 in web retrieval; Ardent mirror used"
+    },
+    {
+      "tool": "web screenshots of AP-113 mirror",
+      "result": "Unresolved PDF screenshots; local immutable PDF rendered instead"
+    },
+    {
+      "tool": "local pdftotext at assumed Poppler path",
+      "result": "Executable absent; not used. Visual renders succeeded."
+    }
+  ],
+  "native_hardware_executed": false,
+  "excluded_source_used": false,
+  "external_code_imported": false
+}

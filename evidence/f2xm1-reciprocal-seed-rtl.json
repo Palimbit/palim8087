@@ -1,0 +1,185 @@
+{
+  "schema": "palim8087-f2xm1-reciprocal-seed-RTL-v1",
+  "passed": true,
+  "software_observations": 3505,
+  "admitted_software": 3497,
+  "ambiguous_software": 8,
+  "own_rejected_domain_vectors": 1424,
+  "vectors": 4929,
+  "RTL_checks": 958267,
+  "detected_faults": {
+    "wrong-A": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\wrong-A.vvp",
+        "+vectors=<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\frames.hex",
+        "+count=4929"
+      ],
+      "exit_code": 1,
+      "log_sha256": "fe00b28ff2599eec589e4b016131d51d4cd0f3127903c5544e09f0425cf1ad74"
+    },
+    "ignore-alias": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\ignore-alias.vvp",
+        "+vectors=<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\frames.hex",
+        "+count=4929"
+      ],
+      "exit_code": 1,
+      "log_sha256": "150866cc4b536335cbbde5054c968406f49faed43b88ff3a6b446f388a2f8a7f"
+    },
+    "omit-denominator-borrow": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\omit-denominator-borrow.vvp",
+        "+vectors=<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\frames.hex",
+        "+count=4929"
+      ],
+      "exit_code": 1,
+      "log_sha256": "c2ae82407fa73d8feb7a5588adf64823d1467922a63601ee1d7f4bd04f382302"
+    },
+    "wrong-normal-exponent": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\wrong-normal-exponent.vvp",
+        "+vectors=<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\frames.hex",
+        "+count=4929"
+      ],
+      "exit_code": 1,
+      "log_sha256": "ffb1eeadd5cf8798f99d19d0a00971964366745c82674e606eaaf106a0ba4ede"
+    },
+    "short-division": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\short-division.vvp",
+        "+vectors=<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\frames.hex",
+        "+count=4929"
+      ],
+      "exit_code": 1,
+      "log_sha256": "a6bb5033f165ccfe97a1f04af9afbae136d4a858d720245ef3c3c1657da45480"
+    },
+    "lost-sticky": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\lost-sticky.vvp",
+        "+vectors=<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\frames.hex",
+        "+count=4929"
+      ],
+      "exit_code": 1,
+      "log_sha256": "fe00b28ff2599eec589e4b016131d51d4cd0f3127903c5544e09f0425cf1ad74"
+    },
+    "live-input": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\live-input.vvp",
+        "+vectors=<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\frames.hex",
+        "+count=4929"
+      ],
+      "exit_code": 1,
+      "log_sha256": "1316ab3cfaca3ce75f053dbe53122fcfdb5d8ff705a84990f9d86b6504e67a7d"
+    },
+    "uncanceled-child": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\uncanceled-child.vvp",
+        "+vectors=<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\frames.hex",
+        "+count=4929"
+      ],
+      "exit_code": 1,
+      "log_sha256": "26bddc4a526282dd784d21dbaa2512f5bd35fc7528d80ed73772d668ce18c70f"
+    },
+    "paused-progress": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\paused-progress.vvp",
+        "+vectors=<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\frames.hex",
+        "+count=4929"
+      ],
+      "exit_code": 1,
+      "log_sha256": "8e02cc6f440b7c478a24a67576a17d8908e2ee5becb36d395736980c9b7772c3"
+    },
+    "old-upper-limit": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\old-upper-limit.vvp",
+        "+vectors=<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\frames.hex",
+        "+count=4929"
+      ],
+      "exit_code": 1,
+      "log_sha256": "167e80b8797e135268eef3724b48e355346d161cd0429b304f8f25cb062207ad"
+    }
+  },
+  "steps": {
+    "lint": {
+      "command": [
+        "<tools>/verilator\\ucrt64\\bin\\verilator_bin.exe",
+        "--lint-only",
+        "-Wall",
+        "--top-module",
+        "palim8087_f2xm1_reciprocal_seed",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_reciprocal_seed.sv",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\source\\rtl\\palim8087_round.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "597f562643ea203cbc06fc6e8cf4a4d677326c853245cda9a19e460cf26c17fb"
+    },
+    "compile": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "f2xm1_reciprocal_seed_tb",
+        "-o",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\envelope.vvp",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\source\\rtl\\experimental\\palim8087_f2xm1_reciprocal_seed.sv",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\source\\rtl\\palim8087_transcendental_product.sv",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\source\\sim\\f2xm1_reciprocal_seed_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "d138915dc841e232e92833891b6b4b91729350e2f5ebcc44c69a1ff9e1439ba7"
+    },
+    "simulate": {
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\envelope.vvp",
+        "+vectors=<repo>\\build\\f2xm1-reciprocal-seed-rtl-20261031b\\frames.hex",
+        "+count=4929"
+      ],
+      "exit_code": 0,
+      "log_sha256": "8ba97f0789ab46e93b88ea664f509741453d4ee536f0b599380f323bebfacef5"
+    }
+  },
+  "fixture_sha256": "4b9db9a12eac5742305efdce2d3749c8082c1be65d13a81ca84a521ea8ed60d0",
+  "input_receipts_sha256": {
+    "<repo>\\evidence\\f2xm1-reference.json": "8ade9b98861af4e04ebda6f287b8ce65424a5e60bb376596361a8fe32915fecc",
+    "<repo>\\evidence\\f2xm1-precision-domain.json": "13086c702ad448a23424b1bd5852e9d9ff8344882bf27181ac47296c44ef8b87",
+    "<repo>\\evidence\\f2xm1-reconstruction-observations.json": "fb944d2d34d7487e81829c2b39e0e2ee9c49bbd269c1ad2b902471974b266a1a",
+    "build\\f2xm1-seed-followup-20261031.json": "30cd5459bc7ce36e7ea0b3f97c641d15cd5fdb1cde3700d926f9ba9db6ba7f49",
+    "build\\f2xm1-seed-alias-capture-20261031.json": "77a1d121bc06e66eef3a34e1f71ae50cb6935771359848d87a6c84584a8c5099"
+  },
+  "source_git_lf_sha256": {
+    "rtl/experimental/palim8087_f2xm1_reciprocal_seed.sv": "c22acb01fb73b81c5a6086860f3268fe5a1fd24bfd63432fdfcf7f424aaeca83",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "sim/f2xm1_reciprocal_seed_tb.sv": "63b74162832a175ec36f127cc10d2b7b71c34062b4eb69670ca8f746818ef174",
+    "tools/check_f2xm1_reciprocal_seed.py": "8be8eb359bf613a9436416ef8dc776df908904338200a9f36f3c620c90bd5a32",
+    "verification/f2xm1_seed_envelope_reference.py": "d6113a556d13efa584ab0996aa35250ccad4d658192feb520b0c96b257370bbe",
+    "verification/f2xm1_reciprocal_seed_reference.py": "b4607415b7dd5f082872d7e4127563f6109aac629929ecbb025519ea8dfd7ed9",
+    "verification/f2xm1_seed_constraints.py": "c3b9d255b1bf1bc04ef9145a23942a10f1d861144220686cd8bb1ae6045e7282",
+    "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09",
+    "verilator_bin.exe": "8987e8fbc4c0e884e4df18bc716c4bfced2973f84ff124ba63f1a747e8191c10"
+  },
+  "maximum_enabled_service_edges": 172,
+  "native_capture": false,
+  "instruction_F2XM1_enabled": false,
+  "original_controls_qualified": false,
+  "original_instruction_timing": false,
+  "limitation": "Data-only frozen reciprocal-coordinate PC3 seed envelope biased16320..16366. Own mathematical constants and upward denominator cut fitted to software, not qualified native controls. Two quadratic aliases retained; no ISA, flags, full reconstruction or original timing."
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "palim8087-context-encodings-v1",
+  "basis": "Intel August 1981 S-40/S-41 and appendix A-2; WAIT is a CPU operation",
+  "memory_groups": [
+    {"opcode": "D9", "reg": 4, "load": true, "full": false, "bytes": 14, "name": "FLDENV"},
+    {"opcode": "D9", "reg": 6, "load": false, "full": false, "bytes": 14, "name": "FNSTENV"},
+    {"opcode": "DD", "reg": 4, "load": true, "full": true, "bytes": 94, "name": "FRSTOR"},
+    {"opcode": "DD", "reg": 6, "load": false, "full": true, "bytes": 94, "name": "FNSAVE"}
+  ]
+}

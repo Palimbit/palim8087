@@ -1,0 +1,58 @@
+{
+ "schema": "palim8087-fpatan-gated-evidence-v1",
+ "date": "2026-12-18",
+ "base": "e96f2ae",
+ "kind": "unit equivalence, sequencer chip rows, isolated and system fits; no pin scenarios, no board",
+ "checks": {
+  "fpatan_serial_revision": {
+   "cases": 240000,
+   "passed": true,
+   "longest_cycles": 529
+  },
+  "fpatan_serial_vs_general": {
+   "cases": 80000,
+   "passed": true
+  },
+  "check_lint": {
+   "passed": true
+  },
+  "chip_rows_same_as_base": {
+   "fpatan": [
+    2025,
+    2645
+   ],
+   "log": [
+    1718,
+    2064
+   ]
+  }
+ },
+ "isolated_fit_alm": {
+  "before": 1230,
+  "no_left_selector": 996,
+  "no_right_selector": 946,
+  "no_selectors": 669,
+  "after": 1023,
+  "after_a_input_sum_only": 937,
+  "after_no_halving": 950
+ },
+ "fit": {
+  "tool": "Quartus 21.1",
+  "device": "5CSEBA6U23I7",
+  "top": "palim8087_pin_slice",
+  "service_mhz": 48,
+  "before": {
+   "alm": 9752,
+   "fpatan_alm": 975.3,
+   "slow_setup_ns": 1.978,
+   "slow_hold_ns": 0.253
+  },
+  "after": {
+   "alm": 9496,
+   "registers": 5567,
+   "fpatan_alm": 749.3,
+   "slow_setup_ns": 0.991,
+   "slow_hold_ns": 0.253
+  }
+ }
+}

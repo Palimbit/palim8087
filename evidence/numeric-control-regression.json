@@ -1,0 +1,97 @@
+{
+  "sources_sha256": {
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_state.sv": "ed3cfdf87c224f5b5aeca949a7f0c7c88d9ccf0b3c9c74b36ec7395afaa23db1",
+    "rtl/palim8087_control_slice.sv": "07cad278ab29d9bf5acd4e97f9288abc752cb43ab0d217e1f9d9f9953d37c696",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_serial_register_file.sv": "6f3971de10947e33b883409c5330cad2405fd0e9e280fefeb006d9bac849863e",
+    "rtl/palim8087_serial_control_slice.sv": "e1f7af8fb08f502a911dd41d3d34664975aa04d0354b6476012d656b8f718a98",
+    "sim/control_decode_tb.sv": "3a96808604b6cc5ae7d150fb4d13c8d3c824756a2e8c5d75c15855d6342b29e3",
+    "sim/control_state_tb.sv": "7351be1dc63eba5899631a3aea906b8d158211c9de301c41d9220cbc7cf0a339",
+    "sim/control_slice_tb.sv": "bceb417e4ea5520f72278e13ed3904284ae9cef0cc75311a98f08888869960e6",
+    "sim/serial_register_file_tb.sv": "26ba9124e3e254db9e4c8d3373730acf635f580e6082863aff97ddb713c3f65d",
+    "sim/serial_control_slice_tb.sv": "b27db823fdc8e9fa62da2d4f29261a591ecab332a18364715a3855d5c8bf9009",
+    "verification/control-encodings.json": "5f874547ee0e2063acecf47f23c2c6ee83c2d0ad0fe42601e971b16f1d8e4fc0",
+    "tools/check_control.py": "c1613c67c7ce04ec9afd93b310c88f988da0cc5a6a9a6bc2f40b2331b7e25049",
+    "docs/sources.json": "270a6607043f075d08ed80e79b6d69d21e85b91e39f12b5a22cb43fa224f0bd5",
+    "docs/control.md": "20496faaafb75efdce5116f82e291052dff897dcc20d5f10f1dcf7e72f9b5469",
+    "docs/serial-register-file.md": "aebd5fe31d5dc73cd2327d7e82092bcb2e9ad6414ce53df33debbebaca8b2e17"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "reference_vector_sha256": "e51ecac2952a83cdcebebff68b438ac39f2caaddf2829598b641a024423ce6bd",
+  "recognized_byte_pairs": 87,
+  "steps": [
+    {
+      "name": "version",
+      "exit_code": 0,
+      "log_sha256": "bf20b19345b419d2dcc3c25cbc90486443fc65bd78046ef96c95532d5d98e8a5"
+    },
+    {
+      "name": "control_decode-compile",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "control_decode-simulate",
+      "exit_code": 0,
+      "log_sha256": "95c3ea04f39df0dc07179579e9a9e791bb4b900c9dbcd86656346371fad40881",
+      "checks": 131072
+    },
+    {
+      "name": "control_state-compile",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "control_state-simulate",
+      "exit_code": 0,
+      "log_sha256": "098d1488e0554e93fbbccc3ede4c6fc2da12310cf5a97ed34c6e02ff2df5434f",
+      "checks": 40984
+    },
+    {
+      "name": "control_slice-compile",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "control_slice-simulate",
+      "exit_code": 0,
+      "log_sha256": "58bdd7015756af365ebe833e79ac75c64063fa62e427863d2ebe51023124fd85",
+      "checks": 87
+    },
+    {
+      "name": "serial_register_file-compile",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "serial_register_file-simulate",
+      "exit_code": 0,
+      "log_sha256": "e52abecea2ec53ada427d8a611557069d51f10dbdc6923aafba8d82b685b885a",
+      "checks": 7282
+    },
+    {
+      "name": "serial_control_slice-compile",
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "serial_control_slice-simulate",
+      "exit_code": 0,
+      "log_sha256": "859f13a0b6a81123cc88db0661bd482d3d416f3457e564f7f898ad6b8aaef41e",
+      "checks": 268
+    }
+  ],
+  "passed": true,
+  "original_8087_hardware_vectors": false,
+  "synthesized": false,
+  "timing_qualified": false,
+  "board_tested": false,
+  "checks": 179693,
+  "date": "2026-10-27",
+  "schema": "palim8087-validation-v1",
+  "local_run": "numeric-control-regression"
+}

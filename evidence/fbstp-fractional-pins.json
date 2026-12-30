@@ -1,0 +1,381 @@
+{
+  "schema": "palim8087-fbstp-fractional-pins-v1",
+  "passed": true,
+  "native_capture": false,
+  "default_enabled": false,
+  "original_instruction_timing": false,
+  "sources_sha256": {
+    "rtl/experimental/palim8087_fbstp_fractional.sv": "0b47381817b225c1ee31e47f86ab9d2901ad455e06a3b8f663b6b851fe3ace83",
+    "rtl/palim8087_arithmetic.sv": "0667dac7f9154a8bc516c90d010e5f6bac2d885a56ca7115082e29a88c94ceb4",
+    "rtl/palim8087_arithmetic_decode.sv": "20a10f81bc13a23c024a26b0fa7d13c28d7deb41a5b361bc08f6282482088930",
+    "rtl/palim8087_arithmetic_special.sv": "718eba92b0d8de8d874dbdc5aabebf2c801e112b66a3bd03cab5329b2f8a9956",
+    "rtl/palim8087_compare.sv": "f04b9893d212c8ab94bb66df60e932e8f828844fc62f00d138bae3e7106464fa",
+    "rtl/palim8087_compare_decode.sv": "ba99eb73dc2f650e15953b11637063f42149bfbba2878e0882d951a563471fb9",
+    "rtl/palim8087_context_decode.sv": "2f4f75c0bebbb1e3499402017b4a7d2dcfd3f1aaeaad2d333433384ba72b8fde",
+    "rtl/palim8087_context_header_check.sv": "3614a28f067cfd6638cee1f2ac95812001bc49b09fac3f88c1d87182631005ed",
+    "rtl/palim8087_context_memory_transfer.sv": "0f3c3f9f58d38663023c01b8e85416dba7986905adbbaedbdee8388483486aa8",
+    "rtl/palim8087_context_slice.sv": "89020175c34110d15f5c1f2413a90d223dec452cbb937383c2efca2957a7ba2d",
+    "rtl/palim8087_context_transfer.sv": "da02711aaad7399492eb2c9b27dffc359df8d832eb8c51e6a871455a6ace1550",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "rtl/palim8087_control_slice.sv": "19b203ce8f56e2464241100417f0085b14583547cb31d44072eec970a15eb5bf",
+    "rtl/palim8087_control_state.sv": "10548a0dfb01d2e59ecbfc455730b961356b2d43bc157952f923584e290125bf",
+    "rtl/palim8087_cpu_bus_capture.sv": "d55fa01d8684d2c9a559143e0e7c5a047e1c7b79bbb92e8d8cd87ec475375959",
+    "rtl/palim8087_cpu_first_word.sv": "9b95b73733dd0c0dff71797db4f404a69264c0d6c32189cbdb55cd3699ecbc4f",
+    "rtl/palim8087_cpu_pin_sampler.sv": "7c0540db4ccdedbfddc45c8dcd206e0ae33e64591e1a1fec88d24a6c21cc3aab",
+    "rtl/palim8087_cpu_tracker.sv": "4480aac2ccec4b68eb8fa104fe571a8942029bd454a69162ab49a6d16d5f4092",
+    "rtl/palim8087_cpu_tracking_slice.sv": "047497ff15a78038f6306f0929ded8944fe22bcee175e89672deebffb1fd3eb9",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_extract.sv": "d9cacf9cf322c1c9a07624d2c113a220c192bc399a2d0904f86b429ad8aba51f",
+    "rtl/palim8087_grs_add.sv": "90aefa1e6056d9f89ae06dfc7622dd2c44bbdf319323555fdd97f4a599e3d2be",
+    "rtl/palim8087_grs_shift.sv": "8ea0a56c0587868a1603415cca7f0b030ceeab51dd16633df3fa8513878f695e",
+    "rtl/palim8087_load_convert.sv": "0dec8b0e04f2a0e9796e5c8f09022779a7d8d9cbce3566f0c1356e0fd647c31b",
+    "rtl/palim8087_load_decode.sv": "ffbe5a902f17f7b08952e20fa527c0108b47282a7bad196b94593a4287ce45e6",
+    "rtl/palim8087_memory_arbiter.sv": "9bfae3102081f35141372d11c73c4407758a4f9101beeeba381656b6e4d51b13",
+    "rtl/palim8087_memory_decode.sv": "2b352dd5585e56cbe252dd530effb414822fdf4ec7170682c997b7b053968d10",
+    "rtl/palim8087_memory_word_port.sv": "65c07038e30dea3e1d8625b335f78155d12bde8e08618787d043f45107876f56",
+    "rtl/palim8087_numeric_context_memory_slice.sv": "e9a33afd0bd62e13339e6d8c02c9ef296f589a1e8bfe83a59d814c67bbbf4a2e",
+    "rtl/palim8087_numeric_memory_slice.sv": "90f061e9591d6017d70bc159359742981cb4e47d9bc1428bd9d380b28970d677",
+    "rtl/palim8087_numeric_slice.sv": "dab3bc292ccbe9c3e03319dbd7fb828565c1c91c71110a4405d0df8d13896825",
+    "rtl/palim8087_operand_memory_transfer.sv": "2dbf41673e1e6b2126393cf813068f12f8402e905c865bebe68fcf2d67d3e4fa",
+    "rtl/palim8087_pin_burst_bridge.sv": "0a778dd6ac6c4e999e50d7402682817191935eb2f3b8c395a1e71d8fba2a7b03",
+    "rtl/palim8087_pin_odd_bridge.sv": "6abdffd50b35075b65de279a1eb7944cc56f95659c574532a422d563f580aa35",
+    "rtl/palim8087_pin_slice.sv": "8aa1ad5956617ec27a3a470048ee2e8e769757d0e5273107a21f39490663646f",
+    "rtl/palim8087_pin_word_bridge.sv": "7d901ae0fecc5f63b4aef6cc5e4d6af4d3f31819cc5c50d13432d45519b7ab5c",
+    "rtl/palim8087_pin_word_master.sv": "67e18b52230796c264d4580ee842c0ca04defc92f94a29f24811ed2d81db9085",
+    "rtl/palim8087_pointer_state.sv": "c4f98aef2fde2313b8d6eedf8516bc59fde1c6b8acde4bee805d44c9df4d4914",
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "rtl/palim8087_remainder.sv": "136b8528eb483f3755ba77f01088acae10ffd21559fc31729f04d5f8ac332ab4",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "rtl/palim8087_round_integer.sv": "e76f188c6105a1e83fd89c589cc1f5cf750272567374493b36ddd091b22ae816",
+    "rtl/palim8087_rqgt.sv": "d7ff0cee6a27e4e48396a37225b2cea2769347d82e4bfad50bee7c29e0659336",
+    "rtl/palim8087_scale.sv": "1318f11894c85d4068fdce8610aae30fff4faedeb21415db3f004d749a9dc918",
+    "rtl/palim8087_serial_control_slice.sv": "d00195aeaf40fd308aebc0829fc5571cd3689086fa1b9a337ddeec5b4520a1e4",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_sqrt.sv": "656503d22eb6d58284529387ad27e0cdc9788f6ecc280c44ad7b7c42bc0aac4f",
+    "rtl/palim8087_store_convert.sv": "ecae3a30a9f971a20c2d604b494cae1b986acf808fef9b5e75fc37182fcf2091",
+    "rtl/palim8087_store_decode.sv": "aa582a0de3101f8354ea7fa1c1b015993efc8138cc58fac3faeca8eff28b2b23",
+    "rtl/palim8087_temporary64.sv": "3d3e2dd1fe1417bb86a2a56fb1656f83e702b2dea308e34d2e4d005a763d695b",
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_transcendental_product.sv": "83c2e43be05a653afc35c52b7f861efdfb4ed08b9f40d1647a45326df4d29d25",
+    "rtl/palim8087_transfer_decode.sv": "acd6313f47eb213f6ac025b26e6c9393abbeeadbf430e1757150151799c8deef",
+    "sim/pin_fbstp_fractional_cases.svh": "0fe07aa4535d043770ebba00b36d0bc02b0bedc57f0ceb5d5d0b4f30bf58ff1c",
+    "sim/pin_nan_c2_tb.sv": "d097619ec567b83de2812975b5a1b7fab0ed3c6d7f67fb388acea0defc73f8cf",
+    "tools/check_f2xm1_pins.py": "0fd4db3fe5861a2cfb3072758a3dd1e7ed35a2c0493a41fc035f9c13e4e90f50",
+    "tools/check_fbstp_fractional_pins.py": "48ae65465c34919b9c3817f9c281f277e8bcf275387e0b111f7dee2ecd966070",
+    "tools/check_pin_cadence.py": "875b22f36d27d9f9dea8cfb25636fd8baa28b7a39ace52599309c6b955e0dde4",
+    "verification/context_reference.py": "98ee1784535289fb5585c021bfe615c76729604d993198a045c43f486ee6b8a2",
+    "verification/pin_ratio_reference.py": "09e63d36615060f0960376db4ebdd92f34e0ea64d5204e362d9a8575683733c9"
+  },
+  "rtl_receipt_sha256": "7641934d0a372030bacec44e8e0ecfb0a8ac6d5fbb41c1e2f2dbfec58be9757c",
+  "rtl_fixture_sha256": "4cbbfffe65b824b9eb9b93c96a215e967d5edb19b662002533dfe4a9b38a6302",
+  "fixture_sha256": "e7a858d69cb101b48c53db7a90413c21ebea7eefc964bc33deba656c1c165832",
+  "driver_sha256": "b19be7bcb8d098327094a43182d8208ee78c5e2af78b775050229d25b8ed6c2e",
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "writebacks_by_alignment": {
+    "even": 29,
+    "odd": 35
+  },
+  "results": [
+    {
+      "service_mhz": 48,
+      "external_mhz": 8,
+      "mode_8088": 0,
+      "start_phase": 0,
+      "scenarios": 92,
+      "checks": 398480,
+      "simulated_bus": {
+        "physical_cycles": 4679,
+        "leases": 156,
+        "clock_pairs_checked": 28459,
+        "requested_average_service_edges_per_CPU_clock": "6/1",
+        "continuous_clock_spacing_checked": true,
+        "all_intercycle_clocks": {
+          "4": 3517,
+          "5": 798,
+          "6": 162,
+          "7": 39,
+          "8": 5,
+          "9": 2
+        },
+        "unstalled_intercycle_clocks": {
+          "4": 47
+        },
+        "return_after_T4_end_clocks": {
+          "1": 156
+        },
+        "four_clock_unstalled_cadence": true,
+        "active_strobe_READY_low_rises": 2221,
+        "terminal_READY_low_after_valid_sample": 1006
+      },
+      "detailed_bus_sha256": "4e3ec35311129c95fc05cd9cc5c69fcfa946bf7ce765ac4eed4cf302c1b251ae",
+      "compile_log_sha256": "713969762733494e6d069a42ee821df8b12bbb60e1fb8af6429460259bcf508e",
+      "sim_log_sha256": "6a0cf9698c074cabb2464ea00fb4f1f48b78f1b34b09d76be59795f123fc8e39",
+      "raw_wave_sha256": "75ae7abab34eadad33b3049ae6859eb2d2f164e6758b221c599cc1f987debe7a",
+      "wave_archive_sha256": "3a2e0b68471ece754feb384cc6ec037a66d2546131c9e5ffb3b81b288131bf58"
+    },
+    {
+      "service_mhz": 48,
+      "external_mhz": 8,
+      "mode_8088": 1,
+      "start_phase": 0,
+      "scenarios": 92,
+      "checks": 654059,
+      "simulated_bus": {
+        "physical_cycles": 9104,
+        "leases": 156,
+        "clock_pairs_checked": 47741,
+        "requested_average_service_edges_per_CPU_clock": "6/1",
+        "continuous_clock_spacing_checked": true,
+        "all_intercycle_clocks": {
+          "4": 7007,
+          "5": 1526,
+          "6": 318,
+          "7": 79,
+          "8": 12,
+          "9": 5,
+          "10": 1
+        },
+        "unstalled_intercycle_clocks": {
+          "4": 111
+        },
+        "return_after_T4_end_clocks": {
+          "1": 156
+        },
+        "four_clock_unstalled_cadence": true,
+        "active_strobe_READY_low_rises": 4370,
+        "terminal_READY_low_after_valid_sample": 1954
+      },
+      "detailed_bus_sha256": "37ec6f1de00139c4fa7ade66d2cbfef9a9b5d3456fe2f405533b54e60d0f679c",
+      "compile_log_sha256": "713969762733494e6d069a42ee821df8b12bbb60e1fb8af6429460259bcf508e",
+      "sim_log_sha256": "9bdacda1f97bdd412596d013058901aa0fab07cc2ccee07086498699423a0129",
+      "raw_wave_sha256": "dcad9df814fbfad0b8c81964433bb7e49c9d26e43a77be8d434d6521beba3b46",
+      "wave_archive_sha256": "3e08072c852357fd91b7d51b6420b4725a5d159ea522910c95f3f5ea47af06be"
+    },
+    {
+      "service_mhz": 48,
+      "external_mhz": 10,
+      "mode_8088": 0,
+      "start_phase": 0,
+      "scenarios": 92,
+      "checks": 329360,
+      "simulated_bus": {
+        "physical_cycles": 4679,
+        "leases": 156,
+        "clock_pairs_checked": 29102,
+        "requested_average_service_edges_per_CPU_clock": "24/5",
+        "continuous_clock_spacing_checked": true,
+        "all_intercycle_clocks": {
+          "4": 3534,
+          "5": 763,
+          "6": 178,
+          "7": 38,
+          "8": 9,
+          "9": 1
+        },
+        "unstalled_intercycle_clocks": {
+          "4": 97
+        },
+        "return_after_T4_end_clocks": {
+          "1": 156
+        },
+        "four_clock_unstalled_cadence": true,
+        "active_strobe_READY_low_rises": 2224,
+        "terminal_READY_low_after_valid_sample": 1029
+      },
+      "detailed_bus_sha256": "68c6c7d4e20c1508789fa20968cafef10213a64578d0e8db3c87fb041a0820eb",
+      "compile_log_sha256": "713969762733494e6d069a42ee821df8b12bbb60e1fb8af6429460259bcf508e",
+      "sim_log_sha256": "ff7a5310ef9483abba9a5f13779c6b6ab045201b167793dd6d1ccf82b02572e9",
+      "raw_wave_sha256": "85bac39c9814084841cc7c2936f51d28dd533811dca899bd2cfa5a26a1d3807a",
+      "wave_archive_sha256": "e045da73946630791fa3562874a9c1473284d5264bfc783d17c53fce4fafd304"
+    },
+    {
+      "service_mhz": 48,
+      "external_mhz": 10,
+      "mode_8088": 1,
+      "start_phase": 0,
+      "scenarios": 92,
+      "checks": 535435,
+      "simulated_bus": {
+        "physical_cycles": 9104,
+        "leases": 156,
+        "clock_pairs_checked": 48364,
+        "requested_average_service_edges_per_CPU_clock": "24/5",
+        "continuous_clock_spacing_checked": true,
+        "all_intercycle_clocks": {
+          "4": 7037,
+          "5": 1473,
+          "6": 349,
+          "7": 71,
+          "8": 14,
+          "9": 3,
+          "10": 1
+        },
+        "unstalled_intercycle_clocks": {
+          "4": 226
+        },
+        "return_after_T4_end_clocks": {
+          "1": 156
+        },
+        "four_clock_unstalled_cadence": true,
+        "active_strobe_READY_low_rises": 4227,
+        "terminal_READY_low_after_valid_sample": 1917
+      },
+      "detailed_bus_sha256": "b510a4f05e7fb5e7fb3081a7e78119cf8fec1caddbcb06987cbf46f10f07a117",
+      "compile_log_sha256": "713969762733494e6d069a42ee821df8b12bbb60e1fb8af6429460259bcf508e",
+      "sim_log_sha256": "d69378a83eed4f10cae735c77250dfb95bb4a4cff493ea63225651b7bbfe9f17",
+      "raw_wave_sha256": "79d32b4339002880f85f8309b5c3eedcc4f9972146689a4c059a7aa22d9eeb78",
+      "wave_archive_sha256": "60b091dde624fb4c23bfb9af9bb53e978ab07eb905cd04c17ceff25d9156c893"
+    },
+    {
+      "service_mhz": 50,
+      "external_mhz": 8,
+      "mode_8088": 0,
+      "start_phase": 0,
+      "scenarios": 92,
+      "checks": 411812,
+      "simulated_bus": {
+        "physical_cycles": 4679,
+        "leases": 156,
+        "clock_pairs_checked": 28272,
+        "requested_average_service_edges_per_CPU_clock": "25/4",
+        "continuous_clock_spacing_checked": true,
+        "all_intercycle_clocks": {
+          "4": 3585,
+          "5": 729,
+          "6": 161,
+          "7": 41,
+          "8": 5,
+          "9": 2
+        },
+        "unstalled_intercycle_clocks": {
+          "4": 41
+        },
+        "return_after_T4_end_clocks": {
+          "1": 156
+        },
+        "four_clock_unstalled_cadence": true,
+        "active_strobe_READY_low_rises": 2144,
+        "terminal_READY_low_after_valid_sample": 981
+      },
+      "detailed_bus_sha256": "7c0946c10f1a9dd5873ff67f9689b8a158fcc83f518d4d55105533b9696e77d4",
+      "compile_log_sha256": "713969762733494e6d069a42ee821df8b12bbb60e1fb8af6429460259bcf508e",
+      "sim_log_sha256": "5118e6933540c3ce2ca2ebbb03715688fc80996a4cf99c2fb6270bb8f6979fa8",
+      "raw_wave_sha256": "20720126a110d2cc27b3d5492956c0c2643860e4fca11578680bf88eda86607c",
+      "wave_archive_sha256": "f13556a115a687667374db3958f8bd2fec3014d068e3642f14b5fa89c95024d2"
+    },
+    {
+      "service_mhz": 50,
+      "external_mhz": 8,
+      "mode_8088": 1,
+      "start_phase": 0,
+      "scenarios": 92,
+      "checks": 676263,
+      "simulated_bus": {
+        "physical_cycles": 9104,
+        "leases": 156,
+        "clock_pairs_checked": 47478,
+        "requested_average_service_edges_per_CPU_clock": "25/4",
+        "continuous_clock_spacing_checked": true,
+        "all_intercycle_clocks": {
+          "4": 7084,
+          "5": 1473,
+          "6": 302,
+          "7": 78,
+          "8": 10,
+          "9": 1
+        },
+        "unstalled_intercycle_clocks": {
+          "4": 79
+        },
+        "return_after_T4_end_clocks": {
+          "1": 156
+        },
+        "four_clock_unstalled_cadence": true,
+        "active_strobe_READY_low_rises": 4136,
+        "terminal_READY_low_after_valid_sample": 1952
+      },
+      "detailed_bus_sha256": "daca1313e1ab6f06a7bc661f57a3ad62019f2d6d7d419308841edf6e564e9d10",
+      "compile_log_sha256": "713969762733494e6d069a42ee821df8b12bbb60e1fb8af6429460259bcf508e",
+      "sim_log_sha256": "453f2d6a4bd3cfa8300776129f50356f6826e3b2e9bbec103817ac1f3de0f4db",
+      "raw_wave_sha256": "779c84196f0a1feb73a40fd06fee207eb0b94ee0dfe158c23c0ff34211810497",
+      "wave_archive_sha256": "4292c5ffffdd137ee4e0329a7cbb880a3c38f47e05e0f785b45cc4ee13a61a6c"
+    },
+    {
+      "service_mhz": 50,
+      "external_mhz": 10,
+      "mode_8088": 0,
+      "start_phase": 0,
+      "scenarios": 92,
+      "checks": 340770,
+      "simulated_bus": {
+        "physical_cycles": 4679,
+        "leases": 156,
+        "clock_pairs_checked": 28965,
+        "requested_average_service_edges_per_CPU_clock": "5/1",
+        "continuous_clock_spacing_checked": true,
+        "all_intercycle_clocks": {
+          "4": 3521,
+          "5": 786,
+          "6": 177,
+          "7": 32,
+          "8": 5,
+          "9": 2
+        },
+        "unstalled_intercycle_clocks": {
+          "4": 91
+        },
+        "return_after_T4_end_clocks": {
+          "1": 156
+        },
+        "four_clock_unstalled_cadence": true,
+        "active_strobe_READY_low_rises": 2229,
+        "terminal_READY_low_after_valid_sample": 1004
+      },
+      "detailed_bus_sha256": "3dbbf763ec865ffece2bac77718054dc7ba06fd01793447c3435753b0965eb21",
+      "compile_log_sha256": "713969762733494e6d069a42ee821df8b12bbb60e1fb8af6429460259bcf508e",
+      "sim_log_sha256": "3e7dbf5a1537892465cc1191057f9e69f2edb3df125414a82ca3f689359e35a6",
+      "raw_wave_sha256": "fd78c222bb52cdd1333f5b1769f2da56d44128b2dfb5301ee2f506bd9e6ec699",
+      "wave_archive_sha256": "c7f2d8e8a6d5926881fc346f1c99c5a0657b87994db9318a52a84f0af6e3a202"
+    },
+    {
+      "service_mhz": 50,
+      "external_mhz": 10,
+      "mode_8088": 1,
+      "start_phase": 0,
+      "scenarios": 92,
+      "checks": 555211,
+      "simulated_bus": {
+        "physical_cycles": 9104,
+        "leases": 156,
+        "clock_pairs_checked": 48226,
+        "requested_average_service_edges_per_CPU_clock": "5/1",
+        "continuous_clock_spacing_checked": true,
+        "all_intercycle_clocks": {
+          "4": 6981,
+          "5": 1554,
+          "6": 347,
+          "7": 55,
+          "8": 10,
+          "9": 1
+        },
+        "unstalled_intercycle_clocks": {
+          "4": 195
+        },
+        "return_after_T4_end_clocks": {
+          "1": 156
+        },
+        "four_clock_unstalled_cadence": true,
+        "active_strobe_READY_low_rises": 4282,
+        "terminal_READY_low_after_valid_sample": 1940
+      },
+      "detailed_bus_sha256": "a12729c3469a54d89a11c2dc50810200bb0f4e0be1be48762b9796d593e955a7",
+      "compile_log_sha256": "713969762733494e6d069a42ee821df8b12bbb60e1fb8af6429460259bcf508e",
+      "sim_log_sha256": "dbc919ab73d1a9171f5799f0bfcc8432479b1647424133de0dccc2beb7d50589",
+      "raw_wave_sha256": "393059c9d81503338b0ad36e33d1602128cc99c67e676456287db9ea85b9b7af",
+      "wave_archive_sha256": "1bea030bd09a294c1de3bd0820555db974c4f842e2e8ae3384079a74714712fd"
+    }
+  ]
+}

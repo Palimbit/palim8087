@@ -1,0 +1,360 @@
+{
+  "schema": "palim8087-log-extended-precision-evidence-v1",
+  "tested_base": "433c07021793b2c749607ee7dc0388284f041284",
+  "tested_date": "2026-11-19",
+  "reviewed_date": "2026-12-01",
+  "passed": true,
+  "native_capture": false,
+  "board_tested": false,
+  "original_instruction_timing": false,
+  "precision_mode_bits": 13,
+  "default_enabled": false,
+  "delta_exponent": [
+    -78,
+    -32
+  ],
+  "precision_exception_masked": true,
+  "divider_fractional_widths": {
+    "24": [
+      26,
+      27
+    ],
+    "53": [
+      58,
+      59
+    ],
+    "64": [
+      66,
+      67
+    ]
+  },
+  "evidence": {
+    "precision_pilot": {
+      "path": "<builds>\\palim8087-log-more-precision-20261119\\build\\precision-pilot\\result.json",
+      "sha256": "34b7f93fc10920877fc7476227d5e982edbe3ba3b1cad2cd15f333941b2a727e"
+    },
+    "precision_prior_boundaries": {
+      "path": "<builds>\\palim8087-log-more-precision-20261119\\build\\precision-holdout\\result.json",
+      "sha256": "61b0eb1d1c4d2725d9567ff94844d009ac3d062ac8c9d6b547ecae6dbf1dcccb"
+    },
+    "divider_transfers": {
+      "path": "<builds>\\palim8087-log-more-precision-20261119\\build\\divider-final\\result.json",
+      "sha256": "eabd9dddd039e949415f17a01c44c34e4997dff74765c538bbbd7db7a8b5bdf1"
+    },
+    "reference": {
+      "path": "<builds>\\palim8087-log-more-precision-20261119\\build\\reference-final\\result.json",
+      "sha256": "4aad336b54294226f3c360c68a379db733ad8d3f77c9e5a6770c6bc290dbda78"
+    },
+    "sequencer": {
+      "path": "<builds>\\palim8087-log-more-precision-20261119\\build\\sequencer\\result.json",
+      "sha256": "b0073d94f5844fdefc8ea39685d1e76405cdcfe5014a9724c9cb74a4725785c5"
+    },
+    "pins": {
+      "path": "<builds>\\palim8087-log-more-precision-20261119\\build\\pins\\result.json",
+      "sha256": "2d8b65bbd661ecf519c85d3d6cdaf66bd86851f0e37ab2f543bbf33233dadce6"
+    },
+    "ordinary": {
+      "path": "<builds>\\palim8087-log-more-precision-20261119\\build\\ordinary\\result.json",
+      "sha256": "514bfa3e9a7f8a798747d02160c62cd6cb3a4a5181101782269bcd0c036b163b"
+    },
+    "product64": {
+      "path": "<builds>\\palim8087-log-more-precision-20261119\\build\\product64\\result.json",
+      "sha256": "fc24c81a81bdba0f22135209feb18c56d21581d37db31cde80b0991afa730c25"
+    },
+    "mister48": {
+      "path": "<builds>\\palim8087-log-more-precision-20261119\\build\\mister-48\\result.json",
+      "sha256": "fb3e038a5ed38c33a132e3fbe72b66c4ecc236f0bd3a5104267ce432ba9f1439"
+    },
+    "mister50": {
+      "path": "<builds>\\palim8087-log-more-precision-20261119\\build\\mister-50\\result.json",
+      "sha256": "24c9e6e62d31460d6fd6ee5504dc1b2267eeb0e018d133e7eda6d3e575389d4b"
+    },
+    "legacy_power": {
+      "path": "<builds>\\palim8087-log-more-precision-20261119\\build\\legacy\\power-two.log",
+      "sha256": "6bead93d829bcc603a730e0d1e59a8d6c6949f24eb87f7605d2e60897bd124e1"
+    },
+    "legacy_zero": {
+      "path": "<builds>\\palim8087-log-more-precision-20261119\\build\\legacy\\log-zero.log",
+      "sha256": "eaa926eb8600de6588cbe4f93309697145ec033cad97694d89f184c88f035de1"
+    },
+    "exception_rehearsal": {
+      "path": "<builds>\\palim8087-log-more-precision-20261119\\build\\precision-exception-rehearsal.json",
+      "sha256": "999839002e9c078d814d59ce41de577fd909e3b2ba396211c56424fd6a7ef248"
+    },
+    "exception_recipe": {
+      "path": "<builds>\\palim8087-log-more-precision-20261119\\build\\precision-exception-rehearsal.py",
+      "sha256": "18887da80adbd6b4b2283f07c92b61a1125201c25868a45d82781c2365b1fdbb"
+    },
+    "range_scout": {
+      "path": "<builds>\\palim8087-log-more-precision-20261119\\build\\range-scout.json",
+      "sha256": "7725701f430a47e0b2c046aaffc774d1aef8bb867be31fbe3ccf92d99eaf1615"
+    },
+    "range_recipe": {
+      "path": "<builds>\\palim8087-log-more-precision-20261119\\build\\range-scout.py",
+      "sha256": "bd900d8f81277860d8388f83d4375cb02365d200d8de90c0a1ea98ff27c607d5"
+    }
+  },
+  "reference": {
+    "archived": {
+      "0": 4484,
+      "2": 6576,
+      "3": 4484
+    },
+    "holdout": {
+      "0": 980,
+      "2": 48,
+      "3": 1028
+    }
+  },
+  "sticky_negative_controls": {
+    "2-even-half": 24,
+    "2-exact": 24,
+    "3-even-half": 24,
+    "3-exact": 24
+  },
+  "sequencer": {
+    "0": {
+      "checks": 2464,
+      "vectors": 64
+    },
+    "1": {
+      "checks": 806552,
+      "vectors": 17624
+    }
+  },
+  "pins": {
+    "scenarios": 1512,
+    "transfer_cycles": 105080,
+    "t4_plus_one_returns": 1512
+  },
+  "ordinary": {
+    "vectors": 21285,
+    "checks": 3471011
+  },
+  "product64": {
+    "vectors": 13135,
+    "checks": 977531
+  },
+  "legacy": {
+    "power_two": 1144,
+    "zero": 2080
+  },
+  "mister": {
+    "48": {
+      "metrics": {
+        "Total registers": 9645,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 17244,
+        "M10K blocks": 2
+      },
+      "slack": {
+        "slow_setup": 1.214,
+        "slow_hold": 0.254,
+        "fast_setup": 12.207,
+        "fast_hold": 0.119
+      }
+    },
+    "50": {
+      "metrics": {
+        "Total registers": 9645,
+        "Total block memory bits": 1664,
+        "Logic utilization (in ALMs)": 17254,
+        "M10K blocks": 2
+      },
+      "slack": {
+        "slow_setup": 1.193,
+        "slow_hold": 0.251,
+        "fast_setup": 11.544,
+        "fast_hold": 0.119
+      }
+    }
+  },
+  "exception_rehearsal": {
+    "pm0-iem0/handler": 132,
+    "pm0-iem0/payload_pop_P": 132,
+    "pm0-iem0/pending_SW": 0,
+    "pm0-iem0/total": 132,
+    "pm0-iem1/handler": 0,
+    "pm0-iem1/payload_pop_P": 132,
+    "pm0-iem1/pending_SW": 0,
+    "pm0-iem1/total": 132,
+    "pm1-iem0/handler": 0,
+    "pm1-iem0/payload_pop_P": 132,
+    "pm1-iem0/pending_SW": 0,
+    "pm1-iem0/total": 132,
+    "pm1-iem1/handler": 0,
+    "pm1-iem1/payload_pop_P": 132,
+    "pm1-iem1/pending_SW": 0,
+    "pm1-iem1/total": 132
+  },
+  "range_scout": {
+    "-128": {
+      "pc0/matches": 40,
+      "pc0/total": 40,
+      "pc2/matches": 40,
+      "pc2/total": 40,
+      "pc3/matches": 40,
+      "pc3/total": 40
+    },
+    "-16": {
+      "pc0/matches": 56,
+      "pc0/total": 56,
+      "pc2/matches": 56,
+      "pc2/total": 56,
+      "pc3/matches": 56,
+      "pc3/total": 56
+    },
+    "-17": {
+      "pc0/matches": 56,
+      "pc0/total": 56,
+      "pc2/matches": 56,
+      "pc2/total": 56,
+      "pc3/matches": 56,
+      "pc3/total": 56
+    },
+    "-18": {
+      "pc0/matches": 56,
+      "pc0/total": 56,
+      "pc2/matches": 56,
+      "pc2/total": 56,
+      "pc3/matches": 56,
+      "pc3/total": 56
+    },
+    "-19": {
+      "pc0/matches": 56,
+      "pc0/total": 56,
+      "pc2/matches": 56,
+      "pc2/total": 56,
+      "pc3/matches": 56,
+      "pc3/total": 56
+    },
+    "-20": {
+      "pc0/matches": 56,
+      "pc0/total": 56,
+      "pc2/matches": 56,
+      "pc2/total": 56,
+      "pc3/matches": 56,
+      "pc3/total": 56
+    },
+    "-21": {
+      "pc0/matches": 56,
+      "pc0/total": 56,
+      "pc2/matches": 56,
+      "pc2/total": 56,
+      "pc3/matches": 56,
+      "pc3/total": 56
+    },
+    "-22": {
+      "pc0/matches": 56,
+      "pc0/total": 56,
+      "pc2/matches": 56,
+      "pc2/total": 56,
+      "pc3/matches": 56,
+      "pc3/total": 56
+    },
+    "-23": {
+      "pc0/matches": 56,
+      "pc0/total": 56,
+      "pc2/matches": 56,
+      "pc2/total": 56,
+      "pc3/matches": 56,
+      "pc3/total": 56
+    },
+    "-24": {
+      "pc0/matches": 56,
+      "pc0/total": 56,
+      "pc2/matches": 56,
+      "pc2/total": 56,
+      "pc3/matches": 56,
+      "pc3/total": 56
+    },
+    "-25": {
+      "pc0/matches": 56,
+      "pc0/total": 56,
+      "pc2/matches": 56,
+      "pc2/total": 56,
+      "pc3/matches": 56,
+      "pc3/total": 56
+    },
+    "-26": {
+      "pc0/matches": 56,
+      "pc0/total": 56,
+      "pc2/matches": 56,
+      "pc2/total": 56,
+      "pc3/matches": 56,
+      "pc3/total": 56
+    },
+    "-27": {
+      "pc0/matches": 56,
+      "pc0/total": 56,
+      "pc2/matches": 56,
+      "pc2/total": 56,
+      "pc3/matches": 56,
+      "pc3/total": 56
+    },
+    "-28": {
+      "pc0/matches": 56,
+      "pc0/total": 56,
+      "pc2/matches": 56,
+      "pc2/total": 56,
+      "pc3/matches": 56,
+      "pc3/total": 56
+    },
+    "-29": {
+      "pc0/matches": 56,
+      "pc0/total": 56,
+      "pc2/matches": 56,
+      "pc2/total": 56,
+      "pc3/matches": 56,
+      "pc3/total": 56
+    },
+    "-30": {
+      "pc0/matches": 56,
+      "pc0/total": 56,
+      "pc2/matches": 56,
+      "pc2/total": 56,
+      "pc3/matches": 56,
+      "pc3/total": 56
+    },
+    "-31": {
+      "pc0/matches": 56,
+      "pc0/total": 56,
+      "pc2/matches": 56,
+      "pc2/total": 56,
+      "pc3/matches": 56,
+      "pc3/total": 56
+    },
+    "-79": {
+      "pc0/matches": 40,
+      "pc0/total": 40,
+      "pc2/matches": 40,
+      "pc2/total": 40,
+      "pc3/matches": 40,
+      "pc3/total": 40
+    },
+    "-80": {
+      "pc0/matches": 40,
+      "pc0/total": 40,
+      "pc2/matches": 40,
+      "pc2/total": 40,
+      "pc3/matches": 40,
+      "pc3/total": 40
+    },
+    "-84": {
+      "pc0/matches": 40,
+      "pc0/total": 40,
+      "pc2/matches": 40,
+      "pc2/total": 40,
+      "pc3/matches": 40,
+      "pc3/total": 40
+    },
+    "-96": {
+      "pc0/matches": 40,
+      "pc0/total": 40,
+      "pc2/matches": 40,
+      "pc2/total": 40,
+      "pc3/matches": 40,
+      "pc3/total": 40
+    }
+  }
+}

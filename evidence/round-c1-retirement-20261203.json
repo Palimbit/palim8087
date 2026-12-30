@@ -1,0 +1,200 @@
+{
+  "schema": "palim8087-round-c1-retirement-evidence-v1",
+  "date": "2026-12-03",
+  "base": "b9795234700df48ea29ec92328945e9d4e694277",
+  "branch": "research/round-c1-retirement-20261203",
+  "passed": true,
+  "profile": "EXPERIMENTAL_ROUND_C1",
+  "default_enabled": false,
+  "physical_r2_capture_sha256": "e648c858eb30c615a2c2c1d87abed134379ab20a8e0f21e681ceca5a0b8a16bf",
+  "physical_r2_numeric_selected_fields_pass": true,
+  "new_r3_board_tested": false,
+  "original_chip_tested": false,
+  "native_timing_qualified": false,
+  "software": {
+    "prior_seeded": 1088,
+    "boundaries": {
+      "P-unmasked": {
+        "cases": 234,
+        "qualified": 234,
+        "fields_match": 234,
+        "c1_match": 234
+      },
+      "U-masked": {
+        "cases": 288,
+        "qualified": 48,
+        "fields_match": 104,
+        "c1_match": 268
+      }
+    },
+    "archived_log_c1_matches": 29312,
+    "new_log_seeded_matches": 412
+  },
+  "simulation": {
+    "sequencer_cases": 2895,
+    "qualified_cases": 2647,
+    "excluded_control_cases": 248,
+    "sequencer_checked_profiles": [
+      {
+        "name": "enabled",
+        "expected_negative": false,
+        "checks": 841743,
+        "commits": 2896,
+        "exit": 0,
+        "sha256": "6b7fbea009eb3e479f0d5e470154043d9fb214260154e57e71f88c8631dece89"
+      },
+      {
+        "name": "disabled",
+        "expected_negative": false,
+        "checks": 841743,
+        "commits": 2896,
+        "exit": 0,
+        "sha256": "6b7fbea009eb3e479f0d5e470154043d9fb214260154e57e71f88c8631dece89"
+      },
+      {
+        "name": "mutant-early",
+        "expected_negative": true,
+        "checks": 0,
+        "commits": 0,
+        "exit": 1,
+        "sha256": "b1e31e6a2656ed172e5e5a0bb2d9cb78e15fdd620dd968c0f7120eff1a3297b8"
+      },
+      {
+        "name": "mutant-no-c1",
+        "expected_negative": true,
+        "checks": 0,
+        "commits": 0,
+        "exit": 1,
+        "sha256": "cc87e49c46fe940aac58561bc076a0c69d2c3931fba16f8de03b7a3f4d16bbf8"
+      }
+    ],
+    "p87next_r2_selected_recipes": 139,
+    "r2_C1_projected_corrected": 30,
+    "new_projected_differences": 0,
+    "physical_recipe_replay_checks": {
+      "0": 32653,
+      "1": 32653
+    },
+    "pins_scenarios": 960,
+    "store_destinations": 384,
+    "pin_cycles": 68160,
+    "pin_return_T4_plus_one": 1344,
+    "ordinary_arithmetic": 21285,
+    "ordinary_checks": 3471099,
+    "prior_log_replay": [
+      {
+        "log_profile": true,
+        "c1": false,
+        "vectors": 29346,
+        "checks": 1346370,
+        "fixture_sha256": "700143ef0ae97ef60450c00246ceec346fa5357770338b5bff98aa5b1b6998b5",
+        "log_sha256": "b9353317410a8ddda7da4d6c7502bcf761f0700a3d3f09c998b7d5b52dd04a1f"
+      },
+      {
+        "log_profile": false,
+        "c1": false,
+        "vectors": 64,
+        "checks": 2464,
+        "fixture_sha256": "19f3855eb515f2156e8de6b593e25be227f04f6225666c84f40ab7d28998dd19",
+        "log_sha256": "477cc4a4a6df6917323ca144525287b80580c5d7d125985aa1f197f5118dd966"
+      }
+    ],
+    "strict_lint_passed": 71,
+    "experimental_c1_lint_pass": true
+  },
+  "fit": {
+    "isolated_8087": true,
+    "device": "5CSEBA6U23I7",
+    "service_mhz": 48,
+    "external_simulated_mhz": [
+      8,
+      10
+    ],
+    "fit_metrics": {
+      "Total registers": 9658,
+      "Total block memory bits": 1664,
+      "Logic utilization (in ALMs)": 17362,
+      "M10K blocks": 2
+    },
+    "internal_slack_ns": {
+      "slow_setup": 1.563,
+      "slow_hold": 0.251,
+      "fast_setup": 12.101,
+      "fast_hold": 0.12
+    },
+    "previous_ALM": 17309,
+    "delta_ALM": 53
+  },
+  "final_refit_required_by_owner": true,
+  "full_core_refit_pending_for_final_version": true,
+  "evidence": {
+    "boundary": {
+      "path": "<builds>\\palim8087-c1-retirement-20261203\\build\\reference\\result.json",
+      "sha256": "793d457f8bff176ada77d3249d9ba7479331d50231f6d81b9149e87ba7d03bbf"
+    },
+    "log_reference": {
+      "path": "<builds>\\palim8087-c1-retirement-20261203\\build\\log-reference\\result.json",
+      "sha256": "28112c01c5d65b4d0cc605714f1a70c86ac7c7ad41e8a29b741bb28a546fc960"
+    },
+    "sequencer": {
+      "path": "<builds>\\palim8087-c1-retirement-20261203\\build\\sequencer-final\\result.json",
+      "sha256": "77ff229116850e3716ffae637f2634ad480417e88418d431117826a209ef4b8d"
+    },
+    "pins": {
+      "path": "<builds>\\palim8087-c1-retirement-20261203\\build\\pins-log-final\\result.json",
+      "sha256": "17d250ba57f33f7618c55393eecc44da322b3bcf05b4a117847cdf2593fee3a2"
+    },
+    "projection": {
+      "path": "<builds>\\palim8087-c1-retirement-20261203\\build\\p87next-projection-final.json",
+      "sha256": "80fc2a00b958e2bd9f03333b8539807b43b1c380848254953faf1e86b10b5e25"
+    },
+    "p87next_replay": {
+      "path": "<builds>\\palim8087-c1-retirement-20261203\\build\\p87next-replay\\result.json",
+      "sha256": "803519cd068ca91850f70c361b75841044768ae0fa214737d7382dac31c2721d"
+    },
+    "ordinary": {
+      "path": "<builds>\\palim8087-c1-retirement-20261203\\build\\ordinary\\result.json",
+      "sha256": "61caacf2cc85e150ead3577aa765e5f67301f4761605eb706bc6b977fb7726b4"
+    },
+    "log_ordinary": {
+      "path": "<builds>\\palim8087-c1-retirement-20261203\\build\\log-ordinary-replay\\result.json",
+      "sha256": "4e4cfbc01c373220b378decbd66043a512993cb66ad690bc57200a0ff400e9f1"
+    },
+    "lint": {
+      "path": "<builds>\\palim8087-c1-retirement-20261203\\build\\lint\\result.json",
+      "sha256": "e54634f04a90df6e48c272cb30bfe58760b5874bb0a03910d3e9f76204e7b61c"
+    },
+    "fit": {
+      "path": "<builds>\\palim8087-c1-retirement-20261203\\build\\mister-48\\result.json",
+      "sha256": "7e4e7aaa2746b8b87e1f085e7384958790c25821123731649bae78249c2a3985"
+    },
+    "experimental_lint": {
+      "path": "<builds>\\palim8087-c1-retirement-20261203\\build\\experimental-c1-lint.log",
+      "sha256": "408b4d0c76288982aecb39d795a767c40aabe1f8126b88b9071ebdd286fd6fb0"
+    },
+    "log_replay_recipe": {
+      "path": "<builds>\\palim8087-c1-retirement-20261203\\build\\replay-log-prior.py",
+      "sha256": "17fde15c6283abfde94650173956308b9697685f816f3e4fbd0ecd2d59c7dee1"
+    },
+    "initial_pin_error": {
+      "path": "<builds>\\palim8087-c1-retirement-20261203\\build\\pins\\48-8-mode0\\sim.log",
+      "sha256": "f27becbd081267b9fb8a3d4f3ed6db88363cb997a7c170cbd45189c5dfe7ab23"
+    }
+  },
+  "source_git_lf_sha256": {
+    "rtl/experimental/palim8087_log_pc53.sv": "7dda59308a05cdef0f0f00e09cd23c5b5a24a005a328f45dfcc9b63aaf9b03fc",
+    "rtl/palim8087_numeric_slice.sv": "c6dec1ec49397dcb2bbad338540a81acb8d2457b03bf00a5114a5d226d275aae",
+    "rtl/palim8087_numeric_memory_slice.sv": "af161f71e394417e034b4f8c5233b27ba9af1cb160d44875b1a5db7bdd3079d9",
+    "rtl/palim8087_cpu_tracking_slice.sv": "866f9024ec2f88f2d91ee5e12904a74b6d1d61dfc7a6c848ab337e4f97a20533",
+    "rtl/palim8087_pin_slice.sv": "93a706b000179fcc18be06069d5e90dffd7580f8b2a488e788bbb379e13f2fa7",
+    "sim/round_c1_tb.sv": "90f4ac7efcda6842357144a352501a908326ce035f3556f23454622a1c1837dd",
+    "sim/pin_round_c1_cases.svh": "78f64a09b45cb36ba00e9f9765caeb422a389375ea65856c625f6f92853ea6c6",
+    "tools/probe_round_c1_boundaries.py": "9c6c68755ab544ac67090fe4422a6ade7c964fb59c3cd71e3a4fbd23b47335a9",
+    "tools/probe_log_round_c1.py": "4d98ce8df9f4794b0a1b10a6e015f8956de8cbee1a8d4a76e5364dbb570f4276",
+    "tools/check_round_c1.py": "92110d3c77c46817f24fd9206557bea185a8ba47bee8cdaebdb0305d42c26b4c",
+    "tools/check_round_c1_pins.py": "b70facc5386ccc624849b87bae60f356baef28bead380b0e65d95de42d20c23c",
+    "tools/project_p87next_c1.py": "14d1ad47a7494e6bc97d90ece9630c1294a67a6c8c539944ccc2837018c41186",
+    "tools/check_p87next_c1_replay.py": "4a07ce4b94b25e9d6ad689845984997f09cead5f2ff9e816da62d28aad1a5399",
+    "tools/measure_current_resources.py": "a589c5430c5a6a27c4afa42eeb30ae4f8713545f2519bffac2a7505c4a7a5d2d"
+  }
+}

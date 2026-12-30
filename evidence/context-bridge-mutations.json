@@ -1,0 +1,93 @@
+{
+  "schema": "palim8087-context-bridge-mutations-v1",
+  "base_commit": "243fbea",
+  "passed": true,
+  "original_hardware": false,
+  "mutations": [
+    {
+      "name": "ignore-admission",
+      "source": "rtl/palim8087_context_transfer.sv",
+      "replace": "if (!header_supported) begin",
+      "with_text": "if (1'b0) begin",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "12875384000b94ceb5bba9f265e35a55154e488c31117a4b1de7b5b387d2c3a2",
+      "log_sha256": "e697fa385fd6985785f16c1ca9375f53c42dc0e32582f0b2b4a1f70adca468e0",
+      "failure": "FATAL: sim\\context_slice_tb.sv:55: case 0: exact completion classification"
+    },
+    {
+      "name": "allow-reserved-pointers",
+      "source": "rtl/palim8087_context_slice.sv",
+      "replace": "restore_supported && !(|reserved_image_bits);",
+      "with_text": "restore_supported;",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "2b8614f44b8a5b6d9ec6f818bfff2a2932122b37fa74a70ffe23057f6c90381c",
+      "log_sha256": "a8324f2264b4316ac401ffc67dbe25e272d6c0b41843035a03adf69fde98c212",
+      "failure": "FATAL: sim\\context_slice_tb.sv:55: case 0: exact completion classification"
+    },
+    {
+      "name": "ignore-old-busy",
+      "source": "rtl/palim8087_context_slice.sv",
+      "replace": "&& !context_faulted && !busy;",
+      "with_text": "&& !context_faulted;",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "ebbaac205e3d65023ad41992e7e855d9bcde3df46f8f06e732667e465a30c717",
+      "log_sha256": "0624ea10f4a9ecfa7dc1cb5e1ab1217189030e7aae15224f44e3d6163067d8b7",
+      "failure": "FATAL: sim\\context_slice_tb.sv:55: case 0: busy old owner blocks snapshot or restore"
+    },
+    {
+      "name": "skip-fault-quarantine",
+      "source": "rtl/palim8087_context_slice.sv",
+      "replace": "context_faulted<=1;",
+      "with_text": "context_faulted<=0;",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "574690382ac094715b3dc537c6e6afa68a1f509706c21f78c27c00c65fbb55cd",
+      "log_sha256": "3510425de0395660b21e039076da3725b94202b59300ef8ed9eeb0ee11f4ec12",
+      "failure": "FATAL: sim\\context_slice_tb.sv:55: case 0: backend error never publishes metadata"
+    },
+    {
+      "name": "admit-context-while-faulted",
+      "source": "rtl/palim8087_context_slice.sv",
+      "replace": "&& !context_faulted && !busy;",
+      "with_text": "&& !busy;",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "1440404b5f5f0d0b3e8c8a02c1a1445217b79c2bb45a6a90632a3939e42d3bca",
+      "log_sha256": "f4068167b10b0c6e6b9f97aa4e204af1a487d04e6b28decde256e64d80254ee7",
+      "failure": "FATAL: sim\\context_slice_tb.sv:55: case 0: fault alone blocks a new context"
+    },
+    {
+      "name": "allow-neu-during-transfer",
+      "source": "rtl/palim8087_context_slice.sv",
+      "replace": ".neu_valid(neu_valid && !context_working && !context_begin && !context_faulted)",
+      "with_text": ".neu_valid(neu_valid)",
+      "killed": true,
+      "exit_code": 1,
+      "mutated_source_sha256": "6d095d54ef4c622533d9638bd8b2a0ab85714b7cfa78119d09c3456b7bcaae02",
+      "log_sha256": "06856c9b6a02e9742def9561b9acc0714d184ce8226f5750a5907cd39c89b1c6",
+      "failure": "FATAL: sim\\context_slice_tb.sv:55: case 0: all architectural metadata published together"
+    }
+  ],
+  "sources_sha256": {
+    "rtl/palim8087_context_slice.sv": "92eab7911d00e035f206e4cf3aceae61a94560ada123ab33a105577fcb513cb4",
+    "rtl/palim8087_context_transfer.sv": "0aef7d7f4ea26df96a45e73a00e3c774e0da477dc8366988777836c2ad9330be",
+    "rtl/palim8087_environment_codec.sv": "6cccfeaf4120dcf1fedef6d58e0d4202a1c022c8627a37708c5fa5d479fe42e9",
+    "rtl/palim8087_serial_control_slice.sv": "b927c17a0f4778b01f8e063fc4710d3874d5dd42827ec0cb5833fc65f18a2184",
+    "rtl/palim8087_serial_register_file.sv": "5a40be00f54c013e4f6b7f16aa4f2adc41330b38229df53ff849c4bc6c9901f9",
+    "rtl/palim8087_control_state.sv": "b3eea8c1fb4a5a523376835f0b95b1d32eca74a1434a00bba7182dbad7bc4e8d",
+    "rtl/palim8087_control_decode.sv": "cf251d49b7909be73f01cf8eb85304f60a484a25a7afe9234a42e1f3edfa75c9",
+    "sim/context_slice_tb.sv": "fb7d5a428b6815369c84cfd3a7fbd4168953b895d1f5fa28c5b0829bab6f7b5c"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "vectors_sha256": {
+    "context.hex": "cf8c71096421aeff278d71dcf3f3e76f84953dee7487f2cc896b1c6d2edebe0c",
+    "physical.hex": "5c150e382b106a04681b87fd5a082b1b8ea96b8bf9380cac8ec501a5dde875b1",
+    "codec.hex": "8cb33a4075629a1b127a82019f7a4497b5e14b21192bc2c6e117a96568eac2c7"
+  }
+}

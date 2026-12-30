@@ -1,0 +1,254 @@
+{
+  "schema": "palim8087-f2xm1-reference-analysis-v1",
+  "passed": true,
+  "mathematical_checks": 517,
+  "rechecked_software_cases": 1488,
+  "mathematical_angles": 84,
+  "detected_faults": {
+    "halved-ln2": "coefficient sandwich",
+    "missing-series-tail": "sqrt2 anchor",
+    "flush-subnormal": "subnormal quantum"
+  },
+  "observations_sha256": "8ade9b98861af4e04ebda6f287b8ce65424a5e60bb376596361a8fe32915fecc",
+  "grids": {
+    "PC0-RC0": {
+      "cases": 124,
+      "nonzero": 116,
+      "off_precision_grid": 102,
+      "not_certified_less_than_three": 116,
+      "proved_at_least_three": 116,
+      "max_error_upper": "13939920230842401735092174902985468077177256545644498481925703513027788721520825874776064/40130480096233901343468733555484057651697356000403189631172089975893067691223",
+      "worst_angle": "3FDF8000000000000001",
+      "flag_histogram": {
+        "0": 8,
+        "48": 5,
+        "32": 111
+      },
+      "encoding_histogram": {
+        "zero": 8,
+        "denormal": 5,
+        "normal": 111
+      }
+    },
+    "PC2-RC0": {
+      "cases": 124,
+      "nonzero": 116,
+      "off_precision_grid": 95,
+      "not_certified_less_than_three": 116,
+      "proved_at_least_three": 116,
+      "max_error_upper": "647743821579912529118670562209227392827037394865457656214274912589479188935064981519979006394368/40130586204057378821738967298065776222349308553651336932350619637468213716655",
+      "worst_angle": "3FEE8000000000000001",
+      "flag_histogram": {
+        "0": 8,
+        "48": 5,
+        "32": 111
+      },
+      "encoding_histogram": {
+        "zero": 8,
+        "denormal": 5,
+        "normal": 47,
+        "unnormal": 64
+      }
+    },
+    "PC3-RC0": {
+      "cases": 124,
+      "nonzero": 116,
+      "off_precision_grid": 0,
+      "not_certified_less_than_three": 0,
+      "proved_at_least_three": 0,
+      "max_error_upper": "1447532590607589030530431984972722578547485640536530011999416818459224309760/1216075154333201649559633559791704633984027178667265680861236510089974916237",
+      "worst_angle": "00018000000000000001",
+      "flag_histogram": {
+        "0": 8,
+        "48": 5,
+        "32": 111
+      },
+      "encoding_histogram": {
+        "zero": 8,
+        "denormal": 5,
+        "normal": 111
+      }
+    },
+    "PC0-RC1": {
+      "cases": 124,
+      "nonzero": 116,
+      "off_precision_grid": 102,
+      "not_certified_less_than_three": 116,
+      "proved_at_least_three": 116,
+      "max_error_upper": "17897227153525033865679625979160670936527053907375694498426067360163401889343675618557952/5732925727570807776495415353303750417353270985145681066917257833281310319403",
+      "worst_angle": "00018000000000000001",
+      "flag_histogram": {
+        "0": 8,
+        "32": 116
+      },
+      "encoding_histogram": {
+        "zero": 8,
+        "denormal": 5,
+        "normal": 111
+      }
+    },
+    "PC2-RC1": {
+      "cases": 124,
+      "nonzero": 116,
+      "off_precision_grid": 95,
+      "not_certified_less_than_three": 116,
+      "proved_at_least_three": 116,
+      "max_error_upper": "647743821579912529118670562209227392827037394865457656214274912589479188935064981519979006394368/40130586204057378821738967298065776222349308553651336932350619637468213716655",
+      "worst_angle": "3FEE8000000000000001",
+      "flag_histogram": {
+        "0": 8,
+        "32": 116
+      },
+      "encoding_histogram": {
+        "zero": 8,
+        "denormal": 5,
+        "normal": 47,
+        "unnormal": 64
+      }
+    },
+    "PC3-RC1": {
+      "cases": 124,
+      "nonzero": 116,
+      "off_precision_grid": 0,
+      "not_certified_less_than_three": 0,
+      "proved_at_least_three": 0,
+      "max_error_upper": "11227416869319237297995362878976920084400029947341553270784/4350955369971217654477563090224794165364344896676135745069",
+      "worst_angle": "00018000000000000000",
+      "flag_histogram": {
+        "0": 8,
+        "32": 116
+      },
+      "encoding_histogram": {
+        "zero": 8,
+        "denormal": 5,
+        "normal": 111
+      }
+    },
+    "PC0-RC2": {
+      "cases": 124,
+      "nonzero": 116,
+      "off_precision_grid": 102,
+      "not_certified_less_than_three": 116,
+      "proved_at_least_three": 116,
+      "max_error_upper": "13939920230842401735092174902985468077177256545644498481925703513027788721520825874776064/40130480096233901343468733555484057651697356000403189631172089975893067691223",
+      "worst_angle": "3FDF8000000000000001",
+      "flag_histogram": {
+        "0": 8,
+        "32": 116
+      },
+      "encoding_histogram": {
+        "zero": 8,
+        "denormal": 5,
+        "normal": 111
+      }
+    },
+    "PC2-RC2": {
+      "cases": 124,
+      "nonzero": 116,
+      "off_precision_grid": 109,
+      "not_certified_less_than_three": 116,
+      "proved_at_least_three": 116,
+      "max_error_upper": "647743821579912529118670562209227392827037394865457656214274912589479188935064981519979006394368/40130586204057378821738967298065776222349308553651336932350619637468213716655",
+      "worst_angle": "3FEE8000000000000001",
+      "flag_histogram": {
+        "0": 8,
+        "32": 116
+      },
+      "encoding_histogram": {
+        "zero": 8,
+        "denormal": 5,
+        "normal": 47,
+        "unnormal": 64
+      }
+    },
+    "PC3-RC2": {
+      "cases": 124,
+      "nonzero": 116,
+      "off_precision_grid": 0,
+      "not_certified_less_than_three": 0,
+      "proved_at_least_three": 0,
+      "max_error_upper": "20947170612688482350913650721950817215913217155779938506277020324048152821760/16052192037198261771576589767267770575902620904273030488149714995181987447287",
+      "worst_angle": "0001FFFFFFFFFFFFFFFF",
+      "flag_histogram": {
+        "0": 8,
+        "32": 116
+      },
+      "encoding_histogram": {
+        "zero": 8,
+        "denormal": 5,
+        "normal": 111
+      }
+    },
+    "PC0-RC3": {
+      "cases": 124,
+      "nonzero": 116,
+      "off_precision_grid": 102,
+      "not_certified_less_than_three": 116,
+      "proved_at_least_three": 116,
+      "max_error_upper": "17897227153525033865679625979160670936527053907375694498426067360163401889343675618557952/5732925727570807776495415353303750417353270985145681066917257833281310319403",
+      "worst_angle": "00018000000000000001",
+      "flag_histogram": {
+        "0": 8,
+        "48": 5,
+        "32": 111
+      },
+      "encoding_histogram": {
+        "zero": 8,
+        "denormal": 5,
+        "normal": 111
+      }
+    },
+    "PC2-RC3": {
+      "cases": 124,
+      "nonzero": 116,
+      "off_precision_grid": 95,
+      "not_certified_less_than_three": 116,
+      "proved_at_least_three": 116,
+      "max_error_upper": "647743821579912529118670562209227392827037394865457656214274912589479188935064981519979006394368/40130586204057378821738967298065776222349308553651336932350619637468213716655",
+      "worst_angle": "3FEE8000000000000001",
+      "flag_histogram": {
+        "0": 8,
+        "48": 5,
+        "32": 111
+      },
+      "encoding_histogram": {
+        "zero": 8,
+        "denormal": 5,
+        "normal": 47,
+        "unnormal": 64
+      }
+    },
+    "PC3-RC3": {
+      "cases": 124,
+      "nonzero": 116,
+      "off_precision_grid": 0,
+      "not_certified_less_than_three": 0,
+      "proved_at_least_three": 0,
+      "max_error_upper": "11227416869319237297995362878976920084400029947341553270784/4350955369971217654477563090224794165364344896676135745069",
+      "worst_angle": "00018000000000000000",
+      "flag_histogram": {
+        "0": 8,
+        "48": 5,
+        "32": 111
+      },
+      "encoding_histogram": {
+        "zero": 8,
+        "denormal": 5,
+        "normal": 111
+      }
+    }
+  },
+  "source_git_lf_sha256": {
+    "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+    "tools/check_f2xm1_reference.py": "2440c0dd4fe0ca686980ab438ba957bf6a6e212af0c6339fcca142f4b03d9976"
+  },
+  "ln2_floor192": "B17217F7D1CF79ABC9E3B39803F2F6AF40F343267298B62D",
+  "native_capture": false,
+  "numeric_RTL_enabled": false,
+  "qualification": "Own mathematical certificate and software characterization. No bit-exact native profile, ISA implementation, physical exceptions or timing approval. Paper 3*2^-64 accuracy discussion applies to 64-bit precision, not reduced-PC grids.",
+  "reference_environment_verified_at_publication": {
+    "python": "3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]",
+    "unicorn_dll_sha256": "010d85dce84b8f6ffaec3d5420f1b5f7768f859eb831be574c7da23e656ee8f1",
+    "qualification": "Post-capture identity check against retained dependency, not native hardware evidence."
+  }
+}

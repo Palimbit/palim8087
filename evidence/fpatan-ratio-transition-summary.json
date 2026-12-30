@@ -1,0 +1,611 @@
+{
+  "schema": "palim8087-fpatan-ratio-transition-v1",
+  "passed": true,
+  "native_capture": false,
+  "plan_sha256": "702294d558786235c76dfbdb799fd96c660f94076cbc8a514245e1c030f4c58f",
+  "sources_sha256": {
+    "tools/audit_e8087_objects.py": "505fdb85f25db4866b8559118b3aad869f87edbb43f6664e0f7f8b7f68ab2b47",
+    "tools/build_storage.py": "e1f6567f783f4fb9639a93b3261817af19422f8e634b83508e0e309528fbf81e",
+    "tools/link_omf16.py": "4b0b6aeabb368fdaa1a734b823a52c5edec6bc6782c038651bba4d2c370a7687",
+    "tools/probe_binary_transcendentals.py": "2ee9f4585890e9770fbbdb13cef1942c9eefa36143bb1f52b37aeba5bf2ed47a",
+    "tools/probe_f2xm1_neighborhood.py": "61c077f9accb46600c33eca2231827c16daef8b0450bf371903ad1cdc6851b5f",
+    "tools/probe_f2xm1_reference.py": "a7e0499d3c069ac983d8097f5e30f2ff129c12c97ac365af16412f2a38f83a95",
+    "tools/probe_fpatan_ratio_transition.py": "cc83369d5a509072eea4171316a85a519116709c9e6626c32904039d30302683",
+    "tools/probe_fptan_precision.py": "15d728d439a534d3643378e10ec1f37c08fde91112f2305acb331fc54159f317",
+    "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+    "verification/binary_transcendental_reference.py": "b9f406894ebe38a3f53b1de5460394f07f8755771f95897bcd97039eff6cb8d2",
+    "verification/constant_reference.py": "e79aa645f36699096fa103bdae8148265c51cdf89614860dcc7568072c7ea510",
+    "verification/f2xm1_reconstruction_reference.py": "cf6e51617c5b7b9aaa6d33e8b1f4f0f01f5c3b556609394d73261aca8ddcfc9d",
+    "verification/f2xm1_reference.py": "c1cdc3a94254cb13442873f3c77dad41fc76ae56bfcf8f7b85830a7991ef5b4d",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b",
+    "verification/tangent_seed_reference.py": "6e709e35c045ba05000791a1abb62a1e012f43118b12966372004b68b9ce28dd"
+  },
+  "linked_image_sha256": "b76db2e371ad46e2337ba8f622eb1ce7f13863132c35cc109fe33ae3a75d2ccd",
+  "summary": [
+    {
+      "gap": 33,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 33,
+      "family": "midpoint-neighbor",
+      "matches": false,
+      "rows": 8
+    },
+    {
+      "gap": 33,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 84
+    },
+    {
+      "gap": 33,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 34,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 34,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 104
+    },
+    {
+      "gap": 34,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 35,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 35,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 104
+    },
+    {
+      "gap": 35,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 36,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 36,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 120
+    },
+    {
+      "gap": 36,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 37,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 37,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 120
+    },
+    {
+      "gap": 37,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 38,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 38,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 128
+    },
+    {
+      "gap": 38,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 39,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 39,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 128
+    },
+    {
+      "gap": 39,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 40,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 40,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 96
+    },
+    {
+      "gap": 40,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 41,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 41,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 116
+    },
+    {
+      "gap": 41,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 42,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 42,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 112
+    },
+    {
+      "gap": 42,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 43,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 43,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 108
+    },
+    {
+      "gap": 43,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 44,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 44,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 104
+    },
+    {
+      "gap": 44,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 45,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 45,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 116
+    },
+    {
+      "gap": 45,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 46,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 46,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 112
+    },
+    {
+      "gap": 46,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 47,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 47,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 120
+    },
+    {
+      "gap": 47,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 48,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 48,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 124
+    },
+    {
+      "gap": 48,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 49,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 49,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 116
+    },
+    {
+      "gap": 49,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 50,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 50,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 100
+    },
+    {
+      "gap": 50,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 51,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 51,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 80
+    },
+    {
+      "gap": 51,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 52,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 52,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 124
+    },
+    {
+      "gap": 52,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 53,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 53,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 124
+    },
+    {
+      "gap": 53,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 54,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 54,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 112
+    },
+    {
+      "gap": 54,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 55,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 55,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 100
+    },
+    {
+      "gap": 55,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 56,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 56,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 104
+    },
+    {
+      "gap": 56,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 57,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 57,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 120
+    },
+    {
+      "gap": 57,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 58,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 58,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 116
+    },
+    {
+      "gap": 58,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 59,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 59,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 120
+    },
+    {
+      "gap": 59,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 60,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 60,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 120
+    },
+    {
+      "gap": 60,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 61,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 61,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 100
+    },
+    {
+      "gap": 61,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 62,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 62,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 108
+    },
+    {
+      "gap": 62,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 63,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 63,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 120
+    },
+    {
+      "gap": 63,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 64,
+      "family": "dyadic",
+      "matches": true,
+      "rows": 32
+    },
+    {
+      "gap": 64,
+      "family": "midpoint-neighbor",
+      "matches": true,
+      "rows": 116
+    },
+    {
+      "gap": 64,
+      "family": "random",
+      "matches": true,
+      "rows": 32
+    }
+  ],
+  "rows": 5632,
+  "full_capture_sha256": "9eb5ffbeb7e7b31bc0edd678716578133d08ce18d309d2cb204c7955393191e1"
+}

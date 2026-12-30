@@ -1,0 +1,77 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+`timescale 1ns/1ps
+module fpatan_pc64_first_rotation_tb;
+    reg clk=0;always #5 clk=~clk;
+    reg initialize=0,step_enable=1,request_valid=0,response_ready=0;
+    wire [66:0] request_q67=0;
+    wire [5:0] request_gap=0;
+    wire request_shift=0,request_rotation=1,request_gap14=0;
+    wire [1:0] request_precision=2'd3;
+    wire request_no_rotation=0,request_equal=0;
+    wire [5:0] request_no_rotation_gap=0;
+    wire request_underflow=0,request_underflow_masked=0;
+    wire [15:0] request_underflow_gap=0;
+    wire [1:0] request_rounding=0;
+    wire response_increment;
+    wire request_vectoring=0;
+    wire [3:0] request_raw_gap=0;
+    reg [63:0] request_a,request_b;
+    wire request_ready,response_valid,working;
+    wire [79:0] response_data;
+    palim8087_fpatan_pc64_general #(.ENABLE_ROTATION(1'b1)) dut(.*);
+    reg [207:0] vectors[0:32767];
+    reg [79:0] expected;
+    reg [1023:0] fixture;
+    integer count,index,checks=0,enabled_edges,cycles,phase;
+    task tick;begin @(posedge clk);#1;end endtask
+    task check(input bit condition,input [511:0] message);
+        begin checks=checks+1;if(!condition)$fatal(1,"case %0d state %0d: %s got %020h expected %020h",index,dut.state,message,response_data,expected);end
+    endtask
+    task start;
+        begin
+            check(request_ready && !response_valid && !working,"idle ready");
+            step_enable=1;request_valid=1;tick();request_valid=0;
+            check(working && !request_ready && !response_valid,"accepted");
+        end
+    endtask
+    task finish_case;
+        begin
+            enabled_edges=0;cycles=0;
+            while(!response_valid && cycles<400)begin
+                step_enable=(cycles%19!=5 && cycles%19!=6);
+                if(step_enable)enabled_edges=enabled_edges+1;
+                tick();cycles=cycles+1;
+                check(!response_valid || enabled_edges==221,"response only after 221 enabled edges");
+            end
+            check(response_valid && !working && !request_ready && enabled_edges==221,"final valid");
+            check(response_data===expected,"exact result");
+            response_ready=1;step_enable=0;
+            repeat(3)begin tick();check(response_valid && response_data===expected && !request_ready,"held response while disabled");end
+            step_enable=1;tick();response_ready=0;
+            check(request_ready && !response_valid && !working,"response consumed");
+        end
+    endtask
+    initial begin
+        if(!$value$plusargs("vectors=%s",fixture) || !$value$plusargs("count=%d",count))$fatal(1,"fixture required");
+        if(count<1 || count>32768)$fatal(1,"bad count");
+        $readmemh(fixture,vectors,0,count-1);
+        initialize=1;tick();initialize=0;
+        for(index=0;index<count;index=index+1)begin
+            {request_a,request_b,expected}=vectors[index];
+            start();finish_case();
+        end
+        // Cancel while paused at each producer state, then retry.
+        index=0;{request_a,request_b,expected}=vectors[0];
+        for(phase=1;phase<=15;phase=phase+1)begin
+            start();cycles=0;
+            while(dut.state!=4'(phase) && cycles<300)begin tick();cycles=cycles+1;end
+            check(cycles<300 && !response_valid,"cancel phase reached");
+            step_enable=0;repeat(3)begin tick();check(dut.state==4'(phase) && !response_valid,"phase held");end
+            initialize=1;tick();initialize=0;
+            check(request_ready && !working && !response_valid,"reset cancels while disabled");
+            step_enable=1;repeat(3)begin tick();check(!response_valid && request_ready,"no stale response");end
+            start();finish_case();
+        end
+        $display("PASS PC64 first rotation: %0d checks, %0d vectors, 15 cancellations",checks,count);$finish;
+    end
+endmodule

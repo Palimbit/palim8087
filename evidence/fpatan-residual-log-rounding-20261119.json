@@ -1,0 +1,240 @@
+{
+  "schema": "palim8087-fpatan-residual-log-rounding-v1",
+  "tested_base": "0b42321ebb0ba11d145e2d75ba80e6e2b687a111",
+  "passed": true,
+  "native_capture": false,
+  "board_tested": false,
+  "native_instruction_timing": false,
+  "profile_default_enabled": false,
+  "rtl_source_sha256": "4483c57310c75916f49b04a4d079ddf7a6f226c932b5b14d1e90fd508729cc54",
+  "evidence": {
+    "quotient_cells": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\fpatan-cells\\result.json",
+      "sha256": "904319195c6248626aedc46da83f5af9e8eec92dba782fcbbc93918c6be04336"
+    },
+    "theoretical_cubic": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\fpatan-cubic-guard\\result.json",
+      "sha256": "77f83b7d7158cbd0244de1b4d93b909ccae77bfff1ea4636b8449649b53294bb"
+    },
+    "measured_thresholds": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\fpatan-thresholds-final\\result.json",
+      "sha256": "975caa93df3a0f181cd44f26d364ad20b926df2c692c0570501b983e95c0ae7e"
+    },
+    "residue_holdout": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\fpatan-word-holdout\\result.json",
+      "sha256": "7743214f3e542bb1cf7b1ca7b0bb12c3036c7ea1a8520c8ca55d28b01f1afc41"
+    },
+    "saved_context": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\fpatan-residual-context.json",
+      "sha256": "f2d86001d16e1a4e32179b3dc08a1d8ee574b5cf13b6df58e35485e23262c0c8"
+    },
+    "saved_context_recipe": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\fpatan-residual-context.py",
+      "sha256": "220ea79f146bc111c338ed721a3cb59974d0e6275c618f115acd227a70b2c037"
+    },
+    "controls": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\residue-control\\result.json",
+      "sha256": "63b2b7958b5b7741fcaa7f0fcd973cfe97fcd896e109963ece2b69b3b3bbdec7"
+    },
+    "controls_recipe": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\residue-control.py",
+      "sha256": "0cdb975402cc57a5cc1efe7470fba8e2bc642ea96b6cbcc3eb846155c5fba96c"
+    },
+    "equivalent_logs": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\log-equivalent-final\\result.json",
+      "sha256": "03e84d3bd6b6b7af9590dad9db1342cf6dde57a85354333c6c15d9dbc88924e8"
+    },
+    "ordering": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\log-rounding-order-final\\result.json",
+      "sha256": "39543992b0bdeed61a3e20a63880e5d447b314e18c09be4d44dc666645710eaf"
+    },
+    "coefficient_inference": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\log-dyadic-coefficient\\result.json",
+      "sha256": "8ec001431c62b5f9fc8e925e962453c1de5051344b492a47e01166800f584e30"
+    },
+    "coefficient_holdout": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\log-coefficient-holdout-final\\result.json",
+      "sha256": "210201478e92f844c3ea0f6ce3cc6a0c973d1892284fe7a9380ea484dbfe46bc"
+    },
+    "shared_window": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\log-shared-window\\result.json",
+      "sha256": "ca9dcb70da65dd75e94b89dc4bf61714869271c3f801ae631434628bee88d061"
+    },
+    "sequencer": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\sequencer-word\\result.json",
+      "sha256": "78e46036a14215496c92a358a068cad8895df0d368ae39b8a052f7d1b9ecd500"
+    },
+    "ordinary": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\ordinary-with-provenance\\result.json",
+      "sha256": "147e8e31ccf5a005a89e27ec814a3ead3fe001b67dbf668ed229f5911dd886a9"
+    },
+    "pins": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\pins-word\\result.json",
+      "sha256": "7bf8470590dd4508a9058dec81ff999f83b378377c53c1bb5a3dabc785da8216"
+    },
+    "mister-48": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\mister-word-48\\result.json",
+      "sha256": "f5e0330045b3cb970a16bb341a6b26dc2bec03d1d74ab408c437637cb5d3e1b0"
+    },
+    "mister-50": {
+      "path": "<builds>\\palim8087-residual-rounding-20261119\\build\\mister-word-50\\result.json",
+      "sha256": "ea00d92a2db68d05ef354da5c83a16c6ad8bf8c2bee91bc7764da441ad29c886"
+    }
+  },
+  "fpatan": {
+    "holdout": {
+      "1.3": {
+        "cases": 2045,
+        "matches": 2045,
+        "square-word": 260
+      },
+      "1.1": {
+        "cases": 158,
+        "matches": 139,
+        "square-word": 20
+      }
+    },
+    "independent_cut_intervals": 8,
+    "cutoff_ratio": "759250125/536870912",
+    "raw_gaps_corrected": [
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "saved_context_comparison": 39,
+    "saved_context_differing": 19,
+    "correction_control_rejected_old": true,
+    "fninit_mid_correction_passed": true
+  },
+  "logs": {
+    "equivalent_operands": {
+      "1.1/pc0": {
+        "fyl2x_matches_math": 0,
+        "fyl2xp1_matches_math": 0,
+        "pairs": 80,
+        "same_status": 80,
+        "same_word": 80
+      },
+      "1.1/pc2": {
+        "fyl2x_matches_math": 0,
+        "fyl2xp1_matches_math": 0,
+        "pairs": 80,
+        "same_status": 80,
+        "same_word": 80
+      },
+      "1.1/pc3": {
+        "fyl2x_matches_math": 71,
+        "fyl2xp1_matches_math": 71,
+        "pairs": 80,
+        "same_status": 80,
+        "same_word": 80
+      },
+      "1.3/pc0": {
+        "fyl2x_arg_coefficients": 20,
+        "fyl2x_incompatible_coefficients": 0,
+        "fyl2x_matches_math": 145,
+        "fyl2xp1_arg_coefficients": 20,
+        "fyl2xp1_incompatible_coefficients": 0,
+        "fyl2xp1_matches_math": 145,
+        "pairs": 240,
+        "same_status": 240,
+        "same_word": 240
+      },
+      "1.3/pc2": {
+        "fyl2x_arg_coefficients": 20,
+        "fyl2x_incompatible_coefficients": 0,
+        "fyl2x_matches_math": 178,
+        "fyl2xp1_arg_coefficients": 20,
+        "fyl2xp1_incompatible_coefficients": 0,
+        "fyl2xp1_matches_math": 178,
+        "pairs": 240,
+        "same_status": 240,
+        "same_word": 240
+      },
+      "1.3/pc3": {
+        "fyl2x_arg_coefficients": 20,
+        "fyl2x_incompatible_coefficients": 0,
+        "fyl2x_matches_math": 216,
+        "fyl2xp1_arg_coefficients": 20,
+        "fyl2xp1_incompatible_coefficients": 0,
+        "fyl2xp1_matches_math": 216,
+        "pairs": 240,
+        "same_status": 240,
+        "same_word": 240
+      }
+    },
+    "coefficient_training": {
+      "arguments": 47,
+      "compatible": 47,
+      "observations": 846,
+      "on_grid67": 47
+    },
+    "coefficient_holdout_scope": {
+      "matches": 792,
+      "nonstandard_state": 0,
+      "observations": 792
+    },
+    "shared_linear_cases": {
+      "matches": 276,
+      "observations": 276
+    },
+    "first_differing_exponent": -58,
+    "native_coefficient_qualified": false,
+    "RTL_enabled": false
+  },
+  "verification": {
+    "sequencer": {
+      "fixed-disabled": {
+        "checks": 1159,
+        "vectors": 34
+      },
+      "profile-0": {
+        "checks": 1824,
+        "vectors": 48
+      },
+      "profile-1": {
+        "checks": 1667328,
+        "vectors": 36412
+      }
+    },
+    "ordinary_vectors": 21285,
+    "pins": {
+      "scenarios": 6792,
+      "transfer_cycles": 472040,
+      "t4_plus_one_returns": 6792,
+      "unstalled_four_clocks": true
+    },
+    "mister": {
+      "48": {
+        "metrics": {
+          "Total registers": 8559,
+          "Total block memory bits": 1664,
+          "Logic utilization (in ALMs)": 15220,
+          "M10K blocks": 2
+        },
+        "slack_ns": {
+          "slow_setup": 1.676,
+          "slow_hold": 0.253,
+          "fast_setup": 12.111,
+          "fast_hold": 0.12
+        }
+      },
+      "50": {
+        "metrics": {
+          "Total registers": 8559,
+          "Total block memory bits": 1664,
+          "Logic utilization (in ALMs)": 15190,
+          "M10K blocks": 2
+        },
+        "slack_ns": {
+          "slow_setup": 1.447,
+          "slow_hold": 0.245,
+          "fast_setup": 11.754,
+          "fast_hold": 0.118
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "schema": "palim8087-E8087-FPREM-v1",
+  "passed": true,
+  "software_cases": 303,
+  "exact_zero_cases": 10,
+  "common_partial_step_candidates": [
+    63
+  ],
+  "normal_results_raw_CC_tags_and_flags_match": true,
+  "normal_matches": 287,
+  "tiny_observations": 16,
+  "tiny_numerical_or_flag_disagreements": [
+    {
+      "case": 252,
+      "observed_result": "80000000000000000000",
+      "selected_result": "80000000000000010000",
+      "observed_flags": 48,
+      "selected_flags": 16,
+      "observed_CC": 4,
+      "selected_CC": 4,
+      "verdict": "INCONCLUSIVE for original chip"
+    },
+    {
+      "case": 255,
+      "observed_result": "00000000000000000000",
+      "selected_result": "00000000000000100000",
+      "observed_flags": 32,
+      "selected_flags": 16,
+      "observed_CC": 4,
+      "selected_CC": 4,
+      "verdict": "INCONCLUSIVE for original chip"
+    },
+    {
+      "case": 256,
+      "observed_result": "80000000000000200000",
+      "selected_result": "80000000000000200000",
+      "observed_flags": 0,
+      "selected_flags": 16,
+      "observed_CC": 4,
+      "selected_CC": 4,
+      "verdict": "INCONCLUSIVE for original chip"
+    },
+    {
+      "case": 257,
+      "observed_result": "00000000000000400000",
+      "selected_result": "00000000000000400000",
+      "observed_flags": 0,
+      "selected_flags": 16,
+      "observed_CC": 4,
+      "selected_CC": 4,
+      "verdict": "INCONCLUSIVE for original chip"
+    },
+    {
+      "case": 258,
+      "observed_result": "80000000000000000000",
+      "selected_result": "80000000000000800000",
+      "observed_flags": 32,
+      "selected_flags": 16,
+      "observed_CC": 4,
+      "selected_CC": 4,
+      "verdict": "INCONCLUSIVE for original chip"
+    },
+    {
+      "case": 279,
+      "observed_result": "00000000100000000000",
+      "selected_result": "00000000100000000000",
+      "observed_flags": 0,
+      "selected_flags": 16,
+      "observed_CC": 4,
+      "selected_CC": 4,
+      "verdict": "INCONCLUSIVE for original chip"
+    },
+    {
+      "case": 280,
+      "observed_result": "80000000200000000000",
+      "selected_result": "80000000200000000000",
+      "observed_flags": 0,
+      "selected_flags": 16,
+      "observed_CC": 4,
+      "selected_CC": 4,
+      "verdict": "INCONCLUSIVE for original chip"
+    },
+    {
+      "case": 281,
+      "observed_result": "00000000400000000000",
+      "selected_result": "00000000400000000000",
+      "observed_flags": 0,
+      "selected_flags": 16,
+      "observed_CC": 4,
+      "selected_CC": 4,
+      "verdict": "INCONCLUSIVE for original chip"
+    },
+    {
+      "case": 282,
+      "observed_result": "80000000800000000000",
+      "selected_result": "80000000800000000000",
+      "observed_flags": 0,
+      "selected_flags": 16,
+      "observed_CC": 4,
+      "selected_CC": 4,
+      "verdict": "INCONCLUSIVE for original chip"
+    },
+    {
+      "case": 283,
+      "observed_result": "00000002000000000000",
+      "selected_result": "00000002000000000000",
+      "observed_flags": 0,
+      "selected_flags": 16,
+      "observed_CC": 4,
+      "selected_CC": 4,
+      "verdict": "INCONCLUSIVE for original chip"
+    },
+    {
+      "case": 284,
+      "observed_result": "80000004000000000000",
+      "selected_result": "80000004000000000000",
+      "observed_flags": 0,
+      "selected_flags": 16,
+      "observed_CC": 4,
+      "selected_CC": 4,
+      "verdict": "INCONCLUSIVE for original chip"
+    }
+  ],
+  "observations_sha256": "8c6a16a250b600b45daa58bd12ee432522b1f11d68111315a4f5d89b189bc587",
+  "linker": {
+    "segment_bases": [
+      {
+        "module": "runtime-1.3:0",
+        "index": 1,
+        "address": 0
+      },
+      {
+        "module": "runtime-1.3:0",
+        "index": 2,
+        "address": 262144
+      },
+      {
+        "module": "runtime-1.3:0",
+        "index": 3,
+        "address": 277312
+      },
+      {
+        "module": "runtime-1.3:0",
+        "index": 4,
+        "address": 277344
+      },
+      {
+        "module": "runtime-1.3:0",
+        "index": 5,
+        "address": 277712
+      },
+      {
+        "module": "runtime-1.3:0",
+        "index": 6,
+        "address": 277728
+      },
+      {
+        "module": "runtime-1.3:0",
+        "index": 7,
+        "address": 277808
+      },
+      {
+        "module": "interface-1.3:2",
+        "index": 1,
+        "address": 0
+      },
+      {
+        "module": "interface-1.3:2",
+        "index": 2,
+        "address": 0
+      },
+      {
+        "module": "interface-1.3:2",
+        "index": 3,
+        "address": 0
+      },
+      {
+        "module": "interface-1.3:3",
+        "index": 1,
+        "address": 0
+      },
+      {
+        "module": "interface-1.3:3",
+        "index": 2,
+        "address": 277824
+      },
+      {
+        "module": "interface-1.3:3",
+        "index": 3,
+        "address": 277872
+      },
+      {
+        "module": "interface-1.3:3",
+        "index": 4,
+        "address": 0
+      }
+    ],
+    "symbols": {
+      "INT20": {
+        "address": 267445,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT21": {
+        "address": 267453,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT22": {
+        "address": 267461,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT23": {
+        "address": 267469,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT24": {
+        "address": 267477,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT25": {
+        "address": 267485,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT26": {
+        "address": 267493,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT27": {
+        "address": 267501,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT28": {
+        "address": 267509,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT29": {
+        "address": 267517,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT30": {
+        "address": 267525,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "INT31": {
+        "address": 267533,
+        "frame": 262144,
+        "provider": "runtime-1.3:0"
+      },
+      "M:_WST": {
+        "address": 16434,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_WES": {
+        "address": 60978,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_WCS": {
+        "address": 59186,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_WSS": {
+        "address": 57394,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_WDS": {
+        "address": 55602,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_NST": {
+        "address": 16445,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_NES": {
+        "address": 60989,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_NCS": {
+        "address": 59197,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_NSS": {
+        "address": 57405,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_NDS": {
+        "address": 55613,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "M:_WT": {
+        "address": 245,
+        "frame": 0,
+        "provider": "interface-1.3:2"
+      },
+      "INIT87": {
+        "address": 277880,
+        "frame": 277872,
+        "provider": "interface-1.3:3"
+      }
+    },
+    "patch_count": 759,
+    "patch_kinds": {
+      "0": 0,
+      "1": 689,
+      "2": 70,
+      "3": 0,
+      "4": 0
+    },
+    "overlap_events": {
+      "identical": 360,
+      "different": 0
+    },
+    "layout_start": 262144,
+    "layout_end": 277920,
+    "segment_gap": 0,
+    "policy": "Disjoint paragraph segments; additive fixups per record, then ordered record initialization writes. No complete vendor-linker equivalence claim.",
+    "runtime_version": "1.3",
+    "interface_version": "1.3",
+    "derived_image_sha256": "b76db2e371ad46e2337ba8f622eb1ce7f13863132c35cc109fe33ae3a75d2ccd",
+    "source_objects": [
+      "e8087-1.3",
+      "e8087-interface-1.3"
+    ]
+  },
+  "source_git_lf_sha256": {
+    "tools/check_e8087_remainder.py": "77f13072f762fdff7988df31dd75b9b2a0e1653b59c47c7c2cb2e547b7bce3a7",
+    "tools/run_e8087_reference.py": "4a969dca6e1ea418d10acd2c89467e6f9638e1db4d3bfd18f8ad47993f06add6",
+    "tools/audit_e8087_objects.py": "505fdb85f25db4866b8559118b3aad869f87edbb43f6664e0f7f8b7f68ab2b47",
+    "tools/link_omf16.py": "4b0b6aeabb368fdaa1a734b823a52c5edec6bc6782c038651bba4d2c370a7687",
+    "tools/inspect_omf16.py": "cd41415a62717aca789fab3204d3c2e2b01303362e9dc8c95269912d76642063",
+    "verification/remainder_partial_reference.py": "706908327d327ff104c76ec9a9dc06021970f8c00cb9b44467f29d3de8b997b3",
+    "verification/remainder_reference.py": "b4311b13776e533f19ba964cce96bcca0327f2b24c813aefab0277436158dea2",
+    "verification/load_reference.py": "59cbd3eba9c65a58b3f725da63e9e49885bafe11b6d8119cfec4af6057e3794e",
+    "verification/context_reference.py": "98ee1784535289fb5585c021bfe615c76729604d993198a045c43f486ee6b8a2"
+  },
+  "intake_receipt_sha256": "065c303d34df19f09f31d3a9bfd99c27610476f057a6c420f9c90ce815407937",
+  "unicorn_python_sha256": "0e8ac7115c755994a968fa865bd1b2f2075edea715c17e91d62af2cc52c13392",
+  "hardware_executed": false,
+  "native_timing": false,
+  "qualification": "Intel E8087 runtime/interface1.3, original pre-existing scanned hashes enforced; only integer VM execution, no native x87. Inputs/control/stack validated; candidate steps32..64 tested against outputs, not fitted RTL. Published-ROM consultation is additional inferred evidence. Physical8087 remains pending; Tiny numerical/flag differences retained as INCONCLUSIVE for hardware, never used to weaken the exact RTL oracle."
+}

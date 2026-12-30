@@ -1,0 +1,56 @@
+{
+  "schema": "palim8087-fptan-cw-check-v1",
+  "passed": true,
+  "checks": [
+    "complete-grid-compares-30-pairs",
+    "constant-fixture-is-only-equality-on-these-inputs",
+    "no-fidelity-or-origin-certification",
+    "common-factor-two-is-visible",
+    "exception-difference-separated-from-data",
+    "undefined-CC-and-pointers-ignored",
+    "timeout-never-counted-as-equality",
+    "recovery-failure-never-counted-as-equality",
+    "captured-CW-mismatch-never-counted-as-equality",
+    "snapshot-flags-mismatch-never-counted-as-equality",
+    "unexpected-TOP-never-counted-as-equality",
+    "empty-ST0-tag-never-counted-as-equality",
+    "missing-row-never-counted-as-equality",
+    "CRC-rejected",
+    "CW-rejected",
+    "duplicate-row-rejected",
+    "suite-ID-rejected",
+    "unstable-same-CW-repetition-blocks-attribution",
+    "raw-suite-CLI-integrity-path"
+  ],
+  "check_count": 19,
+  "hardware_observations": false,
+  "synthetic_answers_only": true,
+  "DOS_campaign_modified": false,
+  "prepared_counts": {
+    "same_CW_repeat_groups": 1,
+    "PC_comparisons": 72,
+    "RC_comparisons": 146,
+    "full_3PC_4RC_groups": 6,
+    "compared_pairs": 0,
+    "coordinate_differences": 0,
+    "exception_differences": 0
+  },
+  "eligible_cases": 156,
+  "input_groups": 69,
+  "manifest_sha256": "c3b39d0c6ef6b068d4931130c18a5ffd9b2435683cce80f5011fab728ca1f42c",
+  "source_git_lf_sha256": {
+    "tools/analyze_fptan_cw.py": "fd815ef8fcab3fd4716323c9df3cd2648a16ed68e81b8bd96ffc3861b24f5c6b",
+    "tools/check_fptan_cw.py": "eada09e4fabd4bf631a4f30236a352003a39ac71a9b47f96b3c3c76abee11884",
+    "tools/analyze_8087_suite.py": "1da517f95067054a571e225e30aea076d40bf089dca6acd49b299942f10af5ed",
+    "tools/analyze_8087_probe.py": "c2ed3bf966fbc68c324c7d5a1e976ea343dbfbb231a5e80f91e86c3ce920f268"
+  },
+  "date": "2026-10-30",
+  "base_commit": "97bd097f2e879cf7316f2f62543cdf0b747aceb5",
+  "suite_id": "8F0D8258CF1CD9F6",
+  "delivery_unchanged_sha256": {
+    "P87DOS.zip": "839626de5993b040356ec7d7784f4c9a82434b06d514a55e0a6cd83cd2ac5967",
+    "manifest.json": "c3b39d0c6ef6b068d4931130c18a5ffd9b2435683cce80f5011fab728ca1f42c",
+    "verificacion-sintetica.json": "1684d63aaff01fe66f10c0242ccf0246e76e591dc2d64f3fdb896d13a95d641f",
+    "INSTRUCCIONES.md": "b5da4aca7063eae4b2a3429e977a908da29a8484f5ff133ac7f7504103dcd814"
+  }
+}

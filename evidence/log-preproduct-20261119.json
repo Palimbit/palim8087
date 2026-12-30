@@ -1,0 +1,284 @@
+{
+  "schema": "palim8087-log-preproduct-v1",
+  "tested_base": "b03e294d58754d427a2d8ae342960da26f2a1598",
+  "native_capture": false,
+  "board_tested": false,
+  "original_instruction_timing": false,
+  "rtl_changed": false,
+  "git_trees": {
+    "rtl": "3ba75e0aca570464a477af0f7edc176031b2d44a",
+    "sim": "b60e2ab6ca5c378fbf3cf856029e2b79878d39db"
+  },
+  "prior_pin_regression": "evidence/fpatan-bands-log-sign-20261119.json",
+  "historic_software": {
+    "main": "E8087 1.3",
+    "comparison": "E8087 1.1 numeric objects with 1.3 interface"
+  },
+  "evidence": {
+    "neighbors": {
+      "path": "<builds>\\palim8087-log-preproduct-20261119\\build\\log-neighbors\\result.json",
+      "sha256": "0b495cd247cf90f10085868b2770618e9345c0a5ded5f1e1bf39093f7bfd8910"
+    },
+    "transfer": {
+      "path": "<builds>\\palim8087-log-preproduct-20261119\\build\\scale-transfer\\result.json",
+      "sha256": "79a5c7fc0c1649eb4674be5a3b14f811a336c5404efcc7331c80c6a8ec6c37c5"
+    },
+    "negative": {
+      "path": "<builds>\\palim8087-log-preproduct-20261119\\build\\coarse-producer\\result.json",
+      "sha256": "925418c653f6799b2f69f16274a94c1547c0d2f538ba6228fedf7e2e1ccb0bb0"
+    },
+    "first_positive_selection": {
+      "path": "<builds>\\palim8087-log-preproduct-20261119\\build\\reciprocal-rounding\\result.json",
+      "sha256": "0d106cdb54255be36c8704d4aed091a82d51ac42bab00eea2f2dc8e5c044f012"
+    },
+    "first_positive_recipe": {
+      "path": "<builds>\\palim8087-log-preproduct-20261119\\build\\upward-reciprocal-producer.py",
+      "sha256": "672ace19baf41b5450e07a57d7e1d4d259951d0c75edbabef6e54fb34fedea27"
+    },
+    "positive_holdout": {
+      "path": "<builds>\\palim8087-log-preproduct-20261119\\build\\reciprocal-holdout\\result.json",
+      "sha256": "987d645890182eeec64810f0295fd1256991790149f174e52d8ef9eec6d3f4ea"
+    },
+    "other_revision": {
+      "path": "<builds>\\palim8087-log-preproduct-20261119\\build\\revision-comparison.json",
+      "sha256": "3eb214803cf931c729081345e0ef0c2c8115831b719414b84b60a079ceff28ea"
+    },
+    "revision_recipe": {
+      "path": "<builds>\\palim8087-log-preproduct-20261119\\build\\revision-comparison.py",
+      "sha256": "c3422fce6479935b829cee45342376408579d113e14b9328757845419db35173"
+    },
+    "new_witness_neighbors": {
+      "path": "<builds>\\palim8087-log-preproduct-20261119\\build\\holdout-witness.json",
+      "sha256": "1d90e2dbde980481594c45d5b9f5fb9ab2998bb022c940f9f69032055fa89d15"
+    },
+    "new_witness_recipe": {
+      "path": "<builds>\\palim8087-log-preproduct-20261119\\build\\holdout-witness.py",
+      "sha256": "8367434597f8d3781092b20673aea547ba1e117931202bd9a5f7b55f9ce3fca8"
+    },
+    "second_quotient": {
+      "path": "<builds>\\palim8087-log-preproduct-20261119\\build\\quotient-boundaries\\result.json",
+      "sha256": "f9ca56b63ff53ee88add0dd46ff14dee429ba6761a4eeb1c3bb465061eade2cc"
+    },
+    "two_stage_quotient": {
+      "path": "<builds>\\palim8087-log-preproduct-20261119\\build\\second-quotient-two-stage.json",
+      "sha256": "b6e775ec18144f92473d21657b235076119c177d8fc8be733725956af950d15c"
+    },
+    "two_stage_quotient_recipe": {
+      "path": "<builds>\\palim8087-log-preproduct-20261119\\build\\second-quotient-two-stage.py",
+      "sha256": "cbe6168439ee318fb8f994a27357ce7594e66b84e23d45771d4fd17af9252851"
+    }
+  },
+  "original_counterexamples": [
+    {
+      "argument": "3FC4949E35A12AB81EE3",
+      "normalized_chop": "123599215065466868445/73786976294838206464",
+      "fixed_chop": "30899803766366717111/18446744073709551616",
+      "predicted_from_x": "30899803766366717111/18446744073709551616",
+      "shift": 0,
+      "replays": 16
+    },
+    {
+      "argument": "BFD28D88756578C7AB5C",
+      "normalized_chop": "117706954261811633467/73786976294838206464",
+      "fixed_chop": "58853477130905816733/36893488147419103232",
+      "predicted_from_x": "58853477130905816733/36893488147419103232",
+      "shift": 0,
+      "replays": 16
+    }
+  ],
+  "neighbor_observations": {
+    "archived_replays": 2,
+    "equivalent_pairs": 128,
+    "holdout_matches": 1344,
+    "misses_three_offset_lattice": 0,
+    "requires_correction": 56,
+    "subjects": 76,
+    "training_observations": 1824
+  },
+  "single_transfer": {
+    "archive": {
+      "distinguished": 26,
+      "fixed_q65": 204,
+      "neither": 0,
+      "normalized_67": 190,
+      "subjects": 210
+    },
+    "neighbors": {
+      "distinguished": 56,
+      "fixed_q65": 76,
+      "neither": 0,
+      "normalized_67": 20,
+      "subjects": 76
+    },
+    "positive-significand-one": {
+      "distinguished": 14,
+      "fixed_q65": 4,
+      "neither": 0,
+      "normalized_67": 18,
+      "subjects": 18
+    },
+    "scaled-product-binade": {
+      "distinguished": 0,
+      "fixed_q65": 24,
+      "neither": 0,
+      "normalized_67": 24,
+      "subjects": 24
+    }
+  },
+  "negative_producer": {
+    "equivalent_differences": 0,
+    "fyl2x": 224,
+    "fyl2x_matches": 224,
+    "fyl2xp1": 768,
+    "fyl2xp1_matches": 768
+  },
+  "first_positive_boundary_scores": {
+    "64-odd": 344,
+    "64-up": 320,
+    "65-odd": 428,
+    "65-up": 352,
+    "66-odd": 496,
+    "66-up": 400,
+    "67-odd": 448,
+    "67-up": 416,
+    "68-odd": 476,
+    "68-up": 444,
+    "exact": 456,
+    "normalize-first-exact": 456
+  },
+  "positive_holdout": {
+    "shifted_exponent": {
+      "equivalent_differences": 0,
+      "fyl2x": 48,
+      "fyl2x_matches": 48,
+      "fyl2xp1": 200,
+      "fyl2xp1_matches": 200
+    },
+    "unchanged_exponent": {
+      "equivalent_differences": 0,
+      "fyl2x": 96,
+      "fyl2x_matches": 96,
+      "fyl2xp1": 1264,
+      "fyl2xp1_matches": 1260
+    }
+  },
+  "positive_holdout_boundary_scores": {
+    "64-odd": 276,
+    "64-up": 252,
+    "65-odd": 344,
+    "65-up": 284,
+    "66-odd": 392,
+    "66-up": 296,
+    "67-odd": 324,
+    "67-up": 300,
+    "68-odd": 344,
+    "68-up": 316,
+    "exact": 320,
+    "normalize-first-exact": 320
+  },
+  "positive_holdout_other_quotient_case": [
+    "3FC6EF78944C40325AD5"
+  ],
+  "second_quotient": {
+    "new-quotient-boundary": {
+      "65-odd": 264,
+      "65-up": 240,
+      "66-odd": 280,
+      "66-up": 296,
+      "67-odd": 312,
+      "67-up": 336,
+      "68-odd": 340,
+      "68-up": 332,
+      "cases": 352,
+      "series": 324
+    },
+    "replay-coarse-witness": {
+      "65-odd": 8,
+      "65-up": 8,
+      "66-odd": 4,
+      "66-up": 8,
+      "67-odd": 8,
+      "67-up": 8,
+      "68-odd": 8,
+      "68-up": 8,
+      "cases": 8,
+      "series": 4
+    }
+  },
+  "second_quotient_by_sign": {
+    "negative": {
+      "cases": 224,
+      "68-odd": 212
+    },
+    "positive": {
+      "cases": 128,
+      "68-odd": 128
+    }
+  },
+  "remaining_best_second_quotient_arguments": [
+    "BFC690DBFF499C11B2B7",
+    "BFC6CA4FF9CEEA57DD70",
+    "BFC6D0A2F665033E571B"
+  ],
+  "revision_check": {
+    "original-counterexamples": 32,
+    "original-counterexamples-different-words": 32,
+    "positive-denominator": 32,
+    "positive-denominator-different-words": 32
+  },
+  "source_references": [
+    "shirriff-2020-constants-planning",
+    "nave-intel-transcendentals-1983"
+  ],
+  "two_stage_quotient_comparison": {
+    "coefficient_reports": {
+      "archive": {
+        "failing": [
+          "BFC58000000000000000",
+          "3FC6FFFFFFFFFFFFFFFF",
+          "3FC8FFFFFFFFFFFFFFFF",
+          "BFCB8000000000000000",
+          "BFCF8000000000000000",
+          "BFD38000000000000000",
+          "BFDB8000000000000000"
+        ],
+        "subjects": 210
+      },
+      "focused": {
+        "failing": [],
+        "subjects": 42
+      },
+      "neighbors": {
+        "failing": [],
+        "subjects": 76
+      }
+    },
+    "observation_reports": {
+      "coarse-producer": {
+        "failing": {
+          "BFC58000000000000000": 4,
+          "BFC78000000000000000": 4,
+          "BFC98000000000000000": 4,
+          "BFCB8000000000000000": 4,
+          "BFCF8000000000000000": 4,
+          "BFD38000000000000000": 4,
+          "BFD78000000000000000": 4,
+          "BFDB8000000000000000": 4
+        },
+        "observations": 768
+      },
+      "quotient-boundaries": {
+        "failing": {},
+        "observations": 360
+      },
+      "reciprocal-holdout": {
+        "failing": {},
+        "observations": 1464
+      },
+      "reciprocal-rounding": {
+        "failing": {},
+        "observations": 1568
+      }
+    }
+  }
+}

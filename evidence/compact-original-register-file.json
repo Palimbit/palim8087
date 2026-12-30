@@ -1,0 +1,53 @@
+{
+  "sources_sha256": {
+    "rtl/palim8087_register_file.sv": "651547751e8a746fe9e14cdda4c6a66c0fe8fe56fc7744409ca7cef8c620f4cf",
+    "sim/register_file_tb.sv": "c42b63ee9535f2ddc1ef10b5e20301382fb4c86112e231aa080931896603495a",
+    "tools/check_register_file.py": "8f83435296a6bd1c9336d46f966de2a876fe2d94f3d5546f36c5712c340157f5",
+    "docs/sources.json": "5cf2ae549912a6523d04b580c47c72fb20c8a7f612995415c7cfb5a085a24452"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "steps": [
+    {
+      "name": "version",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-V"
+      ],
+      "exit_code": 0,
+      "log_sha256": "bf20b19345b419d2dcc3c25cbc90486443fc65bd78046ef96c95532d5d98e8a5"
+    },
+    {
+      "name": "compile",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "register_file_tb",
+        "-o",
+        "<repo>\\build\\compact-qualified-register-file-final-20261029\\sim.vvp",
+        "<repo>\\rtl\\palim8087_register_file.sv",
+        "<repo>\\sim\\register_file_tb.sv"
+      ],
+      "exit_code": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "simulate",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\compact-qualified-register-file-final-20261029\\sim.vvp"
+      ],
+      "exit_code": 0,
+      "log_sha256": "53e32d0090119d7df2a4add1d11788940e8430d9ef93d8d6d30a5b5be36a4b5c"
+    }
+  ],
+  "passed": true,
+  "original_8087_hardware_vectors": false,
+  "synthesized": false,
+  "timing_qualified": false,
+  "board_tested": false
+}

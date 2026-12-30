@@ -1,0 +1,34 @@
+{
+  "schema": "palim8087-rqgt-source-review-v1",
+  "date": "2026-11-04",
+  "original_intake": "evidence/pin-bus-source-intake.json",
+  "source": {
+    "author": "Intel Corporation",
+    "title": "8087 Math Coprocessor",
+    "revision": "205835-007",
+    "edition": "October1989",
+    "url": "https://www.ardent-tool.com/CPU/docs/Intel/808x/8087/datasheets/205835-007.pdf",
+    "sha256": "cf13deaea2acbfe1dccf6dcca6edf8eace03370c1e7b3770e5eb74cd2592429c",
+    "bytes": 1444607,
+    "distribution": "unknown",
+    "custody": "Reused immutable temporary consultation copy outside Git; no new original or image committed"
+  },
+  "pages_visually_reviewed": [
+    "3-91 RQGT0 sequence",
+    "3-92 RQGT1 relay/dead-clock sequence",
+    "3-107 RQGT0/1 timing diagrams"
+  ],
+  "used_for": [
+    "One-clock outgoing pulses and next-clock transfer after CPU grant",
+    "Request/grant/release forwarding delays1/2/1 clocks, measured from peer launching clock, not an extra internal sampling stage",
+    "Next-clock reclaim and dead exchange; observe CPU after outgoing return pulse ends"
+  ],
+  "inferred_project_choices": [
+    "Rise of the guarded/reclaim clock permits status announcement; T1 follows at its fall",
+    "CPU observer active in DEAD, while a fresh exchange remains inhibited",
+    "No-transfer late-grant recovery returns two clocks after grant acceptance; not a native FNINIT schedule"
+  ],
+  "limitations": "Own synchronous phase model only. Setup/hold, propagation, duty cycle, real CPU/chip captures, local/forwarded simultaneous priority, reset and native FNINIT collision policy remain unqualified.",
+  "excluded_source_used": false,
+  "hardware_tested": false
+}

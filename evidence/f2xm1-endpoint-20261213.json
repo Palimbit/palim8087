@@ -1,0 +1,247 @@
+{
+  "schema": "palim8087-f2xm1-endpoint-evidence-v1",
+  "date": "2026-12-13",
+  "passed": true,
+  "base": "e4950b4cd65d938902172aa3b9a602ba9b2f9312",
+  "branch": "research/fpatan-pc64-general-20261206",
+  "scope": {
+    "option": "EXPERIMENTAL_F2XM1_GENERAL",
+    "default_enabled": false,
+    "input_exp_biased": 1,
+    "underflow_masked": true,
+    "precision": [
+      24,
+      53,
+      64
+    ],
+    "rounding": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "interval_q72": [
+    "B17217F7D1CF79AB8A",
+    "B17217F7D1CF79AC81"
+  ],
+  "software": {
+    "name": "E8087 1.3",
+    "operands": 307,
+    "captures": 614,
+    "admission": 170,
+    "new_c1": 41,
+    "exact_rational_checks": 10274,
+    "historical": {
+      "historical": 5500,
+      "agrees": 3967,
+      "newly_admitted": 3,
+      "newly_determined_c1": 28
+    }
+  },
+  "sequencer": {
+    "vectors": 2456,
+    "checks": 784888,
+    "negative_controls": 2,
+    "historical_vectors": 14264,
+    "historical_checks": 3271879,
+    "historical_faults": 11,
+    "lint_profiles": 74
+  },
+  "pins": {
+    "profiles": 8,
+    "scenarios": 2456,
+    "cycles": 170688,
+    "checks": 11133110,
+    "external_mhz": [
+      8,
+      10
+    ],
+    "service_mhz": [
+      48,
+      50
+    ],
+    "rqgt_after_t4": 1,
+    "unstalled_cadence": 4
+  },
+  "fit": {
+    "device": "5CSEBA6U23I7",
+    "service_mhz": 48,
+    "metrics": {
+      "Total registers": 10527,
+      "Total block memory bits": 1664,
+      "Logic utilization (in ALMs)": 21121,
+      "M10K blocks": 2
+    },
+    "slack_ns": {
+      "slow_setup": 1.579,
+      "slow_hold": 0.253,
+      "fast_setup": 12.175,
+      "fast_hold": 0.118
+    },
+    "includes_machine_core": false,
+    "virtual_ports": true
+  },
+  "physical_plan": {
+    "path": "evidence/f2xm1-endpoint-physical-plan-20261213.json",
+    "sha256": "15b78683bf446558d9c4dfefad8ab7e89ac5a8956ed71c1a50ef5b879978c255",
+    "new_cases": 120,
+    "pending_consolidation": 4977
+  },
+  "original_chip_tested": false,
+  "new_board_tested": false,
+  "full_machine_refit": false,
+  "sources_lf_sha256": {
+    "rtl/experimental/palim8087_f2xm1_tiny_precision_envelope.sv": "9de2fbf9b897a8f49b2edcd9adce8fb116ae3407e0c5d08281619c2cb4caaca7",
+    "tools/check_f2xm1_numeric_slice.py": "96c0863c8e05766fa412ddd1b68c519f435970f234aab408c0beee82aee9ce30",
+    "tools/check_f2xm1_pins.py": "cc02f1fe7ca0231b2a1d66d7400f15970a43ac9c6e582a1aa6d511a7057138b4",
+    "verification/f2xm1_short_guard_reference.py": "cbb6f9428e8ac26ff8c794c5e6fc98c80a2d0a7ac27ef56805e47ce26da80285",
+    "tools/check_f2xm1_endpoint.py": "542aad565bbf78625bc8b653549e0327467a1ff271afcd11fa32ad97445853ab",
+    "tools/plan_f2xm1_endpoint_physical.py": "4498253b2a80d465c66bd66fa80066f4b3ee1d0f3ca2d8a1afbe36d858d4723b",
+    "tools/probe_f2xm1_endpoint.py": "e6decc568ba136bcde06236f9e08769a82e83a01c82c50fe707aab52547ff829",
+    "verification/f2xm1_endpoint_reference.py": "0084b71ef8e73cd580072f9a0c857a227c0b4da2faa2a24a06f0fd518bd61cc1"
+  },
+  "evidence": {
+    "software": {
+      "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-final\\result.json",
+      "sha256": "1907513c2bfa9f5693d2dce44c833af07a7d8d4bce38a4b8765a4ee1a47d0c7c",
+      "size": 79450
+    },
+    "requests": {
+      "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-final\\plan.json",
+      "sha256": "b9ec4ad93481a8ce5397e71134cef7182a4412ff983964189a924e4950489a29",
+      "size": 54356
+    },
+    "rtl": {
+      "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-rtl\\result.json",
+      "sha256": "b24ba2e371b49712da94ca26aa627b530deafde445641acf8b1ac71c5bac8109",
+      "size": 38257
+    },
+    "historical": {
+      "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\historical-compare.json",
+      "sha256": "c4da27fe6b1cae7250af9e0c9d0e7a3d7252e5f55eb33567311000040507246a",
+      "size": 1278
+    },
+    "regression": {
+      "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\f2xm1-regression\\result.json",
+      "sha256": "cac989f6c3a2ee14915eaff9fa5394e6a4b8a90031a6c28caf5f0c3833f9e8a7",
+      "size": 55503
+    },
+    "lint": {
+      "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\lint\\result.json",
+      "sha256": "f7d5b12356b1234211f444beb5f48770ef85d8210f95e50207f62bd9e244f3a6",
+      "size": 87849
+    },
+    "fit": {
+      "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\mister-48\\result.json",
+      "sha256": "1f547a1629601dc9744769ac616db87a3795636a9fdf71973ff6c2da8056b556",
+      "size": 22189
+    }
+  },
+  "pin_evidence": [
+    {
+      "profile": "48-8-mode0",
+      "waves": {
+        "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-rtl\\48-8-mode0\\waves.vcd.gz",
+        "sha256": "da610b8c43c5c5dcb826995a6605d515f5500ab0d1eda35cdd5171e20590f0af",
+        "size": 3129862
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-rtl\\48-8-mode0\\decoded.json",
+        "sha256": "2767759cbe6092287e1fc6f687fc5e15113795fe8dbd7d1bfb1469dff6c0e812",
+        "size": 4788869
+      }
+    },
+    {
+      "profile": "48-8-mode1",
+      "waves": {
+        "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-rtl\\48-8-mode1\\waves.vcd.gz",
+        "sha256": "a41d5bee7175da1f09770f4bbf37f42031ffecad2d6d3aa406795647899a466d",
+        "size": 5278599
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-rtl\\48-8-mode1\\decoded.json",
+        "sha256": "995fb19705f1340999132e6997f7acc91b3c090133763376807f55da0a03355a",
+        "size": 9416808
+      }
+    },
+    {
+      "profile": "48-10-mode0",
+      "waves": {
+        "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-rtl\\48-10-mode0\\waves.vcd.gz",
+        "sha256": "962c0ac90ee02aa94e74b7d1cf9a7c6fdc0ba4b4ea5507aaf7a06a655254cdcd",
+        "size": 2602491
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-rtl\\48-10-mode0\\decoded.json",
+        "sha256": "8087ca99f1ce4275f85185d6d1852d8b7e31875db3adc081c0614a71fe15421a",
+        "size": 4789170
+      }
+    },
+    {
+      "profile": "48-10-mode1",
+      "waves": {
+        "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-rtl\\48-10-mode1\\waves.vcd.gz",
+        "sha256": "954f9511f1d17daa277c4e2fbe453c3970139c6e7911294aed9ed29e55091685",
+        "size": 4335614
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-rtl\\48-10-mode1\\decoded.json",
+        "sha256": "929223bcaf7a3be0aa440312f913d055cd92e553f1758ca90dfaf1c13ac224e3",
+        "size": 9418121
+      }
+    },
+    {
+      "profile": "50-8-mode0",
+      "waves": {
+        "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-rtl\\50-8-mode0\\waves.vcd.gz",
+        "sha256": "fd8e5a587ef54f1a978e8eac88b097734fb1872e85ab92105c597b059d28c52f",
+        "size": 3142157
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-rtl\\50-8-mode0\\decoded.json",
+        "sha256": "79e7362dfab670e0eaff05094ad0b5469be7f5da8d4eee97f8f1aaaa7fbed02c",
+        "size": 4788788
+      }
+    },
+    {
+      "profile": "50-8-mode1",
+      "waves": {
+        "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-rtl\\50-8-mode1\\waves.vcd.gz",
+        "sha256": "0002762c95b2c6d462b877f8062ca8f83f64831b6c6018a75dda7ec8066385ec",
+        "size": 5319896
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-rtl\\50-8-mode1\\decoded.json",
+        "sha256": "5960be65d56c9b34eca8f71a0823b654aca4b4093ea17bad84cef3b20416fb39",
+        "size": 9416521
+      }
+    },
+    {
+      "profile": "50-10-mode0",
+      "waves": {
+        "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-rtl\\50-10-mode0\\waves.vcd.gz",
+        "sha256": "19894fe9c6419f8b9d06a679329ef3dc707eb0754ea9aa831b2043760578380e",
+        "size": 2580341
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-rtl\\50-10-mode0\\decoded.json",
+        "sha256": "db8f894ddae89bf966caf0bc7bcbc965a088868de58e8839d80c81462f767103",
+        "size": 4789062
+      }
+    },
+    {
+      "profile": "50-10-mode1",
+      "waves": {
+        "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-rtl\\50-10-mode1\\waves.vcd.gz",
+        "sha256": "0adfcc617201c5100a55deec25339e2276b7b36d7416882f07b739786416d3a9",
+        "size": 4303237
+      },
+      "decoded": {
+        "path": "<builds>\\palim8087-f2xm1-increment-20261213\\build\\endpoint-rtl\\50-10-mode1\\decoded.json",
+        "sha256": "258997963a72548f8d28242f8ce72fa6ee03dd76e2767252e264d8fa085d1e6e",
+        "size": 9417781
+      }
+    }
+  ]
+}

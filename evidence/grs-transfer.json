@@ -1,0 +1,372 @@
+{
+  "schema": "palim8087-grs-shift-v1",
+  "passed": true,
+  "vectors": 75776,
+  "sources_sha256": {
+    "rtl/palim8087_grs_shift.sv": "8ea0a56c0587868a1603415cca7f0b030ceeab51dd16633df3fa8513878f695e",
+    "sim/grs_shift_tb.sv": "c88f47bf6cb87642386615986ca610d8bffccb8ee3c504c642953ea85988acc7",
+    "verification/grs_shift_reference.py": "d35121781d6209754a8e18570590e1a3274a0e2dcf9cff214a16c112918b1844",
+    "tools/check_grs_shift.py": "55093567f461cf6a35114f9e152cb0b7afbba653ad8c28a993e6b8d685ee2a48",
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "sim/grs_transfer_tb.sv": "8fce1bd7f0491b2e494aa7a7dc6c231bf36443febb6f5fa3a7de27d78f3237dc",
+    "verification/grs_transfer_reference.py": "8da19475634d4348106c52dbf503713b8e858437f59291d97d487a152bc502ee",
+    "verification/transcendental_pack_reference.py": "cb86653c00e1f90439adee0e437993e51924ae6f4c640a10b08aebbb1dedde17",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b"
+  },
+  "source_git_lf_sha256": {
+    "rtl/palim8087_grs_shift.sv": "8ea0a56c0587868a1603415cca7f0b030ceeab51dd16633df3fa8513878f695e",
+    "sim/grs_shift_tb.sv": "c88f47bf6cb87642386615986ca610d8bffccb8ee3c504c642953ea85988acc7",
+    "verification/grs_shift_reference.py": "d35121781d6209754a8e18570590e1a3274a0e2dcf9cff214a16c112918b1844",
+    "tools/check_grs_shift.py": "55093567f461cf6a35114f9e152cb0b7afbba653ad8c28a993e6b8d685ee2a48",
+    "rtl/palim8087_transcendental_pack.sv": "552550525a91b5059c5a4dc9c20fece45c74e91763b5c033234bd747ac7b11e6",
+    "rtl/palim8087_round.sv": "06ceef4f6c1a360b9262c23997fac78d946214c313005041924af14936a8221f",
+    "sim/grs_transfer_tb.sv": "8fce1bd7f0491b2e494aa7a7dc6c231bf36443febb6f5fa3a7de27d78f3237dc",
+    "verification/grs_transfer_reference.py": "8da19475634d4348106c52dbf503713b8e858437f59291d97d487a152bc502ee",
+    "verification/transcendental_pack_reference.py": "cb86653c00e1f90439adee0e437993e51924ae6f4c640a10b08aebbb1dedde17",
+    "verification/rounding_reference.py": "1d612bc715b1343122aee1122c4038a0fc945f9a3bf3acc9f21b8d4a94f3742b"
+  },
+  "tools_sha256": {
+    "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+    "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+  },
+  "vector_sha256": "167c2004f9c27c8b7b19956f1926d823588d138c1597e065f8983761ec8c0721",
+  "certificate_sha256": "a4d035d1ea20f469bc9f909980d74a223f89e815852e8b370b6d2d0f495db190",
+  "composed_vectors": 102080,
+  "composition_sha256": "4d437070d1b30661d3e5aec0fe816646904a5206d8587587cb86f8f5bcbf9461",
+  "composition_certificate_sha256": "be81e412de9deb48023e22fd382e9b8528df91c41679ebd28c2d75ce598e99ab",
+  "original_chip_profile": false,
+  "architectural_FPTAN": false,
+  "original_instruction_timing": false,
+  "board_tested": false,
+  "steps": [
+    {
+      "name": "baseline",
+      "exit_code": 0,
+      "checks": 5942940,
+      "passed": true,
+      "log_sha256": "391dbdf913f7402e17c18b376adac44f5fbe9836d5decdd7b3d5b81c7c2e771d",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-transfer-final-20261030\\baseline.vvp",
+        "+vectors=<repo>\\build\\grs-transfer-final-20261030\\vectors.hex",
+        "+count=75776"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_shift_tb",
+        "-o",
+        "<repo>\\build\\grs-transfer-final-20261030\\baseline.vvp",
+        "<repo>\\build\\grs-transfer-final-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-transfer-final-20261030\\source\\sim\\grs_shift_tb.sv"
+      ]
+    },
+    {
+      "name": "composition",
+      "exit_code": 0,
+      "passed": true,
+      "checks": 3447212,
+      "log_sha256": "1d5bf35e6187be7515db3f32ea7cf07065a8d0b5f23cc6308200c5efe823b98a",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-transfer-final-20261030\\composition.vvp",
+        "+vectors=<repo>\\build\\grs-transfer-final-20261030\\composition.hex",
+        "+count=102080"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_transfer_tb",
+        "-o",
+        "<repo>\\build\\grs-transfer-final-20261030\\composition.vvp",
+        "<repo>\\build\\grs-transfer-final-20261030\\source\\rtl\\palim8087_grs_shift.sv",
+        "<repo>\\build\\grs-transfer-final-20261030\\source\\sim\\grs_shift_tb.sv",
+        "<repo>\\build\\grs-transfer-final-20261030\\source\\rtl\\palim8087_transcendental_pack.sv",
+        "<repo>\\build\\grs-transfer-final-20261030\\source\\rtl\\palim8087_round.sv",
+        "<repo>\\build\\grs-transfer-final-20261030\\source\\sim\\grs_transfer_tb.sv"
+      ]
+    },
+    {
+      "name": "sticky_erased",
+      "exit_code": 1,
+      "checks": 0,
+      "passed": false,
+      "log_sha256": "baf831f62d9a806e9b96edff11e12eb4f0c84e83e5a50648fda7cbfd4b9e0bc0",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-transfer-final-20261030\\sticky_erased.vvp",
+        "+vectors=<repo>\\build\\grs-transfer-final-20261030\\vectors.hex",
+        "+count=75776"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_shift_tb",
+        "-o",
+        "<repo>\\build\\grs-transfer-final-20261030\\sticky_erased.vvp",
+        "<repo>\\build\\grs-transfer-final-20261030\\sticky_erased.sv",
+        "<repo>\\build\\grs-transfer-final-20261030\\source\\sim\\grs_shift_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "round_bit_erased",
+      "exit_code": 1,
+      "checks": 0,
+      "passed": false,
+      "log_sha256": "05a8a0a3f96eb467f38a5aeb08b9e384033345b31aa641d4f86b2344ce74bc11",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-transfer-final-20261030\\round_bit_erased.vvp",
+        "+vectors=<repo>\\build\\grs-transfer-final-20261030\\vectors.hex",
+        "+count=75776"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_shift_tb",
+        "-o",
+        "<repo>\\build\\grs-transfer-final-20261030\\round_bit_erased.vvp",
+        "<repo>\\build\\grs-transfer-final-20261030\\round_bit_erased.sv",
+        "<repo>\\build\\grs-transfer-final-20261030\\source\\sim\\grs_shift_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "sticky_treated_as_finite",
+      "exit_code": 1,
+      "checks": 0,
+      "passed": false,
+      "log_sha256": "b6e092b89cc33a0e2c3886849a4ef3643b19cf23949ff95a17dd9afdd8842f7a",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-transfer-final-20261030\\sticky_treated_as_finite.vvp",
+        "+vectors=<repo>\\build\\grs-transfer-final-20261030\\vectors.hex",
+        "+count=75776"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_shift_tb",
+        "-o",
+        "<repo>\\build\\grs-transfer-final-20261030\\sticky_treated_as_finite.vvp",
+        "<repo>\\build\\grs-transfer-final-20261030\\sticky_treated_as_finite.sv",
+        "<repo>\\build\\grs-transfer-final-20261030\\source\\sim\\grs_shift_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "zero_distance_rejected",
+      "exit_code": 1,
+      "checks": 0,
+      "passed": false,
+      "log_sha256": "3f702ebdf8072820aeb498710ff098ae556901e0ee67728eee98b64d9f2fc149",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-transfer-final-20261030\\zero_distance_rejected.vvp",
+        "+vectors=<repo>\\build\\grs-transfer-final-20261030\\vectors.hex",
+        "+count=75776"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_shift_tb",
+        "-o",
+        "<repo>\\build\\grs-transfer-final-20261030\\zero_distance_rejected.vvp",
+        "<repo>\\build\\grs-transfer-final-20261030\\zero_distance_rejected.sv",
+        "<repo>\\build\\grs-transfer-final-20261030\\source\\sim\\grs_shift_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "right_saturates_early",
+      "exit_code": 1,
+      "checks": 0,
+      "passed": false,
+      "log_sha256": "c3931e7be96ce61908f56c5a5a74952e1902ae5f0f5798f9be543cd1bac11a90",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-transfer-final-20261030\\right_saturates_early.vvp",
+        "+vectors=<repo>\\build\\grs-transfer-final-20261030\\vectors.hex",
+        "+count=75776"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_shift_tb",
+        "-o",
+        "<repo>\\build\\grs-transfer-final-20261030\\right_saturates_early.vvp",
+        "<repo>\\build\\grs-transfer-final-20261030\\right_saturates_early.sv",
+        "<repo>\\build\\grs-transfer-final-20261030\\source\\sim\\grs_shift_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "distance_truncated",
+      "exit_code": 1,
+      "checks": 0,
+      "passed": false,
+      "log_sha256": "be97a7d1e186236990f4e59e3aa1ceb37a21096a8d7f90b5fd3a19b786f214dc",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-transfer-final-20261030\\distance_truncated.vvp",
+        "+vectors=<repo>\\build\\grs-transfer-final-20261030\\vectors.hex",
+        "+count=75776"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_shift_tb",
+        "-o",
+        "<repo>\\build\\grs-transfer-final-20261030\\distance_truncated.vvp",
+        "<repo>\\build\\grs-transfer-final-20261030\\distance_truncated.sv",
+        "<repo>\\build\\grs-transfer-final-20261030\\source\\sim\\grs_shift_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "left_overflow_ignored",
+      "exit_code": 1,
+      "checks": 0,
+      "passed": false,
+      "log_sha256": "688b63c274020a9dc0a5f6b4753476da84426c1990826abfc825d04df1cd08c5",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-transfer-final-20261030\\left_overflow_ignored.vvp",
+        "+vectors=<repo>\\build\\grs-transfer-final-20261030\\vectors.hex",
+        "+count=75776"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_shift_tb",
+        "-o",
+        "<repo>\\build\\grs-transfer-final-20261030\\left_overflow_ignored.vvp",
+        "<repo>\\build\\grs-transfer-final-20261030\\left_overflow_ignored.sv",
+        "<repo>\\build\\grs-transfer-final-20261030\\source\\sim\\grs_shift_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "updates_during_pause",
+      "exit_code": 1,
+      "checks": 0,
+      "passed": false,
+      "log_sha256": "e628aab024e25fbe72d97f8884b9f90770b248d1c3d861e0f1123ce03e520ff1",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-transfer-final-20261030\\updates_during_pause.vvp",
+        "+vectors=<repo>\\build\\grs-transfer-final-20261030\\vectors.hex",
+        "+count=75776"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_shift_tb",
+        "-o",
+        "<repo>\\build\\grs-transfer-final-20261030\\updates_during_pause.vvp",
+        "<repo>\\build\\grs-transfer-final-20261030\\updates_during_pause.sv",
+        "<repo>\\build\\grs-transfer-final-20261030\\source\\sim\\grs_shift_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "latched_direction_ignored",
+      "exit_code": 1,
+      "checks": 0,
+      "passed": false,
+      "log_sha256": "baf831f62d9a806e9b96edff11e12eb4f0c84e83e5a50648fda7cbfd4b9e0bc0",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-transfer-final-20261030\\latched_direction_ignored.vvp",
+        "+vectors=<repo>\\build\\grs-transfer-final-20261030\\vectors.hex",
+        "+count=75776"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_shift_tb",
+        "-o",
+        "<repo>\\build\\grs-transfer-final-20261030\\latched_direction_ignored.vvp",
+        "<repo>\\build\\grs-transfer-final-20261030\\latched_direction_ignored.sv",
+        "<repo>\\build\\grs-transfer-final-20261030\\source\\sim\\grs_shift_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "held_reply_erased",
+      "exit_code": 1,
+      "checks": 0,
+      "passed": false,
+      "log_sha256": "c31aaa631ec7d72448c4c8e0f1f2aa8485e97c6577b506025c3488cc17bac5e7",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-transfer-final-20261030\\held_reply_erased.vvp",
+        "+vectors=<repo>\\build\\grs-transfer-final-20261030\\vectors.hex",
+        "+count=75776"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_shift_tb",
+        "-o",
+        "<repo>\\build\\grs-transfer-final-20261030\\held_reply_erased.vvp",
+        "<repo>\\build\\grs-transfer-final-20261030\\held_reply_erased.sv",
+        "<repo>\\build\\grs-transfer-final-20261030\\source\\sim\\grs_shift_tb.sv"
+      ],
+      "killed": true
+    },
+    {
+      "name": "cancel_ignored",
+      "exit_code": 1,
+      "checks": 0,
+      "passed": false,
+      "log_sha256": "7c80c81879225d83e4381e7898e8d60639caa59b615e763072ad18d938086d5b",
+      "command": [
+        "<tools>/iverilog\\ucrt64\\bin\\vvp.exe",
+        "<repo>\\build\\grs-transfer-final-20261030\\cancel_ignored.vvp",
+        "+vectors=<repo>\\build\\grs-transfer-final-20261030\\vectors.hex",
+        "+count=75776"
+      ],
+      "compile_command": [
+        "<tools>/iverilog\\ucrt64\\bin\\iverilog.exe",
+        "-g2012",
+        "-Wall",
+        "-s",
+        "grs_shift_tb",
+        "-o",
+        "<repo>\\build\\grs-transfer-final-20261030\\cancel_ignored.vvp",
+        "<repo>\\build\\grs-transfer-final-20261030\\cancel_ignored.sv",
+        "<repo>\\build\\grs-transfer-final-20261030\\source\\sim\\grs_shift_tb.sv"
+      ],
+      "killed": true
+    }
+  ],
+  "checks": 9390152,
+  "mutants_killed": 11
+}
